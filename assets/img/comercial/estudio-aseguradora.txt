@@ -1,0 +1,1 @@
+Vista de un estudio de aseguradora ya entregado: el cliente ve la parte superior y el equipo también ve los datos internos (datos personales ocultos).

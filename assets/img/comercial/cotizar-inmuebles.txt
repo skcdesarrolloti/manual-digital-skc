@@ -1,0 +1,1 @@
+Así ve el cliente la cotización que le envías con Cotizar inmuebles (datos del cliente ocultos).
