@@ -1,0 +1,1 @@
+Paso 3 · Ubicación: país, departamento, ciudad, barrio (o Registrar barrio nuevo), ruta y conjunto.

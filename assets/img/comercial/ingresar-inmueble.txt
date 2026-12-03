@@ -1,0 +1,1 @@
+Al abrir Ingresar inmueble desde una tarea de captación eliges: generar un código adelantado o ingresar el inmueble desde cero.
