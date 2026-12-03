@@ -1,0 +1,16 @@
+{
+  "detalle-tarea": ["ventana de la tarea", "popup de la tarea", "gestion operativa", "detalle de la tarea", "cronologia", "responder", "postergar", "reasignar", "trasladar", "nota interna", "asistente de ia", "agenda comercial", "agendar cita"],
+  "inmuebles": ["todos los inmuebles", "mis inmuebles", "inmuebles publicos", "destacados", "despublicar"],
+  "ficha-inmueble": ["ficha del inmueble", "ficha interna"],
+  "ingresar-inmueble": ["ingresar inmueble", "editar inmueble", "publicar inmueble", "actualizar inmueble", "llenado inteligente", "escribir con ia"],
+  "cotizar-inmuebles": ["cotizar inmuebles", "notas de la cotizacion"],
+  "estudio-aseguradora": ["estudio de aseguradora", "respuesta del estudio", "estudio aprobado"],
+  "mandato": ["contrato de mandato", "anexo", "esignatures", "enviar a firma"],
+  "hoja-cierre": ["hoja de cierre"],
+  "llamadas": ["registrar llamada", "llamadas"],
+  "calendario-mine": ["calendario", "citas y eventos", "evento", "recordatorio"],
+  "calendario-due": ["vencimientos"],
+  "mis-reportes": ["mis reportes", "arriendos por cobrar", "cuenta de cobro"],
+  "menu-usuario": ["mi perfil", "mis politicas", "mis funciones", "mis presupuestos"],
+  "configuracion": ["configuracion", "permisos", "notificaciones internas"]
+}

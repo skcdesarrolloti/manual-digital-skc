@@ -12,7 +12,7 @@
     },
     {
       "titulo": "Botones de consulta del encabezado",
-      "texto": "A la derecha del encabezado hay accesos que solo abren información, sin cambiar nada: **Adjuntos del caso** (fotos y documentos, con el conteo de cada uno), **Ver contrato** (ficha del contrato de arrendamiento con propietario titular, copropietarios con su porcentaje de participación, arrendatario, canon, administración, aseguradora y accesos a documentos), **Ficha técnica del inmueble** y **Ver historial del inmueble**. Según el caso también aparecen **Ver perturbación**, **Magnitud correctiva**, **Ver revisión preventiva**, **Magnitud preventiva**, **Ver revisión antes de la ocupación** y, en casos de entrega, **Ver asegurable**, **Ver documentos** y **Ver llaves**."
+      "texto": "A la derecha del encabezado hay accesos que solo abren información, sin cambiar nada: **Adjuntos del caso** (fotos y documentos, con el conteo de cada uno), **Ver contrato** (ficha del contrato de arrendamiento con propietario titular, copropietarios con su porcentaje de participación, arrendatario, canon, administración, aseguradora y accesos a documentos), **Ficha técnica del inmueble** y **Ver historial del inmueble**. Según el caso también aparecen **Ver perturbación**, **Magnitud correctiva**, **Ver revisión preventiva**, **Magnitud preventiva**, **Ver revisión antes de la ocupación** y, en casos de entrega, **Documentos para entrega** (los documentos del estudio y el asegurable) y **Ver llaves**."
     },
     {
       "titulo": "Descripción del caso",

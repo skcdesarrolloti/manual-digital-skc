@@ -20,8 +20,17 @@ final class Manual
     /** @var array<string, array<string, mixed>> */
     private array $cache = [];
 
-    public function __construct(private readonly string $root)
+    /**
+     * @param bool $drafts muestra también las novedades en borrador (las que agrega
+     *                     tools/sincronizar-novedades.php y aún no se han revisado)
+     */
+    public function __construct(private readonly string $root, private readonly bool $drafts = false)
     {
+    }
+
+    public function showsDrafts(): bool
+    {
+        return $this->drafts;
     }
 
     public static function validSlug(string $slug): bool
@@ -173,7 +182,7 @@ final class Manual
                 }
                 $changes = [];
                 foreach ((array) ($day['cambios'] ?? []) as $c) {
-                    if (is_array($c) && trim((string) ($c['titulo'] ?? '')) !== '') {
+                    if (is_array($c) && trim((string) ($c['titulo'] ?? '')) !== '' && ($this->drafts || empty($c['borrador']))) {
                         $c['tipo'] = in_array($c['tipo'] ?? '', ['nuevo', 'mejora', 'correccion'], true) ? $c['tipo'] : 'mejora';
                         $c['modulo'] = (string) ($c['modulo'] ?? '');
                         $c['app'] = $app;

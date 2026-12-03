@@ -76,6 +76,27 @@ Una novedad nueva se agrega al inicio de `versiones.json`:
 
 `tipo` es `nuevo`, `mejora` o `correccion`; `modulo` es el slug de la guía afectada (o vacío). Las guías que cambiaron en los últimos 7 días se marcan en el menú.
 
+## Sincronizar las novedades con las apps
+
+Las novedades salen del historial de git de cada panel. El script lee los commits nuevos desde la última sincronización y los agrega como **borrador**:
+
+```bash
+php tools/sincronizar-novedades.php            # muestra lo que agregaría, sin escribir
+php tools/sincronizar-novedades.php --aplicar  # lo agrega como borrador
+```
+
+Por defecto busca los repositorios junto a esta carpeta (`../control-servicios-comerciales` y `../control-servicios-inmobiliarios`); si están en otro lugar usa `--comercial=RUTA` e `--inmobiliario=RUTA`. Con `--app=comercial` sincroniza solo una app y con `--ayuda` muestra todas las opciones.
+
+- `feat:` se vuelve **Nuevo**, `fix:` **Corrección** y lo demás **Mejora**. Se omiten `chore:`, `docs:`, `test:`, `build:`, `ci:` y los merges.
+- Asocia cada cambio a la guía que toca usando su título, la pestaña de su URL, los archivos del commit y las frases de `content/<app>/palabras-clave.json`; si se equivoca seguido, agrega frases a ese archivo. Al final lista las guías que conviene revisar o volver a capturar.
+- El último commit leído queda en `content/<app>/sincronizacion.json`, así nunca repite ni se salta cambios. Para volver a leer desde un commit: `--desde=HASH`.
+
+Revisión antes de publicar (el texto del commit suele ser técnico):
+
+1. Sirve el manual en tu equipo (`php -S 127.0.0.1:8790 -t .`) y abre `http://127.0.0.1:8790/index.php?p=novedades&borradores=1`. Los borradores solo se ven así, nunca en el servidor.
+2. En `versiones.json` corrige `titulo` y `texto` en lenguaje del usuario, ajusta `modulo` si hace falta, borra las entradas que no le interesan al funcionario y quita `"borrador": true` de las que quedan.
+3. Actualiza las guías y capturas que el script marcó, haz commit y sube.
+
 ## Privacidad
 
 Este repositorio es público. Las capturas se tomaron con los nombres, documentos, celulares, correos y direcciones de clientes y funcionarios difuminados, y los textos no incluyen datos internos (tablas, rutas del servidor, claves). Al agregar capturas nuevas, oculta esos datos antes de subirlas.

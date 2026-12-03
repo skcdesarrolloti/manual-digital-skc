@@ -1,0 +1,17 @@
+{
+  "detalle-caso": ["ventana del caso", "detalle del caso", "responder caso", "postergar caso", "trasladar caso", "nota interna", "seguimiento", "casos de entrega", "documentos para entrega", "magnitud", "ejecutado"],
+  "nuevo-caso": ["nuevo caso", "crear caso"],
+  "cotizaciones-mantenimiento": ["cotizacion de mantenimiento", "cotizaciones adicionales", "cotizacion adicional", "enviar la cotizacion"],
+  "ordenes-mantenimiento": ["orden de mantenimiento", "ordenes de mantenimiento"],
+  "actas-satisfaccion": ["acta de satisfaccion", "actas de satisfaccion"],
+  "formulario-inventario": ["inventario"],
+  "formulario-revision-preventiva": ["revision preventiva"],
+  "formulario-revision-ocupacion": ["revision antes de la ocupacion", "revision de entrega"],
+  "formulario-revision-servicios-publicos": ["servicios publicos", "acta de reconocimiento"],
+  "formulario-hoja-cierre": ["hoja de cierre"],
+  "contratos-arrendamiento": ["anexos", "contrato de arrendamiento", "send-annexes"],
+  "mine": ["calendario", "categoria del calendario", "citas"],
+  "gestiones-cobro": ["cartera", "auxiliar 1380", "carta prejuridica", "siniestro"],
+  "credito-propietario": ["credito", "liquidador de creditos", "pagare"],
+  "configuracion": ["configuracion", "permisos", "popups"]
+}

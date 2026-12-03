@@ -196,6 +196,7 @@ code { background: #eef1f7; padding: 0 .3em; border-radius: 4px; font-size: .9em
 .chip--amber { background: #fff4d1; color: #7a5800; }
 .chip--indigo { background: #e8ebfb; color: #2b3fa8; }
 .chip--nuevo { background: #dff5e8; color: var(--nuevo); }
+.chip--borrador { background: #fde7e7; color: #a12121; }
 .filtros { display: flex; flex-direction: column; gap: .6rem; margin-bottom: 1.5rem; }
 .filtros__grupo { display: flex; gap: .4rem; flex-wrap: wrap; align-items: center; }
 .pildora { display: inline-flex; gap: .35rem; align-items: center; border: 1px solid var(--linea); background: #fff; border-radius: 999px; padding: .35rem .9rem; font: 500 .84rem Poppins; color: var(--tinta); text-decoration: none; cursor: pointer; }

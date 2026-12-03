@@ -1,5 +1,12 @@
 [
   {
+    "fecha": "2026-12-03",
+    "cambios": [
+      {"tipo": "nuevo", "modulo": "detalle-caso", "titulo": "Un solo botón «Documentos para entrega»", "texto": "En los casos de entrega, los botones **Ver asegurable** y **Ver documentos**, que mostraban lo mismo, se reemplazan por uno solo: **Documentos para entrega**.", "commit": "1aa71e1993"},
+      {"tipo": "nuevo", "modulo": "actas-satisfaccion", "titulo": "Una acta de satisfacción por cada cotización", "texto": "Cuando un caso tiene cotizaciones adicionales, cada una lleva su acta de satisfacción y el caso se cierra al firmar la última, no la primera.", "commit": "3010a58b2f"}
+    ]
+  },
+  {
     "fecha": "2026-12-02",
     "cambios": [
       {"tipo": "nuevo", "modulo": "detalle-caso", "titulo": "Cotización adicional o reemplazo", "texto": "Al añadir una cotización a un caso que ya tiene una activa, ahora eliges entre agregarla como adicional (la anterior queda intacta) o reemplazar la anterior. Antes la anterior siempre se desaprobaba."},

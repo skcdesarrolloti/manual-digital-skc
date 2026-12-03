@@ -1,7 +1,16 @@
 [
   {
+    "fecha": "2026-12-03",
+    "cambios": [
+      {"tipo": "correccion", "modulo": "detalle-tarea", "titulo": "La ventana de la tarea solo se cierra con la X", "texto": "Un clic afuera o la tecla Escape ya no cierran la tarea ni las ventanas de mandatos, estudios y cotizaciones, aunque tengas abierta una acción de Gestión operativa (cotizar, estudio, mandato, inmueble…). Tampoco se cierran si seleccionas texto y sueltas el mouse por fuera. Para salir usa **Volver a la tarea** o la **X**.", "commit": "6ab4167c29"},
+      {"tipo": "correccion", "modulo": "estudio-aseguradora", "titulo": "Se ven bien los PDF de facturas que salían «Formato no disponible»", "texto": "Algunos PDF de facturas de servicios (por ejemplo de gas) que se subían bien pero al abrirlos decían «Formato no disponible» ahora se ven normalmente.", "commit": "e7e59e1395"},
+      {"tipo": "nuevo", "modulo": "calendario-mine", "titulo": "Cancelar eventos desde la lista del día", "texto": "Ahora puedes cancelar una cita o evento desde la lista del día del calendario, y también uno que marcaste como realizado por error (salvo si ya tiene un reporte comercial con transporte cobrado).", "commit": "92d865c77b"}
+    ]
+  },
+  {
     "fecha": "2026-12-02",
     "cambios": [
+      {"tipo": "correccion", "modulo": "inmuebles", "titulo": "Se retira la vista Todos los inmuebles", "texto": "La vista con todo el inventario se quitó del menú. La opción **Todos** queda dentro de lo de cada persona: en **Mis inmuebles** ves todos tus inmuebles en cualquier estado.", "commit": "ce5c3dd2f3"},
       {"tipo": "nuevo", "modulo": "detalle-tarea", "titulo": "Cancelar citas y eventos que no se hicieron", "texto": "Desde la tarea, el calendario y Pendientes puedes cancelar una cita o evento indicando el motivo. Queda como Cancelado (no cuenta como realizado ni vencido, no pide reporte ni cobra transporte), se avisa al responsable por correo y el motivo queda en el historial de la tarea."},
       {"tipo": "nuevo", "modulo": "detalle-tarea", "titulo": "Eventos internos y tiempo de transporte en la cita", "texto": "Desde la tarea también puedes agendar Elaboración de contrato y Búsqueda de llaves, que son eventos internos sin aviso al cliente. Además, la cita admite tiempo de transporte: tu agenda se ocupa desde la hora de salida y el cliente recibe la hora de la cita."},
       {"tipo": "mejora", "modulo": "cotizaciones", "titulo": "Notas de la cotización con negrita", "texto": "Las notas de la cotización pueden resaltar texto en negrita, y la nota de arriendo destaca el 20 % más IVA y el mínimo de 12 meses de contrato."},

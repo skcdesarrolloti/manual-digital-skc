@@ -9,7 +9,10 @@ header('Content-Type: text/html; charset=UTF-8');
 header('X-Content-Type-Options: nosniff');
 header('Referrer-Policy: same-origin');
 
-$manual = new Manual(__DIR__);
+// Los borradores de novedades (texto técnico sin revisar) solo se ven en el equipo
+// de quien los revisa: php -S 127.0.0.1:8790 y index.php?p=novedades&borradores=1
+$local = in_array($_SERVER['REMOTE_ADDR'] ?? '', ['127.0.0.1', '::1'], true);
+$manual = new Manual(__DIR__, $local && isset($_GET['borradores']));
 
 $app = (string) ($_GET['app'] ?? '');
 $slug = (string) ($_GET['m'] ?? '');
