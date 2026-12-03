@@ -1,0 +1,203 @@
+{
+    "titulo": "Formulario de inventario del inmueble",
+    "icono": "checklist",
+    "ruta": "Caso de entrega › Acciones del caso › Complementarias › Crear o gestionar inventario",
+    "url": "",
+    "resumen": "Es el formulario por pasos con el que se elabora el inventario del inmueble: datos generales, linderos, una pestaña por cada espacio con sus elementos, estado y observaciones, y un cierre con servicios y acuerdos. Trae sugerencias, dictado por voz y guardado automático, y al final genera el documento de inventario que firman las partes.",
+    "quien": "Funcionarios con el permiso de gestionar inventarios. Para eliminar un inventario se necesita, además, el permiso de eliminar inventarios. Quien no tiene estos permisos solo puede ver el documento.",
+    "pantalla": [
+        {
+            "titulo": "Inventarios del contrato",
+            "texto": "Si el contrato ya tiene inventario, primero ves la tarjeta **Inventarios del contrato** con cada inventario (el primero dice \"principal\") y los botones para ver el documento, **Copiar vínculo**, **Editar** y **Eliminar**. En los casos de entrega aparece además **Añadir inventario de otro inmueble del contrato**."
+        },
+        {
+            "titulo": "Pestañas de pasos",
+            "texto": "Arriba hay una fila de pestañas: **Datos**, **Linderos**, una pestaña por cada espacio del inmueble y **Cierre**. Cada pestaña de espacio muestra un número con la cantidad de elementos registrados. Al final de las pestañas está **+ Agregar espacio**. Las pestañas con campos pendientes se marcan en rojo cuando intentas guardar."
+        },
+        {
+            "titulo": "Paso Datos",
+            "texto": "Tiene las tarjetas **Inventario** (**Tipo de inventario**, **Categoría**: No amoblado o Amoblado, y **Registro fotográfico (enlace de Drive)**), **Inmueble** (contrato, código SIMI, tipo de inmueble, dirección física, tipo de negocio y destinación), **Distribución** (cantidad de pisos, habitaciones y baños; con varios pisos se indica cuántos hay en cada piso), **Parqueadero y depósito** y **Quien recibe** (arrendatario, documento, correo y celular, y la pregunta **¿Recibe un delegado?**). Si el inmueble ya tuvo inventarios aparece **Empezar desde otro inventario de este inmueble**."
+        },
+        {
+            "titulo": "Paso Linderos",
+            "texto": "Pide la **Fecha de toma de linderos** y los linderos del conjunto, la torre y el inmueble (norte, sur, oriente, occidente y, cuando aplica, cenit y nadir). Si el inmueble tiene parqueaderos o depósitos, se agrega una fila por cada uno."
+        },
+        {
+            "titulo": "Pestañas de espacios",
+            "texto": "Cambian según el tipo de inmueble. En apartamento: balcón, elementos principales, sala, cocina, patio o área de labores, una pestaña por cada habitación y cada baño, garaje, depósito y elementos eléctricos. En casa aparece terraza en lugar de balcón. En local, oficina y bodega aparecen los espacios propios de cada uno. Garaje y depósito salen solo si en Datos dijiste que el inmueble los tiene."
+        },
+        {
+            "titulo": "Tabla de elementos de un espacio",
+            "texto": "Cada fila tiene **Elemento**, **Cant.**, **Material**, **Estado** (Bueno, Regular o Malo) y **Observaciones**; con varios pisos, en las áreas comunes aparece también **Piso**. Herramientas: los sugeridos de **Agregar rápido**, **+ Fila**, **🎤 Dictar**, **Todo en Bueno** y **Copiar elementos de** (otro espacio). Cada fila tiene un botón para duplicarla y otro para quitarla."
+        },
+        {
+            "titulo": "Muebles y enseres",
+            "texto": "Solo aparece si la categoría es **Amoblado**. Está debajo de los elementos de cada espacio, con su propio botón **+ Mueble o enser**, su **Dictar**, su **Todo en Bueno** y sus sugeridos de **Agregar rápido**. Cada fila tiene descripción, cantidad, estado y observaciones."
+        },
+        {
+            "titulo": "Paso Cierre",
+            "texto": "Incluye **Observaciones** generales, **Servicios públicos** (marcas los que tiene el inmueble y escribes la póliza o cuenta y el medidor de agua, luz y gas), **Acuerdos precontractuales** (marcas con quién hay acuerdos y los describes) y, en inventarios tipo Nuevo, la tarjeta **Reporte administrativo** con **¿Cobrar transporte?** y el **Total del reporte**."
+        },
+        {
+            "titulo": "Barra inferior",
+            "texto": "Muestra \"Paso X de N\", el estado del guardado automático (por ejemplo \"Cambios sin guardar…\", \"Guardando…\" o \"Sin conexión: guardado en este dispositivo\") y los botones **Anterior**, **Ir al cierre**, **Siguiente** y, en el último paso, **Guardar inventario** (o **Guardar cambios** al editar)."
+        },
+        {
+            "titulo": "Documento del inventario",
+            "texto": "Es el resultado final. Muestra la información general, el enlace **Ver registro fotográfico** (abre la carpeta de Drive), los linderos, el inventario por espacios con el estado en color (Bueno verde, Regular amarillo, Malo rojo), los muebles y enseres, las observaciones, los servicios, una nota de conformidad y el bloque de firmas: quien recibe (el arrendatario o su delegado), el funcionario que elaboró el inventario y el coordinador contractual de la sucursal. Tiene el botón **Imprimir**."
+        }
+    ],
+    "tareas": [
+        {
+            "titulo": "Cómo crear un inventario nuevo",
+            "pasos": [
+                "Abre el caso de entrega del inmueble.",
+                "En **Acciones del caso**, entra a **Complementarias** y elige **Crear o gestionar inventario**.",
+                "En el paso **Datos**, elige el **Tipo de inventario** y la **Categoría** (No amoblado o Amoblado) y pega el enlace de la carpeta de Drive en **Registro fotográfico (enlace de Drive)**.",
+                "Revisa los datos del inmueble, elige el **Tipo de inmueble**, la **Cantidad de pisos** y cuántas habitaciones y baños tiene.",
+                "Responde **¿Tiene parqueadero?** y **¿Tiene depósito?**, y completa los datos de **Quien recibe**.",
+                "Da clic en **Siguiente** y llena los **Linderos**.",
+                "Recorre cada pestaña de espacio y registra sus elementos.",
+                "En **Cierre**, completa observaciones, servicios y acuerdos, y da clic en **Guardar inventario**."
+            ],
+            "nota": "Al guardar aparece el mensaje \"Inventario #… guardado.\" Si faltan datos, los campos y las pestañas pendientes se marcan en rojo y se desmarcan a medida que los completas."
+        },
+        {
+            "titulo": "Cómo registrar los elementos de un espacio",
+            "pasos": [
+                "Abre la pestaña del espacio (por ejemplo, Cocina).",
+                "Toca los elementos sugeridos en **Agregar rápido** para añadirlos de una vez, o da clic en **+ Fila** para escribir uno a mano.",
+                "En cada fila completa **Elemento**, **Cant.**, **Material**, **Estado** y **Observaciones**.",
+                "Si todos los elementos están bien, da clic en **Todo en Bueno** y luego cambia solo los que estén en Regular o Malo.",
+                "Si un espacio es igual a otro (por ejemplo, dos habitaciones), usa **Copiar elementos de** y elige el espacio de donde quieres traerlos.",
+                "Para repetir una fila usa el botón de duplicar; para borrarla, el botón de quitar. Si quitaste una fila por error, da clic en **Deshacer** en el aviso que aparece."
+            ],
+            "nota": "Una observación que dejes vacía se guarda como \"Ninguna\"."
+        },
+        {
+            "titulo": "Cómo usar las listas de sugerencias",
+            "pasos": [
+                "Toca el campo **Elemento**, **Cant.**, **Material** u **Observaciones** de una fila: se despliega una lista con opciones.",
+                "Revisa los dos grupos: **Más usados para este elemento** (lo que más se ha escrito en inventarios anteriores) y los ya usados en este inventario.",
+                "Elige una opción con un toque, o escribe para filtrar la lista. También puedes moverte con las flechas y elegir con Enter.",
+                "Si ninguna opción sirve, escribe el texto que necesites."
+            ],
+            "nota": "Las observaciones sugeridas no se llenan solas: siempre debes elegirlas o escribirlas."
+        },
+        {
+            "titulo": "Cómo dictar los elementos por voz",
+            "pasos": [
+                "En el espacio que estás llenando, da clic en **🎤 Dictar**.",
+                "Si el navegador pide permiso para usar el micrófono, acéptalo.",
+                "Mientras ves **Escuchando…**, di los elementos con su cantidad, material, estado y observación.",
+                "Al terminar, da clic en **Listo**. Verás el mensaje \"Llenando la tabla con lo que dijiste…\" y las filas se agregan solas.",
+                "Revisa las filas nuevas y corrige directamente en la tabla lo que haya quedado mal. Si no sirven, da clic en **Deshacer**."
+            ],
+            "nota": "Graba máximo dos minutos por dictado. Si el micrófono está bloqueado, toca el candado junto a la dirección de la página, permite el micrófono y vuelve a tocar Dictar. El audio no se guarda."
+        },
+        {
+            "titulo": "Cómo registrar un inmueble amoblado",
+            "pasos": [
+                "En el paso **Datos**, elige la **Categoría** **Amoblado**.",
+                "En cada espacio, baja hasta el bloque **Muebles y enseres**.",
+                "Agrega los muebles con los sugeridos de **Agregar rápido**, con **+ Mueble o enser** o con **Dictar**.",
+                "Escribe un mueble o enser por fila. En la descripción incluye lo que lo identifica: marca, color, material o tamaño.",
+                "Completa cantidad, estado y observaciones. Puedes usar **Todo en Bueno** para marcar todos de una vez."
+            ],
+            "nota": "Si cambias la categoría a No amoblado, el bloque desaparece y los muebles no se guardan."
+        },
+        {
+            "titulo": "Cómo agregar o quitar un espacio",
+            "pasos": [
+                "Da clic en **+ Agregar espacio**, al final de las pestañas.",
+                "En **¿Qué otros espacios tiene el inmueble?**, marca todos los que necesites y confirma. Cada uno queda como una pestaña más.",
+                "Para quitar un espacio que sobra, abre su pestaña y da clic en **Quitar este espacio**; confirma en la pregunta **¿Quitar este espacio?**"
+            ],
+            "nota": "Las habitaciones y los baños no se agregan aquí: se ajustan con su cantidad en el paso Datos."
+        },
+        {
+            "titulo": "Cómo empezar desde un inventario anterior del mismo inmueble",
+            "pasos": [
+                "En el paso **Datos**, busca la tarjeta **Empezar desde otro inventario de este inmueble**.",
+                "Elige el inventario en la lista (o deja \"No, empezar desde cero\").",
+                "Da clic en **Cargar elementos** y confirma la pregunta **¿Cargar los elementos de ese inventario?**",
+                "Cuando veas \"Elementos cargados. Revísalos antes de guardar.\", revisa espacio por espacio y actualiza estados y observaciones."
+            ]
+        },
+        {
+            "titulo": "Cómo continuar un inventario que dejaste a medias",
+            "pasos": [
+                "Vuelve a abrir el inventario del mismo caso con tu usuario.",
+                "Si aparece el aviso \"Tienes un borrador guardado el …\", da clic en **Recuperar** para seguir donde ibas, o en **Empezar de nuevo** para descartarlo.",
+                "Si aparece \"Este borrador se guardó desde otro dispositivo\", da clic en **Traer el otro borrador** para cargar la versión más reciente."
+            ],
+            "nota": "Mientras no elijas una opción, el guardado automático queda en pausa."
+        },
+        {
+            "titulo": "Cómo cerrar el inventario y definir el cobro",
+            "pasos": [
+                "Da clic en **Ir al cierre** (o avanza con **Siguiente** hasta el final).",
+                "Escribe las **Observaciones** generales, si las hay.",
+                "En **Servicios públicos**, marca los que tiene el inmueble y escribe la póliza o cuenta y el medidor de cada uno.",
+                "En **Acuerdos precontractuales**, marca con quién hay acuerdos y descríbelos.",
+                "En **Reporte administrativo**, responde **¿Cobrar transporte?** y revisa el **Total del reporte**.",
+                "Da clic en **Guardar inventario**."
+            ],
+            "nota": "El reporte administrativo solo aplica a inventarios tipo Nuevo, con un máximo de 2 reportes por caso. El servicio se cobra doble si el inmueble es amoblado o tiene 2 pisos o más (si cumple las dos condiciones se duplica una sola vez). El valor final lo calcula el sistema con la tarifa vigente."
+        },
+        {
+            "titulo": "Cómo ver, compartir, editar o eliminar un inventario",
+            "pasos": [
+                "Abre el inventario desde el caso (tarjeta **Inventarios del contrato**) o desde el listado de Inventarios.",
+                "Para verlo, abre el documento; desde ahí puedes usar **Imprimir**.",
+                "Para compartirlo, da clic en **Copiar vínculo** y pega el enlace donde lo necesites: abre sin iniciar sesión.",
+                "Para corregirlo, da clic en **Editar**, haz los cambios y da clic en **Guardar cambios**.",
+                "Para eliminarlo, entra al caso, da clic en **Eliminar**, escribe **ELIMINAR** para confirmar y espera el mensaje \"Inventario #… eliminado.\""
+            ],
+            "nota": "Al eliminar, si el reporte administrativo del inventario no ha sido exportado ni pagado, también se elimina; si ya lo fue, se conserva. Si eliminas el inventario principal y el contrato tiene otro, ese otro pasa a ser el principal."
+        },
+        {
+            "titulo": "Cómo añadir el inventario de otro inmueble del mismo contrato",
+            "pasos": [
+                "Abre el caso de entrega y entra a **Crear o gestionar inventario**.",
+                "En la tarjeta **Inventarios del contrato**, da clic en **Añadir inventario de otro inmueble del contrato**.",
+                "Diligencia el formulario completo para ese inmueble y guárdalo."
+            ],
+            "nota": "El primer inventario del contrato es el principal y es el que actualiza el contrato, el caso y la ficha del inmueble. Los adicionales guardan solo su propio registro, pero también van en los anexos del contrato."
+        },
+        {
+            "titulo": "Cómo registrar un inventario anterior desde un caso de recibo",
+            "pasos": [
+                "Abre el caso de recibo del inmueble.",
+                "En **Acciones del caso › Complementarias**, elige **Crear inventario anterior**. La opción solo está disponible si el contrato no tiene inventario.",
+                "Diligencia el formulario: el tipo queda fijo en **Anterior**.",
+                "Guarda el inventario."
+            ],
+            "nota": "El inventario Anterior no genera cobro ni se envía. Si el contrato ya tiene inventario, el sistema lo indica y ese inventario se edita desde el caso de entrega donde se creó."
+        }
+    ],
+    "consejos": [
+        "Empieza por **Agregar rápido** y **Todo en Bueno**, y después corrige solo las excepciones: es la forma más rápida de llenar un espacio.",
+        "Puedes saltar entre pestañas en cualquier orden; el formulario recuerda lo que llevas.",
+        "El formulario se acomoda al celular y a la tableta, así que puedes llenarlo mientras recorres el inmueble.",
+        "Sube las fotos a Drive antes de empezar: el enlace del registro fotográfico es obligatorio al crear.",
+        "Si el dictado no entiende ningún elemento, te lo dice; en ese caso repite más despacio o registra las filas a mano.",
+        "Registra tomas, interruptores, lámparas y apliques en el espacio donde están: se copian solos a la pestaña de elementos eléctricos, con el lugar donde se encuentran. En esa pestaña agrega a mano solo lo que no pertenece a ningún espacio, como el contador o la caja de fusibles; lo demás se corrige en el espacio donde se registró."
+    ],
+    "avisos": [
+        "Guardar, editar y eliminar un inventario deja una anotación en el historial del caso; crear y eliminar también dejan anotación en el historial del inmueble. El inventario no envía correos ni mensajes de WhatsApp al guardarse.",
+        "Al guardar un inventario tipo Nuevo se crea su reporte administrativo (si aplica). Al editarlo, el reporte se recalcula, salvo que ya haya sido exportado o pagado.",
+        "Si otra persona modificó el inventario mientras lo editabas verás: \"Otro funcionario modificó este inventario mientras lo editabas. Vuelve a abrirlo; tu borrador sigue guardado.\"",
+        "Otros mensajes comunes: \"No tienes permiso para gestionar inventarios.\", \"No tienes permiso para eliminar inventarios.\", \"Se alcanzó el límite de dictados. Espera unos minutos o registra las filas a mano.\" y \"No se pudo calcular la tarifa del servicio\" (avisa al administrador para que revise la configuración del sistema).",
+        "Sin conexión a internet, el borrador se guarda en el dispositivo y lo indica la barra inferior."
+    ],
+    "relacionados": [
+        "inventarios-entrega",
+        "herramienta-duplicar-inventario",
+        "formulario-revision-ocupacion",
+        "revisiones-ocupacion",
+        "detalle-caso",
+        "reportes-administrativos-pendientes",
+        "historial-inmueble"
+    ]
+}

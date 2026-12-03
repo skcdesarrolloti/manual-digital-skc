@@ -1,0 +1,91 @@
+{
+  "titulo": "Generador UTM",
+  "icono": "link",
+  "ruta": "Menú › Herramientas › Generador UTM",
+  "url": "?tab=generador_utm",
+  "resumen": "Crea enlaces de campaña: toma la dirección de una página y le agrega unas marcas (medio y nombre de campaña) para saber después de dónde llegaron las visitas. Úsalo cada vez que vayas a publicar un enlace en redes, WhatsApp, correo, un código QR o una pieza publicitaria.",
+  "quien": "Lo usan mercadeo y los consultores que comparten enlaces en campañas. Necesitas que un administrador te active el menú Herramientas y, dentro de él, el Generador UTM. La lista de medios y el catálogo de campañas los ajusta un administrador en Configuración › Medios y Configuración › Generador UTM.",
+  "pantalla": [
+    {
+      "titulo": "Datos del enlace",
+      "texto": "**URL de destino** (obligatoria): la página a la que quieres llevar a la persona; si ya trae parámetros o un #ancla, se conservan. **Medio** (obligatorio): lista desplegable con los mismos medios que se usan en los registros del panel. **Campaña** (obligatoria): el nombre de la campaña; al escribir te sugiere las ya existentes. **Contenido** (opcional): para distinguir piezas de una misma campaña, por ejemplo un banner. **Término** (opcional): palabra clave o segmento."
+    },
+    {
+      "titulo": "Cómo se escriben los valores",
+      "texto": "El generador convierte lo que escribes a minúsculas, sin tildes ni espacios, para que una misma campaña no quede partida en variantes. Debajo de cada campo aparece «En el enlace: …» con el valor tal como quedará. Las campañas que ya han traído visitas se envían con su nombre exacto, y la pantalla lo indica con «(tal como lo registró el tracker)»."
+    },
+    {
+      "titulo": "Botones del formulario",
+      "texto": "**Generar y copiar** arma el enlace y lo copia al portapapeles. **Limpiar** borra el formulario."
+    },
+    {
+      "titulo": "Enlace generado",
+      "texto": "Un recuadro muestra el enlace completo y debajo el desglose de cada marca que quedó en él. El botón **Copiar** lo copia de nuevo cuando lo necesites."
+    },
+    {
+      "titulo": "Campañas",
+      "texto": "Dos grupos de botones para elegir la campaña con un clic: **Catálogo** (las que definió un administrador) y **Registradas en el tracker** (las que ya han traído visitas según la analítica web; se indica cuántas hay). Al tocar una, se escribe en el campo Campaña y queda resaltada."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo crear un enlace de campaña",
+      "pasos": [
+        "Entra por el menú Herramientas › Generador UTM.",
+        "Pega en **URL de destino** la dirección completa de la página (debe empezar por https://).",
+        "Elige el **Medio** por donde vas a compartir el enlace.",
+        "Escribe la **Campaña** o toca una de las campañas de la derecha.",
+        "Si quieres, completa **Contenido** y **Término**.",
+        "Pulsa **Generar y copiar**.",
+        "Verás «Enlace copiado al portapapeles.». Pégalo en la publicación, el mensaje o la pieza."
+      ]
+    },
+    {
+      "titulo": "Cómo sumar visitas a una campaña que ya existe",
+      "pasos": [
+        "En la sección **Campañas**, busca la campaña en **Catálogo** o en **Registradas en el tracker**.",
+        "Tócala: se llena el campo Campaña con su nombre exacto.",
+        "Completa la URL y el medio y pulsa **Generar y copiar**."
+      ],
+      "nota": "Usar el mismo nombre exacto evita que la analítica cuente la campaña como dos distintas."
+    },
+    {
+      "titulo": "Cómo diferenciar varias piezas de la misma campaña",
+      "pasos": [
+        "Usa la misma campaña y el mismo medio para todas.",
+        "En **Contenido** escribe un nombre distinto para cada pieza (por ejemplo, banner superior, historia, video).",
+        "Genera un enlace por cada pieza."
+      ]
+    },
+    {
+      "titulo": "Cómo volver a copiar el enlace",
+      "pasos": [
+        "En **Enlace generado** pulsa **Copiar**.",
+        "Si el navegador no deja copiar, selecciona el texto del recuadro y cópialo a mano."
+      ]
+    },
+    {
+      "titulo": "Cómo corregir un dato",
+      "pasos": [
+        "Cambia el campo que necesites.",
+        "Aparece «Cambiaste los datos: vuelve a generar el enlace.» y el enlace anterior se borra.",
+        "Pulsa otra vez **Generar y copiar**."
+      ]
+    }
+  ],
+  "consejos": [
+    "Usa siempre el generador en lugar de escribir las marcas a mano: así todos los enlaces del equipo quedan con el mismo formato.",
+    "Antes de inventar un nombre de campaña, revisa si ya existe en el catálogo o entre las registradas.",
+    "Prueba el enlace en tu navegador antes de publicarlo para confirmar que abre la página correcta.",
+    "Los resultados de tus enlaces se ven después en la analítica web del panel."
+  ],
+  "avisos": [
+    "«Elige el medio del enlace.»: falta seleccionar el medio.",
+    "«La URL de destino no es válida: debe ser una página web (https://…).» o «La URL de destino no puede tener espacios.»: revisa la dirección.",
+    "«Debe tener letras o números.»: el valor escrito no sirve como marca (por ejemplo, solo símbolos).",
+    "«El tracker aún no tiene campañas registradas.» o «No se pudieron cargar las campañas del tracker.»: puedes seguir usando las del catálogo o escribir la campaña.",
+    "Si falta un medio o una campaña en las listas, pídele a un administrador que lo agregue en Configuración.",
+    "El generador no publica ni guarda el enlace: solo lo arma y lo copia."
+  ],
+  "relacionados": ["analitica-web", "redes-sociales", "campanas", "banco-piezas", "configuracion"]
+}

@@ -1,0 +1,176 @@
+{
+  "titulo": "Actas de Satisfacción",
+  "icono": "assignment_turned_in",
+  "ruta": "Menú › Actividades Administrativas › Actas de Satisfacción",
+  "url": "?tab=actas_satisfaccion",
+  "resumen": "Es el tablero de las actas donde el propietario, arrendatario o copropiedad recibe a satisfacción los trabajos realizados. El acta describe los daños y las soluciones, se envía por correo o WhatsApp, y la persona la firma en línea con su nombre y un código de verificación. Cuando se firma la última acta pendiente, el caso se cierra solo.",
+  "quien": "Funcionarios con permiso para la pestaña Actas de Satisfacción. Crear el acta requiere el permiso de acta del caso o de acta de cotización; reenviar y anular son permisos aparte. Eliminar actas firmadas o sin firmar es un permiso restringido. Sin el permiso de «ver los de todos los funcionarios» solo ves tu portafolio.",
+  "pantalla": [
+    {
+      "titulo": "Encabezado",
+      "texto": "Muestra el título **Actas de satisfacción** y el contador **Actas en la vista**, que cambia según la pestaña y los filtros."
+    },
+    {
+      "titulo": "Pestañas de estado",
+      "texto": "Cada pestaña tiene su contador. **Sin firmar**: actas enviadas que esperan la firma del destinatario; se quedan ahí hasta que firme. **Firmadas**: actas ya firmadas; puedes verlas o descargar el PDF firmado. **Archivadas**: actas retiradas de pendientes sin cerrar el caso. **Anuladas**: actas anuladas para generar una versión corregida. **Versiones anteriores**: firmas que se conservan cuando un acta firmada se reabrió para corregirla. **Todas**: todas las actas sin importar el estado."
+    },
+    {
+      "titulo": "Filtros",
+      "texto": "Los filtros aplican a todas las pestañas: **# Caso**, **Inmueble**, **Contrato**, **Firmante** (nombre, correo o celular), **Ver** (**Todos los funcionarios** o **Mi portafolio**; fijo en Mi portafolio si tu cargo no tiene el permiso de ver todo) y **Registros por página** (30, 50 o 100). Usa **Filtrar** para aplicar y **Limpiar filtros** para quitarlos."
+    },
+    {
+      "titulo": "Columnas de la tabla",
+      "texto": "**Acta**: número, fecha y hora de creación y quién la elaboró. **Caso**: número del caso, el tipo de acta (**Cotización aprobada #** o **Solución sin cotización aprobada**) y el estado administrativo del caso. **Inmueble**: código, dirección y contrato. **Firmante**: nombre, correo y celular a donde se envió. **Cobro**: indica **En la cotización** o **Sin reporte nuevo**. **Estado**: etiqueta amarilla Sin firmar, verde Firmada (con fecha y hora de firma), gris Archivada, roja Anulada o azul Versión anterior. **Acciones**: los botones de la fila."
+    },
+    {
+      "titulo": "Botones por fila",
+      "texto": "**Ver** abre el acta en una ventana dentro del panel. **Editar** (actas sin firmar o firmadas) abre la página de edición. **PDF** (firmadas y versiones anteriores) descarga el PDF firmado. **Archivar** (solo sin firmar) la saca de pendientes. **Eliminar** aparece en archivadas y anuladas, o en cualquier acta si tu cargo tiene el permiso restringido."
+    },
+    {
+      "titulo": "Vista del acta para el funcionario",
+      "texto": "Al dar clic en **Ver** aparece el documento con los datos del caso, los daños, las soluciones, las fotos y las observaciones. Es una vista interna de consulta: desde ahí no se firma. Si el acta está firmada puedes usar **Descargar PDF firmado**; si está ligada a una cotización también aparece **Descargar soporte de cotización** para entregar a cartera la cotización y sus órdenes."
+    },
+    {
+      "titulo": "Página para crear o editar el acta",
+      "texto": "Es una página propia con tres pasos guía: describe la solución, elige quién firma y genera el acta. Tiene el botón **Ver actas** para volver al tablero. El formulario tiene dos partes: **1. Solución y firmante** y **2. Daños encontrados y soluciones realizadas**, más las **Observaciones finales** y la casilla de confirmación."
+    },
+    {
+      "titulo": "Página de firma del destinatario",
+      "texto": "La persona abre su enlace personal y ve el acta completa. Al final está **Revisar y firmar**: primero **Solicita tu código de verificación** (elige por dónde recibirlo y da clic en **Solicitar código**), luego **Confirma tu nombre y firma** (nombre completo, código de 6 dígitos y la casilla de aceptación) y por último el botón **Firmar acta y cerrar caso** o **Firmar acta**. Al terminar ve **Gracias por tu firma** con el botón **Descargar acta firmada**."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo crear un acta y pedir la firma",
+      "pasos": [
+        "Abre el formulario del acta. Puedes llegar desde la ventana del caso (acta de solución y firma) o desde la tarjeta de una cotización aprobada con **Crear acta de cotización**.",
+        "En **¿Quién realizó la solución?** elige el responsable: Inmobiliaria, Propietario, Arrendatario o Copropiedad. Si el acta es de una cotización aprobada, queda fijo en Inmobiliaria.",
+        "En **¿A quién se solicita la firma?** elige el firmante. Si una opción dice «falta contacto para verificación», esa persona no tiene correo ni celular registrado.",
+        "Revisa el **Nombre completo de la persona que firma**. Para empresas o copropiedades escribe el nombre de quien firma en su representación.",
+        "Revisa el **Correo para recibir la firma** y el **WhatsApp para recibir la firma**, y elige **Enviar invitación y copia firmada por**: **Correo y WhatsApp**, **Solo correo** o **Solo WhatsApp**.",
+        "En cada bloque **Daño y solución** escribe el **Daño encontrado** y la **Solución realizada**. Agrega fotos de la solución si las tienes. Usa **Agregar otro daño y solución** para más detalles.",
+        "Escribe las **Observaciones finales**: verificaciones, alcance y notas para el firmante.",
+        "Marca la casilla de confirmación y da clic en **Generar acta y solicitar firma**."
+      ],
+      "nota": "Al generar el acta, el caso queda **En ejecución** y quién realizó la solución se guarda en **Ejecutado por**. Solo la firma registra el cierre. El formulario desde la ventana del caso se explica en «Detalle del caso»."
+    },
+    {
+      "titulo": "Cómo enviar el acta a otro correo o WhatsApp",
+      "pasos": [
+        "En el formulario del acta, elige primero el firmante: el correo y el WhatsApp se cargan del registro.",
+        "Si la persona pide recibirla en otro contacto, cambia **Correo para recibir la firma** o **WhatsApp para recibir la firma**.",
+        "Si va a firmar otra persona, cambia también el **Nombre completo de la persona que firma**.",
+        "Genera el acta (o guarda los cambios si la estás editando)."
+      ],
+      "nota": "El cambio aplica solo a esa acta: no modifica los datos registrados de la persona ni el caso. Queda anotado en el historial del caso. El código de verificación se envía únicamente al contacto guardado en el acta; el firmante no puede cambiarlo."
+    },
+    {
+      "titulo": "Cómo cargar fotos y usar el borrador",
+      "pasos": [
+        "En cada daño usa **Fotos de la solución realizada** para elegir imágenes JPG, PNG o WebP.",
+        "También puedes dar clic en **Pegar foto de solución** y presionar Ctrl+V para pegar una captura.",
+        "Si el caso tiene revisión, las fotos del daño aparecen ya cargadas como **Evidencia del daño cargada desde la revisión**. Puedes quitar cualquiera con la ×.",
+        "Mientras escribes, el formulario guarda un borrador en tu navegador. Si cierras por error, al volver a abrir el mismo caso en el mismo equipo recuperas lo que llevabas."
+      ],
+      "nota": "No hay límite de cantidad de fotos, pero todas juntas no pueden pesar más de 8 MB después de comprimirse (se comprimen solas). El borrador dura siete días, no se comparte entre equipos y no reemplaza el botón de guardar."
+    },
+    {
+      "titulo": "Cómo se sincronizan los daños con la revisión",
+      "pasos": [
+        "Al abrir el formulario, los daños registrados en la revisión del caso aparecen ya sugeridos con sus fotos.",
+        "Si agregas un daño nuevo con **Agregar otro daño y solución**, se muestra el bloque **Detalle para la revisión** (correctiva o preventiva) para completar los datos del daño.",
+        "Al guardar el acta, los daños nuevos o editados se copian a la revisión correctiva del caso; si el caso no tiene correctiva, van a la revisión preventiva."
+      ],
+      "nota": "Los demás daños de la revisión se conservan. Si los daños van a la preventiva, esta queda marcada como que sí encontró daños. Una revisión admite máximo 30 daños. El cambio queda en el historial del caso. Quitar una foto precargada del acta no la borra de la revisión original."
+    },
+    {
+      "titulo": "Cómo hacer seguimiento a las actas sin firmar",
+      "pasos": [
+        "Entra a **Actividades Administrativas › Actas de Satisfacción**. Se abre en la pestaña **Sin firmar**.",
+        "Filtra por caso, inmueble, contrato o firmante si buscas una en particular.",
+        "Da clic en **Ver** para revisar qué se le envió a la persona.",
+        "Si la persona no encuentra el mensaje, abre el caso y usa **Reenviar invitación** (se explica en «Detalle del caso»)."
+      ],
+      "nota": "El enlace de firma tiene fecha de vencimiento (30 días). Reenviar mantiene el enlace vigente; si ya venció, se emite uno nuevo. Reenviar no cierra el caso."
+    },
+    {
+      "titulo": "Cómo corregir un acta",
+      "pasos": [
+        "En la fila del acta da clic en **Editar**.",
+        "Cambia el firmante, los contactos, los daños, las soluciones, las fotos o las observaciones.",
+        "Si el acta ya estaba firmada, marca la casilla que confirma que quedará sin firmar y que el caso se reabrirá.",
+        "Da clic en **Guardar cambios y reenviar firma**."
+      ],
+      "nota": "En un acta sin firmar se invalidan los códigos anteriores y se envía una nueva invitación. En un acta firmada, la firma anterior se conserva en la pestaña **Versiones anteriores**, el caso vuelve a estar en proceso y se pide una nueva firma."
+    },
+    {
+      "titulo": "Cómo archivar o anular un acta sin firmar",
+      "pasos": [
+        "Para archivar: en la pestaña **Sin firmar** da clic en **Archivar**, escribe el **Motivo** y confirma con **Archivar**.",
+        "Para anular y generar otra versión: abre el caso, despliega **¿Necesitas corregir el acta o cambiar el firmante?**, escribe el **Motivo de anulación** y da clic en **Anular acta pendiente**.",
+        "Después de anular puedes generar un acta nueva desde el caso."
+      ],
+      "nota": "En ambos casos el caso sigue abierto. Al anular, el enlace anterior deja de funcionar y el registro no se elimina: queda en la pestaña **Anuladas** con su motivo."
+    },
+    {
+      "titulo": "Cómo eliminar un acta",
+      "pasos": [
+        "Ubica el acta en **Archivadas** o **Anuladas** (o en cualquier pestaña si tu cargo tiene el permiso restringido).",
+        "Da clic en **Eliminar**.",
+        "Escribe la palabra ELIMINAR en el campo de confirmación.",
+        "Da clic en **Eliminar**."
+      ],
+      "nota": "Esta acción borra el acta de forma permanente. Si estaba firmada, también retira sus soportes internos asociados. No se puede deshacer."
+    },
+    {
+      "titulo": "Cómo firma la persona (para explicárselo)",
+      "pasos": [
+        "La persona abre el enlace personal que recibió por correo o WhatsApp y revisa el acta.",
+        "En **Recibir código por** elige el canal y da clic en **Solicitar código**.",
+        "Escribe su **Nombre completo** exactamente como aparece indicado en la página.",
+        "Escribe el **Código de 6 dígitos** que recibió.",
+        "Marca la casilla de aceptación y da clic en **Firmar acta y cerrar caso** (o **Firmar acta**).",
+        "En la pantalla **Gracias por tu firma** puede usar **Descargar acta firmada**."
+      ],
+      "nota": "El código vence en 10 minutos. Se permiten máximo 5 solicitudes y 5 intentos incorrectos por hora. Si algo del acta no corresponde, la persona no debe firmar y debe contactar a la inmobiliaria. El enlace es personal y no debe compartirse."
+    },
+    {
+      "titulo": "Cómo descargar el acta firmada",
+      "pasos": [
+        "Ve a la pestaña **Firmadas**.",
+        "Busca el acta con los filtros.",
+        "Da clic en **PDF** para descargar el PDF firmado, o en **Ver** y luego **Descargar PDF firmado**.",
+        "Si el acta es de una cotización, dentro de **Ver** también puedes usar **Descargar soporte de cotización**."
+      ]
+    }
+  ],
+  "consejos": [
+    "Hay dos tipos de acta: la de una cotización aprobada (queda ligada a esa cotización) y la de solución sin cotización (cuando el trabajo lo hizo el propietario, el arrendatario o la copropiedad).",
+    "Si un caso tiene varias cotizaciones, cada una lleva su propia acta. El caso se cierra con la firma de la última; mientras quede otra cotización en curso, la firma no lo cierra.",
+    "Antes de generar, confirma con la persona a qué correo o celular quiere recibir el acta: ahí mismo le llegará el código.",
+    "Describe el daño y la solución con palabras que el firmante entienda; es lo que va a leer antes de firmar.",
+    "Revisa la pestaña **Sin firmar** con frecuencia y recuérdale a la persona que firme: el caso no se cierra hasta entonces.",
+    "Se pueden seguir creando órdenes sobre la cotización después de firmada el acta, mientras tenga saldo."
+  ],
+  "avisos": [
+    "Al generar el acta, el firmante recibe la invitación con su enlace personal por el canal elegido: correo, WhatsApp o ambos.",
+    "Cuando la persona firma, recibe una copia: un enlace personal para descargar el PDF firmado, por los mismos canales.",
+    "Al firmarse, se avisa por correo y WhatsApp al funcionario que creó el acta y a los funcionarios configurados en Notificaciones internas → Mantenimiento → Acta firmada. El aviso dice quién firmó, el caso, el contrato y el inmueble.",
+    "La firma cierra el caso (queda Cerrado / Finalizado) y lo deja en el historial, salvo que el caso tenga otras cotizaciones en curso.",
+    "Mientras el acta está sin firmar, el caso permanece En ejecución.",
+    "Si el WhatsApp para códigos no está habilitado, el enlace puede ir por WhatsApp pero el código se envía por correo: el firmante necesita un correo válido.",
+    "Si al guardar aparece «No se pudo confirmar el envío», el acta quedó guardada: usa Reenviar invitación. Guardado no significa entregado.",
+    "Bloqueos frecuentes: «Las fotos del acta superan 8 MB después de comprimir», «Esta cotización ya tiene un acta vigente», «El caso está cerrado. No se pueden generar nuevas actas», «La revisión admite máximo 30 daños».",
+    "Al archivar aparece «Acta archivada. Salió de pendientes, el caso sigue abierto y no se generó cobro»; al anular, «Acta anulada. Puedes generar una nueva versión; el caso sigue abierto»."
+  ],
+  "relacionados": [
+    "detalle-caso",
+    "cotizaciones-mantenimiento",
+    "ordenes-mantenimiento",
+    "preventivas-pendientes",
+    "formulario-revision-preventiva",
+    "historial-inmueble",
+    "notificaciones",
+    "cerrados"
+  ]
+}

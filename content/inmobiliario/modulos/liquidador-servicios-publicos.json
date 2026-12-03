@@ -1,0 +1,136 @@
+{
+  "titulo": "Liquidador de Servicios",
+  "icono": "calculate",
+  "ruta": "Menú › Actividades Administrativas › Servicios Públicos › Liquidador de Servicios",
+  "url": "?tab=liquidador_servicios_publicos",
+  "resumen": "Calculadora para repartir una factura de agua, luz o gas entre lo que se consumió antes de entregar el inmueble y lo que consumió el inquilino después de recibirlo. Con las lecturas y los valores de la factura calcula cuánto le corresponde a cada parte y el valor a reembolsar, genera una orden de reembolso en PDF por cada servicio y la envía al propietario y al inquilino.",
+  "quien": "Los funcionarios cuyo cargo tiene activo el permiso de la pestaña Liquidador de Servicios (normalmente quienes manejan servicios públicos y entregas). Si no ves la opción en el menú, pide el permiso a quien administra los permisos por cargo.",
+  "pantalla": [
+    {
+      "titulo": "Encabezado y total",
+      "texto": "Arriba aparece el título **Liquidador de Servicios Públicos** y, a la derecha, la tarjeta **Total a Liquidar Inquilino** con el valor en pesos (empieza en $0 y se actualiza cada vez que calculas). En esa misma tarjeta está el botón **Orden PDF**, que hace lo mismo que **Generar Órdenes & Notificar**: genera los PDF y envía los avisos."
+    },
+    {
+      "titulo": "Fase 01: búsqueda del contrato",
+      "texto": "En **Búsqueda rápida de expediente inmobiliario** escribes el número de contrato, el inmueble, la dirección, el propietario o el inquilino y das clic en **Buscar Contrato**. Solo aparecen contratos en estado entregado (máximo 30 resultados, del más reciente al más antiguo). Cada resultado muestra Contrato, Inmueble / dirección, Propietario, Inquilino y los Servicios que tiene configurados (o **Sin configurar**), con el botón **Usar**."
+    },
+    {
+      "titulo": "Contrato seleccionado",
+      "texto": "Debajo de la búsqueda hay una tarjeta que dice **Sin contrato seleccionado** hasta que eliges uno. Al dar **Usar** muestra el número de contrato, el inmueble, la dirección, el propietario y el inquilino, y deja marcados automáticamente los servicios que ese contrato tiene configurados."
+    },
+    {
+      "titulo": "Datos del período y del reembolso",
+      "texto": "Campos **Período de Facturación** (por ejemplo: Sep 2026), **Ciudad & Sector**, **Tipo de Cuenta** (Ahorros / Corriente), **Número de Cuenta**, **Nombre Titular Reembolso** y **Cédula / NIT Titular**. Son los datos que salen en la orden de reembolso."
+    },
+    {
+      "titulo": "A quién y por dónde notificar",
+      "texto": "En **Notificar Liquidación A** marcas **Propietario** y/o **Inquilino** (vienen marcados los dos). En **Canales de Notificación** marcas **Correo** (viene marcado) y/o **WhatsApp** (viene sin marcar)."
+    },
+    {
+      "titulo": "Fase 02: detalle de servicios y prorrateos",
+      "texto": "Hay un bloque por cada servicio: **Agua** (m³), **Luz** (kWh) y **Gas** (m³). Cada bloque tiene una casilla para activarlo y tres grupos de datos: **1. Ciclo Anterior** (fecha y lectura anterior), **2. Entrega Inmueble** (fecha de entrega y lectura al entregar llaves) y **3. Factura Recibida** (fecha y lectura actual de la factura). Debajo van los **Valores y Cargos de la Factura**: Valor consumo facturado, Total factura liquidada, Otros cargos inquilino y Otros cargos no inquilino. Al final hay hasta 8 casillas de **Cargos fijos de la factura**, que se reparten por días."
+    },
+    {
+      "titulo": "Botones de acción",
+      "texto": "**Calcular Liquidación** solo hace las cuentas y las muestra en el resumen, sin generar documentos ni avisar a nadie. **Generar Órdenes & Notificar** calcula, crea los PDF, deja el registro en el historial del inmueble y pone en cola los avisos."
+    },
+    {
+      "titulo": "Resumen Consolidado",
+      "texto": "Columna derecha. Después de calcular muestra la etiqueta **Calculado**, el **Total a Reembolsar Inquilino** y una tarjeta por servicio con: valor a reembolsar, **Total inquilino**, **Parte propietario**, **Diferencia factura** y la **Validación técnica** (revisa que la lectura de entrega esté entre la anterior y la actual, que la fecha de entrega esté dentro del ciclo, que los cargos fijos no superen 30 días y que el total cuadre con la factura; si algo no cuadra dice REVISAR). Después de generar aparecen además los enlaces **Órdenes Generadas (PDF)** y la franja **Notificaciones en cola** con cuántos correos y WhatsApp quedaron programados."
+    },
+    {
+      "titulo": "Soportes y guía",
+      "texto": "El bloque **Soportes Visuales de Lectura al Desocupar** es solo informativo (recuerda los tres medidores). En **Guías y plantillas**, el botón **Abrir guía operativa** abre una ventana que explica cómo se hace el prorrateo, cómo es el mensaje de WhatsApp y cómo sale el correo. Se cierra con la X."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo buscar y cargar el contrato",
+      "pasos": [
+        "Entra a **Menú › Actividades Administrativas › Liquidador de Servicios**.",
+        "En **Búsqueda rápida de expediente inmobiliario** escribe el número del contrato, el inmueble, la dirección o el nombre del propietario o inquilino.",
+        "Da clic en **Buscar Contrato**.",
+        "En la lista de resultados ubica el contrato correcto y da clic en **Usar**.",
+        "Verifica que la tarjeta de contrato seleccionado muestre el contrato, inmueble, propietario e inquilino correctos. Aparece el mensaje \"Contrato cargado en el liquidador.\""
+      ],
+      "nota": "Si sale \"No encontramos contratos entregados con ese criterio de búsqueda.\", revisa lo que escribiste o confirma que el contrato ya esté en estado entregado."
+    },
+    {
+      "titulo": "Cómo calcular la liquidación de un servicio",
+      "pasos": [
+        "Con el contrato ya cargado, baja a **Detalle de Servicios & Prorrateos**.",
+        "Deja marcada la casilla solo de los servicios que vas a liquidar (Agua, Luz, Gas) y desmarca los demás.",
+        "En **1. Ciclo Anterior** escribe la fecha y la lectura anterior que trae la factura.",
+        "En **2. Entrega Inmueble** escribe la fecha en que se entregó el inmueble y la lectura del medidor tomada al entregar las llaves.",
+        "En **3. Factura Recibida** escribe la fecha y la lectura actual de la factura.",
+        "Escribe el **Valor consumo facturado** y el **Total factura liquidada**. Si aplica, llena **Otros cargos inquilino** y **Otros cargos no inquilino**.",
+        "Escribe cada cargo fijo de la factura en las casillas **Cargo 1** a **Cargo 8** (los que no uses déjalos vacíos).",
+        "Da clic en **Calcular Liquidación** y revisa el **Resumen Consolidado** a la derecha."
+      ],
+      "nota": "Calcular no envía nada ni guarda documentos: puedes corregir y volver a calcular las veces que necesites."
+    },
+    {
+      "titulo": "Cómo escribir los números y valores",
+      "pasos": [
+        "Escribe los valores en formato colombiano: punto para los miles y coma para los decimales. Ejemplos: 80.000, 1.250.000, 1.250,5.",
+        "Puedes escribir el signo $ o no; el sistema lo ignora.",
+        "En las lecturas del medidor usa coma para los decimales (por ejemplo 1532,4).",
+        "Las fechas se eligen en el calendario de cada campo."
+      ]
+    },
+    {
+      "titulo": "Cómo revisar el resultado antes de generar",
+      "pasos": [
+        "Mira el **Total a Reembolsar Inquilino** en la parte de arriba del resumen.",
+        "En la tarjeta de cada servicio compara **Total inquilino** (consumo desde la entrega más su parte de cargos fijos y otros cargos) y **Parte propietario** (lo consumido antes de la entrega).",
+        "Revisa **Diferencia factura**: debe ser cero o casi cero. Si es diferente, falta o sobra algún cargo.",
+        "Lee la **Validación técnica**. Si alguna parte dice REVISAR, corrige las lecturas, las fechas o los cargos y vuelve a dar **Calcular Liquidación**."
+      ],
+      "nota": "El valor a reembolsar de cada servicio es el total de la factura menos lo que le corresponde al inquilino."
+    },
+    {
+      "titulo": "Cómo generar la orden de reembolso y notificar",
+      "pasos": [
+        "Completa **Período de Facturación**, **Tipo de Cuenta**, **Número de Cuenta**, **Nombre Titular Reembolso** y **Cédula / NIT Titular**.",
+        "En **Notificar Liquidación A** deja marcado a quién quieres avisar: **Propietario**, **Inquilino** o ambos.",
+        "En **Canales de Notificación** marca **Correo**, **WhatsApp** o ambos.",
+        "Da clic en **Generar Órdenes & Notificar** (o en **Orden PDF** en la tarjeta de arriba).",
+        "Espera el mensaje de confirmación. En el resumen aparecen los enlaces **Órdenes Generadas (PDF)**: da clic en cada uno para abrir y revisar el documento.",
+        "Revisa la franja **Notificaciones en cola** para confirmar cuántos correos y WhatsApp quedaron programados."
+      ],
+      "nota": "Se genera un PDF por cada servicio marcado. Además queda una anotación en el historial del inmueble con los servicios liquidados."
+    },
+    {
+      "titulo": "Cómo consultar la guía del prorrateo",
+      "pasos": [
+        "En la columna derecha, en **Guías y plantillas**, da clic en **Abrir guía operativa**.",
+        "Lee la explicación del cálculo: el valor por unidad sale de dividir el valor de consumo facturado entre el consumo total del período; al inquilino se le cobra su consumo más la parte de cargos fijos según los días habitados.",
+        "Cierra la ventana con la X o con la tecla Esc para volver a la liquidación sin perder lo que llevas escrito."
+      ]
+    }
+  ],
+  "consejos": [
+    "Usa primero **Calcular Liquidación** y revisa todo; deja **Generar Órdenes & Notificar** para cuando los valores estén correctos, porque ese botón sí envía avisos.",
+    "Ten a la mano la factura y el acta de entrega con la lectura del medidor: son las dos fuentes de todos los datos.",
+    "Si un servicio no se va a liquidar, desmárcalo; un servicio marcado con datos incompletos bloquea el cálculo.",
+    "Si la entrega fue más de 30 días después de la lectura anterior, la validación de cargos fijos pedirá revisar: confirma las fechas."
+  ],
+  "avisos": [
+    "Al generar, el propietario y/o el inquilino marcados reciben un correo con el detalle del inmueble y botones para abrir cada orden de reembolso en PDF.",
+    "Si marcaste **WhatsApp**, se les envía además un mensaje con el PDF adjunto.",
+    "Los envíos no salen al instante: quedan en cola y el sistema los despacha en los minutos siguientes.",
+    "Queda registrado en el historial del inmueble quién generó la liquidación, los servicios y cuántas órdenes se crearon.",
+    "\"Selecciona primero un contrato.\": intentaste calcular o generar sin haber dado **Usar** en un contrato.",
+    "\"Selecciona al menos un servicio para liquidar.\": no hay ningún servicio marcado.",
+    "\"Completa los datos de la factura antes de calcular (o desmarca el servicio que no se liquida).\": el mensaje indica, por servicio, qué campos faltan (fechas, lecturas, valor consumo facturado o total factura).",
+    "\"No tienes permiso para usar el liquidador de servicios publicos.\": tu cargo no tiene activa esta pestaña."
+  ],
+  "relacionados": [
+    "servicios-publicos-pendientes",
+    "formulario-revision-servicios-publicos",
+    "metricas-servicios-publicos",
+    "inventarios-entrega",
+    "historial-inmueble",
+    "contratos-arrendamiento"
+  ]
+}

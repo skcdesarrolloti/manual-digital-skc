@@ -1,0 +1,122 @@
+{
+  "titulo": "Vencimientos",
+  "icono": "calendar_month",
+  "ruta": "Menú › Inicio › Vencimientos",
+  "url": "?tab=due",
+  "resumen": "Es el calendario de control de plazos («Vencimientos operativos»). No muestra citas, sino las tareas administrativas que tienen fecha límite: cotizaciones por enviar, preventivas sin cita, solicitudes de contrato por responder, órdenes sin respuesta, créditos, casos jurídicos y más. Sirve para ver qué está vencido, qué vence hoy y qué viene en el mes. Incluye la vista personal **Mis actividades**.",
+  "quien": "La ve quien tenga marcada la opción Vencimientos en los permisos de su cargo. Cada cargo ve solo los tipos de vencimiento que atiende (se define en Configuración, en «Vencimientos que atiende»); algunos cargos tienen además permiso para ver todos los tipos y conocer el total. Los plazos en días los ajusta quien administra la configuración.",
+  "pantalla": [
+    {
+      "titulo": "Encabezado e indicadores",
+      "texto": "Título **Vencimientos operativos** con el total de vencimientos del periodo. Debajo tres tarjetas: **Total vencimientos** (todo lo que se muestra con los filtros activos), **En control** (lo que ya está vencido, más las revisiones de servicios públicos pendientes, que cuentan aunque no hayan vencido) y **Vencen hoy**."
+    },
+    {
+      "titulo": "Contador de la pestaña",
+      "texto": "Junto al nombre de la pestaña **Vencimientos** aparece un número. Cuenta solo lo que ya está **en control**: obligaciones vencidas y revisiones pendientes. Lo que vence hoy o más adelante no suma a ese número. Si no hay nada fuera de plazo, el número no se muestra."
+    },
+    {
+      "titulo": "Filtro Tipo de vencimiento",
+      "texto": "Fila de casillas de colores, una por cada tipo que tu cargo atiende. Todas vienen marcadas; desmarca las que no quieras ver y el calendario se actualiza al instante. Los tipos posibles son: **Servicios críticos · 72 horas**, **Servicios públicos pendientes**, **Preventivas pendientes**, **Preventivas sin enviar**, **Casos sin cita preventiva**, **Preventivas con cita sin realizar**, **Cotizaciones sin enviar**, **Cotizaciones sin respuesta**, **Terminación de contrato**, **No prórroga de contrato**, **Órdenes sin respuesta**, **Contratos sin enviar**, **Casos jurídicos**, **Solicitudes de crédito** y **Créditos sin contabilidad**."
+    },
+    {
+      "titulo": "Calendario mensual",
+      "texto": "Cada día muestra los vencimientos que caen en esa fecha, con el color de su tipo. Puedes moverte con **‹**, **Hoy** y **›**, y cambiar entre **Mes**, **Semana** y **Día**. En esta pestaña no se crean eventos: solo se consulta y se abre cada caso."
+    },
+    {
+      "titulo": "Agenda del día",
+      "texto": "Al dar clic en un día, a la derecha se listan sus vencimientos agrupados por tipo de control. Cada tarjeta muestra el título, el estado (**Vencido** o pendiente), una descripción, el grupo, la fecha **Base** (desde cuándo se cuenta el plazo), la fecha **Vence**, los días transcurridos y, si aplica, los días de vencido. El botón cambia según el tipo: **Ver caso**, **Crear caso**, **Ver revisión**, **Ver crédito** o **Ver caso · 72 horas**. **Actualizar** recarga la información."
+    },
+    {
+      "titulo": "Próximos en el mes",
+      "texto": "Lista corta con los siguientes vencimientos del mes: fecha, título, «Vence:» y el tipo. Al dar clic en uno, el calendario salta a ese día. **Ver todos** muestra la lista completa."
+    },
+    {
+      "titulo": "Ventana Mis actividades",
+      "texto": "Se abre desde el menú de tu usuario, opción **Mis actividades**. Muestra solo tus tareas asignadas, de la más atrasada a la más próxima, separadas en **Vencidas**, **Vencen hoy** y **Próximas este mes**. Arriba hay botones para filtrar: **Todas**, **Vencidas**, **Hoy** y **Próximas**, cada uno con su cantidad. Cada fila dice el tipo y cuántos días de atraso lleva o cuándo vence, con el botón para abrirla. Al final puede aparecer **Tareas del cargo sin responsable**: tareas que no están asignadas a nadie y las atiende quien tenga el cargo. Abajo están **Ver calendario completo** y **Cerrar**."
+    },
+    {
+      "titulo": "Popup Vencimientos administrativos",
+      "texto": "Ventana automática que puede salir al entrar a Inicio. Muestra tres indicadores (**Total en control**, **Vencen hoy** y **Próximos este mes**), un resumen **En control por tipo de tarea pendiente** con botones **Ver** que llevan a la pestaña correspondiente, y la lista **Casos con mayor tiempo de atraso** (hasta 18). Abajo tiene **Cerrar** y **Ver calendario**, que abre esta pestaña."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo revisar qué tienes vencido",
+      "pasos": [
+        "Entra a **Inicio › Vencimientos**.",
+        "Mira las tarjetas **En control** y **Vencen hoy**.",
+        "En el calendario, da clic en un día que tenga vencimientos.",
+        "En **Agenda del día** revisa cada tarjeta: las que dicen **Vencido** y muestran «día(s) vencido» son las más urgentes.",
+        "Da clic en el botón de la tarjeta (**Ver caso**, **Ver revisión**, **Ver crédito**…) para abrirla y gestionarla."
+      ],
+      "nota": "Un vencimiento desaparece de esta pantalla cuando haces la gestión que le faltaba (por ejemplo, enviar la cotización, agendar la cita o responder la solicitud). No se cierra a mano desde aquí."
+    },
+    {
+      "titulo": "Cómo filtrar por tipo de vencimiento",
+      "pasos": [
+        "Ubica el bloque **Tipo de vencimiento**.",
+        "Desmarca las casillas de los tipos que no quieres ver.",
+        "El calendario, los indicadores y las listas se recalculan solos.",
+        "Vuelve a marcarlas para ver todo de nuevo."
+      ],
+      "nota": "Si desmarcas todas las casillas no se mostrará ningún vencimiento."
+    },
+    {
+      "titulo": "Cómo abrir Mis actividades",
+      "pasos": [
+        "Da clic en tu nombre o foto en la barra superior para abrir el menú de usuario.",
+        "Elige **Mis actividades**.",
+        "Espera el mensaje «Cargando tus actividades…».",
+        "Usa los botones **Todas**, **Vencidas**, **Hoy** y **Próximas** para filtrar.",
+        "Da clic en el botón de una fila para abrir el caso o la gestión.",
+        "Si aparece **Tareas del cargo sin responsable**, ábrelo para ver lo que nadie tiene asignado.",
+        "Para ir al calendario usa **Ver calendario completo**."
+      ],
+      "nota": "Si no tienes nada pendiente verás **Estás al día**: «No tienes tareas asignadas vencidas ni por vencer este mes.»."
+    },
+    {
+      "titulo": "Cómo entender cada tipo de vencimiento",
+      "pasos": [
+        "**Cotizaciones sin enviar**: casos a los que no se les ha emitido la cotización dentro del plazo, contado en días hábiles desde la creación del caso.",
+        "**Cotizaciones sin respuesta**: cotizaciones enviadas cuyo cliente aún no responde dentro del plazo.",
+        "**Casos sin cita preventiva**: casos preventivos creados a los que no se les ha agendado cita.",
+        "**Preventivas con cita sin realizar**: la fecha de la cita ya pasó y no se ha marcado como realizada.",
+        "**Preventivas sin enviar**: la revisión técnica ya se hizo pero no se ha enviado.",
+        "**Preventivas pendientes** y **Servicios públicos pendientes**: resumen de lo que hay por hacer en esas bandejas.",
+        "**Servicios críticos · 72 horas**: revisiones de servicios públicos críticas con control de 72 horas.",
+        "**Terminación de contrato** y **No prórroga de contrato**: solicitudes que hay que responder dentro del plazo, en días calendario desde la solicitud.",
+        "**Contratos sin enviar**: contratos entregados cuyos anexos no se han enviado.",
+        "**Órdenes sin respuesta**: órdenes de mantenimiento que no se han aprobado ni desaprobado.",
+        "**Solicitudes de crédito**: solicitudes sin aprobar ni rechazar; **Créditos sin contabilidad**: créditos respondidos que falta ingresar a contabilidad.",
+        "**Casos jurídicos**: casos jurídicos con fecha límite."
+      ],
+      "nota": "Los días exactos de cada plazo los define la administración en la ventana **Días de vencimiento** (menú Configuración). Al superar esos plazos el caso pasa a **Por vencer** o **Vencido** en las bandejas, en este calendario y en los recordatorios al responsable."
+    },
+    {
+      "titulo": "Cómo usar el popup de Vencimientos administrativos",
+      "pasos": [
+        "Cuando aparezca al entrar, lee los tres indicadores de arriba.",
+        "En **En control por tipo de tarea pendiente** da clic en **Ver** para ir directo a la pestaña de ese tema.",
+        "En **Casos con mayor tiempo de atraso** abre los casos más urgentes con su botón.",
+        "Da clic en **Ver calendario** para pasar a esta pestaña, o en **Cerrar**.",
+        "Si te pregunta «¿Estás seguro de cerrar?», elige **Sí, cerrar** o **Seguir viendo**."
+      ],
+      "nota": "Según la configuración de tu cargo, la lista muestra lo asignado a ti más lo del cargo sin responsable, o todo lo del cargo. Los conteos siempre son del cargo."
+    }
+  ],
+  "consejos": [
+    "Revisa esta pestaña al empezar el día y atiende primero lo que está **En control**.",
+    "El número junto a la pestaña es tu meta: el objetivo es dejarlo en cero.",
+    "Usa **Mis actividades** cuando solo quieras ver lo tuyo, sin lo del resto del cargo.",
+    "Fíjate en la fecha **Base**: te dice desde cuándo corre el plazo y ayuda a entender por qué algo aparece vencido."
+  ],
+  "avisos": [
+    "El popup **Vencimientos administrativos** sale si tu cargo lo tiene activado y atiende algún tipo de vencimiento. Puede repetirse cada 1, 2 o 4 horas, salir solo al entrar a Inicio o una vez al día, y limitarse al horario laboral.",
+    "Hay popups por tema para los cargos que los tienen activos; si el popup general sale en el mismo momento, no se repiten. También pueden salir al entrar a otras pestañas si así se configuró («También mostrar en»).",
+    "Los vencimientos de créditos a propietarios salen dentro del popup general, salvo que tu cargo tenga un popup propio de créditos.",
+    "En algunos cargos el popup trae el botón **No mostrar más hoy**; esa decisión se guarda solo en el navegador donde la marcaste.",
+    "Existe un recordatorio diario por correo o WhatsApp con lo pendiente (incluye preventivas y servicios públicos pendientes). Se envía a la hora y días configurados y nunca en festivo.",
+    "Si ves «No se pudieron cargar los vencimientos.», da clic en **Actualizar** o recarga la página."
+  ],
+  "relacionados": ["ini", "mine", "team", "menu-usuario", "configuracion", "abiertos", "cotizaciones-mantenimiento", "ordenes-mantenimiento", "preventivas-pendientes", "servicios-publicos-pendientes", "contract-termination", "contract-non-renewal", "contratos-arrendamiento", "credito-propietario", "casos-juridicos"]
+}

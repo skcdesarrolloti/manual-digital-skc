@@ -1,0 +1,103 @@
+{
+  "titulo": "Mis Casos",
+  "icono": "assignment_ind",
+  "ruta": "Menú › Gestión de Casos › Mis Casos",
+  "url": "?tab=mis_tickets",
+  "resumen": "Es tu bandeja personal: muestra únicamente los casos que están asignados a ti, sin mezclarlos con los de tus compañeros. Los puedes ver por categoría (Mantenimiento, Preventiva, Entrega, etc.) y por estado (Abiertos, Postergados o Cerrados).",
+  "quien": "La ve quien tenga marcada la opción Mis casos en los permisos de su cargo. Cada funcionario ve solo los casos donde figura como responsable.",
+  "pantalla": [
+    {
+      "titulo": "Encabezado «Mis casos»",
+      "texto": "Arriba dice **Mis casos** con la explicación «Casos asignados a tu funcionario, excepto los de Servicio al cliente», y a la derecha el número total de casos de la vista que tienes abierta. Sobre este encabezado siguen disponibles los botones para saltar a **Casos Abiertos**, **Casos Postergados** y **Casos Cerrados** (si tu cargo los tiene)."
+    },
+    {
+      "titulo": "Pestañas de categoría",
+      "texto": "Una fila de pestañas con las categorías: **Mantenimiento**, **Preventiva**, **Entrega**, **Recibo**, **Contractual**, **Servicios públicos**, **Contable**, **Certificaciones** y **Otros**. Solo aparecen las categorías en las que tienes casos asignados; las demás quedan ocultas. Debajo verás la nota «Solo aparecen las categorías en las que tienes casos asignados.» Si no tienes ninguno, dirá «Aún no tienes casos asignados en ninguna categoría.»"
+    },
+    {
+      "titulo": "Pestañas de estado",
+      "texto": "Debajo de las categorías hay tres pestañas: **Abiertos**, **Postergados** y **Cerrados**. Cada vez que cambias de categoría, la lista vuelve a abrir en **Abiertos**."
+    },
+    {
+      "titulo": "Indicadores",
+      "texto": "Se muestra la tarjeta **Total** y, al dar clic en **Ver más indicadores**, el grupo **Magnitud del caso** con cuántos de tus casos son **Críticos**, **Altos**, **Medios** y **Bajos**."
+    },
+    {
+      "titulo": "Filtros",
+      "texto": "El formulario es más corto que el de Casos Abiertos: **Estado administrativo**, **Inmueble SIMI**, **Contrato**, **# caso**, **Arrendatario**, **Propietario**, **Barrio** y **Fecha** (desde – hasta). No trae filtro de funcionario (siempre eres tú) ni de tema (ya lo define la categoría). Botones: **Filtrar** y **Limpiar**."
+    },
+    {
+      "titulo": "Tarjetas de casos",
+      "texto": "Cada tarjeta muestra el número del caso, la etiqueta de magnitud, hace cuánto se creó, el tema, el título, el contrato, el inmueble SIMI, el inquilino o propietario, el responsable (**Asignado**), el **Estado** y las etiquetas de tiempo: **En ejec:** (tiempo desde que se creó), **Sin act:** (días hábiles desde la última modificación) y, en casos de mantenimiento y preventiva, **Al día** o **Atrasado**. Los casos se muestran del más reciente al más antiguo."
+    },
+    {
+      "titulo": "Botones de cada tarjeta y paginación",
+      "texto": "**Ver Detalle** abre la ventana del caso. En las pestañas **Postergados** y **Cerrados** aparece además el botón **Activar caso**. Al final de la lista está la paginación («Página X de Y | Total: N») con botones para avanzar y retroceder; se muestran 10 casos por página."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo revisar tus casos pendientes",
+      "pasos": [
+        "Entra a **Gestión de Casos › Mis Casos**.",
+        "Da clic en la categoría que quieras revisar, por ejemplo **Mantenimiento**.",
+        "Deja seleccionada la pestaña **Abiertos**.",
+        "Mira en cada tarjeta las etiquetas **Sin act:** y **Atrasado** para saber cuáles llevan más tiempo sin gestión.",
+        "Da clic en **Ver Detalle** para abrir el caso y registrar tu gestión.",
+        "Repite con las demás categorías que te aparezcan."
+      ]
+    },
+    {
+      "titulo": "Cómo buscar uno de tus casos",
+      "pasos": [
+        "Elige la categoría y el estado (Abiertos, Postergados o Cerrados) donde crees que está.",
+        "Escribe el número en **# caso**, o el dato que tengas en **Contrato**, **Inmueble SIMI**, **Arrendatario** o **Propietario**.",
+        "Da clic en **Filtrar**.",
+        "Para quitar la búsqueda, da clic en **Limpiar**."
+      ],
+      "nota": "Si no lo encuentras, puede estar en otra categoría o en otro estado. Recuerda que aquí no salen los casos del departamento Servicio al cliente."
+    },
+    {
+      "titulo": "Cómo ver tus casos postergados o cerrados",
+      "pasos": [
+        "Elige la categoría.",
+        "Da clic en la pestaña **Postergados** o **Cerrados**.",
+        "Usa los filtros si necesitas acotar por fecha, contrato o inmueble.",
+        "Abre el caso con **Ver Detalle** para consultar su historial."
+      ]
+    },
+    {
+      "titulo": "Cómo reactivar uno de tus casos",
+      "pasos": [
+        "Ve a la pestaña **Postergados** o **Cerrados** de la categoría.",
+        "En la tarjeta del caso da clic en **Activar caso**.",
+        "En la ventana que aparece, escribe el **Mensaje de activación** con el motivo (es obligatorio).",
+        "Da clic en **Activar**.",
+        "Verás el aviso «Caso activado.» y el caso volverá a la pestaña **Abiertos**."
+      ],
+      "nota": "Necesitas el permiso para activar casos. El motivo queda guardado en el historial del caso."
+    },
+    {
+      "titulo": "Cómo ver cuáles de tus casos son más graves",
+      "pasos": [
+        "Elige la categoría.",
+        "Da clic en **Ver más indicadores**.",
+        "Revisa cuántos casos tienes en **Críticos**, **Altos**, **Medios** y **Bajos**.",
+        "En la lista, identifica los casos por la etiqueta de magnitud de cada tarjeta y atiende primero los críticos."
+      ]
+    }
+  ],
+  "consejos": [
+    "Si una categoría no aparece, es porque no tienes casos asignados en ella; no es un error.",
+    "Revisa Mis Casos al empezar y al terminar el día: es la forma más rápida de saber qué depende de ti.",
+    "Si te trasladan un caso, aparecerá aquí en la categoría de su tema; si trasladas uno a otro funcionario, dejará de aparecer.",
+    "Para ver los casos de todo el equipo usa Casos Abiertos."
+  ],
+  "avisos": [
+    "Mientras se cargan los datos verás «Abre esta pestaña para cargar tus casos.» o «Cargando casos...».",
+    "Si no hay resultados verás «No se encontraron casos.»",
+    "Los casos del departamento Servicio al cliente no se muestran en esta vista aunque estén asignados a ti.",
+    "Para activar un caso el mensaje es obligatorio: si lo dejas vacío verás «El mensaje es obligatorio.»"
+  ],
+  "relacionados": ["detalle-caso", "abiertos", "postergados", "cerrados", "nuevo-caso", "mine", "due"]
+}

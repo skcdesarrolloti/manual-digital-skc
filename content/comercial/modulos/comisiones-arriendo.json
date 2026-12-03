@@ -1,0 +1,100 @@
+{
+  "titulo": "Comisiones de arriendo",
+  "icono": "key",
+  "ruta": "Menú › Reportes › Comisiones de arriendo",
+  "url": "?tab=comisiones_arriendo",
+  "resumen": "Muestra los inmuebles de todo el equipo que se arrendaron por primera vez y la comisión que le corresponde a quien los captó. Permite ver cuáles faltan por cobrar, cuáles ya se cobraron y cuáles ya estaban pagados, y marcar estos últimos para que no se cobren dos veces.",
+  "quien": "La usan gerencia y coordinación para controlar las comisiones por primer arriendo de todo el equipo. El menú Reportes no viene activo por defecto: un administrador debe darte acceso a Reportes y a la sección Comisiones de arriendo. Para marcar inmuebles como ya pagados (o quitar la marca) necesitas además el permiso «Reportes comerciales: marcar reportes y cuentas de cobro como pagados». Cada captador cobra su comisión desde Mis reportes, no desde aquí.",
+  "pantalla": [
+    {
+      "titulo": "Cómo funciona la comisión por primer arriendo",
+      "texto": "Cuando un inmueble se arrienda por primera vez y el contrato se entrega, el sistema calcula la comisión de su captador con el canon y la administración del contrato. El captador la ve en Mis reportes › **Arriendos por cobrar** y pulsa **Cobrar**: se crea un reporte comercial que sigue el ciclo normal (cuenta de cobro, pendiente de pago, pagado). Un recuadro informativo en la pantalla recuerda desde qué fecha de entrega se cuentan los contratos y cómo se calcula."
+    },
+    {
+      "titulo": "Estados (botones de arriba)",
+      "texto": "Tres botones con su contador: **Por cobrar** (primeros arriendos que el captador aún no ha cobrado), **Cobrados** (el captador ya creó su reporte) y **Ya pagados** (inmuebles marcados como pagados o que ya tenían un reporte anterior de arriendo o entrega). La pantalla abre en **Por cobrar**."
+    },
+    {
+      "titulo": "Resumen y filtros",
+      "texto": "Dos tarjetas muestran la cantidad de **Arriendos** y el **Total** del estado elegido. Los filtros son **Inmueble** (código) y **Captador** (lista desplegable); se aplican con **Filtrar** y se borran con el botón de la flecha circular (Limpiar filtros)."
+    },
+    {
+      "titulo": "Tabla de arriendos",
+      "texto": "Columnas: Inmueble (código y descripción), Contrato, Entregado (fecha de entrega), Captador, Tarea, Canon (con la administración si la tiene), Comisión, Reporte (número del reporte cuando ya se cobró) y una última columna de Acción o Detalle. El código abre la ficha del inmueble y el número de tarea abre la tarea, si tu cargo puede verlas."
+    },
+    {
+      "titulo": "Columna Acción o Detalle",
+      "texto": "En **Por cobrar**, con el permiso, cada fila tiene el botón **Ya pagado**; si la comisión no se puede cobrar verás el motivo: «El inmueble no tiene captador asignado.» o «El contrato no tiene canon.». En **Cobrados** el detalle dice en qué va el reporte: **Sin exportar**, **En cuenta de cobro** o **Pagado**. En **Ya pagados** dice quién lo marcó y su nota, o qué reporte anterior ya lo pagó."
+    },
+    {
+      "titulo": "Formulario Marcar inmuebles con la comisión ya pagada",
+      "texto": "Aparece si tienes el permiso. Tiene el campo **Códigos de inmueble** (uno o varios, separados por coma o espacio), **Nota (opcional)** y el botón **Marcar ya pagados**. Sirve para los inmuebles cuya comisión se pagó por fuera del panel o antes: esos inmuebles no se ofrecerán para cobrar aunque se arrienden después."
+    },
+    {
+      "titulo": "Lista de inmuebles marcados",
+      "texto": "En el estado **Ya pagados**, debajo de la tabla, aparece la lista «Inmuebles marcados como ya pagados» con Inmueble, Marcado (fecha), Por (quién lo marcó), Nota y el botón **Quitar marca**."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo revisar qué comisiones faltan por cobrar",
+      "pasos": [
+        "Entra por el menú Reportes › Comisiones de arriendo. Se abre en **Por cobrar**.",
+        "Si quieres ver a una sola persona, elígela en **Captador** y pulsa **Filtrar**.",
+        "Revisa inmueble, contrato, fecha de entrega, canon y comisión.",
+        "Recuérdale al captador que la cobre desde Mis reportes › Arriendos por cobrar."
+      ]
+    },
+    {
+      "titulo": "Cómo marcar un inmueble como ya pagado desde la tabla",
+      "pasos": [
+        "En **Por cobrar**, ubica el inmueble.",
+        "Pulsa **Ya pagado** en su fila.",
+        "Lee la ventana «Marcar como ya pagado» y pulsa **Marcar ya pagado**.",
+        "El inmueble pasa al estado **Ya pagados** y deja de ofrecerse al captador."
+      ]
+    },
+    {
+      "titulo": "Cómo marcar varios inmuebles a la vez",
+      "pasos": [
+        "En el formulario «Marcar inmuebles con la comisión ya pagada», escribe los códigos separados por coma o espacio.",
+        "Escribe una nota que explique el pago (por ejemplo, en qué cuenta se pagó). Es opcional, pero ayuda después.",
+        "Pulsa **Marcar ya pagados** y confirma con **Marcar ya pagado**.",
+        "El sistema confirma cuántos inmuebles quedaron marcados."
+      ],
+      "nota": "Puedes marcar un inmueble aunque todavía no se haya arrendado: cuando se arriende, no se ofrecerá para cobrar."
+    },
+    {
+      "titulo": "Cómo quitar una marca puesta por error",
+      "pasos": [
+        "Pulsa el estado **Ya pagados**.",
+        "Baja a la lista «Inmuebles marcados como ya pagados» y ubica el código.",
+        "Pulsa **Quitar marca**.",
+        "Confirma en la ventana «Quitar marca».",
+        "El inmueble se volverá a ofrecer para cobrar si es su primer arriendo."
+      ]
+    },
+    {
+      "titulo": "Cómo saber en qué va una comisión ya cobrada",
+      "pasos": [
+        "Pulsa el estado **Cobrados**.",
+        "Busca el inmueble con el filtro **Inmueble**.",
+        "Mira la columna Reporte (número del reporte) y la columna Detalle: **Sin exportar**, **En cuenta de cobro** o **Pagado**.",
+        "Para pagarla, busca ese reporte en el Consolidado o su cuenta en Cuentas de cobro."
+      ]
+    }
+  ],
+  "consejos": [
+    "Antes de pagar una comisión de arriendo por fuera del panel, márcala aquí como ya pagada para evitar un doble cobro.",
+    "Escribe siempre la nota al marcar: después sirve para saber por qué ese inmueble no se ofreció.",
+    "Si un inmueble muestra «El inmueble no tiene captador asignado.», corrige el captador en la ficha del inmueble para que alguien pueda cobrarlo."
+  ],
+  "avisos": [
+    "Solo cuentan los primeros arriendos: si el inmueble ya tuvo otro contrato (que no sea desistido), no aparece.",
+    "No se ofrecen los inmuebles que ya tienen un reporte anterior de arriendo o entrega ni los marcados como ya pagados.",
+    "El valor de la comisión lo calcula el sistema con los datos del contrato; no se escribe a mano desde esta pantalla.",
+    "«Escribe al menos un código de inmueble.»: el campo de códigos está vacío.",
+    "Sin el permiso de pagos no verás el formulario ni los botones **Ya pagado** y **Quitar marca**: solo consultas."
+  ],
+  "relacionados": ["mis-reportes", "reportes-consolidado", "cuentas-cobro", "ficha-inmueble", "inmuebles"]
+}

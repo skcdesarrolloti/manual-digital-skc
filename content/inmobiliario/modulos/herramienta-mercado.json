@@ -1,0 +1,80 @@
+{
+  "titulo": "Calculadora de mercado",
+  "icono": "query_stats",
+  "ruta": "Menú › Herramientas › Calculadora de mercado",
+  "url": "?tab=herramienta_mercado",
+  "resumen": "Calcula el precio por metro cuadrado de venta y de arriendo usando los inmuebles registrados en la empresa. Sirve para sustentar el precio de un inmueble nuevo comparándolo con otros parecidos de la misma zona.",
+  "quien": "La usan asesores, comercial y gerencia. Necesitas la opción **Calculadora de mercado** en Permisos por cargo. Con ese permiso ves los promedios; la tabla con el listado de inmuebles y las estadísticas avanzadas solo aparece si tu cargo tiene además la **vista completa de estadística** (en ese caso ves la etiqueta **Vista completa de estadística** en el encabezado).",
+  "pantalla": [
+    {
+      "titulo": "Filtros",
+      "texto": "Al abrir se cargan las opciones y se indica cuántos barrios y rutas hay. **Ruta**: agrupa varios barrios; al elegirla aparece un recuadro amarillo «Incluye:» con los barrios que la componen. **Barrio** (se reduce a los de la ruta elegida), **Estrato**, **Tipo de inmueble**, **Categoría** (Venta y arriendo, Venta o Arriendo), **Destinación**, **Habitaciones**, **Edad máxima (años)** (por ejemplo 5 trae inmuebles de hasta 5 años), **Parqueadero**, **Depósito** y **Vigilancia** (Sí o No)."
+    },
+    {
+      "titulo": "Estado del inmueble",
+      "texto": "Casillas con los estados de los inmuebles y, entre paréntesis, cuántos hay en cada uno. Vienen marcados los estados más usados. Debes dejar al menos uno marcado."
+    },
+    {
+      "titulo": "Botones",
+      "texto": "**Generar estadística** hace el cálculo. **Limpiar filtros** devuelve todo a como estaba al abrir."
+    },
+    {
+      "titulo": "Análisis de ventas y Análisis de arriendos",
+      "texto": "Sale un bloque azul para ventas y uno verde para arriendos, cada uno con la **Muestra** (cuántos inmuebles entraron) y cuatro tarjetas: **Precio promedio m²**, **Mediana m²** (el valor del medio, menos afectado por precios raros), **Límite superior** y **Límite inferior** (el rango normal de precios alrededor del promedio). Si la muestra tiene menos de 5 inmuebles aparece un aviso amarillo de **Muestra pequeña**."
+    },
+    {
+      "titulo": "Estadísticas avanzadas (solo vista completa)",
+      "texto": "Debajo de cada bloque: **Coef. variación** (qué tan dispersos están los precios; indica Dispersión alta o Dispersión aceptable), **Desviación estándar**, **Percentil 25**, **Percentil 75**, **Mínimo**, **Máximo** y **Muestra**."
+    },
+    {
+      "titulo": "Tabla de control · Exclusión de atípicos (solo vista completa)",
+      "texto": "Lista cada inmueble con una casilla **Incluir**, su identificador, **Barrio** (con tipo y estado), **Modo** (Venta o Arriendo), **Precio**, **Área** y **Valor m²**, más el botón **Ver ficha**. Arriba indica cuántos registros hay, cuántos están excluidos y cuántos no entraron por no tener área. Botones: **Excluir atípicos**, **Restablecer** y **Exportar CSV**."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo consultar el precio por m² de una zona",
+      "pasos": [
+        "Entra por **Herramientas › Calculadora de mercado**.",
+        "Elige la **Ruta** o el **Barrio** que te interesa.",
+        "Afina con **Tipo de inmueble**, **Estrato**, **Habitaciones** y lo demás que conozcas del inmueble.",
+        "En **Categoría** deja Venta y arriendo, o elige solo una.",
+        "Revisa las casillas de **Estado del inmueble**.",
+        "Da clic en **Generar estadística**.",
+        "Lee el **Precio promedio m²** y la **Mediana m²**, y multiplica por el área del inmueble que estás avaluando para tener un valor de referencia."
+      ],
+      "nota": "Si aparece «No se encontraron inmuebles con precio y área para estos filtros.», quita filtros para ampliar la búsqueda."
+    },
+    {
+      "titulo": "Cómo sacar del cálculo los inmuebles con precios raros (vista completa)",
+      "pasos": [
+        "Genera la estadística.",
+        "Baja a la **Tabla de control · Exclusión de atípicos**.",
+        "Da clic en **Excluir atípicos** para desmarcar automáticamente los que se salen mucho del rango, o desmarca a mano la casilla **Incluir** del inmueble que no quieras contar.",
+        "Mira cómo cambian de inmediato el promedio y la mediana.",
+        "Si quieres volver a contar todos, da clic en **Restablecer**."
+      ]
+    },
+    {
+      "titulo": "Cómo ver la ficha de un inmueble y exportar el listado (vista completa)",
+      "pasos": [
+        "En la tabla de control da clic en **Ver ficha** del inmueble: se abre una ventana con sus fotos y datos.",
+        "Cierra la ventana para volver a la tabla.",
+        "Da clic en **Exportar CSV** para descargar el listado completo; la última columna indica si cada inmueble quedó incluido o no en el cálculo."
+      ]
+    }
+  ],
+  "consejos": [
+    "Con menos de 5 inmuebles el promedio es poco confiable: amplía los filtros (por ejemplo usa la ruta en vez de un solo barrio).",
+    "Cuando hay precios muy altos o muy bajos, confía más en la **Mediana m²** que en el promedio.",
+    "Un coeficiente de variación mayor a 30 % significa que los precios de la muestra son muy distintos entre sí; conviene filtrar más.",
+    "Los inmuebles sin área registrada no entran en el cálculo."
+  ],
+  "avisos": [
+    "Esta herramienta solo consulta: no cambia ningún inmueble ni envía avisos.",
+    "Aviso «Selecciona al menos un estado del inmueble.»: marca una casilla de estado antes de generar.",
+    "Si no ves la tabla de control ni las estadísticas avanzadas, tu cargo no tiene la vista completa; pídela a quien administra los permisos.",
+    "Error «No se pudo calcular la estadística de mercado.» o «No se pudieron cargar los filtros…»: intenta de nuevo en unos minutos."
+  ],
+  "relacionados": ["historial-inmueble", "contratos-arrendamiento", "simulador-ingreso-neto", "configuracion"]
+}

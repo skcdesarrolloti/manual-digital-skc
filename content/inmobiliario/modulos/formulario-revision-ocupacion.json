@@ -1,0 +1,163 @@
+{
+  "titulo": "Formulario de revisión antes de la ocupación",
+  "icono": "fact_check",
+  "ruta": "Caso de entrega › Acciones del caso › Complementarias › Crear / Gestionar revisión antes de la ocupación",
+  "url": "",
+  "resumen": "Es el formulario por pasos con el que se registra la revisión del inmueble antes de entregarlo al arrendatario: datos del inmueble por pisos, linderos, registro fotográfico por espacio y servicios públicos. Al guardar se actualizan el caso, el contrato y la ficha del inmueble, y se genera un informe que se puede ver, imprimir y compartir.",
+  "quien": "Funcionarios con el permiso **Gestionar revisión antes de la ocupación (casos de entrega)**. Quien no tiene ese permiso solo puede ver el informe. Cada caso de entrega tiene una sola revisión.",
+  "pantalla": [
+    {
+      "titulo": "Revisión ya registrada",
+      "texto": "Si el caso ya tiene revisión, en lugar del formulario ves la tarjeta **Revisión antes de la ocupación registrada** con el número de la revisión, habitaciones, baños, piso y servicios públicos activos, y los botones **Ver informe**, **Copiar vínculo**, **Editar** y **Eliminar**."
+    },
+    {
+      "titulo": "Aviso de guardado automático",
+      "texto": "Arriba del formulario dice: \"Lo que escribas se guarda solo en este equipo mientras terminas; puedes cerrar y continuar después.\" Si vuelves y había algo sin guardar, aparece el aviso \"Hay un borrador sin guardar\" con los botones **Recuperar** y **Descartar**."
+    },
+    {
+      "titulo": "Paso Inmueble",
+      "texto": "Confirmas los datos del inmueble; lo que ya estaba en el contrato aparece diligenciado. Campos: **Cantidad de pisos** (de 1 a 10), **Habitaciones** y **Baños** de cada piso, **¿Tiene parqueadero?** (si marcas Sí: **Tipo**, **Cantidad** y **Número(s)**), **¿Tiene depósito?** (si marcas Sí: **Cantidad**) y **Enlace del registro fotográfico** (la carpeta de Drive con las fotos). Hay un enlace para abrir el Drive de registros fotográficos."
+    },
+    {
+      "titulo": "Paso Linderos",
+      "texto": "Escribes con qué colinda cada lado. Incluye la **Fecha de toma de linderos** y los grupos **Conjunto** y **Torre** (norte, sur, oriente, occidente; solo si aplican), **Inmueble** (obligatorio; además cenit y nadir), **Parqueaderos** y **Depósitos** (solo si dijiste que el inmueble los tiene; una fila por cada uno, con botón para agregar más). Si el contrato ya tenía linderos, aparecen para que solo los confirmes."
+    },
+    {
+      "titulo": "Paso Espacios (registro fotográfico por espacio)",
+      "texto": "Primero **Exteriores del inmueble** (conjunto, torre y fachada), que se registran una sola vez. Luego **Espacios por piso**: un bloque por cada piso con habitaciones, baños, sala-comedor, cocina, área de labores, garaje y patio. Hay una ficha por cada habitación y cada baño según las cantidades del primer paso. En cada ficha marcas con casillas qué quedó en las fotos, escribes la **Observación** y, en habitaciones y baños, eliges el **Tipo**. Botones: **Marcar todo**, **Sin novedad**, **Agregar …** y **Quitar**."
+    },
+    {
+      "titulo": "Paso Servicios",
+      "texto": "Marcas los servicios activos: **Agua**, **Gas** y **Energía**. Solo se despliegan los datos del servicio marcado: póliza, código de servicio o NIC, medidor (y si es igual al de la factura), estado del medidor, si la dirección de la factura coincide, última factura (número, valor, fecha de pago), suspensión, estado de los puntos, **Lectura del medidor** y, en gas y energía, uso y estado de deuda. Cada ítem tiene su campo **Observaciones**. Al final están las casillas de **Servicios adicionales**."
+    },
+    {
+      "titulo": "Paso Resumen",
+      "texto": "Con el título **Revisa y guarda**, muestra un resumen de todo lo diligenciado para que lo verifiques antes de guardar."
+    },
+    {
+      "titulo": "Botones de navegación",
+      "texto": "Abajo están **Anterior**, **Siguiente** y, en el último paso, **Guardar revisión** (o **Actualizar revisión** si estás editando). Al editar aparece también **Cancelar edición**."
+    },
+    {
+      "titulo": "Informe de la revisión",
+      "texto": "Es el documento final. Muestra los datos de la revisión, el inmueble, los linderos, el registro fotográfico por espacio (con el enlace **Ver registro fotográfico**, que abre la carpeta de Drive), los servicios públicos en tablas de Ítem, Dato y Observación, y al final quién realizó la revisión. Tiene el botón **Imprimir**."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo abrir el formulario para una revisión nueva",
+      "pasos": [
+        "Abre el caso de entrega del inmueble.",
+        "En **Acciones del caso**, entra a **Complementarias** y elige la opción de crear o gestionar la **revisión antes de la ocupación**.",
+        "Si el caso aún no tiene revisión, se abre el formulario con el título **Nueva revisión antes de la ocupación**."
+      ],
+      "nota": "Si el caso ya tiene revisión no puedes crear otra: verás la tarjeta de la revisión registrada, con los botones para verla, editarla o eliminarla."
+    },
+    {
+      "titulo": "Cómo diligenciar el paso Inmueble",
+      "pasos": [
+        "Escribe la **Cantidad de pisos** del inmueble.",
+        "Escribe cuántas **Habitaciones** y **Baños** hay en cada piso. Al crear, el formulario propone en el piso 1 lo que está registrado en el inmueble.",
+        "Responde **¿Tiene parqueadero?**. Si eliges Sí, completa **Tipo**, **Cantidad** y **Número(s)** (por ejemplo: 12, 13).",
+        "Responde **¿Tiene depósito?**. Si eliges Sí, escribe la **Cantidad**.",
+        "Sube las fotos a la carpeta del inmueble en Drive y pega el enlace compartido en **Enlace del registro fotográfico**.",
+        "Da clic en **Siguiente**."
+      ],
+      "nota": "El enlace del registro fotográfico es obligatorio. Sin él aparece el mensaje \"Pega el enlace del registro fotográfico (carpeta de Drive).\""
+    },
+    {
+      "titulo": "Cómo registrar los linderos",
+      "pasos": [
+        "Confirma o cambia la **Fecha de toma de linderos**.",
+        "Llena los linderos del **Inmueble** (norte, sur, oriente, occidente, cenit y nadir): son obligatorios.",
+        "Si el inmueble está en un conjunto o en una torre, llena también esos grupos.",
+        "Si tiene parqueaderos o depósitos, llena una fila por cada uno. Usa el botón **Agregar …** para sumar filas y **Quitar** para borrar una que sobre.",
+        "Da clic en **Siguiente**."
+      ]
+    },
+    {
+      "titulo": "Cómo registrar los espacios y las fotos",
+      "pasos": [
+        "En **Exteriores del inmueble**, revisa las fichas de conjunto, torre y fachada que apliquen.",
+        "En **Espacios por piso**, ve piso por piso. En cada habitación y cada baño elige el **Tipo** (habitación: Principal, Secundaria, Estudio o De servicio; baño: Principal, Social, Privado, Auxiliar o De servicio).",
+        "En cada ficha marca las casillas de lo que quedó registrado en las fotos. Si quedó todo, da clic en **Marcar todo**.",
+        "Escribe en **Observación** los detalles o daños visibles. Si no hay nada que anotar, da clic en **Sin novedad**.",
+        "Si el piso tiene un espacio que no aparece (garaje, patio, otra cocina), agrégalo con el botón **Agregar …** de ese espacio. Si sobra una ficha, da clic en **Quitar**.",
+        "Da clic en **Siguiente**."
+      ]
+    },
+    {
+      "titulo": "Cómo registrar los servicios públicos",
+      "pasos": [
+        "Marca los servicios que están activos en el inmueble: **Agua**, **Gas** y **Energía**.",
+        "En cada servicio marcado, completa los campos con asterisco: número de póliza, código de servicio o NIC; número de medidor y si es igual al de la factura; si el medidor está detenido o en movimiento; si la dirección de la factura coincide con el inmueble; y la **Lectura del medidor**.",
+        "Si tienes los datos, completa también la última factura, la fecha de suspensión, el estado de los puntos, el uso y el estado de deuda.",
+        "Escribe observaciones donde haga falta. Las que dejes vacías se guardan como \"Ninguna\".",
+        "Marca los **Servicios adicionales** que tenga el inmueble.",
+        "Da clic en **Siguiente**."
+      ],
+      "nota": "Un servicio que no marques como activo no borra los datos de ese servicio que ya estaban en el contrato."
+    },
+    {
+      "titulo": "Cómo revisar y guardar",
+      "pasos": [
+        "En el paso **Revisa y guarda**, lee el resumen completo.",
+        "Si algo está mal, vuelve con **Anterior** al paso correspondiente y corrígelo.",
+        "Da clic en **Guardar revisión**.",
+        "Espera el mensaje \"Revisión antes de la ocupación #… guardada.\" Si se enviaron avisos, el mensaje también indica cuántos correos quedaron en cola."
+      ]
+    },
+    {
+      "titulo": "Cómo continuar una revisión que dejaste a medias",
+      "pasos": [
+        "Vuelve a abrir el formulario del mismo caso, en el mismo equipo y navegador.",
+        "Si aparece el aviso \"Hay un borrador sin guardar\", da clic en **Recuperar** para seguir donde ibas.",
+        "Si prefieres empezar desde cero, da clic en **Descartar**."
+      ],
+      "nota": "El borrador se guarda solo en el equipo donde estabas trabajando; no aparece en otro computador o celular. Mientras no elijas Recuperar o Descartar, lo nuevo que escribas no se guarda como borrador."
+    },
+    {
+      "titulo": "Cómo ver, imprimir o compartir el informe",
+      "pasos": [
+        "Abre la revisión desde el caso (botón **Ver informe**) o desde el listado de Revisiones antes de la Ocupación (botón **Ver**).",
+        "Para imprimirlo o guardarlo como PDF, da clic en **Imprimir**.",
+        "Para ver las fotos, da clic en **Ver registro fotográfico**: se abre la carpeta de Google Drive en otra pestaña.",
+        "Para enviarlo a alguien que no usa el panel, da clic en **Copiar vínculo** y pega el enlace donde lo necesites."
+      ]
+    },
+    {
+      "titulo": "Cómo editar una revisión",
+      "pasos": [
+        "Abre la revisión desde el caso o desde el listado y da clic en **Editar**.",
+        "El formulario se abre con el título **Editando revisión antes de la ocupación #…** y todos los datos guardados.",
+        "Corrige lo necesario en cada paso.",
+        "En el último paso da clic en **Actualizar revisión**. Si te arrepientes, da clic en **Cancelar edición**."
+      ],
+      "nota": "Editar no cambia el estado del caso; solo actualiza los datos y deja la anotación en el historial."
+    },
+    {
+      "titulo": "Cómo eliminar una revisión",
+      "pasos": [
+        "Abre el caso de entrega y entra a la gestión de la revisión antes de la ocupación.",
+        "En la tarjeta de la revisión registrada, da clic en **Eliminar**.",
+        "Escribe la palabra **ELIMINAR** en la ventana de confirmación y confirma.",
+        "Espera el mensaje \"Revisión antes de la ocupación #… eliminada.\""
+      ],
+      "nota": "La eliminación queda registrada en el historial del caso. Solo se puede eliminar desde el caso, no desde el listado."
+    }
+  ],
+  "consejos": [
+    "Sube primero las fotos a Drive y ten a la mano las últimas facturas de servicios: así llenas el formulario de corrido.",
+    "En inmuebles de varios pisos, reparte bien las habitaciones y los baños por piso en el primer paso: de eso depende cuántas fichas aparecen en el paso Espacios.",
+    "La habitación y el baño de servicio no son secciones aparte: se eligen en el **Tipo** de la ficha.",
+    "Las lecturas de medidor que escribas quedan como lectura inicial del contrato; verifícalas dos veces."
+  ],
+  "avisos": [
+    "Al guardar una revisión nueva, el caso queda En proceso, con estado administrativo Inspeccionado y marcado con la revisión realizada. Además se actualizan el contrato (registro fotográfico, servicios, parqueadero, depósito, linderos, pólizas, medidores y lecturas iniciales) y la ficha del inmueble (parqueadero, depósito, servicios, habitaciones, baños y pisos).",
+    "Queda una anotación en el historial del caso y en el historial del inmueble al crear, editar y eliminar.",
+    "Correo al crear: lo recibe quien registró la revisión y los funcionarios configurados para el aviso \"Revisión antes de la ocupación registrada\". Correo al editar: lo reciben los funcionarios configurados para \"Revisión antes de la ocupación editada\". Ambos se configuran en Configuración › Notificaciones internas › Entregas de inmuebles e incluyen un botón para ver la revisión.",
+    "Bloqueos y errores comunes: \"Este caso ya tiene revisión antes de la ocupación. Usa Editar para modificarla.\", \"Completa el tipo, la cantidad y el número de parqueadero.\", \"Indica la cantidad de depósitos.\" y \"No tienes permiso para gestionar revisiones antes de la ocupación.\"",
+    "El vínculo copiado para compartir tiene una vigencia limitada (unos seis meses). Pasado ese tiempo, copia uno nuevo."
+  ],
+  "relacionados": ["revisiones-ocupacion", "formulario-inventario", "inventarios-entrega", "detalle-caso", "historial-inmueble", "contratos-arrendamiento", "configuracion"]
+}

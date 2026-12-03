@@ -1,0 +1,94 @@
+{
+  "titulo": "Tareas cerradas",
+  "icono": "task_alt",
+  "ruta": "Actividades comerciales › Gestión de tareas › Tareas Cerradas",
+  "url": "?tab=cerrados",
+  "resumen": "Es el histórico de las tareas comerciales que ya terminaron o fueron trasladadas. Sirve para consultar qué pasó con una solicitud, con qué resultado se cerró y, si hace falta, reabrirla.",
+  "quien": "Funcionarios con la vista Tareas cerradas habilitada. Con alcance de todo el equipo ves las de todos y puedes filtrar por responsable; si tu cargo solo ve lo suyo, salen únicamente las tuyas. Tus propias cerradas también están en Mis tareas, pestaña Cerradas.",
+  "pantalla": [
+    {
+      "titulo": "Encabezado de la página",
+      "texto": "Muestra el título **Histórico de Tareas Cerradas** con la descripción «Gestiones que ya terminaron o fueron trasladadas», la fecha y el botón **Exportar Vista** (si tienes permiso para exportar tareas)."
+    },
+    {
+      "titulo": "Embudo de Tareas por Estado",
+      "texto": "Cada botón es un resultado de cierre con su cantidad de tareas; **Todos** muestra el total. Solo aparecen los resultados que tienen tareas. Da clic en uno para ver solo esas."
+    },
+    {
+      "titulo": "Qué significa cada resultado de cierre",
+      "texto": "**Cerrado**: la tarea fue cerrada operativamente. **Desistido**: el interesado o propietario decidió no continuar. **Rechazado**: la oportunidad no fue aceptada después de evaluarla. **Trasladado**: la responsabilidad pasó a otro proceso o responsable. **Finalizado**: la gestión concluyó y no requiere más acciones. **Duplicado**: el registro corresponde a una oportunidad que ya existía. **Entregado**: el inmueble o resultado comprometido fue entregado. **Captado**: el inmueble quedó formalmente captado (la tarea de captación queda así cuando se publica el inmueble). **Recaptado**: se reactivó la captación de un inmueble anterior. **Vendido**: terminó con venta o cierre comercial equivalente."
+    },
+    {
+      "titulo": "Filtros Operativos de Tareas",
+      "texto": "**Búsqueda rápida** (título, cliente o dirección), **ID Tarea**, **Responsable** (solo con alcance de todo el equipo), **Tema de ayuda**, **Tipo Gestión**, **Zona / Barrio** y, en **Opciones Avanzadas**, **Solicitante**, **Correo**, **Celular**, **Fecha Desde** y **Fecha Hasta**. **Aplicar Filtros** busca y **Restablecer** limpia. El filtro **Semáforo SLA** no tiene efecto aquí porque las cerradas ya no cuentan plazo."
+    },
+    {
+      "titulo": "Tabla y columnas",
+      "texto": "Columnas: **ID / Código**, **Tarea & Solicitante**, **Responsable**, **Inmueble / Zona**, **Estado comercial** (el resultado del cierre), **Semáforo de Tiempo** (aparece la etiqueta **Cerrado** con la barra completa) y **Acciones** (WhatsApp al cliente y abrir el detalle). Encima están **Ordenar**, **Actualizar vista** y **Exportar CSV**; abajo, la paginación de 24 tareas por página."
+    },
+    {
+      "titulo": "Orden de la lista",
+      "texto": "Por defecto salen por **Actividad más reciente** (las últimas que se cerraron o movieron arriba). En **Ordenar** también están **Más tiempo sin actividad**, **Creadas: más recientes primero** y **Creadas: más antiguas primero**."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo consultar qué pasó con una solicitud ya cerrada",
+      "pasos": [
+        "Entra a **Actividades comerciales › Gestión de tareas › Tareas Cerradas**.",
+        "Busca por **ID Tarea**, o por nombre, celular o correo del cliente (estos últimos en **Opciones Avanzadas**).",
+        "Da clic en **Aplicar Filtros** y abre la tarea dando clic en su asunto.",
+        "En **Trazabilidad y Cronología** lee todo el historial: respuestas, seguimientos, notas y la observación del cierre."
+      ]
+    },
+    {
+      "titulo": "Cómo ver cuántas tareas se cerraron con cada resultado",
+      "pasos": [
+        "Aplica los filtros que te interesen (por ejemplo **Tema de ayuda** y un rango de fechas).",
+        "Lee el contador de cada botón del **Embudo de Tareas por Estado**: Captado, Desistido, Finalizado, etc.",
+        "Da clic en un resultado para ver la lista de esas tareas."
+      ]
+    },
+    {
+      "titulo": "Cómo reabrir una tarea cerrada",
+      "pasos": [
+        "Abre la tarea cerrada.",
+        "En **Gestión Operativa** da clic en **Activar** (en una tarea cerrada ya no aparece Cerrar Tarea).",
+        "Elige el **Estado comercial** con el que retoma y escribe el **Motivo / Observaciones**.",
+        "Da clic en **Activar tarea ahora**. La tarea vuelve a Tareas abiertas."
+      ],
+      "nota": "Al reabrirla, el cliente recibe el motivo por correo y WhatsApp y vuelve a poder escribir desde su enlace. Necesitas el permiso para activar tareas."
+    },
+    {
+      "titulo": "Cómo cerrar una tarea (se hace desde la tarea)",
+      "pasos": [
+        "Abre la tarea desde Mis tareas o Tareas abiertas.",
+        "En **Gestión Operativa** da clic en **Cerrar Tarea**.",
+        "Elige el resultado final en **Estado comercial** (por defecto **Finalizado**) y escribe las observaciones.",
+        "Da clic en **Confirmar cierre de tarea**. La tarea pasa a esta lista."
+      ],
+      "nota": "El paso a paso completo está en el módulo de la ventana de detalle de la tarea."
+    },
+    {
+      "titulo": "Cómo exportar el histórico",
+      "pasos": [
+        "Aplica filtros y orden.",
+        "Da clic en **Exportar Vista** o en el ícono **Exportar CSV**.",
+        "Abre el archivo descargado en Excel."
+      ],
+      "nota": "Solo se exportan las filas de la página que estás viendo; repite en cada página si necesitas más."
+    }
+  ],
+  "consejos": [
+    "Elige bien el resultado al cerrar: de él salen los conteos de este embudo y los reportes.",
+    "Usa **Duplicado** cuando el cliente ya tiene otra tarea abierta por lo mismo, y **Trasladado** cuando la gestión sigue en otro proceso: en esos dos casos al cliente no se le envía aviso de cierre.",
+    "Antes de crear una tarea nueva para un cliente que vuelve, búscalo aquí: puede convenir reabrir la anterior con **Activar** para conservar su historial."
+  ],
+  "avisos": [
+    "Al cerrar una tarea el cliente recibe correo y WhatsApp con la observación del cierre, salvo en los resultados **Duplicado** y **Trasladado**.",
+    "Con la tarea cerrada, el cliente puede seguir viendo su tarea con su enlace, pero ya no puede escribir.",
+    "Publicar el inmueble de una captación cierra sola su tarea como **Captado** (o **Recaptado** si era recaptación).",
+    "Las tareas cerradas no cuentan tiempo de atención."
+  ],
+  "relacionados": ["detalle-tarea", "mis-tickets", "abiertos", "postergados", "mis-reportes", "reportes-consolidado"]
+}

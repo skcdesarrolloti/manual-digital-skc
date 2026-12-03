@@ -1,0 +1,99 @@
+{
+  "titulo": "Añadir nota al contrato",
+  "icono": "note_add",
+  "ruta": "Barra superior › botón «Añadir nota al contrato»",
+  "url": "",
+  "resumen": "Es una ventana para dejar constancia de una gestión hecha sobre un contrato de arrendamiento: una llamada, un acuerdo, una visita, un documento recibido. La nota, con sus soportes, queda en el historial del contrato y en el historial del inmueble, con tu nombre y la fecha.",
+  "quien": "El botón está en la barra superior, disponible desde cualquier pantalla del panel. Guardar una nota requiere el permiso para añadir notas a contratos; sin él aparece el mensaje «No tienes permiso para añadir notas a contratos».",
+  "pantalla": [
+    {
+      "titulo": "Encabezado de la ventana",
+      "texto": "Dice **Añadir nota al contrato de arrendamiento** y recuerda que la gestión queda en el historial del contrato y del inmueble. Se cierra con la **X** o con **Cancelar**."
+    },
+    {
+      "titulo": "1. Encuentra el contrato",
+      "texto": "En **Buscar por** eliges **Contrato**, **Inmueble SIMI**, **Propietario** o **Arrendatario**. En **Número, código o nombre** escribes al menos 2 caracteres y das clic en **Buscar**. Debajo salen los resultados; cada uno muestra el contrato, el inmueble, el propietario y el arrendatario."
+    },
+    {
+      "titulo": "Contrato seleccionado y últimas notas",
+      "texto": "Al elegir un resultado, queda resaltado en azul con sus datos y el mensaje «Contrato seleccionado. Puedes cambiarlo realizando otra búsqueda». El desplegable **Últimas notas del contrato** muestra las notas recientes con su tipo, fecha y funcionario."
+    },
+    {
+      "titulo": "Datos de la nota",
+      "texto": "**Tipo de reporte**: eliges una opción de la lista o escribes el tipo de gestión. **Observación**: describes la gestión realizada, los acuerdos y los próximos pasos (hasta 5.000 caracteres)."
+    },
+    {
+      "titulo": "Soportes",
+      "texto": "Zona para adjuntar con los botones **Adjuntar imagen**, **Pegar (Ctrl+V)** y **Adjuntar documento**. También puedes arrastrar los archivos hasta la zona. Admite hasta 10 imágenes JPG, PNG o WebP (se comprimen al guardar) y hasta 5 documentos PDF, Word o Excel. Cada archivo adjunto se ve en miniatura o con su nombre y tamaño, y tiene un botón para quitarlo."
+    },
+    {
+      "titulo": "Pie de la ventana",
+      "texto": "Recuerda que la nota queda con tu nombre y la fecha, y tiene los botones **Cancelar** y **Guardar nota**. El botón de guardar se activa cuando ya elegiste un contrato."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo añadir una nota a un contrato",
+      "pasos": [
+        "Da clic en **Añadir nota al contrato** en la barra superior.",
+        "En **Buscar por**, elige cómo vas a buscar: por contrato, inmueble, propietario o arrendatario.",
+        "Escribe el número, código o nombre y da clic en **Buscar**.",
+        "Da clic en el contrato correcto de la lista de resultados.",
+        "Elige o escribe el **Tipo de reporte**.",
+        "Escribe la **Observación**: qué se hizo, qué se acordó y qué sigue.",
+        "Adjunta los soportes si los tienes.",
+        "Da clic en **Guardar nota**."
+      ],
+      "nota": "Al terminar aparece **Nota registrada**, con la confirmación de que quedó en el historial del contrato y del inmueble."
+    },
+    {
+      "titulo": "Cómo adjuntar una captura de pantalla",
+      "pasos": [
+        "Toma la captura en tu computador y cópiala.",
+        "Dentro de la ventana de la nota, presiona **Ctrl+V** o da clic en **Pegar (Ctrl+V)**.",
+        "Verás la miniatura y el mensaje «Imagen agregada».",
+        "Si te equivocaste, da clic en el botón de quitar sobre la miniatura."
+      ],
+      "nota": "Si aparece «No hay una imagen en el portapapeles», vuelve a copiar la captura. Si el navegador no deja leer el portapapeles, presiona Ctrl+V directamente dentro de la ventana."
+    },
+    {
+      "titulo": "Cómo adjuntar documentos",
+      "pasos": [
+        "Da clic en **Adjuntar documento** y elige el archivo, o arrástralo a la zona de soportes.",
+        "Verás el nombre del archivo, su tamaño y el mensaje «Documento agregado».",
+        "Repite si tienes más, hasta 5 documentos."
+      ],
+      "nota": "Cada archivo puede pesar hasta 10 MB y todos los adjuntos juntos hasta 25 MB."
+    },
+    {
+      "titulo": "Cómo revisar las notas anteriores antes de escribir",
+      "pasos": [
+        "Busca y selecciona el contrato.",
+        "Abre el desplegable **Últimas notas del contrato**.",
+        "Lee las notas recientes para no repetir una gestión ya registrada."
+      ]
+    },
+    {
+      "titulo": "Cómo añadir varias notas seguidas al mismo contrato",
+      "pasos": [
+        "Guarda la primera nota.",
+        "En la pantalla **Nota registrada**, da clic en **Añadir otra nota a este contrato**.",
+        "La ventana se abre de nuevo con el mismo contrato ya elegido. Escribe la siguiente nota y guarda."
+      ]
+    }
+  ],
+  "consejos": [
+    "Escribe la observación para alguien que no estuvo presente: quién llamó, qué pidió, qué se acordó y la fecha del próximo paso.",
+    "Usa siempre el mismo tipo de reporte para gestiones parecidas; así el historial se lee más fácil.",
+    "Si la búsqueda trae muchos resultados, precísala o cambia el tipo de búsqueda.",
+    "Las notas se consultan después en Contratos de arrendamiento › menú Ver › Historial, y en el Historial del inmueble."
+  ],
+  "avisos": [
+    "La nota no envía correos ni WhatsApp a nadie: solo queda registrada en el historial del contrato y del inmueble.",
+    "Validaciones al guardar: «Busca y selecciona un contrato», «Indica el tipo de reporte», «Describe lo que se hizo».",
+    "Límites de adjuntos: «Puedes adjuntar hasta 10 imágenes», «Puedes adjuntar hasta 5 documentos», «Usa imágenes JPG, PNG o WebP».",
+    "Si la búsqueda no encuentra nada: «No se encontraron contratos. Revisa el dato o cambia el tipo de búsqueda».",
+    "Si aparece «No se pudieron guardar todos los adjuntos. Intenta nuevamente», la nota no se guardó: vuelve a intentarlo."
+  ],
+  "relacionados": ["contratos-arrendamiento", "historial-inmueble", "nuevo-caso", "primeros-pasos"]
+}

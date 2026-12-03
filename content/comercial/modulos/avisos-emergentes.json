@@ -1,0 +1,84 @@
+{
+  "titulo": "Avisos emergentes de Inicio",
+  "icono": "notification_important",
+  "ruta": "Menú › Inicio › Avisos emergentes",
+  "url": "",
+  "resumen": "Son las ventanas que se abren solas al entrar a Inicio cuando tienes algo pendiente: tareas atrasadas, inmuebles por actualizar, avisos en fachada y llamadas de precaptación vencidas. Cada una te dice cuánto hay pendiente y te ofrece un botón para ir directo a resolverlo.",
+  "quien": "Quien tiene la vista Inicio. Las cifras son tuyas o de todo el equipo según el alcance de tu cargo. El aviso de precaptaciones solo existe si tu cargo puede ver Precaptación.",
+  "pantalla": [
+    {
+      "titulo": "Cuándo se abren",
+      "texto": "Solo en la pantalla **Inicio** y solo los que tienen algo pendiente. Si hay varios, salen en fila, uno después del otro: al cerrar uno se abre el siguiente. Cada aviso se abre solo una vez por carga de la página; después puedes volver a abrirlo a mano con los botones de Inicio."
+    },
+    {
+      "titulo": "Aviso «Tareas Atrasadas de Atención»",
+      "texto": "Se abre solo cuando hay al menos una tarea atrasada. Muestra el **Cumplimiento de Atención** en porcentaje con una barra, y tres cifras: **Atrasadas**, **Al Día** y **Total Abiertas**. El texto explica que esas tareas superaron el tiempo máximo de atención y sugiere gestionarlas o trasladarlas de inmediato. Botones: **Cerrar** y **Gestionar Tareas Ahora**, que abre Tareas Abiertas filtradas por atrasadas."
+    },
+    {
+      "titulo": "Aviso «Inmuebles por Actualizar»",
+      "texto": "Se abre solo cuando hay inmuebles públicos vencidos o en alerta. Muestra tres cifras: **Vencidos**, **En Alerta** y **Al Día**. El texto indica cuántos inmuebles públicos superaron el periodo de vigencia o están en ventana de alerta sin contacto verificado con el propietario. Botones: **Cerrar** y **Auditar Inmuebles**, que abre Actualizaciones mostrando los vencidos (o los que están en alerta, si no hay vencidos)."
+    },
+    {
+      "titulo": "Aviso «Estado de Avisos en Fachada»",
+      "texto": "Se abre solo cuando hay avisos pendientes. Muestra **Retoque Vencido**, **Por Vencer** y **Nuevos Atrasados** (avisos nuevos que no se han instalado a tiempo). El texto indica cuántos avisos requieren mantenimiento o instalación en ruta. Botones: **Cerrar** y **Ver Rutas de Avisos**, que abre Avisos en fachada."
+    },
+    {
+      "titulo": "Aviso «Gestión de precaptaciones»",
+      "texto": "Se abre solo cuando hay **llamadas vencidas** de precaptación. Indica si ves el total del equipo o tus registros asignados, y muestra dos cifras: **Llamadas vencidas** y **Registros pendientes**. Debajo lista los registros más urgentes (número y contacto); al dar clic en uno se abre ese registro en Precaptaciones. Si ves al equipo, trae un **Desglose por responsable** que puedes desplegar. Botones: **Cerrar** y **Gestionar precaptaciones →**."
+    },
+    {
+      "titulo": "Cuando todo está al día",
+      "texto": "Si abres un aviso a mano y no hay pendientes, muestra el mensaje de todo en orden: por ejemplo «¡Excelente! No tienes tareas atrasadas en este momento», «Todos los inmuebles públicos se encuentran al día con sus actualizaciones» o «Todos los avisos de fachada están instalados y al día con sus retoques»."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo cerrar un aviso emergente",
+      "pasos": [
+        "Lee las cifras del aviso.",
+        "Da clic en **Cerrar**, en la X de la esquina o fuera de la ventana; también sirve la tecla Esc.",
+        "Si hay otro aviso con pendientes, se abre enseguida; ciérralo igual.",
+        "Cuando no queden más, verás la pantalla de Inicio."
+      ]
+    },
+    {
+      "titulo": "Cómo ir a resolver lo que indica el aviso",
+      "pasos": [
+        "En el aviso, da clic en el botón de acción: **Gestionar Tareas Ahora**, **Auditar Inmuebles**, **Ver Rutas de Avisos** o **Gestionar precaptaciones →**.",
+        "El panel te lleva a la lista ya filtrada con lo pendiente.",
+        "Gestiona cada elemento (responde la tarea, actualiza el inmueble, registra el aviso o la llamada).",
+        "Vuelve a **Inicio** para ver los demás pendientes."
+      ],
+      "nota": "Al usar el botón de acción sales de la fila de avisos; los demás los puedes abrir a mano desde Inicio."
+    },
+    {
+      "titulo": "Cómo dejar un aviso para después",
+      "pasos": [
+        "Cierra el aviso con **Cerrar** para seguir trabajando.",
+        "Cuando quieras retomarlo, vuelve a **Inicio**.",
+        "Ábrelo otra vez con **Aviso de Pendientes (N)** (arriba), con **Ver aviso** en la tarjeta correspondiente, con **Ver popup** en Prioridades del Día o con **Ver pendientes (N)** en el bloque de precaptaciones."
+      ],
+      "nota": "Los avisos no tienen un botón para posponerlos por horas o días: cerrar solo los quita de la pantalla. Mientras el pendiente siga existiendo, el aviso vuelve a abrirse cada vez que entres o recargues Inicio."
+    },
+    {
+      "titulo": "Cómo hacer que un aviso deje de salir",
+      "pasos": [
+        "Identifica qué lo causa: tareas atrasadas, inmuebles vencidos o en alerta, avisos en fachada pendientes o llamadas de precaptación vencidas.",
+        "Resuelve todos los pendientes de ese tipo (o los tuyos, si solo ves lo tuyo).",
+        "Recarga Inicio: si el contador quedó en cero, ese aviso ya no se abre solo."
+      ]
+    }
+  ],
+  "consejos": [
+    "No cierres los avisos sin leerlos: son el resumen más rápido de lo que tienes vencido.",
+    "Si te salen varios, atiende primero el de tareas atrasadas: son clientes esperando respuesta.",
+    "Si eres coordinador y ves las cifras del equipo, usa el desglose por responsable (precaptaciones) o el panel lateral de Inicio (tareas) para saber a quién apoyar."
+  ],
+  "avisos": [
+    "Se abren automáticamente al entrar a Inicio y al recargar la página, solo si hay pendientes.",
+    "Solo aparecen en Inicio: en las demás pantallas no interrumpen.",
+    "No envían correo ni WhatsApp; son recordatorios dentro del panel.",
+    "Cerrar un aviso no resuelve ni marca nada como atendido."
+  ],
+  "relacionados": ["inicio", "abiertos", "mis-tickets", "actualizaciones", "avisos", "precaptacion-listado", "precaptacion-mias", "calendario-due"]
+}

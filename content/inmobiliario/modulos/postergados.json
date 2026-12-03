@@ -1,0 +1,103 @@
+{
+  "titulo": "Casos Postergados",
+  "icono": "hourglass_empty",
+  "ruta": "Menú › Gestión de Casos › Casos Postergados",
+  "url": "?tab=postergados",
+  "resumen": "Reúne los casos que se dejaron en pausa: los que alguien postergó y los que están en espera de respuesta. No se pierden ni se cierran; quedan aquí hasta que alguien los reactive para seguir gestionándolos.",
+  "quien": "La ve quien tenga marcada la opción Casos postergados en los permisos de su cargo. Para reactivar un caso se necesita además el permiso de activar casos, y para exportar a Excel el permiso de exportar casos.",
+  "pantalla": [
+    {
+      "titulo": "Pestañas por tema",
+      "texto": "Igual que en Casos Abiertos, los casos se separan en pestañas: **Mantenimiento**, **Preventiva**, **Entrega**, **Recibo**, **Contractual**, **Servicios públicos**, **Contable** y **Certificaciones**. Al entrar, el sistema abre la primera pestaña que tenga casos postergados."
+    },
+    {
+      "titulo": "Encabezado de la pestaña",
+      "texto": "Muestra el nombre del tema, la palabra **Postergados** y, a la derecha, cuántos casos hay en esa pestaña. Aquí no hay tarjetas de indicadores."
+    },
+    {
+      "titulo": "Filtros de Mantenimiento",
+      "texto": "**Estado administrativo**, **Vista** (fijo en «Postergados», no se puede cambiar), **Ordenar por**, **Funcionario**, **Inmueble SIMI**, **Contrato**, **# caso**, **Asunto**, **Arrendatario**, **Propietario**, **Barrio**, **Fecha** (desde – hasta), **Magnitud caso**, **Revisión**, **Perturbación**, **Cotización** (al elegir «Con cotización» aparecen **Fue enviada**, **Estado cotización** y **Financiamiento de cotización**), **Estado de actualización** (Al día o Atrasado), **Sin actualizar desde gestión**, **Tuvo seguimiento** y **Ejecutado por**. Botones: **Filtrar**, **Exportar Excel** y **Limpiar**."
+    },
+    {
+      "titulo": "Filtros de las demás pestañas",
+      "texto": "**Vista** (fijo en «Postergados»), **Estado administrativo**, **Funcionario**, **Inmueble SIMI**, **Contrato**, **# caso**, **Asunto**, **Arrendatario**, **Propietario**, **Barrio**, **Ordenar por**, **Fecha**, **Sin actualizar desde gestión** y **Tuvo seguimiento**. En **Servicios públicos** se suma **Tipo de caso** (Solicitudes normales o Críticos (72 h)); en **Entrega**, **Número aseguradora** y **Consultor de entrega**; en **Preventiva**, los filtros de magnitud, revisión, perturbación, cotización, daños, estado de actualización y ejecutado por. Botones: **Filtrar** y **Limpiar**."
+    },
+    {
+      "titulo": "Tarjeta de cada caso",
+      "texto": "Muestra el número del caso, la etiqueta de magnitud, hace cuánto se creó, el tema, el título, el contrato, el inmueble SIMI, el inquilino o propietario, el responsable (**Asignado**), el **Estado** y las etiquetas de tiempo **En ejec:** (tiempo desde la creación), **Sin act:** (días hábiles desde la última modificación) y, en mantenimiento y preventiva, **Al día** o **Atrasado**. En esas dos pestañas también dice **Con Cotización** o **Sin Cotización**."
+    },
+    {
+      "titulo": "Botones de la tarjeta",
+      "texto": "**Activar caso** devuelve el caso a la gestión activa. **Ver Detalle** abre la ventana del caso para consultar su historial y el motivo por el que se postergó."
+    },
+    {
+      "titulo": "Paginación",
+      "texto": "Al final de la lista: «Página X de Y | Total: N» y los botones para ir a la primera, anterior, siguiente y última página. Se muestran 10 casos por página."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo consultar los casos postergados de un tema",
+      "pasos": [
+        "Entra a **Gestión de Casos › Casos Postergados**.",
+        "Da clic en la pestaña del tema, por ejemplo **Mantenimiento**.",
+        "Revisa la lista. El número de la derecha del encabezado te dice cuántos hay.",
+        "Usa **Ordenar por › Más tiempo sin actualizar** para ver primero los que llevan más tiempo en pausa."
+      ]
+    },
+    {
+      "titulo": "Cómo buscar un caso postergado",
+      "pasos": [
+        "Abre la pestaña del tema del caso.",
+        "Escribe el número en **# caso**, o filtra por **Contrato**, **Inmueble SIMI**, **Arrendatario**, **Propietario** o **Funcionario**.",
+        "Da clic en **Filtrar**.",
+        "Da clic en **Ver Detalle** para abrirlo.",
+        "Para quitar la búsqueda, da clic en **Limpiar**."
+      ]
+    },
+    {
+      "titulo": "Cómo reactivar un caso postergado",
+      "pasos": [
+        "Ubica la tarjeta del caso.",
+        "Da clic en **Activar caso**.",
+        "En la ventana **Activar caso**, escribe en **Mensaje de activación** el motivo por el que se retoma (es obligatorio).",
+        "Da clic en **Activar**. Si te arrepientes, da clic en **Cancelar**.",
+        "Verás el aviso «Caso activado.» y el caso desaparecerá de esta lista."
+      ],
+      "nota": "El caso vuelve a Casos Abiertos en estado En proceso, y en su historial queda la anotación «Caso activado:» con el motivo que escribiste, tu nombre y la fecha."
+    },
+    {
+      "titulo": "Cómo saber por qué se postergó un caso",
+      "pasos": [
+        "Da clic en **Ver Detalle** en la tarjeta del caso.",
+        "Revisa el historial del caso: allí quedó registrada la postergación con su motivo y quién la hizo.",
+        "Cierra la ventana cuando termines."
+      ],
+      "nota": "La acción de postergar se hace desde la ventana del caso y se explica en el módulo Detalle del caso."
+    },
+    {
+      "titulo": "Cómo exportar a Excel los postergados de mantenimiento",
+      "pasos": [
+        "Abre la pestaña **Mantenimiento**.",
+        "Aplica los filtros que necesites.",
+        "Da clic en **Exportar Excel**.",
+        "El archivo se genera en una pestaña nueva del navegador."
+      ],
+      "nota": "Solo está disponible en la pestaña Mantenimiento y para los cargos con permiso de exportar."
+    }
+  ],
+  "consejos": [
+    "Revisa esta lista con frecuencia: un caso postergado no avisa por sí solo y puede quedarse olvidado.",
+    "Escribe un motivo claro al activar; le sirve a quien lea el historial después.",
+    "Tus propios postergados también los ves en Mis Casos, en la pestaña Postergados.",
+    "El campo Vista siempre dice «Postergados»: es solo informativo."
+  ],
+  "avisos": [
+    "Aquí aparecen los casos con estado administrativo Postergado o En espera de respuesta que no estén cerrados.",
+    "Si no tienes permiso para activar, verás «No tienes permiso para activar casos.»",
+    "Si el caso tiene un acta pendiente de firma, el sistema no deja cambiar su proceso hasta que se firme o se anule el acta, y te mostrará el motivo.",
+    "Activar un caso no envía correos ni WhatsApp; solo deja el registro en el historial del caso.",
+    "Si no hay resultados verás «No se encontraron casos.»"
+  ],
+  "relacionados": ["detalle-caso", "abiertos", "mis-tickets", "cerrados", "nuevo-caso", "actas-satisfaccion"]
+}

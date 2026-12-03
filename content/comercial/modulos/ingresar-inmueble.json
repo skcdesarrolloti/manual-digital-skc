@@ -1,0 +1,298 @@
+{
+  "titulo": "Ingresar inmueble",
+  "icono": "add_home_work",
+  "ruta": "Se abre desde el detalle de una tarea de Captación o Recaptación (Gestión Operativa › Ingresar inmueble). El mismo formulario se abre con Editar, Publicar o Actualizar desde la tarjeta del inmueble (Menú › Inmuebles)",
+  "url": "",
+  "resumen": "Es el formulario de seis pasos con el que registras un inmueble: datos, detalles, ubicación, características, título y descripción, y fotos y video. Al guardarlo, el inmueble queda En borrador y la tarea pasa a Por publicar. Ese mismo formulario, con todo lo guardado, sirve después para Editar, Publicar o Actualizar el inmueble.",
+  "quien": "Lo usa quien capta inmuebles. Para ingresar necesitas poder ver el detalle de la tarea y el permiso «Ingresar inmuebles desde una tarea»; el botón solo sale en tareas de Captación y Recaptación, y si tu cargo solo ve lo suyo, únicamente en tus tareas. Editar un borrador viene con ese mismo permiso. Actualizar un inmueble público y Publicar un inmueble en borrador tienen cada uno su propio permiso: pídelos a un administrador en Configurar permisos.",
+  "pantalla": [
+    {
+      "titulo": "Primera pregunta: ¿código adelantado o desde cero?",
+      "texto": "Si la tarea todavía no tiene inmueble, al dar clic en **Ingresar inmueble** aparecen dos tarjetas. **Generar código adelantado** («Para pegar el aviso primero»): reserva el código del inmueble y lo vincula a la tarea, para registrar el aviso nuevo ya y llenar la información después. **Ingresar desde cero** («Con toda la información a la mano»): abre el formulario completo. Cuando la tarea ya tiene un código adelantado, el botón de la tarea cambia a **Completar inmueble #código** y el formulario abre con ese código fijo."
+    },
+    {
+      "titulo": "Encabezado, pasos y pie del formulario",
+      "texto": "Arriba ves el título (Ingresar inmueble, Completar inmueble #código, Editar, Actualizar o Publicar inmueble #código), el número de la tarea y el botón **Volver a la tarea** (o **Cerrar** si lo abriste desde el listado de Inmuebles). Debajo están los seis pasos numerados: **Datos**, **Detalles**, **Ubicación**, **Características**, **Título y descripción** y **Fotos y video**; puedes dar clic en cualquiera. Los dos últimos quedan bloqueados hasta completar los cuatro primeros («Completa primero Datos, Detalles, Ubicación y Características.»). Al pie están el nombre de la sección, el aviso del autoguardado y los botones **Anterior**, **Continuar** y, en el último paso, **Guardar inmueble** (o **Guardar cambios**, **Actualizar inmueble** o **Publicar inmueble**, según la operación). Los campos con * son obligatorios."
+    },
+    {
+      "titulo": "Paso 1 · Datos",
+      "texto": "**¿Cómo deseas ingresar el inmueble?**: «Nuevo inmueble · generar código» o «Completar un código adelantado» (pide el **Código adelantado**, que debe ser un inmueble en borrador asignado a tu usuario). **Datos de ingreso**: Tipo de captación, Código anterior (en recaptaciones), Tarea (ya viene y no se cambia) y Propietario. **Oferta y tipo de inmueble**: Tipo de oferta, Tipo de inmueble y Destinación, que se eligen con tarjetas de íconos."
+    },
+    {
+      "titulo": "El propietario",
+      "texto": "El campo muestra el propietario de la tarea con su documento, celular y correo. **Cambiar** abre el buscador: escribe el nombre o el documento (mínimo 3 caracteres) y elige de la lista. Si no existe, **Registrar propietario nuevo** abre la ficha «Nuevo propietario»: Tipo de persona, Nombre completo, Tipo de documento, Documento (sin puntos ni espacios), Lugar de expedición, Sexo, País, Celular, Correo, Dirección, Departamento, Ciudad y Cumpleaños (opcional); si es persona jurídica pide además Representante legal y su documento. Con **Guardar propietario** queda registrado en Propietarios y seleccionado para el inmueble."
+    },
+    {
+      "titulo": "Paso 2 · Detalles",
+      "texto": "Varias secciones que puedes abrir y cerrar: **Tamaño y espacios** (¿pertenece a propiedad horizontal?, áreas construida, privada y del terreno, uso del suelo en PDF de hasta 6 MB, parqueadero, depósito, vigilancia, habitaciones, baños, parqueaderos y piso), **Precios** (arriendo, venta, administración y si el propietario es responsable de IVA; los valores se escriben con puntos de miles), **Estado y comercial** (antigüedad, año de construcción, edad del inmueble que se calcula sola, avalúo catastral y su fecha, referencia catastral y matrícula inmobiliaria), **Datos comerciales adicionales** (estrato, procedencia, restricciones, observaciones internas, administración incluida, amoblado, ¿Desea aviso? y ¿Presenta aviso?), **Horarios** (mudanzas, zonas comunes, gimnasio, piscina y canchas), **Llaves del inmueble** (ubicación, persona, contacto y dónde están), **Datos adicionales** (RNT), **Club PPH** (aliado) y **Permutas**. Algunos campos solo aparecen según lo que respondas (por ejemplo los de recaptación, propiedad horizontal, RNT o permutas)."
+    },
+    {
+      "titulo": "Copropiedad",
+      "texto": "Si respondes que el inmueble pertenece a propiedad horizontal, aparece el campo **Copropiedad**, que es obligatorio. Búscala por nombre o NIT (mínimo 3 caracteres) o usa **Registrar copropiedad nueva**, que solo pide **Nombre de la copropiedad** y **NIT**; el administrador y los demás datos se completan después en Copropiedades. Al elegirla, las zonas sociales y los horarios que estén vacíos se llenan con lo que ya se sabe de esa copropiedad; el formulario te avisa de dónde salió y lo puedes corregir."
+    },
+    {
+      "titulo": "Campos que no puedes cambiar",
+      "texto": "**Tarea**, **Ruta** y **Edad del inmueble** se llenan solas. **Procedencia** es el medio con el que se creó la tarea. **¿Presenta aviso?** se marca solo: «Sí» cuando ya se registró el aviso nuevo de ese código; si el inmueble se registra antes de montar el aviso, queda en «No». Cuando el aviso nuevo ya se montó, **¿Desea aviso?** también queda en «Sí» y bloqueado. Al Actualizar, el tipo de captación y el código anterior se muestran pero no se cambian."
+    },
+    {
+      "titulo": "Paso 3 · Ubicación",
+      "texto": "País (Colombia ya viene elegida), Departamento, Ciudad, **Barrio**, Ruta, Nombre del conjunto, Dirección completa, Punto de referencia, Dirección física, Latitud, Longitud y Código postal. El barrio se busca entre los de la ciudad elegida, sin importar tildes ni mayúsculas. Al elegirlo se llenan la ruta, la latitud, la longitud y el código postal del inmueble (los puedes ajustar). Si no existe, **Registrar barrio nuevo** pide Nombre del barrio, Ruta, Ubicación del barrio (pega el enlace de Google Maps, escribe latitud y longitud, o usa **Usar mi ubicación**) y Código postal; con **Guardar barrio** queda en el catálogo de esa ciudad."
+    },
+    {
+      "titulo": "Paso 4 · Características",
+      "texto": "Tipo de apartamento (Loft, Dúplex o Penthouse, con una explicación corta en cada tarjeta), **Características internas**, **Características externas**, **Alrededores** y **Zonas sociales**. Se eligen con tarjetas de íconos; cada grupo tiene su buscador («Buscar una característica…») y un contador de seleccionadas. Cuando ya elegiste el barrio, las tarjetas muestran cuáles son comunes en la zona y aparece el botón **Marcar comunes del barrio**. Solo los alrededores (del barrio) y las zonas sociales (de la copropiedad) se marcan solos; lo demás son sugerencias."
+    },
+    {
+      "titulo": "Llenado inteligente",
+      "texto": "Recuadro que aparece al comienzo de Datos, Detalles y Características. Escribes o dictas cómo es el inmueble en **Cómo es el inmueble** (el botón **Dictar** usa el micrófono; funciona en Chrome o Edge) y das clic en **Llenar con IA**. La IA llena tipo, oferta, destinación, espacios, áreas, precios, respuestas de sí/no y características, solo con las opciones que existen en el formulario. El recuadro muestra «Ya tenemos:» y «Falta (díctalo):» para que sepas qué decir. Lo que ya está lleno no se cambia: si lo que dictas es distinto, te lo avisa para que lo corrijas a mano."
+    },
+    {
+      "titulo": "Paso 5 · Título y descripción",
+      "texto": "Los campos **Título** y **Descripción** y el recuadro **Escribir con IA**. El botón **Generar título y descripción** los escribe con todo lo que ya llenaste y con el estilo de los inmuebles publicados en la zona. Puedes generar hasta 5 versiones por tarea; el recuadro indica cuántas te quedan y el botón pasa a **Generar otra versión**. **Volver a la versión anterior** recupera el texto que había antes. Todo queda editable."
+    },
+    {
+      "titulo": "Paso 6 · Fotos y video",
+      "texto": "**Foto de portada** (obligatoria; elige una estancia luminosa y evita la fachada) y **Galería del inmueble** (obligatoria). Arrastra las imágenes o da clic para elegirlas. Reglas: JPG o PNG, hasta 1 MB por foto y de 500 × 500 a 1700 × 1200 píxeles; las fotos grandes se ajustan solas. La galería pide mínimo 12 fotos (6 en locales, lotes y bodegas) y admite hasta 30; el contador dice cuántas llevas y cuántas faltan. Cada foto tiene **Editar** y **Quitar**, y en la galería las flechas **←** y **→** (o arrastrar la foto) cambian el orden. Debajo están **Crear video con fotos** y el campo **Video del inmueble**, donde pegas el enlace de YouTube."
+    },
+    {
+      "titulo": "Editor de fotos SuCasa Studio",
+      "texto": "Se abre con **Editar** en cualquier foto. Arriba: **Deshacer**, **Rehacer**, **Cancelar** y **Aplicar cambios**. Bajo la imagen: **Ajustar** a la ventana, alejar y acercar, y **Ver original** para comparar. A la izquierda, las herramientas: **Ajustes** (**Mejorar automáticamente** luz, contraste, color y nitidez; **Restablecer original**; tamaño en píxeles con Mantener proporción, Calidad JPG y **Aplicar tamaño**; Brillo, Contraste, Saturación, Desenfoque, **Restablecer filtros** y giros de 90°), **Retocar** (**Pintar zona** con el pincel, Tamaño del pincel, **Limpiar selección**, **Aplicar retoque local** y **Eliminar objeto con IA**), **Recortar** (proporción Libre, Cuadrado 1:1, Horizontal 4:3 o Panorámica 16:9, **Seleccionar recorte**, **Aplicar recorte**, **Voltear horizontal** y **Voltear vertical**), **Texto** (texto, fuente, tamaño, colores, negrita, cursiva y fondo), **Figuras** (Cuadro, Círculo y Marco, con relleno, borde, opacidad y grosor) y **Capas** (seleccionar, girar o eliminar un elemento, **Traer al frente** y **Enviar atrás**)."
+    },
+    {
+      "titulo": "Estudio de video",
+      "texto": "**Crear video con fotos** arma un video vertical con tres partes. **Portada**: se arma sola con la foto de portada y los datos del inmueble (tipo de inmueble, negocio, ciudad, barrio y código). **Contenido**: solo fotos, solo el video del recorrido, fotos y luego video, o video y luego fotos; van las fotos de la galería en su orden (hasta 20) y puedes quitar o reordenar; eliges el encuadre (Llenar la pantalla o Foto completa con fondo), el tiempo por foto y las transiciones (Variadas, Alegres y dinámicas, Suaves, Clásica o Sorpresa). El video del recorrido puede ser MP4, MOV o WebM de hasta 3 minutos y va completo y sin su sonido. **Cierre**: la imagen de la empresa o una tarjeta con el contacto comercial. En **Estilo y música** escuchas la canción, pides **Otra al azar del estilo**, subes la tuya o eliges Sin música."
+    },
+    {
+      "titulo": "Bloque de Editar, Actualizar y Publicar",
+      "texto": "Cuando abres el formulario desde la tarjeta del inmueble, el paso 1 cambia: muestra el **Consultor/a asignado** (no se cambia ahí; para eso está **Transferir** en la tarjeta). En **Actualizar** agrega **¿Qué se actualizó?** (obligatorio), **Información adicional** y la evidencia en JPG o PNG. En **Publicar** muestra una nota con lo que pasará al publicar y, en el paso de fotos, el video de YouTube pasa a ser obligatorio."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo generar un código adelantado (para pegar el aviso primero)",
+      "pasos": [
+        "Abre la tarea de Captación o Recaptación y, en **Gestión Operativa**, da clic en **Ingresar inmueble**.",
+        "Elige la tarjeta **Generar código adelantado**.",
+        "En la ventana «¿Reservar un código adelantado?» da clic en **Reservar código**.",
+        "El sistema confirma el código reservado y vuelve a la tarea, que ya queda vinculada a ese código.",
+        "Registra el aviso con el botón **Aviso nuevo** de la tarea.",
+        "Cuando tengas la información, da clic en **Completar inmueble #código** para llenar el formulario."
+      ],
+      "nota": "El código queda como un inmueble En borrador a tu nombre. Una tarea solo puede tener un código: después de reservarlo ya no se genera otro para esa tarea."
+    },
+    {
+      "titulo": "Cómo ingresar un inmueble desde cero",
+      "pasos": [
+        "En la tarea da clic en **Ingresar inmueble** y elige **Ingresar desde cero**.",
+        "Paso **Datos**: elige el tipo de captación, revisa el propietario y elige tipo de oferta, tipo de inmueble y destinación.",
+        "Paso **Detalles**: llena espacios, áreas, precios, datos catastrales, horarios, llaves y lo demás que aplique.",
+        "Paso **Ubicación**: elige departamento, ciudad y barrio, y escribe la dirección y el punto de referencia.",
+        "Paso **Características**: marca lo que tiene el inmueble por dentro, por fuera, en los alrededores y en las zonas sociales.",
+        "Paso **Título y descripción**: escríbelos o usa **Generar título y descripción**.",
+        "Paso **Fotos y video**: sube la portada y la galería, y pega el enlace del video si ya lo tienes.",
+        "Da clic en **Guardar inmueble** y espera sin cerrar la ventana: primero se guardan los datos y después las fotos y el video.",
+        "Al terminar verás «Inmueble #código guardado con su portada, galería y video. La tarea quedó por publicar.» Da clic en **Volver a la tarea**."
+      ],
+      "nota": "Si al dar **Continuar** falta algo obligatorio, el formulario te lleva al campo pendiente."
+    },
+    {
+      "titulo": "Cómo completar un código adelantado",
+      "pasos": [
+        "En la tarea da clic en **Completar inmueble #código**.",
+        "El formulario abre con el código fijo y trae lo que dejó el aviso nuevo: ¿presenta aviso?, el punto de referencia y las fotos o el video que ya tuviera el código.",
+        "Llena los seis pasos como en un ingreso normal.",
+        "Da clic en **Guardar inmueble**."
+      ],
+      "nota": "Si entras por «Nuevo inmueble» y quieres usar un código adelantado que no está vinculado a la tarea, cambia **¿Cómo deseas ingresar el inmueble?** a «Completar un código adelantado» y escribe el código: debe estar en borrador y asignado a ti. No se pueden sobrescribir inmuebles publicados ni códigos de otra persona."
+    },
+    {
+      "titulo": "Cómo cambiar o registrar el propietario",
+      "pasos": [
+        "En el paso **Datos**, en Propietario, da clic en **Cambiar**.",
+        "Escribe al menos 3 letras del nombre o 3 números del documento y elige al propietario en la lista.",
+        "Si no aparece, da clic en **Registrar propietario nuevo**.",
+        "Llena la ficha: tipo de persona, nombre, documento, expedición, sexo, país, celular, correo, dirección, departamento y ciudad.",
+        "Da clic en **Guardar propietario**: queda registrado y seleccionado para el inmueble."
+      ],
+      "nota": "Si el documento ya estaba registrado no se crea otro propietario: se usa la ficha que existe, sin modificarla. El propietario nuevo recibe un correo de bienvenida con el nombre de su consultor/a y el acceso a su menú de propietario; uno que ya existía no recibe otra bienvenida."
+    },
+    {
+      "titulo": "Cómo elegir o registrar la copropiedad",
+      "pasos": [
+        "En **Detalles**, responde «Sí» en ¿El inmueble pertenece a propiedad horizontal?",
+        "En **Copropiedad** escribe el nombre o el NIT (mínimo 3 caracteres) y elige la que corresponde.",
+        "Si no existe, da clic en **Registrar copropiedad nueva**, escribe el nombre y el NIT y da clic en **Guardar copropiedad**.",
+        "Revisa las zonas sociales y los horarios que se llenaron solos y corrige lo que sea distinto en este inmueble."
+      ],
+      "nota": "Si ya hay una copropiedad con el mismo NIT o el mismo nombre, se usa esa y no se duplica. Si el nombre del conjunto estaba vacío, toma el de la copropiedad."
+    },
+    {
+      "titulo": "Cómo elegir o registrar el barrio",
+      "pasos": [
+        "En **Ubicación** elige primero el departamento y la ciudad.",
+        "En **Barrio** escribe el nombre y elígelo de la lista.",
+        "Si no existe en esa ciudad, da clic en **Registrar barrio nuevo**.",
+        "Escribe el nombre, elige la **Ruta** (salen las rutas de los barrios de esa ciudad) y pon la ubicación: pega el enlace de Google Maps, escribe latitud y longitud o da clic en **Usar mi ubicación**.",
+        "Da clic en **Guardar barrio**.",
+        "Revisa la ruta, la latitud, la longitud y el código postal que se llenaron en el inmueble."
+      ],
+      "nota": "El mismo nombre en la misma ciudad no se duplica: se usa el barrio existente. Al elegir el barrio, en Características se marcan los alrededores más comunes de la zona si todavía no habías marcado ninguno."
+    },
+    {
+      "titulo": "Cómo usar el Llenado inteligente",
+      "pasos": [
+        "En Datos, Detalles o Características ubica el recuadro **Llenado inteligente**.",
+        "Mira «Falta (díctalo):» para saber qué datos faltan.",
+        "Escribe en **Cómo es el inmueble** o da clic en **Dictar** y habla con normalidad; vuelve a dar clic para detener el dictado.",
+        "Da clic en **Llenar con IA**.",
+        "Lee el resultado: dice qué campos se llenaron y, si algo que dijiste es distinto de lo que ya estaba, te lo señala sin cambiarlo.",
+        "Revisa cada sección antes de guardar."
+      ],
+      "nota": "En Características basta decir lo que tiene el inmueble (piscina, gimnasio, balcón, cocina integral…), sin precios ni áreas. La IA no inventa datos: lo que no corresponde a una opción del formulario se descarta. Si el navegador no permite dictar, escribe el texto."
+    },
+    {
+      "titulo": "Cómo escribir el título y la descripción con IA",
+      "pasos": [
+        "Completa primero Datos, Detalles, Ubicación y Características (si no, el paso está bloqueado).",
+        "En **Título y descripción** da clic en **Generar título y descripción**.",
+        "Lee y corrige el texto; puedes editarlo libremente.",
+        "Si quieres otra propuesta, da clic en **Generar otra versión** (hasta 5 por tarea).",
+        "Si la anterior te gustaba más, da clic en **Volver a la versión anterior**."
+      ],
+      "nota": "Un intento que falla no gasta versión. Cuando usas la quinta, el botón se apaga y los ajustes se hacen a mano. El texto no incluye datos del propietario, direcciones ni referencia catastral."
+    },
+    {
+      "titulo": "Cómo subir, ordenar y editar las fotos",
+      "pasos": [
+        "En **Fotos y video**, en **Foto de portada**, arrastra la imagen o da clic en **Seleccionar portada**.",
+        "En **Galería del inmueble** da clic en **Añadir fotografías** y elige varias a la vez (o arrástralas).",
+        "Espera a que el formulario las prepare: las fotos grandes se reducen solas.",
+        "Ordena la galería con las flechas **←** y **→** o arrastrando cada foto.",
+        "Usa **Editar** para mejorar una foto y **Quitar** para sacarla.",
+        "Revisa el contador: debe cumplir el mínimo (12 fotos, o 6 en locales, lotes y bodegas)."
+      ],
+      "nota": "Solo JPG o PNG. La foto debe medir al menos 500 × 500 píxeles y el archivo original no puede pasar de 25 MB. Quitar una foto la saca de la selección del inmueble."
+    },
+    {
+      "titulo": "Cómo mejorar una foto en SuCasa Studio",
+      "pasos": [
+        "Da clic en **Editar** en la foto.",
+        "En **Ajustes** prueba **Mejorar automáticamente** y compara con **Ver original**.",
+        "Si hace falta, mueve Brillo, Contraste o Saturación, o gira la foto.",
+        "En **Recortar** elige la proporción, da clic en **Seleccionar recorte**, ajusta el rectángulo y da clic en **Aplicar recorte**.",
+        "Si te equivocas usa **Deshacer**; **Restablecer original** vuelve a la foto como estaba.",
+        "Da clic en **Aplicar cambios**. Verás «Edición aplicada. Los cambios se guardarán con el inmueble.»"
+      ],
+      "nota": "La foto final debe quedar entre 500 × 500 y 1700 × 1200 píxeles."
+    },
+    {
+      "titulo": "Cómo quitar un objeto de una foto",
+      "pasos": [
+        "Abre la foto con **Editar** y entra a **Retocar**.",
+        "Da clic en **Pintar zona** y pinta encima de lo que quieres quitar; ajusta el **Tamaño del pincel** si lo necesitas.",
+        "Para manchas, cables o fondos sencillos, da clic en **Aplicar retoque local**.",
+        "Para objetos más grandes, da clic en **Eliminar objeto con IA** (si está disponible).",
+        "Revisa el resultado; si no te convence, **Deshacer**.",
+        "Da clic en **Aplicar cambios**."
+      ],
+      "nota": "El retoque local se hace en tu equipo. **Eliminar objeto con IA** envía la foto y la zona marcada a un servicio externo de IA solo cuando das clic en el botón; si aparece «IA no activada», usa el retoque local."
+    },
+    {
+      "titulo": "Cómo crear un video con las fotos",
+      "pasos": [
+        "Sube primero la portada y las fotos de la galería.",
+        "Da clic en **Crear video con fotos**.",
+        "En **Portada** revisa tipo de inmueble, negocio, ciudad, barrio y código.",
+        "En **Contenido** elige si va solo fotos, solo el video del recorrido o los dos; quita las fotos que no quieras y ordénalas.",
+        "En **Cierre** elige la imagen de la empresa o la tarjeta con el contacto comercial.",
+        "En **Estilo y música** deja la canción propuesta, pide otra, sube la tuya o elige Sin música.",
+        "Revisa la **Vista previa** y da clic en **Crear video**.",
+        "Espera sin cambiar de pestaña: tarda lo mismo que dura el video. Al terminar da clic en **Descargar video**."
+      ],
+      "nota": "El video se graba en tu navegador: usa Chrome o Edge actualizados. Si cambias de pestaña, la grabación se pausa hasta que vuelvas. El archivo descargado sirve para WhatsApp, Instagram, TikTok o YouTube; para que quede en el inmueble, súbelo a YouTube y pega el enlace en **Video del inmueble**."
+    },
+    {
+      "titulo": "Cómo agregar el video de YouTube",
+      "pasos": [
+        "Sube el video al canal de YouTube.",
+        "Copia el enlace del video (debe empezar por https://).",
+        "Pégalo en **Video del inmueble**, en el paso Fotos y video.",
+        "Guarda el inmueble."
+      ],
+      "nota": "Al ingresar o editar el video es opcional. Para **Publicar** es obligatorio: sin el enlace verás «Agrega el enlace del video de YouTube del inmueble para publicarlo.» Solo se aceptan enlaces de YouTube."
+    },
+    {
+      "titulo": "Cómo retomar un formulario que dejaste a medias",
+      "pasos": [
+        "Mientras llenas, el formulario se guarda solo; al pie verás «Guardado en el panel» con la hora (o «Sin conexión: guardado en este equipo»).",
+        "Si cierras la ventana o das **Volver a la tarea** con cambios sin guardar, el sistema pregunta «¿Salir sin guardar el inmueble?»; confirma con **Salir**.",
+        "Cuando vuelvas, abre otra vez **Ingresar inmueble** en la misma tarea.",
+        "Aparece el aviso «Recuperamos lo que llevabas» con la fecha. Sigue donde ibas.",
+        "Si prefieres empezar en blanco, da clic en **Empezar de nuevo**."
+      ],
+      "nota": "El autoguardado no incluye las fotos: hay que volver a agregarlas. Se borra solo cuando guardas el inmueble."
+    },
+    {
+      "titulo": "Qué hacer si el guardado falla a la mitad",
+      "pasos": [
+        "Lee el mensaje rojo: indica si los datos ya quedaron guardados y qué faltó.",
+        "Si dice que el inmueble ya tiene sus datos guardados, corrige la foto o el video que falló.",
+        "Da clic en **Reintentar multimedia** (o **Reintentar publicación** si estabas publicando)."
+      ],
+      "nota": "El reintento usa el mismo código: no crea otro inmueble."
+    },
+    {
+      "titulo": "Cómo editar un inmueble en borrador",
+      "pasos": [
+        "En Menú › Inmuebles busca el inmueble en borrador y da clic en **Editar inmueble** (el lápiz). También puedes entrar desde la tarea: si el borrador ya tiene su información, **Ingresar inmueble** abre la edición.",
+        "Corrige lo necesario en cualquiera de los seis pasos.",
+        "En el último paso da clic en **Guardar cambios**."
+      ],
+      "nota": "Editar no cambia el estado (sigue En borrador), no toca la tarea y no le avisa a nadie."
+    },
+    {
+      "titulo": "Cómo publicar un inmueble",
+      "pasos": [
+        "En la tarjeta del inmueble en borrador da clic en **Publicar inmueble** (el mundo).",
+        "Revisa toda la información en los seis pasos.",
+        "En **Fotos y video** confirma la portada, la galería completa y el enlace del video de YouTube.",
+        "Da clic en **Publicar inmueble** y espera: se guardan los datos, luego las fotos y al final se publica.",
+        "Lee el mensaje final: confirma el código publicado y, si tenía tarea, que quedó cerrada."
+      ],
+      "nota": "Al publicar, el inmueble queda Público en la página web y los portales lo toman en su próxima sincronización. La tarea de la captación se cierra como Captado (captación nueva) o Recaptado. Si el inmueble llegó por el Club PPH, el aliado suma sus puntos."
+    },
+    {
+      "titulo": "Cómo actualizar un inmueble público",
+      "pasos": [
+        "En la tarjeta del inmueble público (o en el control de actualizaciones) da clic en **Actualizar inmueble**.",
+        "En el paso 1 elige **¿Qué se actualizó?**.",
+        "Si quieres, escribe la **Información adicional** y adjunta la evidencia (JPG o PNG), por ejemplo la conversación con el propietario.",
+        "Cambia el precio, los datos o las fotos que correspondan.",
+        "En el último paso da clic en **Actualizar inmueble**."
+      ],
+      "nota": "La actualización queda en el historial del inmueble, suma una actualización y reinicia su plazo. Si venía de una solicitud del propietario, la solicitud queda atendida."
+    }
+  ],
+  "consejos": [
+    "Si vas a pegar el aviso antes de tener toda la información, genera primero el código adelantado: así el aviso queda con el código correcto y ¿Presenta aviso? se marca solo.",
+    "Llena los pasos en orden: la IA escribe mejor el título y la descripción cuando Datos, Detalles, Ubicación y Características ya están completos.",
+    "Elige el barrio antes de marcar características: verás cuáles son comunes en la zona.",
+    "Para la portada usa una estancia luminosa, no la fachada.",
+    "Revisa siempre lo que llenó la IA antes de guardar: es una ayuda, la información la confirmas tú.",
+    "Escribe el documento del propietario sin puntos ni espacios para que el sistema reconozca si ya existe.",
+    "No cierres la ventana mientras dice «Guardando…» o mientras se graba un video."
+  ],
+  "avisos": [
+    "Guardar inmueble: el inmueble queda En borrador y la tarea pasa a En proceso / Por publicar, vinculada al código. Queda una respuesta en el historial de la tarea y un registro en el historial del inmueble.",
+    "Guardar inmueble envía un correo a quien lo ingresó, con copia a las personas marcadas en las notificaciones internas de inmueble ingresado, con enlaces para revisarlo en Pendientes por publicar y abrir la tarea.",
+    "Registrar un propietario nuevo le envía a ese propietario un correo de bienvenida con su consultor/a y el acceso a su menú de propietario.",
+    "Editar no avisa a nadie.",
+    "Actualizar avisa por correo y WhatsApp al propietario (salvo que haya bloqueado ese canal) y al consultor/a asignado, a quien ingresó el inmueble y a las notificaciones internas de inmuebles. Quien hace la actualización no recibe su propio WhatsApp.",
+    "Publicar avisa por correo y WhatsApp al propietario, que recibe el documento de términos y condiciones de la promoción en PDF, y al consultor/a asignado, a quien ingresó el inmueble y a las notificaciones internas. Además cierra la tarea como Captado o Recaptado.",
+    "Referencia catastral repetida: al escribirla, si otro inmueble ya la tiene aparece un aviso con el código, estado, dirección y barrio de ese inmueble. No bloquea el guardado; revisa que no sea el mismo inmueble (si es una recaptación, usa el código anterior).",
+    "«Selecciona la foto de portada.» o «La galería necesita al menos … fotografías para este tipo de inmueble»: completa las fotos antes de guardar.",
+    "«No se pudo reducir la imagen a 1 MB» o «La imagen debe medir al menos 500 × 500 píxeles»: comprime o cambia la foto.",
+    "Si el dictado no funciona, revisa el permiso del micrófono en el navegador o escribe el texto."
+  ],
+  "relacionados": ["detalle-tarea", "inmuebles", "ficha-inmueble", "anadir-aviso", "actualizaciones", "videos-inmuebles", "club-pph", "configuracion"]
+}

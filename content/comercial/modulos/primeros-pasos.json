@@ -1,0 +1,128 @@
+{
+  "titulo": "Primeros pasos",
+  "icono": "waving_hand",
+  "ruta": "Pantalla de ingreso › Dashboard Comercial",
+  "url": "",
+  "resumen": "El Dashboard Comercial es el panel donde el equipo comercial de SKC SuCasa Inmobiliaria gestiona sus tareas, su calendario, los inmuebles, la promoción, los reportes y las notificaciones. Aquí aprendes a entrar, a moverte por el encabezado y el menú, y qué significan las palabras que verás en todo el panel (tarea, estado comercial, Mi portafolio).",
+  "quien": "Todos los funcionarios con usuario activo. Lo que cada persona ve en el menú depende de los permisos que un administrador le dio a su cargo: si no ves una opción, es porque tu cargo no la tiene habilitada.",
+  "pantalla": [
+    {
+      "titulo": "Pantalla de ingreso",
+      "texto": "Muestra el título **Iniciar sesión** y el texto «Ingresa con tus credenciales institucionales». Tiene dos campos, **Usuario** y **Contraseña**, y el botón **Iniciar Sesión**. Son el mismo usuario y la misma contraseña que usas en las demás aplicaciones de la inmobiliaria: si ya tienes la sesión abierta en otra de ellas en el mismo navegador, entras directo al panel sin volver a escribirlos."
+    },
+    {
+      "titulo": "Encabezado: fila de arriba",
+      "texto": "A la izquierda está el nombre **Dashboard Comercial · SKC SuCasa Inmobiliaria**; al darle clic vuelves a la entrada del panel. A la derecha, en este orden: el botón **Ver guías** (explica cada estado comercial), **Configuración** (solo lo ven los administradores), la **campana** con las últimas tareas creadas y el **menú del usuario**, que muestra tu nombre, tu cargo y tus iniciales."
+    },
+    {
+      "titulo": "Encabezado: menú principal (computador)",
+      "texto": "En la segunda fila están las secciones: **Inicio**, **Calendario**, **Actividades comerciales**, **Inmuebles**, **Promoción**, **Reportes**, **Notificaciones** y **Herramientas**. Las que tienen una flechita se despliegan al pasar el cursor o dar clic. La sección donde estás queda resaltada. Solo aparecen las secciones que tu cargo puede abrir. A la derecha de la fila verás el indicador **Red Operativa Online**."
+    },
+    {
+      "titulo": "Menú Calendario",
+      "texto": "Tiene tres entradas: **Mi calendario** (agenda personal operativa), **Calendario equipo** (disponibilidad de consultores) y **Vencimientos** (control mensual de atrasos)."
+    },
+    {
+      "titulo": "Menú Actividades comerciales",
+      "texto": "Es el menú más grande y está organizado en columnas. **Mi portafolio** reúne solo lo tuyo: Mis tareas, Mis inmuebles, Mis precaptaciones, Mis cotizaciones, Mis estudios, Mis mandatos, Mis cierres, Mis Club PPH y, bajo el subtítulo Pendientes, Inmuebles por vencer y Avisos pendientes. **Registrar** sirve para crear: Llamadas, Añadir precaptación, Club PPH y Añadir aviso. **Registros** son los listados de todo el equipo (Precaptaciones, Cotizaciones, Estudios, Mandatos, Hojas de cierre, Club PPH) y solo le aparece a quien puede ver al equipo. **Gestión de tareas** tiene Tareas Abiertas, Tareas Postergadas, Tareas Cerradas (cada una con su contador), Calendario de vencimientos y el desglose **Por Tema de Ayuda**: al dar clic en un tema ves sus tareas, y con la flecha de la derecha se abren los estados comerciales de ese tema con su cantidad."
+    },
+    {
+      "titulo": "Menú en el celular",
+      "texto": "En pantallas pequeñas el menú principal se convierte en un solo botón con el ícono de tres rayas y el nombre de la sección donde estás. Al tocarlo se abre una lista: primero **Mi portafolio** con tus pantallas personales y debajo todas las demás secciones que tu cargo puede abrir. Las secciones con varias pantallas aparecen como «Sección · Pantalla» (por ejemplo, una entrada por cada herramienta o por cada reporte)."
+    },
+    {
+      "titulo": "Qué es una tarea y qué es un estado comercial",
+      "texto": "Una **tarea** es cada solicitud o gestión comercial que hay que atender: un cliente que quiere arrendar o comprar, un propietario que quiere entregar su inmueble (captación), una actualización, un retoque de aviso, etc. Cada tarea tiene un número, un tema, un solicitante, un responsable y un **estado comercial**, que dice en qué punto del proceso va (Nuevo, Contactado, Mostrando, En estudio, En cierre…). Los estados se agrupan en tres bandejas: **Abiertos** (gestiones activas que requieren seguimiento), **Postergados** (gestiones pausadas que deben retomarse) y **Cerrados** (gestiones que ya terminaron o fueron trasladadas). El significado de cada estado está en **Ver guías**."
+    },
+    {
+      "titulo": "Solo lo tuyo o todo el equipo",
+      "texto": "En varias pantallas el administrador decide, por cargo, si ves solo lo tuyo o lo de todo el equipo. Por eso dos personas pueden ver cifras distintas en la misma pantalla. Las entradas de **Mi portafolio** siempre muestran solo lo tuyo, aunque tu cargo pueda ver al equipo."
+    },
+    {
+      "titulo": "Página «No tienes permiso para entrar a esta página»",
+      "texto": "Si abres una dirección o un enlace de una sección que tu cargo no tiene habilitada, el panel muestra un candado con el texto «Acceso restringido · 403», el título **No tienes permiso para entrar a esta página** y la explicación «Tu cargo no tiene acceso a esta sección. Puedes volver al inicio o solicitar el permiso a un administrador». El botón **Ir al inicio** te lleva a la entrada del panel; si tu cargo no tiene Inicio, te abre la primera sección que sí puedes ver."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo entrar al panel",
+      "pasos": [
+        "Abre la dirección del Dashboard Comercial en tu navegador.",
+        "Escribe tu **Usuario** y tu **Contraseña** institucionales (los mismos de las otras aplicaciones de la inmobiliaria).",
+        "Da clic en **Iniciar Sesión**.",
+        "El panel abre en **Inicio**; si tu cargo no tiene Inicio, abre la primera sección que tienes permitida."
+      ],
+      "nota": "Si ves «Usuario o contraseña incorrectos», revisa mayúsculas y vuelve a intentar. Tras varios intentos fallidos el sistema bloquea el ingreso por unos minutos y muestra «Demasiados intentos fallidos. Intenta nuevamente en N minutos»."
+    },
+    {
+      "titulo": "Cómo entrar desde un enlace que te llegó por correo o WhatsApp",
+      "pasos": [
+        "Da clic en el enlace del aviso (por ejemplo, el de una tarea que te asignaron).",
+        "Si el enlace sigue vigente, se abre el panel con tu sesión y la tarea en pantalla.",
+        "Si aparece la pantalla de ingreso con el mensaje «El enlace de la tarea venció. Ingresa y se abrirá la tarea», escribe tu usuario y contraseña: al entrar se abre la tarea automáticamente."
+      ],
+      "nota": "Si el mensaje dice que tu usuario no aparece activo en Funcionarios, ingresa con tu usuario y contraseña y avisa a un administrador."
+    },
+    {
+      "titulo": "Cómo moverte por el menú",
+      "pasos": [
+        "Pasa el cursor (o da clic) sobre una sección del menú principal para desplegarla.",
+        "Da clic en la entrada que necesitas; la pantalla cambia sin salir del panel.",
+        "Para ir a tus cosas, usa **Actividades comerciales › Mi portafolio**.",
+        "Para volver al comienzo da clic en **Inicio** o en el nombre **Dashboard Comercial**.",
+        "En el celular, toca el botón de tres rayas y elige la pantalla en la lista."
+      ]
+    },
+    {
+      "titulo": "Cómo abrir una tarea",
+      "pasos": [
+        "Entra a **Actividades comerciales › Mi portafolio › Mis tareas** (o a Tareas Abiertas si ves al equipo).",
+        "Da clic sobre la tarea: se abre una ventana encima de la pantalla con todo su detalle.",
+        "También puedes abrir una tarea desde la campana del encabezado o desde un vencimiento del calendario con **Ver tarea**.",
+        "Para cerrar la ventana usa la X o el botón del pie; la pantalla donde estabas queda igual."
+      ]
+    },
+    {
+      "titulo": "Qué hacer si una pantalla dice que no tienes permiso",
+      "pasos": [
+        "Lee el nombre de la sección a la que intentabas entrar.",
+        "Da clic en **Ir al inicio** para seguir trabajando.",
+        "Si necesitas esa sección para tu trabajo, pide a un administrador que le habilite a tu cargo el permiso para verla.",
+        "Cuando el administrador lo habilite, recarga la pestaña para que el menú muestre la nueva opción."
+      ]
+    },
+    {
+      "titulo": "Cómo cerrar la sesión",
+      "pasos": [
+        "Da clic en tu nombre, arriba a la derecha.",
+        "Da clic en **Cerrar sesión**, al final del menú.",
+        "Vuelves a la pantalla de ingreso."
+      ],
+      "nota": "Como el ingreso es compartido, al cerrar sesión aquí también sales de las demás aplicaciones de la inmobiliaria que usan el mismo usuario en ese navegador."
+    },
+    {
+      "titulo": "Cómo recargar la pestaña después de una actualización",
+      "pasos": [
+        "Guarda lo que estés haciendo (o termina de enviar el formulario abierto).",
+        "Presiona F5 o el botón de recargar del navegador; en el celular, desliza la página hacia abajo.",
+        "Si algo sigue viéndose raro, presiona Ctrl + F5 (recarga completa) o cierra la pestaña y vuelve a entrar."
+      ],
+      "nota": "Recarga también cuando te cambien permisos, cuando un botón no responda o cuando la pantalla de ingreso muestre «Token de seguridad inválido. Recarga la página»."
+    }
+  ],
+  "consejos": [
+    "Empieza el día por **Inicio**: te muestra lo atrasado y lo pendiente antes de entrar a cada sección.",
+    "Si no sabes qué significa un estado comercial, abre **Ver guías** desde cualquier pantalla.",
+    "Mi portafolio es el camino más corto a lo tuyo: Mis tareas, Mis inmuebles, Mis cotizaciones y demás.",
+    "Los contadores junto a Tareas Abiertas, Postergadas y Cerradas te dicen cuántas hay sin tener que entrar.",
+    "No compartas tu usuario: todo lo que se registra queda a nombre de quien tiene la sesión abierta."
+  ],
+  "avisos": [
+    "Al entrar a Inicio pueden abrirse solos uno o varios avisos emergentes si tienes tareas atrasadas, inmuebles por actualizar, avisos en fachada pendientes o llamadas de precaptación vencidas.",
+    "«Usuario o contraseña incorrectos»: los datos no coinciden; verifica y vuelve a intentar.",
+    "«Demasiados intentos fallidos. Intenta nuevamente en N minutos»: espera el tiempo indicado antes de volver a probar.",
+    "«No tienes permiso para entrar a esta página»: tu cargo no tiene esa sección; solicita el permiso a un administrador.",
+    "Si una opción del menú desapareció, es porque cambiaron los permisos de tu cargo."
+  ],
+  "relacionados": ["inicio", "guias", "campana-avisos", "menu-usuario", "avisos-emergentes", "mis-tickets", "detalle-tarea", "calendario-mine", "configuracion"]
+}

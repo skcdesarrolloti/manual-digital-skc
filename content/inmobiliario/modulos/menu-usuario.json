@@ -1,0 +1,107 @@
+{
+  "titulo": "Menú del usuario",
+  "icono": "account_circle",
+  "ruta": "Barra superior › tu nombre (arriba a la derecha)",
+  "url": "",
+  "resumen": "Es el menú que se abre al dar clic en tu nombre. Reúne tus consultas personales: tus casos asignados, las políticas que debes leer, las funciones de tu cargo, tus actividades pendientes y tus presupuestos. También es donde cierras sesión.",
+  "quien": "Todos los funcionarios. **Mis Casos Asignados** y **Cerrar sesión** aparecen siempre. **Mis políticas** y **Mis funciones** aparecen si tu cargo ve el Gestor organizacional; **Mis actividades**, si ve Vencimientos; **Mis presupuestos**, si ve Mis presupuestos y ejecuciones.",
+  "pantalla": [
+    {
+      "titulo": "Botón con tu nombre",
+      "texto": "Muestra tu foto o el logo, tu nombre y tu cargo. Al dar clic se despliega la lista de opciones. En pantallas pequeñas el nombre se oculta y aparece dentro de la lista."
+    },
+    {
+      "titulo": "Mis Casos Asignados",
+      "texto": "Lleva a la bandeja **Mis Casos**, con los casos que están a tu nombre."
+    },
+    {
+      "titulo": "Mis políticas",
+      "texto": "Abre una ventana sobre lo que estés viendo con las políticas asignadas a tu cargo. Arriba dice cuántas te faltan por confirmar. Tiene los filtros **Por confirmar**, **Leídas** y **Todas** (cada uno con su cantidad) y un buscador. Cada política muestra su título, su código, la versión y la etiqueta **Por confirmar lectura** o **Leída**, con los botones **Leer** y **Leí y entiendo**. Las pendientes salen primero."
+    },
+    {
+      "titulo": "Mis funciones",
+      "texto": "Abre una ventana con las funciones de tu cargo. Arriba dice tu cargo y cuántas funciones tiene. Las funciones salen agrupadas por frecuencia (por ejemplo Diaria o Semanal); las que no tienen frecuencia van al final como «Sin frecuencia definida». Puedes filtrar por frecuencia y usar el buscador."
+    },
+    {
+      "titulo": "Mis actividades",
+      "texto": "Abre una ventana con tus tareas asignadas, de la más atrasada a la más próxima, en tres bloques: **Vencidas** (rojo), **Vencen hoy** (ámbar) y **Próximas este mes**. Arriba hay filtros **Todas**, **Vencidas**, **Hoy** y **Próximas** con su cantidad. Cada tarea muestra el título, el tipo de vencimiento, los días de atraso o la fecha en que vence, y un botón para abrirla. Al final puede aparecer **Tareas del cargo sin responsable**: no están asignadas a nadie y las atiende quien tenga el cargo. Abajo están **Ver calendario completo** y **Cerrar**."
+    },
+    {
+      "titulo": "Mis presupuestos",
+      "texto": "Lleva a la pantalla **Mis presupuestos y ejecuciones**, donde ves cómo vas frente a tus metas."
+    },
+    {
+      "titulo": "Cerrar sesión",
+      "texto": "Última opción, en rojo. Termina tu sesión y vuelve a la pantalla de inicio de sesión."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo ver tus casos asignados",
+      "pasos": [
+        "Da clic en tu nombre, arriba a la derecha.",
+        "Da clic en **Mis Casos Asignados**.",
+        "Se abre la bandeja **Mis Casos** con todo lo que tienes a cargo."
+      ]
+    },
+    {
+      "titulo": "Cómo leer y confirmar una política",
+      "pasos": [
+        "Da clic en tu nombre y luego en **Mis políticas**.",
+        "La ventana abre en el filtro **Por confirmar** si tienes políticas pendientes.",
+        "Da clic en **Leer** para abrir la política completa y léela con calma.",
+        "Da clic en **Leí y entiendo**.",
+        "En la ventana **Confirmar lectura** revisa el nombre y la versión de la política y confirma con **Leí y entiendo**.",
+        "Aparece el mensaje «Lectura confirmada» y la política pasa a **Leída**."
+      ],
+      "nota": "Si una política cambia de versión, el panel te pide leerla y confirmarla de nuevo. La confirmación queda registrada a tu nombre."
+    },
+    {
+      "titulo": "Cómo consultar las funciones de tu cargo",
+      "pasos": [
+        "Da clic en tu nombre y luego en **Mis funciones**.",
+        "Revisa las funciones por frecuencia. Usa los filtros de arriba para ver solo las de una frecuencia.",
+        "Escribe una palabra en **Buscar…** para encontrar una función puntual.",
+        "Si quieres ver todo junto (políticas, funciones y demás) da clic en **Ver en Mi gestión**: te lleva al Gestor organizacional."
+      ],
+      "nota": "Si la ventana dice «Tu cargo no tiene funciones registradas», avisa a tu jefe para que las registren en el Gestor organizacional."
+    },
+    {
+      "titulo": "Cómo revisar y atender tus actividades pendientes",
+      "pasos": [
+        "Da clic en tu nombre y luego en **Mis actividades**.",
+        "Empieza por el bloque **Vencidas**: muestra cuántos días de atraso tiene cada tarea.",
+        "Da clic en el botón de la tarea para abrir el caso o el registro y gestionarlo.",
+        "Al cerrar el caso, la lista de **Mis actividades** se abre de nuevo para que sigas con la siguiente.",
+        "Despliega **Tareas del cargo sin responsable** para ver lo que nadie tiene asignado y puedes atender tú.",
+        "Da clic en **Ver calendario completo** si quieres ver todo en el calendario de vencimientos."
+      ],
+      "nota": "Si ves «Estás al día», no tienes tareas asignadas vencidas ni por vencer este mes."
+    },
+    {
+      "titulo": "Cómo ver tus presupuestos",
+      "pasos": [
+        "Da clic en tu nombre y luego en **Mis presupuestos**.",
+        "Se abre la pantalla **Mis presupuestos y ejecuciones** con tus metas y tu avance."
+      ]
+    },
+    {
+      "titulo": "Cómo cerrar sesión",
+      "pasos": [
+        "Guarda lo que estés haciendo.",
+        "Da clic en tu nombre y luego en **Cerrar sesión**."
+      ]
+    }
+  ],
+  "consejos": [
+    "**Mis políticas**, **Mis funciones** y **Mis actividades** se abren encima de la pantalla donde estás: al cerrarlas sigues en el mismo lugar.",
+    "Revisa **Mis actividades** al empezar y al terminar el día; es la forma más rápida de saber qué tienes atrasado.",
+    "Si no ves alguna opción del menú, tu cargo no tiene ese permiso. Pídelo a quien administra los permisos."
+  ],
+  "avisos": [
+    "«No tienes políticas asignadas a tu cargo»: no hay nada que confirmar.",
+    "«No se pudieron cargar tus actividades»: cierra la ventana e intenta de nuevo; si sigue, recarga la página.",
+    "Las tareas de **Mis actividades** son las mismas que entran en el popup de vencimientos y en el recordatorio diario por correo o WhatsApp, si tu cargo lo tiene activo."
+  ],
+  "relacionados": ["primeros-pasos", "mis-tickets", "gestor-organizacional", "due", "mis-presupuestos", "configuracion"]
+}

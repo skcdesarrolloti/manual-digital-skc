@@ -1,0 +1,156 @@
+{
+  "titulo": "Plan estratégico",
+  "icono": "flag",
+  "ruta": "Menú › Herramientas › Plan estratégico",
+  "url": "?tab=plan_estrategico",
+  "resumen": "Organiza el plan de la empresa en niveles: cada gestión tiene objetivos, cada objetivo tiene metas medibles, cada meta tiene tareas y cada tarea puede tener campañas. Aquí ves las tareas que te asignaron, registras tus avances y los resultados de tus campañas, y sigues cómo va el cumplimiento.",
+  "quien": "Lo consulta todo el que tenga activo el menú Herramientas y, dentro de él, el Plan estratégico (lo activa un administrador). Cualquier responsable puede registrar avances en sus tareas y resultados en sus campañas. Para crear, editar o eliminar necesitas el permiso «Plan estratégico: crear, editar y eliminar objetivos, metas, tareas y campañas». Las gestiones y demás listas (unidades, tipos, frecuencias y actores) las ajusta un administrador en Configuración › Plan estratégico.",
+  "pantalla": [
+    {
+      "titulo": "Indicadores de arriba",
+      "texto": "Cinco tarjetas: **Mis tareas pendientes** (asignadas a ti y sin completar), **Objetivos**, **Metas** (con cuántas están realizadas y cuántas vencidas), **Tareas** (con cuántas están completadas y cuántas en proceso) y **Campañas**. Se actualizan cada vez que guardas algo."
+    },
+    {
+      "titulo": "Pestañas Mis tareas y Gestiones",
+      "texto": "**Mis tareas** lista las tareas donde figuras como responsable; la pantalla abre aquí si tienes pendientes. **Gestiones** lista las gestiones de la empresa con su definición, su alcance y cuántos objetivos tienen; es la puerta de entrada para recorrer todo el plan."
+    },
+    {
+      "titulo": "Recorrer el plan con Ver",
+      "texto": "Desde una gestión pulsa **Ver objetivos**; desde un objetivo, **Ver metas**; desde una meta, **Ver tareas**; desde una tarea, **Ver campañas**. Arriba de la lista aparece la ruta por la que bajaste: da clic en cualquier nivel para regresar a él, o pulsa **Volver** para subir un nivel."
+    },
+    {
+      "titulo": "Buscar, filtros y Glosario",
+      "texto": "El campo **Buscar** filtra por nombre o descripción. Los filtros cambian según la lista: en Mis tareas, **Gestión** y **Estado**; en objetivos, **Responsable**; en metas, **Estado**; en tareas, **Estado** y **Responsable**; en campañas, **Tipo de campaña**, **Medio** y **Responsable**. El botón **Glosario** abre las definiciones de gestiones, tipos de campaña, tipos de medio, tipos de mercadeo, frecuencias, actores y unidades."
+    },
+    {
+      "titulo": "Lo que muestra cada lista",
+      "texto": "Objetivos: nombre, valor y periodo, barra de metas realizadas y responsables. Metas (KPI): nombre, estado (**Sin realizar** o **Realizado**), valor actual frente al valor de la meta con su unidad y porcentaje de cumplimiento, barra de tareas completadas y fecha límite (en rojo y con señal de alerta si ya venció). Tareas: nombre, descripción, fechas de inicio y fin, estado (**Pendiente**, **En Proceso** o **Completado**), botón **Bitácora** con el número de avances y responsables. Campañas: nombre, tipo, pieza actual, medios, tipos de mercadeo y frecuencia, botón **Resultados** con su número de registros y responsables."
+    },
+    {
+      "titulo": "Bitácoras",
+      "texto": "El botón **Bitácora** de una tarea abre la «Bitácora de avances»; el botón **Resultados** de una campaña abre la «Bitácora de resultados». Ambas muestran el **Historial** con fecha, hora, autor y texto de cada registro. Si eres responsable (o tienes el permiso de edición) verás el formulario para agregar uno nuevo; en las tareas incluye el interruptor **Marcar la tarea como completada**. Cada registro queda a tu nombre."
+    },
+    {
+      "titulo": "Botones de edición (con permiso)",
+      "texto": "Con el permiso de edición aparecen: el botón **Nuevo objetivo / Nueva meta / Nueva tarea / Nueva campaña** según la lista en la que estés; en cada fila, el botón **+** para crear un elemento hijo dentro de esa fila, el lápiz para **Editar** y la caneca para **Eliminar**. Las gestiones no se crean ni editan aquí."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo ver las tareas que tienes asignadas",
+      "pasos": [
+        "Entra por el menú Herramientas › Plan estratégico.",
+        "Pulsa la pestaña **Mis tareas** (si tienes pendientes, ya abre ahí).",
+        "Usa el filtro **Estado** para ver solo las pendientes o en proceso, o **Gestión** para separarlas por área.",
+        "Lee en cada fila la descripción, las fechas y a qué meta pertenece."
+      ]
+    },
+    {
+      "titulo": "Cómo registrar un avance en una tarea",
+      "pasos": [
+        "En la fila de la tarea pulsa **Bitácora**.",
+        "En «¿Qué se avanzó?» escribe lo que hiciste.",
+        "Pulsa **Registrar**.",
+        "El avance aparece arriba en el Historial con tu nombre y la fecha."
+      ]
+    },
+    {
+      "titulo": "Cómo marcar una tarea como completada",
+      "pasos": [
+        "Abre la **Bitácora** de la tarea.",
+        "Escribe el avance final.",
+        "Activa **Marcar la tarea como completada**.",
+        "Pulsa **Registrar**. La tarea pasa a **Completado** y baja tu contador de pendientes."
+      ]
+    },
+    {
+      "titulo": "Cómo registrar el resultado de una campaña",
+      "pasos": [
+        "Llega a la campaña: desde la tarea pulsa **Ver campañas**.",
+        "En la fila de la campaña pulsa **Resultados**.",
+        "En «Resultado obtenido» escribe lo logrado (por ejemplo, contactos, visitas o cierres).",
+        "Pulsa **Registrar**."
+      ]
+    },
+    {
+      "titulo": "Cómo recorrer el plan de una gestión",
+      "pasos": [
+        "Pulsa la pestaña **Gestiones**.",
+        "En la gestión que te interesa pulsa **Ver objetivos**.",
+        "Sigue bajando con **Ver metas**, **Ver tareas** y **Ver campañas**.",
+        "Usa la ruta de arriba o el botón **Volver** para regresar."
+      ]
+    },
+    {
+      "titulo": "Cómo crear un objetivo (con permiso)",
+      "pasos": [
+        "En **Gestiones**, entra a la gestión con **Ver objetivos**.",
+        "Pulsa **Nuevo objetivo**.",
+        "Escribe el **Objetivo** y elige la **Gestión (perspectiva)**; ambos son obligatorios.",
+        "Si aplica, completa **Valor del objetivo**, **Periodo**, **Valor del periodo** y marca los **Responsables**.",
+        "Pulsa **Guardar**."
+      ]
+    },
+    {
+      "titulo": "Cómo crear una meta (con permiso)",
+      "pasos": [
+        "Entra al objetivo con **Ver metas** y pulsa **Nueva meta** (o usa el botón **+** en la fila del objetivo).",
+        "Escribe la **Meta (KPI)** y verifica el **Objetivo** al que pertenece.",
+        "Completa **Valor actual**, **Valor de la meta**, **Unidad** y **Fecha límite**.",
+        "Elige el **Estado** y pulsa **Guardar**."
+      ]
+    },
+    {
+      "titulo": "Cómo crear una tarea y asignarla (con permiso)",
+      "pasos": [
+        "Entra a la meta con **Ver tareas** y pulsa **Nueva tarea**.",
+        "Escribe la **Tarea** y marca al menos una de las **Metas** que ayuda a cumplir.",
+        "Completa **Descripción**, **Estado**, **Fecha de inicio** y **Fecha de fin**.",
+        "En **Responsables** marca a las personas; usa **Buscar…**, **Todos** o **Ninguno** para ayudarte.",
+        "Si aplica, completa **Recursos** y **Actores**.",
+        "Pulsa **Guardar**. A cada responsable le aparecerá en su pestaña Mis tareas."
+      ]
+    },
+    {
+      "titulo": "Cómo crear una campaña (con permiso)",
+      "pasos": [
+        "Entra a la tarea con **Ver campañas** y pulsa **Nueva campaña**.",
+        "Escribe la **Campaña** y elige el **Tipo de campaña** (obligatorios).",
+        "Completa **Frecuencia**, **Tareas**, **Tipos de medio**, **Tipos de mercadeo**, **Actores**, **Responsables** y **Pieza actual**.",
+        "Pulsa **Guardar**."
+      ]
+    },
+    {
+      "titulo": "Cómo editar o eliminar (con permiso)",
+      "pasos": [
+        "Ubica la fila del objetivo, meta, tarea o campaña.",
+        "Pulsa el lápiz para editar, cambia lo necesario y pulsa **Guardar**.",
+        "Para borrar, pulsa la caneca, lee la pregunta de confirmación y pulsa **Eliminar**."
+      ],
+      "nota": "Eliminar no se puede deshacer."
+    },
+    {
+      "titulo": "Cómo consultar el glosario",
+      "pasos": [
+        "Pulsa **Glosario**.",
+        "Lee la definición y el alcance de cada término.",
+        "Cierra con la X."
+      ]
+    }
+  ],
+  "consejos": [
+    "Registra avances cortos y frecuentes: la bitácora es la evidencia de tu trabajo en cada tarea.",
+    "Revisa las metas con fecha límite en rojo: están vencidas y sin realizar.",
+    "Antes de crear una campaña nueva, mira si la tarea ya tiene una parecida para registrar ahí el resultado.",
+    "Si falta una gestión, unidad, tipo o actor en las listas, pídeselo a un administrador."
+  ],
+  "avisos": [
+    "Solo puedes registrar avances o resultados en las tareas y campañas donde figuras como responsable, salvo que tengas el permiso de edición. En las demás solo ves el historial.",
+    "Sin el permiso de edición no aparecen los botones de nuevo, crear dentro, editar ni eliminar.",
+    "«Elige al menos una opción en Metas.»: una tarea debe pertenecer al menos a una meta.",
+    "Si al editar ves una opción con «(ya no está en la lista)», ese valor fue retirado del catálogo; elige uno vigente.",
+    "El plan no envía correos ni mensajes al asignar una tarea: cada persona la ve en su pestaña Mis tareas y en el indicador **Mis tareas pendientes**.",
+    "Las tareas del plan estratégico son distintas de las tareas comerciales con clientes del menú Actividades comerciales."
+  ],
+  "relacionados": ["generador-utm", "campanas", "redes-sociales", "analitica-web", "configuracion"]
+}

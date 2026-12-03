@@ -1,0 +1,120 @@
+{
+  "titulo": "Contratos de mandato",
+  "icono": "contract_edit",
+  "ruta": "Actividades comerciales › Registros › Mandatos (todo el equipo) · Actividades comerciales › Mi portafolio › Mis mandatos (solo los tuyos)",
+  "url": "?tab=mandatos",
+  "resumen": "Es el listado de los contratos de mandato: el contrato con el que el propietario le entrega a la inmobiliaria la administración de su inmueble. Desde aquí ves en qué va cada mandato (sin enviar, enviado a firma o firmado), cómo va la revisión del propietario y la hoja de cierre, y haces todas las acciones: crear, editar, enviar al propietario, abrir la hoja de cierre y enviar a firma digital.",
+  "quien": "Consultores y personal comercial cuyo cargo tenga la vista “Contratos de mandato”. Con “Solo sus mandatos” ves únicamente los que tú creaste (Mis mandatos); con “Mandatos de todo el equipo” ves también Registros › Mandatos con el filtro por consultor/a. Cada botón de acción depende de su propio permiso (crear y editar, enviar a revisión, responder observaciones, enviar a firma, abrir la hoja de cierre).",
+  "pantalla": [
+    {
+      "titulo": "Encabezado y botón Nuevo mandato",
+      "texto": "Muestra “Contratos de mandato” (todo el equipo) o “Mis mandatos” (los que tú creaste) y recuerda las dos reglas: enviarle el contrato al propietario para que lo revise es opcional, y para enviarlo a firma la hoja de cierre debe estar aprobada. Si tu cargo puede crear mandatos, a la derecha está **Nuevo mandato**."
+    },
+    {
+      "titulo": "Filtros",
+      "texto": "**Buscar** acepta el número de mandato, el nombre o documento del propietario, el código del inmueble o la dirección. **Consultor/a** (solo si ves todo el equipo y no estás en Mis mandatos) muestra los de una persona. **Filtrar** aplica y **Limpiar** quita los filtros."
+    },
+    {
+      "titulo": "Pestañas por estado del mandato",
+      "texto": "**Todos**, **No enviado** (creado, aún no va a firma), **Enviado a firma** (los propietarios ya recibieron la solicitud de firma digital) y **Firmado** (todos firmaron; queda con su PDF). Cada pestaña muestra su cantidad."
+    },
+    {
+      "titulo": "Columnas de la tabla",
+      "texto": "**Mandato**: número, fecha, tipo de contrato y estado. **Propietario**: nombres de los propietarios y documento del primero. **Inmueble**: código (abre la ficha interna), dirección y canon. **Revisión y hoja de cierre**: estado de la revisión del propietario, cuántas observaciones hay pendientes, cuántas veces se le ha enviado, el estado de la hoja de cierre y si ya está listo para firma o qué le falta. **Consultor/a**: quien creó el mandato."
+    },
+    {
+      "titulo": "Estados de la revisión del propietario",
+      "texto": "**Sin enviar al propietario**: aún no se le ha enviado. **Enviado al propietario**: se le envió y no lo ha abierto. **Visto por el propietario**: lo abrió pero no ha aprobado ni comentado. **Con observaciones**: pidió cambios y hay observaciones sin resolver. **Aprobado por el propietario**: lo aprobó (un mandato ya enviado a firma también se da por revisado). **Cambió después de aprobar**: el mandato se editó después de la aprobación y hay que enviárselo de nuevo. **Firmado**: el contrato ya se firmó."
+    },
+    {
+      "titulo": "Etiqueta de la hoja de cierre y qué falta para firmar",
+      "texto": "Junto a la revisión aparece “Sin hoja de cierre” o “Hoja de cierre #N: estado”. Debajo, en verde, **Listo para enviar a firma** cuando la hoja está aprobada; o un recuadro **Para enviar a firma falta:** con el motivo (falta la hoja de cierre o no está aprobada). Si el propietario no ha aprobado la revisión, sale una nota informativa, pero no bloquea."
+    },
+    {
+      "titulo": "Acciones de cada fila",
+      "texto": "**Revisión del propietario**: abre la vista del equipo para enviar el contrato al propietario y responder sus observaciones (se resalta cuando hay observaciones). **Ver contrato**: el texto completo, con cláusulas y anexos, tal como irá a firma. **Vista pública**: lo que ve el propietario con su enlace. **Editar**: mientras no esté firmado. **Enviar a firma** o **Reenviar a firma**. **Crear hoja de cierre** o **Hoja de cierre #N**. **PDF firmado**: cuando ya se firmó."
+    },
+    {
+      "titulo": "Paginación",
+      "texto": "25 mandatos por página, con **Anterior**, “Página X de Y” y **Siguiente**."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo encontrar un mandato",
+      "pasos": [
+        "Entra a Actividades comerciales › Registros › Mandatos (o Mi portafolio › Mis mandatos).",
+        "Escribe en **Buscar** el número del mandato, el nombre o documento del propietario, el código del inmueble o la dirección.",
+        "Si ves todo el equipo, elige un **Consultor/a** si lo necesitas.",
+        "Da clic en **Filtrar**. Usa las pestañas de estado para acotar más."
+      ]
+    },
+    {
+      "titulo": "Cómo crear un mandato desde el listado (sin tarea)",
+      "pasos": [
+        "Da clic en **Nuevo mandato**.",
+        "En el primer paso escribe el **Código del inmueble**: al escribirlo se cargan los datos del inmueble y su propietario.",
+        "Completa los cinco pasos del formulario y da clic en **Crear mandato**.",
+        "El listado se actualiza con el mandato nuevo en estado “No enviado”."
+      ],
+      "nota": "Lo habitual es crearlo desde la tarea del cliente (Gestión operativa › Contrato de mandato), porque así queda enlazado a la tarea y al estudio aprobado. El formulario se explica paso a paso en el módulo “Contrato de mandato (crear, revisar y firmar)”."
+    },
+    {
+      "titulo": "Cómo saber qué le falta a un mandato para ir a firma",
+      "pasos": [
+        "Ubica el mandato y mira la columna **Revisión y hoja de cierre**.",
+        "Si dice **Listo para enviar a firma**, ya puedes enviarlo.",
+        "Si dice **Para enviar a firma falta:**, lee el motivo: crea la hoja de cierre o espera a que la aprueben.",
+        "Si das clic en **Enviar a firma** con algo pendiente, el sistema te muestra la lista en una ventana “Todavía no se puede enviar a firma”."
+      ]
+    },
+    {
+      "titulo": "Cómo abrir las tres vistas de un mandato",
+      "pasos": [
+        "Da clic en **Revisión del propietario**, **Ver contrato** o **Vista pública**.",
+        "Se abre una ventana con tres pestañas arriba: **Revisión**, **Contrato completo** y **Como el propietario**. Puedes cambiar entre ellas sin cerrar.",
+        "**Abrir** la muestra en una pestaña aparte del navegador.",
+        "Cierra con la X o con Esc; el listado se actualiza con lo que hayas hecho dentro."
+      ],
+      "nota": "La pestaña Como el propietario es una vista previa: no marca el contrato como visto ni deja escribir observaciones o aprobar."
+    },
+    {
+      "titulo": "Cómo abrir o crear la hoja de cierre de un mandato",
+      "pasos": [
+        "En la fila del mandato, da clic en **Crear hoja de cierre** (si aún no tiene) o en **Hoja de cierre #N**.",
+        "Se abre una ventana con la hoja del panel inmobiliario, sin volver a iniciar sesión.",
+        "Trabaja la hoja allí y cierra la ventana: el listado se actualiza con el estado nuevo."
+      ],
+      "nota": "El botón se pinta resaltado cuando la hoja existe pero todavía no está aprobada."
+    },
+    {
+      "titulo": "Cómo enviar un mandato a firma digital desde el listado",
+      "pasos": [
+        "Verifica que el mandato diga **Listo para enviar a firma**.",
+        "Da clic en **Enviar a firma**.",
+        "Lee la confirmación “¿Enviar a firma?” (si el propietario no aprobó la revisión, verás una nota) y da clic en **Sí, enviar**.",
+        "Espera el mensaje “Enviando a firma digital”. Al terminar, el mandato queda en **Enviado a firma**."
+      ],
+      "nota": "A cada propietario le llega la solicitud de firma por correo y celular."
+    },
+    {
+      "titulo": "Cómo descargar el contrato firmado",
+      "pasos": [
+        "Abre la pestaña **Firmado**.",
+        "En la fila del mandato, da clic en **PDF firmado**: se abre en otra pestaña del navegador."
+      ]
+    }
+  ],
+  "consejos": [
+    "Trabaja con la pestaña **No enviado** para ver tus mandatos en curso y la columna de revisión para saber cuál necesita atención.",
+    "El botón **Revisión del propietario** resaltado significa que el propietario dejó observaciones: respóndelas pronto.",
+    "**Reenviar a firma** solo aparece en un mandato ya enviado cuando tiene cambios que todavía no llegaron al contrato que los propietarios van a firmar."
+  ],
+  "avisos": [
+    "Cuando todos los propietarios firman, el mandato pasa solo a **Firmado** y aparece el botón **PDF firmado**; no tienes que hacer nada.",
+    "Si el contrato se retira en la plataforma de firma, el mandato vuelve solo a **No enviado**.",
+    "Un mandato firmado no se puede editar ni volver a enviar.",
+    "Si al abrir la hoja de cierre ves “Tu cargo no tiene permiso para abrir la hoja de cierre de este mandato”, pide a un administrador el permiso de mandatos para abrir y crear la hoja de cierre."
+  ],
+  "relacionados": ["mandato", "hoja-cierre", "cierres", "estudio-aseguradora", "estudios", "detalle-tarea", "ficha-inmueble"]
+}

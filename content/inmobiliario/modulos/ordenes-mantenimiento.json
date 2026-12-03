@@ -1,0 +1,151 @@
+{
+  "titulo": "Órdenes de Mantenimiento",
+  "icono": "engineering",
+  "ruta": "Menú › Actividades Administrativas › Órdenes de Mantenimiento",
+  "url": "?tab=ordenes_mantenimiento",
+  "resumen": "Es la lista de las órdenes de mantenimiento que se generan a partir de cotizaciones aprobadas. Una orden autoriza pagarle a un proveedor una parte de la cotización (mano de obra, materiales, maquinarias u otros costos). Aquí se crean, se aprueban o desaprueban, se descarga el soporte de pago y se les hace seguimiento.",
+  "quien": "Funcionarios con permiso para la pestaña Órdenes de Mantenimiento. Crear, editar, responder (aprobar o desaprobar) y eliminar órdenes son permisos separados que se asignan por cargo; eliminar es un permiso restringido. Sin el permiso de «ver los de todos los funcionarios» solo ves tu portafolio: las órdenes que hiciste o que coordinas.",
+  "pantalla": [
+    {
+      "titulo": "Encabezado",
+      "texto": "Muestra el título **Órdenes de mantenimiento**, el **Valor de la vista** (la suma en pesos de las órdenes de la pestaña y los filtros actuales) y, si tu cargo puede crear órdenes, el botón **Crear orden**."
+    },
+    {
+      "titulo": "Pestañas de estado",
+      "texto": "Hay tres pestañas, cada una con su contador. **Órdenes por responder**: órdenes en **Esperando respuesta**, pendientes de aprobación. **Órdenes aprobadas**: autorizadas y listas para generar el soporte de pago. **Órdenes desaprobadas**: las que no fueron autorizadas; puedes revisarlas o eliminarlas para liberar el saldo."
+    },
+    {
+      "titulo": "Filtros",
+      "texto": "Los filtros aplican a las tres pestañas. **Buscar** acepta número de orden, cotización, caso, contrato, inmueble, proveedor o dirección. También puedes filtrar por **Tipo de orden** (Mano de obra, Materiales, Maquinarias, Otros costos), **Creada por** (nombre del funcionario), **Creada desde** y **Creada hasta**. **Ver** permite elegir **Todos los funcionarios** o **Mi portafolio**; si tu cargo no tiene el permiso de ver todo, queda fijo en **Mi portafolio**. **Registros por página** permite 20, 30, 60 o 100. Usa **Filtrar** para aplicar y **Limpiar filtros** para empezar de nuevo."
+    },
+    {
+      "titulo": "Columnas de la tabla",
+      "texto": "**Orden**: número, fecha y hora, y quién la creó. **Caso / Cotización**: el caso y la cotización de donde sale. **Inmueble**: código del inmueble, dirección y contrato. **Tipo y concepto**: la categoría y la descripción del trabajo ordenado. **Proveedor**: nombre e identificación. **Valor**: el monto de la orden. **Estado**: etiqueta amarilla para Esperando respuesta, verde para Aprobada y roja para Desaprobada; en aprobadas y desaprobadas también dice quién respondió. **Acciones**: los botones de la fila."
+    },
+    {
+      "titulo": "Botones por fila",
+      "texto": "**Ver** abre el detalle completo de la orden. **PDF** descarga el soporte de pago. **Aprobar** (solo en órdenes por responder y con permiso) abre el popup para aprobar o desaprobar. **Eliminar** (solo con el permiso restringido) saca la orden de los listados y devuelve su valor al saldo de la cotización."
+    },
+    {
+      "titulo": "Detalle de la orden",
+      "texto": "Al dar clic en **Ver** se abre **Detalle de la orden**. Muestra el **Valor de esta orden** junto al **Valor total de la cotización**, la fecha, el caso, el contrato y el inmueble; el **Desglose por tipo de concepto** (cuánto hay en la cotización y cuánto en esta orden); el **Concepto autorizado**; el **Beneficiario del pago** (identificación, correo, celular, dirección); los **Datos para consignar** (titular, banco, tipo y número de cuenta, correo para pago); y **Creación y aprobación** (quién la creó, quién la aprobó o respondió y la coordinación). Abajo están **Generar documento para pago** y, si está pendiente, **Responder orden**."
+    },
+    {
+      "titulo": "Paginación",
+      "texto": "Debajo de la tabla ves cuántas órdenes hay y los botones **Anterior** y **Siguiente** para cambiar de página."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo crear una orden desde esta pantalla",
+      "pasos": [
+        "Da clic en **Crear orden**.",
+        "En el popup **Crear orden de mantenimiento** busca la cotización por número, caso, contrato, inmueble, dirección o destinatario. Solo aparecen cotizaciones aprobadas con saldo disponible, y cada una muestra el saldo por categoría.",
+        "Da clic en la cotización que respalda la orden. Se abre el formulario **Añadir orden de mantenimiento**.",
+        "Elige el **Tipo de orden**: **Mano de obra**, **Materiales**, **Maquinarias** u **Otros costos**. Arriba se muestra el saldo disponible de esa categoría.",
+        "Escribe el **Valor**. Debe ser mayor a cero y no puede superar el saldo de la categoría.",
+        "Escribe el **Concepto**: qué trabajo se va a ordenar. El campo **Actividad** se llena solo según el tipo.",
+        "Elige el proveedor y completa sus datos (mira la tarea siguiente).",
+        "Da clic en **Guardar orden**."
+      ],
+      "nota": "La orden nace en **Esperando respuesta**, se descuenta del saldo de la categoría elegida y queda registrada en el historial del caso y del inmueble. También puedes crearla desde la tarjeta de la cotización con **Añadir orden**."
+    },
+    {
+      "titulo": "Cómo registrar el proveedor que ejecuta el trabajo",
+      "pasos": [
+        "En el formulario de la orden, abre la lista **Proveedor**. Si ya existe, selecciónalo y sus datos se cargan.",
+        "Si es nuevo, deja **Proveedor nuevo** y completa los datos a mano.",
+        "Llena los datos obligatorios: **Nombre proveedor**, **Identificación**, **Correo proveedor** y **Celular proveedor**. **Tipo identificación** y **Dirección proveedor** son opcionales.",
+        "Llena los datos de pago: **Titular cuenta**, **Identificación titular**, **Número cuenta** y **Correo pago** son obligatorios. Elige también **Tipo cuenta** (Ahorros o Corriente) y **Banco**.",
+        "Si el banco no está en la lista, da clic en **Agregar banco**, escribe el nombre y el país y da clic en **Guardar banco**."
+      ],
+      "nota": "Si falta alguno de los datos obligatorios aparece «Completa los datos obligatorios del proveedor» y la orden no se guarda."
+    },
+    {
+      "titulo": "Cómo aprobar o desaprobar una orden",
+      "pasos": [
+        "Ve a la pestaña **Órdenes por responder**.",
+        "Si quieres revisarla antes, da clic en **Ver** y lee el detalle.",
+        "Da clic en **Aprobar** en la fila (o en **Responder orden** dentro del detalle).",
+        "En el popup **Responder orden** revisa el tipo, el proveedor y el valor.",
+        "En **Respuesta** elige **Aprobada** o **Desaprobada**. El botón cambia a **Aprobar orden** o **Desaprobar orden**.",
+        "Escribe la **Observación interna** si quieres dejar contexto para el equipo.",
+        "Confirma con el botón."
+      ],
+      "nota": "Solo se pueden responder órdenes pendientes. Si alguien editó la orden mientras la tenías abierta, el sistema te pide abrirla de nuevo para que no apruebes datos viejos. La observación queda en el historial del caso y del inmueble y en la notificación interna."
+    },
+    {
+      "titulo": "Cómo responder una orden desde el aviso que te llega",
+      "pasos": [
+        "Abre el enlace del correo o WhatsApp que recibiste cuando se creó o editó la orden.",
+        "Revisa el valor de la orden, el inmueble y quién la realizó.",
+        "En **Funcionario que responde** selecciona tu nombre.",
+        "Elige **Aprobar orden** o **Desaprobar orden** y escribe la **Observación interna**.",
+        "Da clic en **Guardar respuesta**."
+      ],
+      "nota": "Si la orden ya fue respondida, la página lo indica y para cualquier cambio debes entrar al panel."
+    },
+    {
+      "titulo": "Cómo editar una orden",
+      "pasos": [
+        "La edición se hace desde la cotización: ve a **Cotizaciones de Mantenimiento**, busca la cotización y da clic en **Ver órdenes**.",
+        "En la orden da clic en **Editar orden**. Se pueden editar órdenes pendientes, aprobadas o desaprobadas, siempre que la cotización esté aprobada.",
+        "Cambia el valor, el tipo de orden, el concepto o el proveedor.",
+        "Da clic en **Guardar y solicitar aprobación**."
+      ],
+      "nota": "Al guardar se conserva el número de la orden, quién la creó y la fecha. El valor anterior vuelve al saldo de su categoría y se descuenta el nuevo. La orden regresa a **Esperando respuesta** y debe aprobarse otra vez. Las órdenes eliminadas no se pueden editar."
+    },
+    {
+      "titulo": "Cómo generar el soporte de pago",
+      "pasos": [
+        "Busca la orden en la pestaña que corresponda (normalmente **Órdenes aprobadas**).",
+        "Da clic en **PDF** en la fila, o en **Generar documento para pago** dentro del detalle.",
+        "El archivo PDF se descarga en tu equipo. Entrégalo a cartera o contabilidad como soporte."
+      ],
+      "nota": "El documento incluye el valor de la orden, el desglose frente a la cotización, el beneficiario y los datos para consignar."
+    },
+    {
+      "titulo": "Cómo eliminar una orden",
+      "pasos": [
+        "Da clic en **Eliminar** en la fila (solo aparece si tu cargo tiene ese permiso).",
+        "El popup muestra el tipo, el estado y el valor de la orden.",
+        "Escribe el **Motivo de la eliminación**. Es obligatorio.",
+        "Da clic en **Sí, eliminar orden**."
+      ],
+      "nota": "La orden sale de los listados y su valor se devuelve al saldo de la cotización. Queda registro en el historial del caso y del inmueble con el motivo. Desaprobar una orden no devuelve el saldo por sí solo: para liberarlo hay que eliminarla."
+    },
+    {
+      "titulo": "Cómo revisar cuánto se ha ordenado",
+      "pasos": [
+        "Elige la pestaña que quieres revisar.",
+        "Filtra por fechas, tipo de orden o funcionario.",
+        "Mira el **Valor de la vista** en el encabezado: es la suma de las órdenes que cumplen los filtros en esa pestaña.",
+        "Para ver el saldo que le queda a una cotización, ábrela en **Cotizaciones de Mantenimiento** y da clic en **Ver saldos**."
+      ]
+    }
+  ],
+  "consejos": [
+    "Revisa a diario la pestaña **Órdenes por responder**: mientras una orden no se apruebe, no se debe pagar al proveedor.",
+    "Si una cotización no aparece al crear la orden, es porque no está aprobada o ya no tiene saldo en ninguna categoría.",
+    "Puedes crear varias órdenes sobre la misma cotización mientras quede saldo; incluso después de firmada el acta.",
+    "Escribe un concepto claro: es lo que verá quien aprueba y lo que sale en el soporte de pago.",
+    "Si te equivocaste en el valor o el proveedor, edita la orden en lugar de eliminarla y crear otra: así conservas el número."
+  ],
+  "avisos": [
+    "Al crear una orden se avisa por correo y WhatsApp a los funcionarios configurados en Notificaciones internas → Orden de mantenimiento creada, con un enlace para verla y responderla.",
+    "Al editar una orden se vuelve a enviar ese aviso, indicando que la orden fue editada y necesita nueva aprobación.",
+    "Al aprobar o desaprobar una orden se avisa por correo al creador de la orden y a los funcionarios configurados para la respuesta de órdenes.",
+    "Crear, editar, responder y eliminar una orden queda registrado en el historial del caso y en el historial del inmueble.",
+    "Bloqueos frecuentes: «Solo puedes crear órdenes cuando la cotización está aprobada», «El valor supera el saldo disponible», «El valor de la orden debe ser mayor a cero», «Escribe el concepto de la orden».",
+    "Si ves «La orden cambió mientras la revisabas» o «La orden fue modificada», actualiza el listado y vuelve a abrirla antes de responder o eliminar.",
+    "Cuando todas las categorías de una cotización están agotadas aparece el aviso de saldo agotado y no se pueden añadir más órdenes."
+  ],
+  "relacionados": [
+    "cotizaciones-mantenimiento",
+    "actas-satisfaccion",
+    "detalle-caso",
+    "historial-inmueble",
+    "notificaciones",
+    "configuracion"
+  ]
+}

@@ -1,0 +1,238 @@
+{
+  "titulo": "Mi calendario",
+  "icono": "calendar_today",
+  "ruta": "Menú › Calendario › Mi calendario",
+  "url": "?tab=calendario&subtab=mine",
+  "resumen": "Es tu agenda personal dentro del Dashboard Comercial: aquí ves, creas y cierras tus eventos (visitas, citas, captaciones, reuniones) y tus recordatorios. Puedes verla por mes, semana o día, repetir eventos, trasladarlos a otra fecha y dejar constancia de lo que se hizo.",
+  "quien": "Cualquier funcionario que tenga habilitada la pestaña Calendario con la vista Mi calendario. Para relacionar un evento con una tarea necesitas además el permiso «Agendar citas de la tarea en el calendario comercial». Si no ves la pestaña, pide a un administrador que te la active.",
+  "pantalla": [
+    {
+      "titulo": "Encabezado y botones principales",
+      "texto": "Arriba a la derecha están los botones: **Sin cerrar** (con un número en rojo: son tus eventos vencidos que nadie ha marcado como realizados), **Informe del día** (resumen de lo que se agendó en una fecha), **Recordatorio** (crea un aviso para ti mismo) y **Nuevo evento** (abre el formulario completo). Debajo hay tres pestañas para pasar de una vista a otra: **Mi calendario**, **Equipo** y **Vencimientos** (solo aparecen las que tienes permitidas)."
+    },
+    {
+      "titulo": "Barra del calendario",
+      "texto": "El botón **Hoy** te devuelve a la fecha actual y las flechas avanzan o retroceden un mes, una semana o un día según la vista. Al lado ves el nombre del periodo y tres contadores: cuántos elementos están **pendientes**, cuántos **realizados** y cuántos son de **hoy**. A la derecha eliges la vista: **Mes**, **Semana** o **Día**."
+    },
+    {
+      "titulo": "Filtros",
+      "texto": "Los filtros se aplican apenas los cambias, sin botón de buscar. Puedes elegir una **categoría** («Todas las categorías» por defecto) y marcar o desmarcar qué quieres ver: **Eventos**, **Recordatorios**, **Pendientes** y **Realizados**. **Limpiar filtros** deja todo como al inicio."
+    },
+    {
+      "titulo": "Vista Mes",
+      "texto": "Cada casilla es un día. Hoy aparece con el número resaltado en azul y los festivos muestran su nombre en rojo. En cada día se ven hasta tres elementos (con un punto del color de su categoría y la hora) y, si hay más, el texto «N más». Lo realizado se ve tachado y en gris. Un clic en el día lo selecciona y muestra su detalle a la derecha; al pasar el cursor aparece un **+** («Nuevo evento este día») y con doble clic también se abre el formulario para ese día. En días que ya pasaron no se puede crear."
+    },
+    {
+      "titulo": "Vistas Semana y Día",
+      "texto": "Muestran una cuadrícula por horas con una franja superior «Todo el día». Los eventos se dibujan como bloques en su horario. Si das clic en un espacio libre, o arrastras para marcar un rango de tiempo, se abre una ventana rápida para crear un evento o recordatorio en ese horario exacto."
+    },
+    {
+      "titulo": "Panel del día seleccionado",
+      "texto": "A la derecha se lista lo programado para el día elegido: hora de inicio y fin, título, categoría, funcionario y ubicación. Debajo de cada evento hay íconos: **Marcar realizado** (chulo), **Trasladar** (reloj), **Editar** (lápiz) y, si el evento está ligado a una tarea, **Ver tarea #número**. En los recordatorios pendientes los íconos son **Marcar enviado**, **Editar** y **Cancelar recordatorio**. El ícono de flechas circulares **Actualizar** recarga la información y **Agregar a este día** abre el formulario con esa fecha."
+    },
+    {
+      "titulo": "Próximos",
+      "texto": "Debajo del panel del día aparecen los dos siguientes compromisos del mes (de hoy en adelante). **Ver todos** despliega la lista completa y **Ver menos** la recoge. Al dar clic en uno, el calendario salta a ese día."
+    },
+    {
+      "titulo": "Detalle del evento",
+      "texto": "Al dar clic en el título de un evento se abre «Detalle del evento» con su estado (En curso, Realizado o Cancelado), inicio, fin, categoría, funcionario, ubicación, descripción y, si aplica, el «Caso asociado» con el botón **Ver caso** que abre la tarea. Abajo están los botones **Marcar como realizado**, **Cancelar evento**, **Trasladar evento**, **Editar evento** y **Cerrar**."
+    },
+    {
+      "titulo": "Categorías",
+      "texto": "Cada evento lleva una categoría (por ejemplo cita con cliente, captación o precaptación en campo) que define su color en el calendario. Las categorías disponibles las eligen los administradores en Configuración › Calendario comercial; los eventos que ya existían conservan su categoría aunque después se quite de la lista."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo cambiar entre mes, semana y día",
+      "pasos": [
+        "Entra por el menú **Calendario** y elige **Mi calendario**.",
+        "En la barra del calendario da clic en **Mes**, **Semana** o **Día**.",
+        "Usa las flechas para moverte al periodo anterior o siguiente y **Hoy** para volver a la fecha actual.",
+        "Da clic en cualquier día para ver su detalle en el panel de la derecha."
+      ]
+    },
+    {
+      "titulo": "Cómo crear un evento",
+      "pasos": [
+        "Da clic en **Nuevo evento** (o en el **+** de un día, o en **Agregar a este día**).",
+        "Deja marcado el tipo **Evento**.",
+        "Elige la **Categoría**. El título se completa solo con el nombre de la categoría; puedes escribir otro.",
+        "Indica **Fecha**, **Hora** y **Duración** (desde 15 minutos hasta 4 horas).",
+        "Escribe la **Ubicación** (es obligatoria). Los botones **Oficina Corredor** y **Oficina Manga** la llenan con un clic.",
+        "Revisa el aviso de disponibilidad: «Horario disponible» o «Horario ocupado» con la cantidad de eventos que se cruzan. **Ver agenda del día** despliega todo lo que ya tienes ese día.",
+        "Si quieres, abre **Más opciones** para añadir una **Descripción**.",
+        "Da clic en **Crear evento**. Verás un mensaje de confirmación con el número del evento y el calendario se actualiza."
+      ],
+      "nota": "Solo se puede crear desde una hora antes de la hora actual: no es posible agendar en el pasado. El evento debe terminar el mismo día en que empieza."
+    },
+    {
+      "titulo": "Cómo crear un evento rápido desde la vista Semana o Día",
+      "pasos": [
+        "Cambia a la vista **Semana** o **Día**.",
+        "Da clic en la hora deseada, o arrastra hacia abajo para marcar desde qué hora hasta qué hora.",
+        "En la ventana que aparece escribe el título y elige **Evento** o **Recordatorio**.",
+        "Para un evento añade la ubicación (o usa **Oficina Manga** / **Oficina Corredor**) y selecciona la categoría.",
+        "Da clic en **Guardar**. Si necesitas más campos (repetir, descripción, tarea relacionada), usa **Más opciones** y se abrirá el formulario completo con el horario ya puesto."
+      ],
+      "nota": "Si marcas un horario que ya pasó, el sistema avisa «Solo se puede crear desde una hora antes de la hora actual» y no abre la ventana."
+    },
+    {
+      "titulo": "Cómo crear un recordatorio",
+      "pasos": [
+        "Da clic en **Recordatorio** (o en **Nuevo evento** y cambia el tipo a **Recordatorio**).",
+        "Escribe el **Título** con lo que debes recordar y elige la **Categoría**.",
+        "Indica la **Fecha** y la **Hora**.",
+        "En **Avisar** elige cuándo quieres el aviso: **A la hora**, **15 min antes**, **30 min antes** o **1 hora antes**.",
+        "Si quieres, añade una **Descripción** en **Más opciones**.",
+        "Da clic en **Crear recordatorio**."
+      ],
+      "nota": "El aviso llega por WhatsApp al celular registrado del responsable. El recordatorio no pide ubicación ni duración y no se relaciona con tareas."
+    },
+    {
+      "titulo": "Cómo repetir un evento o recordatorio (recurrente)",
+      "pasos": [
+        "Abre el formulario con **Nuevo evento** o **Recordatorio** y llena los datos normales.",
+        "Abre **Más opciones** y en **Repetir** elige **Todos los días** o **Algunos días de la semana**.",
+        "Si elegiste algunos días, marca cuáles (Lun, Mar, Mié, Jue, Vie, Sáb, Dom).",
+        "En **Hasta** indica la última fecha de la repetición.",
+        "Guarda. El sistema crea un evento o recordatorio independiente por cada fecha y confirma cuántos registró."
+      ],
+      "nota": "Cada repetición se edita, traslada o cierra por separado. Se pueden crear máximo 400 a la vez. Un evento relacionado con una tarea no se puede repetir."
+    },
+    {
+      "titulo": "Cómo relacionar un evento con una de tus tareas",
+      "pasos": [
+        "En el formulario de **Nuevo evento**, ubica el campo **Tarea relacionada**.",
+        "Escribe el número de la tarea, el nombre del cliente o el inmueble y elige la tarea en la lista (solo aparecen tus tareas abiertas).",
+        "Si la tarea tiene dirección y no habías escrito ubicación, se llena sola. El título pasa a ser «Categoría · Tarea #número · Cliente».",
+        "En **Más opciones** puedes cambiar el **Estado comercial de la tarea** si tienes permiso para cambiar estados.",
+        "Guarda con **Crear evento**. Después, desde el calendario podrás abrir la tarea con **Ver tarea**."
+      ],
+      "nota": "El campo solo aparece si tienes el permiso para agendar citas de las tareas. Un evento creado así desde el calendario no le avisa al cliente: si quieres que el cliente reciba el aviso de la cita, agéndala desde la propia tarea (mira la tarea siguiente)."
+    },
+    {
+      "titulo": "Cómo agendar la cita de una tarea (con aviso al cliente)",
+      "pasos": [
+        "Abre la tarea y busca la tarjeta **Agenda comercial**.",
+        "Da clic en **Agendar cita de la tarea**. La cita queda siempre en la agenda del funcionario asignado a la tarea.",
+        "Elige la categoría: Cita con cliente, Precaptación en campo o Captación le avisan al cliente; Elaboración de contrato y Búsqueda de llaves son eventos internos y no le avisan.",
+        "Indica fecha, **Hora de la cita**, duración y, si debes salir antes, el **Tiempo de transporte**: el evento ocupa tu agenda desde la hora de salida, pero al cliente se le informa la hora de la cita.",
+        "Confirma con **Agendar cita** (o **Crear evento** si es interno).",
+        "Usa **Ver agenda** para revisar la semana y **Pendientes** para ver los eventos vencidos del asignado."
+      ],
+      "nota": "Para una cita con cliente la tarea debe tener cotización, y para una captación debe tener el inmueble ingresado; si falta, el sistema explica qué hacer antes de agendar. Con la categoría de llaves, el formulario trae dónde están las llaves del inmueble. El detalle completo está en el módulo de la tarea."
+    },
+    {
+      "titulo": "Cómo editar un evento o un recordatorio",
+      "pasos": [
+        "Selecciona el día y da clic en el ícono **Editar** (lápiz) del elemento, o abre el detalle y usa **Editar evento**.",
+        "En un evento puedes cambiar **Título**, **Descripción**, **Ubicación** y **Categoría**.",
+        "En un recordatorio puedes cambiar título, descripción, **Fecha**, **Hora del recordatorio** y los minutos de anticipación del **Aviso por WhatsApp** (de 0 a 1440).",
+        "Da clic en **Guardar cambios**."
+      ],
+      "nota": "La fecha y la hora de un evento no se cambian aquí: para eso usa **Trasladar**. Solo se pueden editar recordatorios pendientes."
+    },
+    {
+      "titulo": "Cómo trasladar un evento a otra fecha u hora",
+      "pasos": [
+        "Da clic en el ícono **Trasladar** (reloj) del evento, o en **Trasladar evento** desde el detalle.",
+        "Indica la **Nueva fecha**, la **Hora inicio** y la **Hora fin**. Arriba ves la «Ventana original» como referencia.",
+        "En **¿Es cita presencial?** deja **Sí** si es una cita con el cliente, o **No** si es una tarea interna.",
+        "Escribe el **Motivo del traslado** (obligatorio).",
+        "Si es cita ligada a una tarea, revisa el **Mensaje para la tarea / cliente**; el botón **Plantilla por defecto** vuelve a armar el texto con la nueva fecha.",
+        "Da clic en **Guardar traslado**."
+      ],
+      "nota": "No se permite una fecha pasada y el horario debe estar entre las 8:00 a. m. y las 9:00 p. m. Si es una cita ligada a una tarea, el traslado queda en el historial de la tarea y al cliente se le avisa la nueva fecha por correo y WhatsApp."
+    },
+    {
+      "titulo": "Cómo cerrar un evento (marcarlo como realizado)",
+      "pasos": [
+        "Da clic en el chulo **Marcar realizado** del evento, o en **Marcar como realizado** desde el detalle.",
+        "Escribe la **Observación de cierre**. Viene con el texto «Realizado»; amplíalo si tienes algo que contar.",
+        "Da clic en **Marcar realizado**. El evento queda tachado y pasa a contarse como realizado."
+      ],
+      "nota": "La observación es obligatoria. Un evento cancelado no se puede marcar como realizado: si al final se hace, trasládalo."
+    },
+    {
+      "titulo": "Cómo cerrar un evento que pide reporte comercial",
+      "pasos": [
+        "Al marcar realizado un evento de ciertas categorías comerciales (por ejemplo una visita), se abre la ventana «Finalizar evento» en lugar de la observación simple.",
+        "Elige el **Tipo de reporte**: Visita u Otras actividades.",
+        "Selecciona el **Inmueble**. Primero aparecen los cotizados en la tarea; con **Buscar inmueble** puedes buscar por código, título o dirección (en algunas actividades solo se permiten los inmuebles de la tarea).",
+        "Responde **¿Deseas cobrar transporte?**: No, un trayecto, o ida y vuelta (se muestra el valor).",
+        "Escribe el **Resultado de la actividad**.",
+        "Da clic en **Guardar reporte y finalizar**."
+      ],
+      "nota": "Si cancelas esta ventana, el evento sigue pendiente. En una visita el inmueble es obligatorio. Qué cargos y categorías piden reporte lo definen los administradores."
+    },
+    {
+      "titulo": "Cómo cancelar un evento que no se hizo",
+      "pasos": [
+        "Abre el detalle del evento y da clic en **Cancelar evento**.",
+        "Elige un motivo rápido (**El cliente canceló la cita**, **No se sabe si se reprograma**, **El cliente no llegó**) o escribe el tuyo en **Motivo**.",
+        "Confirma con **Cancelar evento**."
+      ],
+      "nota": "El evento no queda como realizado ni como pendiente, no pide reporte ni cobra transporte. Si está ligado a una tarea, el motivo queda en su historial. Si después sí se hace, trasládalo a la nueva fecha."
+    },
+    {
+      "titulo": "Cómo revisar y resolver tus pendientes vencidos",
+      "pasos": [
+        "Da clic en **Sin cerrar**. Se abre «Eventos pendientes» con tu nombre y la cantidad que requiere gestión.",
+        "En «Detalle de compromisos» están los eventos vencidos: los que terminaron hace más de dos días y siguen sin marcar.",
+        "En «Por marcar realizado» están los que ya pasaron su hora pero todavía están en plazo; no cuentan como vencidos.",
+        "En cada uno usa **Marcar realizado**, **Reprogramar** (lo traslada), **Cancelar**, **Gestionar evento** (abre el detalle) o **Ver caso** (abre la tarea).",
+        "Si cierras una de esas ventanas sin guardar, vuelves a la lista de pendientes para seguir con el siguiente."
+      ],
+      "nota": "Mientras tengas eventos vencidos, al crear uno nuevo el sistema te avisa cuántos tienes y te pide finalizarlos primero. Puedes crear de todas formas, pero queda registrado."
+    },
+    {
+      "titulo": "Cómo marcar o cancelar un recordatorio",
+      "pasos": [
+        "Selecciona el día del recordatorio.",
+        "Da clic en **Marcar enviado** si ya lo atendiste, o en **Cancelar recordatorio** (la X) si ya no aplica.",
+        "Confirma en la ventana de pregunta."
+      ],
+      "nota": "En ambos casos se cancela el aviso de WhatsApp que estuviera programado."
+    },
+    {
+      "titulo": "Cómo consultar el informe del día",
+      "pasos": [
+        "Da clic en **Informe del día**.",
+        "Elige la fecha en **Creado el día** y, si quieres, un **Funcionario** y una **Categoría**. Da clic en **Aplicar**.",
+        "Lee los totales: Creados, Categorías, Equipo, Mismo día (creados y programados para esa misma fecha), Pendientes y Realizadas.",
+        "Más abajo están «Eventos por categoría», «Carga por funcionario» y el listado de eventos.",
+        "**Actualizar datos** vuelve a consultar; **Cerrar** sale del informe."
+      ],
+      "nota": "El informe cuenta los eventos según el día en que fueron creados, no según el día para el que están programados."
+    },
+    {
+      "titulo": "Cómo filtrar lo que ves",
+      "pasos": [
+        "Elige una categoría en la lista para ver solo ese tipo de actividad.",
+        "Desmarca **Recordatorios** para ver solo eventos, o **Realizados** para ver solo lo que falta.",
+        "Da clic en **Limpiar filtros** para volver a ver todo."
+      ]
+    }
+  ],
+  "consejos": [
+    "Cierra tus eventos el mismo día: así no se acumulan en **Sin cerrar** ni te frenan al crear nuevos.",
+    "Usa la vista **Semana** para planear: arrastrar sobre la cuadrícula es la forma más rápida de reservar un horario.",
+    "Si el cliente cambia la fecha, usa **Trasladar** en vez de crear otro evento: se conserva la historia y se le avisa la nueva fecha.",
+    "Si la cita ya no va, usa **Cancelar evento** en lugar de dejarla vencer.",
+    "Antes de guardar mira el aviso «Horario ocupado»: te evita cruzar dos compromisos."
+  ],
+  "avisos": [
+    "Al crear un evento, el responsable recibe un correo con el detalle. Si se crean varias fechas de una vez, llega un solo correo con la lista.",
+    "Al marcar realizado, trasladar o cancelar un evento, el responsable recibe un correo de confirmación (el de cancelación incluye el motivo).",
+    "Los recordatorios avisan por WhatsApp al responsable con la anticipación elegida. Si el sistema no logra programarlo, muestra «El recordatorio se guardó, pero no se pudo programar el aviso».",
+    "Una cita agendada desde la tarea avisa por WhatsApp al funcionario y al cliente, y al cliente también por correo. Verás el mensaje «notificación(es) WhatsApp encolada(s)».",
+    "Al cerrar con reporte comercial llega un correo al funcionario con el reporte y, si el inmueble tiene correo del propietario, también a él.",
+    "Mensaje «Solo se puede crear desde una hora antes de la hora actual»: estás intentando agendar en el pasado.",
+    "Mensaje «Tienes N evento/s vencidos sin realizar. Finalízalos antes de crear otro»: resuelve tus pendientes en **Sin cerrar**.",
+    "Mensaje «No hay categorías habilitadas para el calendario comercial»: pide a un administrador que las active en Configuración.",
+    "Mensaje «No tienes permiso para modificar este evento»: solo puedes cambiar los eventos que son tuyos o que tú creaste, salvo que tengas el Calendario del equipo."
+  ],
+  "relacionados": ["calendario-team", "calendario-due", "detalle-tarea", "mis-tickets", "campana-avisos", "configuracion"]
+}

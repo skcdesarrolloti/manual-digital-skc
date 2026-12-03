@@ -1,0 +1,102 @@
+{
+  "titulo": "Mis presupuestos y ejecuciones",
+  "icono": "query_stats",
+  "ruta": "Menú › Métricas › Presupuesto y ejecución › Mis presupuestos y ejecuciones",
+  "url": "?tab=mis_presupuestos",
+  "resumen": "Te muestra cómo vas frente a tus metas, mes a mes y en lo que va del año. Reúne tus actividades con presupuesto (meta y ejecutado) y, según tu cargo, tarjetas de cumplimiento de revisiones preventivas, de revisión de servicios públicos y de casos al día. Es solo de consulta: aquí no se registra nada.",
+  "quien": "La ve quien tenga marcada la opción Mis presupuestos en los permisos de su cargo. Siempre muestra la información del funcionario que tiene la sesión abierta. También se abre desde el menú de tu usuario, opción **Mis presupuestos**. Las tarjetas de cumplimiento solo aparecen para los cargos a los que se les mide ese indicador.",
+  "pantalla": [
+    {
+      "titulo": "Encabezado",
+      "texto": "Título **Mis presupuestos y ejecuciones** con el texto «Cómo vas frente a tus metas, mes a mes y en lo que va del año.» y el botón **Actualizar**, que vuelve a consultar los datos."
+    },
+    {
+      "titulo": "Filtros",
+      "texto": "**Vista** permite elegir **Mes** (solo el mes seleccionado) o **Acumulado** (de enero al mes seleccionado). **Año** ofrece el año actual y el anterior. **Mes** elige el mes de corte. Al cambiar cualquiera, la información se recarga."
+    },
+    {
+      "titulo": "Tarjetas de cumplimiento de revisiones",
+      "texto": "Pueden aparecer dos: **Cumplimiento revisiones preventivas** (mínimo 80 %) y **Cumplimiento revisión servicios públicos** (mínimo 95 %). Cada una muestra el periodo, una etiqueta de estado (**✓ Cumple** en verde, **◷ Mes en curso** en amarillo o **✕ No cumple** en rojo), el porcentaje, una frase que dice cuántas revisiones faltan para llegar al mínimo, una barra con la marca del **Mínimo**, y las cifras. En vista Mes: **A tiempo**, **Hechas tarde**, **Pendientes** y **Total a realizar**. En vista Acumulado: **Realizadas**, **Pendientes** y **Total a realizar**."
+    },
+    {
+      "titulo": "Cómo se calcula",
+      "texto": "Dentro de cada tarjeta, el bloque **Cómo se calcula** muestra la operación con tus números reales (por ejemplo, revisiones a tiempo divididas entre el total a realizar), la regla que aplica y la fecha de corte de los datos."
+    },
+    {
+      "titulo": "Cumplimiento mes a mes (revisiones)",
+      "texto": "En la vista Mes, debajo de cada tarjeta de revisiones hay una tabla con los meses del año hasta el mes de corte: **Mes**, **Total a realizar**, **A tiempo**, **Tarde**, **Pendientes** y **Cumplimiento**. El porcentaje sale en verde si alcanzó el mínimo y en rojo si no."
+    },
+    {
+      "titulo": "Tarjeta Cumplimiento casos al día",
+      "texto": "Aparece solo para el cargo al que se le mide y solo en la vista Mes. Muestra el porcentaje de **Casos al día con actualización** (mínimo 85 %), cuántos casos de mantenimiento y preventivos están al día sobre el total, y cuántos faltan por poner al día. Trae dos tablas: **Por funcionario** y **Por tema**, con las columnas Casos, Al día, Atrasados y Cumplimiento."
+    },
+    {
+      "titulo": "Resumen de actividades con meta",
+      "texto": "Tres tarjetas: **Actividades con meta** (cuántas actividades tienen presupuesto este año), **Metas cumplidas en el mes** y **Metas cumplidas acumuladas** (las que llegaron al 100 %)."
+    },
+    {
+      "titulo": "Tabla Cómo vas en el mes",
+      "texto": "Una fila por actividad con: **Actividad** (dice «En valor» cuando se mide en pesos), **Meta mes**, **Ejecutado mes**, **% mes**, **Meta acumulada**, **Ejecutado acumulado** y **% acumulado** con una barra. Colores del porcentaje: verde si es 100 % o más, amarillo entre 80 % y 100 %, rojo por debajo de 80 %. «Sin dato» significa que no se recibió la ejecución de esa actividad."
+    },
+    {
+      "titulo": "Tabla Mes a mes",
+      "texto": "Muestra, para cada actividad, el porcentaje de cumplimiento de cada mes desde enero hasta el mes de corte, con los mismos colores."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo consultar cómo vas este mes",
+      "pasos": [
+        "Entra a **Métricas › Presupuesto y ejecución › Mis presupuestos y ejecuciones** (o abre el menú de tu usuario y elige **Mis presupuestos**).",
+        "Deja **Vista** en **Mes** y verifica que **Año** y **Mes** sean los que quieres.",
+        "Mira primero las tarjetas de cumplimiento: la etiqueta te dice si cumples, si el mes sigue en curso o si no cumples.",
+        "Baja a la tabla **Cómo vas en…** y revisa **Meta mes**, **Ejecutado mes** y **% mes** de cada actividad.",
+        "Da clic en **Actualizar** si quieres refrescar los datos."
+      ]
+    },
+    {
+      "titulo": "Cómo ver tu acumulado del año",
+      "pasos": [
+        "En **Vista** elige **Acumulado**.",
+        "Elige el **Mes** hasta el que quieres sumar.",
+        "Las tarjetas de revisiones pasan a mostrar **Realizadas**, **Pendientes** y **Total a realizar** del año.",
+        "En la tabla de actividades revisa **Meta acumulada**, **Ejecutado acumulado** y **% acumulado**."
+      ],
+      "nota": "La tarjeta de casos al día no tiene acumulado: es una foto del momento del corte, por eso solo sale en la vista Mes."
+    },
+    {
+      "titulo": "Cómo saber cuánto te falta para cumplir",
+      "pasos": [
+        "Ubica la tarjeta del cumplimiento que te interesa.",
+        "Lee la frase bajo el porcentaje: «Faltan N revisiones para llegar al 80 %» (o al 95 %), o «Se alcanzó el mínimo».",
+        "Mira la barra: la marca indica el mínimo y el relleno tu avance.",
+        "Abre **Cómo se calcula** para ver exactamente qué números se usaron.",
+        "Revisa la cifra **Pendientes**: son las que debes hacer para subir el porcentaje."
+      ],
+      "nota": "En la vista Mes una revisión solo suma si se hizo a tiempo; las hechas tarde suman en el acumulado. Mientras el mes siga abierto la etiqueta es **Mes en curso**, no «No cumple»."
+    },
+    {
+      "titulo": "Cómo comparar tu desempeño mes a mes",
+      "pasos": [
+        "Baja hasta la tabla **Mes a mes**.",
+        "Recorre cada fila para ver el porcentaje de cada mes por actividad.",
+        "Usa los colores para detectar los meses flojos (rojo) y los cumplidos (verde).",
+        "Para las revisiones, usa la tabla **Cumplimiento mes a mes** que está bajo cada tarjeta."
+      ]
+    }
+  ],
+  "consejos": [
+    "Revisa esta pantalla cada semana: así sabes a tiempo cuántas revisiones o casos te faltan para llegar al mínimo.",
+    "Si un porcentaje te parece raro, abre **Cómo se calcula**; ahí están los números exactos y la fecha de corte.",
+    "Las revisiones pendientes de esta pantalla coinciden con los vencimientos del mes: gestiona desde Preventivas pendientes o Servicios públicos pendientes para mejorar tu indicador.",
+    "Para la tarjeta de casos al día, un caso cuenta como al día si se actualizó dentro del límite definido en la configuración de vencimientos."
+  ],
+  "avisos": [
+    "Esta pantalla no envía correos ni notificaciones; es solo de consulta.",
+    "Las metas y la ejecución vienen del sistema de Reportes. Si no llegan verás mensajes como «Reportes no entregó los presupuestos.» o «Reportes no entregó este cumplimiento.»; intenta con **Actualizar** más tarde.",
+    "Si no tienes metas cargadas verás «No tienes presupuestos cargados para» el año elegido.",
+    "Reglas de las revisiones: cada contrato entregado debe tener una revisión preventiva al año (los entregados este año no cuentan), y cada contrato con servicios configurados se revisa cada 3 meses.",
+    "Un mes ya cerrado por debajo del mínimo queda marcado como «Mes cerrado por debajo del mínimo»."
+  ],
+  "relacionados": ["presupuestos-funcionarios", "menu-usuario", "preventivas-pendientes", "servicios-publicos-pendientes", "metricas-preventivas", "metricas-servicios-publicos", "dashboard", "due"]
+}

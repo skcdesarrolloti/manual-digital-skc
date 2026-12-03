@@ -1,0 +1,76 @@
+{
+  "titulo": "Crecimiento de la empresa",
+  "icono": "trending_up",
+  "ruta": "Menú › Métricas › Contratos › Crecimiento de la empresa",
+  "url": "?tab=metricas_crecimiento",
+  "resumen": "Muestra cuánto crecen los ingresos administrados gracias a los aumentos de canon y de administración generados con las cartas de aumento. También muestra el tamaño de la cartera administrada hoy: contratos entregados, canon y administración mensual.",
+  "quien": "Gerencia y directores. Necesitas la opción **Métricas › Crecimiento de la empresa** en Permisos por cargo.",
+  "pantalla": [
+    {
+      "titulo": "Encabezado y botones",
+      "texto": "Título **Crecimiento de la empresa** con la frase «Aumentos de canon y de administración generados con las cartas de aumento». A la derecha están **Exportar Excel** y **Actualizar**."
+    },
+    {
+      "titulo": "Periodo",
+      "texto": "Cuatro opciones: **Mes actual**, **Por mes** (eliges el **Mes**), **Anual** (eliges el **Año**) y **Acumulado** (eliges **Desde** y **Hasta**). En las opciones que piden fechas aparece el botón **Aplicar**. Una nota recuerda que el periodo aplica a la fecha de las cartas de aumento y que la cartera administrada muestra los contratos entregados hoy."
+    },
+    {
+      "titulo": "Tarjetas del periodo",
+      "texto": "**Aumento mensual en canon** y **Aumento mensual en administración**: cuánto más se factura cada mes por las cartas del periodo, con el porcentaje de crecimiento, el equivalente al año y el número de cartas. **Incremento promedio canon** e **Incremento promedio administración**: promedio del porcentaje aplicado en las cartas."
+    },
+    {
+      "titulo": "Cartera administrada hoy",
+      "texto": "**Contratos entregados**: contratos de arrendamiento en estado Entregado. **Canon mensual administrado**: suma del canon vigente de esos contratos. **Administración mensual**: suma de la administración vigente. **Peso del aumento en la cartera**: aumento de canon del periodo frente al canon administrado. Estas tarjetas no cambian con el periodo."
+    },
+    {
+      "titulo": "Antes y después de los aumentos",
+      "texto": "Tabla con dos filas, **Canon** y **Administración**, y las columnas **Cartas**, **Valor antes**, **Valor después**, **Aumento mensual** y **Aumento anual**. Si hay cartas sin porcentaje ni carta anterior, una nota dice cuántas no suman al aumento."
+    },
+    {
+      "titulo": "Mes a mes",
+      "texto": "Una fila por mes con **Cartas canon**, **Aumento canon**, **Cartas admin.**, **Aumento admin.** y una barra de **Crecimiento** que compara los meses entre sí."
+    },
+    {
+      "titulo": "Mayores aumentos del periodo",
+      "texto": "Las 15 cartas que más aumentaron el valor mensual: **Contrato** (con el inmueble), **Tipo** (Canon o Administración), **Arrendatario**, **Fecha**, **%**, **Antes → después** y **Aumento**."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo ver el crecimiento del año",
+      "pasos": [
+        "Entra por **Métricas › Crecimiento de la empresa**. Abre en **Mes actual**.",
+        "Da clic en **Anual**, elige el **Año** y da clic en **Aplicar**.",
+        "Lee **Aumento mensual en canon**: es lo que se factura de más cada mes por los aumentos de ese año.",
+        "Baja a **Mes a mes** para ver en qué meses se generaron más cartas y más aumento."
+      ]
+    },
+    {
+      "titulo": "Cómo interpretar las cifras",
+      "pasos": [
+        "El porcentaje junto al aumento mensual compara el aumento con el valor que tenían antes esos mismos contratos.",
+        "El **Incremento promedio** es el promedio de los porcentajes de las cartas; compáralo con el porcentaje autorizado para el año.",
+        "**Peso del aumento en la cartera** dice cuánto pesa el aumento del periodo frente a todo el canon que se administra hoy.",
+        "Si la nota de **Antes y después** habla de cartas que no suman, esas cartas no tienen porcentaje ni carta anterior: revísalas en Cartas de Aumento."
+      ]
+    },
+    {
+      "titulo": "Cómo exportar a Excel",
+      "pasos": [
+        "Elige el periodo y aplica.",
+        "Da clic en **Exportar Excel**. Se descargan las tablas que estás viendo."
+      ]
+    }
+  ],
+  "consejos": [
+    "Usa **Acumulado** de enero al mes actual para ver cómo va el año en curso.",
+    "Si acabas de generar cartas y no aparecen, da clic en **Actualizar**.",
+    "Para el detalle contrato por contrato de cada aumento, entra a **Actividades de Cartera › Aumentos**."
+  ],
+  "avisos": [
+    "«Abre esta métrica para cargar la información»: la pantalla carga los datos al entrar.",
+    "«Sin datos en el periodo»: no hay cartas de aumento en esas fechas.",
+    "La cartera administrada siempre es la de hoy, sin importar el periodo elegido."
+  ],
+  "relacionados": ["cartas-aumento", "metricas-aumentos", "ocupaciones", "desocupaciones", "ocupaciones-vs-desocupaciones", "contratos-arrendamiento"]
+}

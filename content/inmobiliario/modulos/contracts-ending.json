@@ -1,0 +1,141 @@
+{
+  "titulo": "Contratos por terminar",
+  "icono": "event_upcoming",
+  "ruta": "Menú › Actividades contractuales › Contratos por terminar",
+  "url": "?tab=contracts_ending",
+  "resumen": "Muestra, mes por mes, los contratos de arrendamiento que llegan a su fecha fin. Sirve para anticiparse: registrar qué tan probable es que el cliente renueve, crear casos comerciales de retención, reportar que el arrendatario no va a salir y consultar los recibos de inmueble que se programan solos.",
+  "quien": "La ve quien tenga marcada la pestaña Contratos por terminar en Permisos por cargo. Quien solo consulta ve las listas sin botones de gestión. Configurar los avisos y la automatización de recibos requiere permisos adicionales, y editar o anular movimientos del historial es un permiso aparte que por defecto tiene la gerencia administrativa.",
+  "pantalla": [
+    {
+      "titulo": "Encabezado y periodo",
+      "texto": "Eliges el **Año** y el **Mes** que quieres consultar y das clic en **Actualizar**. La pantalla lista los contratos Entregados o Por recibir cuya fecha fin cae en ese mes."
+    },
+    {
+      "titulo": "Actualizar fecha fin desde Excel",
+      "texto": "Formulario para subir un archivo de Excel con las fechas fin corregidas. Solo aparece en la vista **Por terminar** y si tu cargo puede gestionar. El botón **Previsualizar actualización** muestra los cambios antes de aplicarlos."
+    },
+    {
+      "titulo": "Vistas internas",
+      "texto": "Cuatro pestañas: **Por terminar** (la gestión del día a día), **Probabilidad y valor** (informe de consulta), **No salida del inmueble** (reportes de arrendatarios que se quedan) y **Recibo automático** (casos de recibo que el sistema crea solo)."
+    },
+    {
+      "titulo": "Tarjetas resumen",
+      "texto": "Cambian según la vista. En Por terminar: **Contratos del mes**, **Mes consultado** y **Gestión**. En Probabilidad y valor: **Contratos con probabilidad y canon** y **Valor ponderado mensual total**. En No salida: **Reportes de no salida** y el acceso **Configurar** para los avisos. En Recibo automático: el contrato configurado, si la **Automatización** está activada o desactivada y cuántos recibos se crearon en el mes."
+    },
+    {
+      "titulo": "Vista Por terminar",
+      "texto": "Una tarjeta por contrato con: fecha **Fin** y los días restantes (se resalta cuando faltan 15 días o menos y cuando ya venció), número de contrato, tipo de inmueble, **Arrendatario**, **Propietario** y dirección. Debajo, la **Probabilidad de renovación** (o «Sin registrar») y si tiene o no reporte de no salida. Botones: **Ver ficha**, **Agregar / Editar probabilidad**, **Reportar / Editar no salida**, **Historial** y **Crear retención** (o **Ver caso #** si ya existe)."
+    },
+    {
+      "titulo": "Vista Probabilidad y valor",
+      "texto": "Tabla con **Contrato / inmueble**, **Probabilidad de renovación**, **Canon mensual**, **Valor ponderado mensual** e **Historial**. El valor ponderado es el canon mensual multiplicado por la probabilidad. Si el contrato tiene carta de aumento de canon, se usa el canon ya incrementado y se indica el número de la carta. Sin probabilidad o sin canon aparece «Sin dato»."
+    },
+    {
+      "titulo": "Vista No salida del inmueble",
+      "texto": "Lista los contratos con su estado de no salida, los días de recordatorio y la observación del reporte. La casilla **Mostrar solo reportes de no salida** viene marcada; desmárcala para ver todos los contratos del mes y registrar uno nuevo con **Registrar / editar reporte**."
+    },
+    {
+      "titulo": "Vista Recibo automático",
+      "texto": "Muestra la fecha en que se programa el caso de recibo (15 días antes de la fecha fin) y su situación: **Caso creado**, **Pendiente de ejecución automática**, **Omitido: renovación al 100 %**, **Omitido: no salida reportada**, **Automatización desactivada** o **Requiere configurar responsable**. Con **Ver recibo #** abres el caso creado y con **Ver histórico de recibos** sus movimientos."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo consultar los contratos que terminan en un mes",
+      "pasos": [
+        "Entra a **Actividades contractuales › Contratos por terminar**.",
+        "Elige el **Año** y el **Mes**.",
+        "Da clic en **Actualizar**.",
+        "Revisa las tarjetas. Las que tienen el vencimiento resaltado son las más urgentes.",
+        "Da clic en **Ver ficha** para ver los datos del inmueble sin salir del panel."
+      ]
+    },
+    {
+      "titulo": "Cómo registrar la probabilidad de renovación",
+      "pasos": [
+        "En la vista **Por terminar**, da clic en **Agregar probabilidad** (o **Editar probabilidad**).",
+        "Escribe un porcentaje entre 0 y 100, o usa los accesos rápidos de 25, 50, 75 y 100 %.",
+        "Da clic en **Guardar probabilidad**."
+      ],
+      "nota": "Al 100 % se entiende que el contrato se renueva: la tarjeta muestra «Renovación 100 % · Sin acción», ya no se puede crear una retención nueva y el recibo automático se omite. Los casos que ya existían se pueden seguir consultando."
+    },
+    {
+      "titulo": "Cómo crear un caso de retención",
+      "pasos": [
+        "En la tarjeta del contrato, da clic en **Crear retención**.",
+        "Revisa la ventana **Crear caso de retención**: partes del contrato, inmueble y el funcionario relacionado.",
+        "Si hay un responsable **Sugerido para asignar**, da clic en **Aplicar sugerencia**; o elige tú mismo en **Asignar a consultor de arriendo**. Es obligatorio.",
+        "Confirma la creación."
+      ],
+      "nota": "La retención es una tarea comercial: el consultor asignado debe conservar al cliente y ofrecerle inmuebles similares según sus necesidades y presupuesto. Se avisa por correo y WhatsApp al consultor y al cliente. Si ya hay una retención abierta para ese contrato, no se puede crear otra: usa **Ver caso #**. Si la tarjeta dice «Sin responsable disponible para retención», no hay consultores de arriendo activos para asignar."
+    },
+    {
+      "titulo": "Cómo reportar que el arrendatario no saldrá del inmueble",
+      "pasos": [
+        "En la tarjeta del contrato, da clic en **Reportar no salida**.",
+        "Marca **El arrendatario no realizará la salida del inmueble**.",
+        "En **Recordatorios: días antes de la fecha fin**, deja 30,7,0 o escribe los días que quieras separados por coma. El 0 significa el mismo día de terminación.",
+        "Escribe en **Reporte / observaciones** lo que informó o acordó el cliente. Es obligatorio.",
+        "Da clic en **Guardar reporte**."
+      ],
+      "nota": "El reporte no renueva el contrato, no cambia la fecha fin y no pone la probabilidad en 100 %. Programa correos internos de recordatorio a las 9:00 a. m. para los funcionarios configurados en Notificaciones internas › No salida del inmueble. Con no salida reportada, no se crea el recibo automático."
+    },
+    {
+      "titulo": "Cómo retirar un reporte de no salida",
+      "pasos": [
+        "Da clic en **Editar no salida** en la tarjeta del contrato.",
+        "Desmarca la casilla de no salida.",
+        "Marca la confirmación del retiro del reporte y de la cancelación de sus recordatorios pendientes.",
+        "Guarda."
+      ],
+      "nota": "Se cancelan los avisos que aún no han salido. No se borran los casos ya creados ni los mensajes ya enviados. Si el contrato todavía está en plazo, el recibo automático puede crearse."
+    },
+    {
+      "titulo": "Cómo actualizar fechas fin desde Excel",
+      "pasos": [
+        "En la vista **Por terminar**, elige el archivo en **Actualizar fecha fin desde Excel** (formato .xls o .xlsx).",
+        "Da clic en **Previsualizar actualización**.",
+        "Revisa la ventana **Previsualización de fechas fin**. Cada fila trae un estado: **Cambiar**, **Igual**, **Sin cruce**, **Revisar** o **Inválida**.",
+        "Si estás de acuerdo, da clic en **Aplicar N cambios**. Si no, da clic en **No aplicar**."
+      ],
+      "nota": "El archivo se cruza por número de contrato más número de inmueble; cada fila debe traer los dos. Se lee la primera hoja, hasta 5.000 filas. Solo se aplican los cambios válidos y cada fecha cambiada queda en el historial con su valor anterior y el nuevo. La previsualización vence a los 30 minutos. Cambiar una fecha fin reinicia la valoración de ese contrato y cancela los recordatorios del periodo anterior."
+    },
+    {
+      "titulo": "Cómo ver, corregir o anular el historial de un contrato",
+      "pasos": [
+        "Da clic en **Historial** en la tarjeta o en la tabla.",
+        "Revisa los movimientos: cambios de probabilidad, reportes de no salida, cambios de fecha fin, retenciones y recibos creados, con el funcionario y la fecha.",
+        "Si tienes el permiso, usa **Editar descripción del historial**: escribe la descripción corregida y el motivo, y da clic en **Guardar corrección**.",
+        "Para anular, usa **Anular movimiento del historial**: escribe el motivo, marca la confirmación y da clic en **Confirmar anulación**.",
+        "Marca **Mostrar anulados y correcciones** para ver lo que se corrigió."
+      ],
+      "nota": "Nada se borra definitivamente: cada corrección conserva el texto anterior, quién corrigió, cuándo y por qué. Editar o anular el historial no cambia la probabilidad, no retira reportes, no cancela avisos ni elimina casos."
+    },
+    {
+      "titulo": "Cómo configurar el recibo automático",
+      "pasos": [
+        "Abre la vista **Recibo automático** y da clic en **Configurar automatización**.",
+        "Elige el **Funcionario al que se asignan los casos** y, si quieres, el **Coordinador que aparece en la carta**.",
+        "Marca **Activar recibos automáticos**.",
+        "Da clic en **Guardar configuración**.",
+        "Configura aparte los destinatarios en Notificaciones internas › Caso automático de recibo · 15 días."
+      ],
+      "nota": "La automatización crea un caso de recibo 15 días antes de la fecha fin y envía al arrendatario, al responsable y a los funcionarios configurados una carta de notificación previa para la entrega del inmueble. Por ahora funciona solo para el contrato indicado en la configuración. No crea recibos de contratos vencidos, recibidos, desistidos, con renovación al 100 % o con no salida reportada."
+    }
+  ],
+  "consejos": [
+    "Registra la probabilidad apenas hables con el cliente: el informe **Probabilidad y valor** depende de ese dato.",
+    "Si el arrendatario confirma que se queda, usa el reporte de no salida para que el equipo reciba los recordatorios y no se programe el recibo.",
+    "Antes de aplicar un Excel, revisa las filas **Sin cruce** e **Inválida**: esas no se actualizan.",
+    "El valor ponderado no se inventa: si falta el canon o la probabilidad, la fila queda «Sin dato»."
+  ],
+  "avisos": [
+    "Al crear una retención: correo al responsable, al cliente y a los funcionarios configurados para el caso comercial de retención, y WhatsApp al consultor asignado y al cliente cuando tienen celular.",
+    "Reporte de no salida: correos internos en las fechas programadas a los funcionarios de Notificaciones internas › No salida del inmueble. Si cambias los destinatarios, vuelve a guardar el reporte para actualizar la programación. Si faltan destinatarios, el reporte no se guarda y lo dice el mensaje.",
+    "Recibo automático: correo con acceso a la carta para el arrendatario, el responsable y los funcionarios configurados.",
+    "Cuando en Solicitudes de terminación o de no prórroga se responde «dentro de término», la probabilidad de renovación del contrato pasa sola a 0 % y queda anotado en el historial.",
+    "Si otra persona cambió el contrato mientras tenías abierta una ventana, el sistema rechaza el guardado y pide actualizar el listado.",
+    "Errores comunes: «Registra una probabilidad entre 0 y 100 %», «Describe el reporte de no salida», «Selecciona el responsable del caso comercial de retención», «Selecciona un archivo .xls o .xlsx»."
+  ],
+  "relacionados": ["contract-termination", "contract-non-renewal", "contratos-arrendamiento", "metricas-por-terminar", "cartas-aumento", "notificaciones", "detalle-caso"]
+}

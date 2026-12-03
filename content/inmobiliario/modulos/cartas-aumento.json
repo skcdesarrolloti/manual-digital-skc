@@ -1,0 +1,117 @@
+{
+  "titulo": "Cartas de Aumento",
+  "icono": "mail",
+  "ruta": "Menú › Actividades Administrativas › Cartas de Aumento",
+  "url": "?tab=cartas_aumento",
+  "resumen": "Aquí se generan las cartas que informan al arrendatario el aumento del canon de arrendamiento o de la cuota de administración. La carta sale en PDF, se envía al arrendatario y al propietario, y queda guardada en el contrato para consultarla después.",
+  "quien": "Los funcionarios cuyo cargo tiene activo el permiso de la pestaña Cartas de Aumento. Sin ese permiso la opción no aparece en el menú y el sistema responde \"No tienes permiso para ver cartas de aumento.\"",
+  "pantalla": [
+    {
+      "titulo": "Encabezado",
+      "texto": "Muestra el título **Cartas de aumento** y, a la derecha, el contador **Registros filtrados** con la cantidad de contratos que cumplen los filtros de la vista que tienes abierta."
+    },
+    {
+      "titulo": "Pestañas internas",
+      "texto": "Hay tres vistas: **Contratos activos** (contratos entregados sobre los que puedes generar una carta), **Aumentos en canon** (contratos que ya tienen carta de aumento de canon) y **Aumentos en administración** (contratos que ya tienen carta de aumento de administración). Cada vista carga su información cuando das clic en ella."
+    },
+    {
+      "titulo": "Filtros",
+      "texto": "Cada vista tiene los mismos filtros: **Propietario**, **Arrendatario**, **Contrato**, **Inmueble**, **Incremento canon desde** / **hasta**, **Incremento administración desde** / **hasta**, **Mes fin de contrato** (Todos o un mes del año) y **Registros por página** (20, 30, 60 o 100). El botón **Filtrar** aplica la búsqueda y **Limpiar filtros** la borra."
+    },
+    {
+      "titulo": "Tabla de contratos",
+      "texto": "Columnas: **Contrato**, **Inmueble**, **Canon** (valor actual y, debajo, la fecha del último incremento registrado), **Administración** (valor y fecha de su último incremento), **Dirección**, **Propietario**, **Arrendatario**, **Inicio**, **Fin** y **Acciones**. Si no hay resultados aparece \"No hay registros con los filtros actuales.\""
+    },
+    {
+      "titulo": "Acciones de cada fila",
+      "texto": "En **Contratos activos** cada fila tiene los botones **Aumentar canon** y **Aumentar administración**. En **Aumentos en canon** y **Aumentos en administración** el botón es **Ver carta**, que abre el PDF dentro del panel; si no hay documento dice **Sin carta**."
+    },
+    {
+      "titulo": "Paginación",
+      "texto": "Debajo de la tabla se indica la página actual, el total de páginas y de registros, con los botones **Anterior** y **Siguiente**."
+    },
+    {
+      "titulo": "Ventana de la carta",
+      "texto": "Al dar clic en un botón de aumento se abre una ventana con dos bloques. **Datos del contrato** (Contrato, Inmueble, Arrendatario y Dirección, solo de lectura) y **Datos de la carta** (los campos que debes llenar). Abajo están **Cancelar** y **Generar carta y notificar**."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo buscar el contrato al que le toca aumento",
+      "pasos": [
+        "Entra a **Menú › Actividades Administrativas › Cartas de Aumento**.",
+        "Quédate en la vista **Contratos activos**.",
+        "Escribe el número de **Contrato**, el **Inmueble** o el nombre del **Propietario** o **Arrendatario**. También puedes elegir el **Mes fin de contrato** para ver todos los que vencen ese mes.",
+        "Da clic en **Filtrar**.",
+        "Revisa en la tabla el canon y la administración actuales y la fecha del último incremento de cada uno."
+      ],
+      "nota": "Solo aparecen contratos en estado entregado (activos)."
+    },
+    {
+      "titulo": "Cómo generar una carta de aumento de canon",
+      "pasos": [
+        "En la fila del contrato da clic en **Aumentar canon**.",
+        "Verifica en **Datos del contrato** que sea el contrato, inmueble y arrendatario correctos.",
+        "Revisa la **Fecha** de la carta (viene con la fecha de hoy) y la **Ciudad**.",
+        "En **Incremento** escribe el porcentaje, por ejemplo 9,28%. El sistema muestra el **Canon actual**, el **Aumento calculado** y llena solo el **Canon incrementado**.",
+        "Si el valor final debe ser otro (por ejemplo, redondeado), corrígelo directamente en **Canon incrementado**.",
+        "Da clic en **Generar carta y notificar**.",
+        "Espera el mensaje \"Carta creada. Correos: …, WhatsApp: …, internos: …\", que indica cuántos avisos quedaron programados."
+      ],
+      "nota": "Los campos con asterisco son obligatorios. El nuevo valor debe ser mayor a cero."
+    },
+    {
+      "titulo": "Cómo generar una carta de aumento de administración",
+      "pasos": [
+        "En la fila del contrato da clic en **Aumentar administración**.",
+        "Revisa la **Fecha** y la **Ciudad** de la carta.",
+        "Mira la **Administración actual** y escribe el nuevo valor en **Administración incrementada**.",
+        "Elige la **Vigencia del aumento** (fecha desde la que rige).",
+        "En **¿Tiene retroactivos?** elige **Sí** o **No**. Si eliges Sí, escribe el valor en **Retroactivo administración** y las fechas **Mes inicio** y **Mes final** del período que se cobra retroactivo.",
+        "Da clic en **Generar carta y notificar** y espera el mensaje de confirmación."
+      ]
+    },
+    {
+      "titulo": "Cómo consultar una carta ya generada",
+      "pasos": [
+        "Da clic en la pestaña **Aumentos en canon** o **Aumentos en administración**, según el tipo de carta.",
+        "Usa los filtros (contrato, inmueble, nombres o rango de fechas de incremento) y da clic en **Filtrar**.",
+        "En la fila del contrato da clic en **Ver carta**. El PDF se abre en una ventana sin salir del panel."
+      ],
+      "nota": "Estas vistas muestran la última carta enlazada a cada contrato."
+    },
+    {
+      "titulo": "Cómo buscar los aumentos hechos en un rango de fechas",
+      "pasos": [
+        "Abre la vista **Aumentos en canon** (o **Aumentos en administración**).",
+        "Llena **Incremento canon desde** y **Incremento canon hasta** (o los de administración) con el rango que necesitas.",
+        "Da clic en **Filtrar**. El contador **Registros filtrados** te dice cuántos aumentos hubo.",
+        "Para volver a ver todo, da clic en **Limpiar filtros**."
+      ]
+    }
+  ],
+  "consejos": [
+    "Antes de generar, confirma el porcentaje y el valor final: al dar **Generar carta y notificar** la carta se envía de una vez.",
+    "Generar la carta no cambia el valor del canon ni de la administración que figura en el contrato; la carta deja registrados el valor anterior y el nuevo. La actualización del valor oficial del contrato se hace por su proceso normal.",
+    "Puedes escribir el porcentaje con coma o con punto (9,28 o 9.28) y con o sin el signo %.",
+    "Si te equivocaste al abrir la ventana, da clic en **Cancelar** o en la X: no se guarda nada."
+  ],
+  "avisos": [
+    "Al generar la carta se envía un correo al arrendatario y otro al propietario con la carta en PDF. Al propietario se le informa que el ajuste fue registrado y notificado al arrendatario.",
+    "También se envía un WhatsApp con el enlace de la carta al celular del arrendatario y del propietario registrados en el contrato.",
+    "Reciben copia por correo los funcionarios configurados en las notificaciones internas para cartas de aumento de canon o de administración.",
+    "Los envíos quedan en cola y salen en los minutos siguientes. Si un contacto no tiene correo o celular válido, ese aviso no se programa (por eso el mensaje final muestra las cantidades).",
+    "Queda una anotación en el historial del inmueble y en el historial del contrato con el valor anterior, el nuevo valor y el porcentaje.",
+    "El contrato queda con la carta enlazada y con la fecha y el porcentaje del incremento, que luego se ven en la tabla.",
+    "\"Solo se pueden crear cartas para contratos activos/entregados.\": el contrato ya no está en estado entregado.",
+    "\"La fecha de la carta es obligatoria.\" y \"El nuevo valor debe ser mayor a cero.\": falta la fecha o el valor nuevo está vacío o en cero."
+  ],
+  "relacionados": [
+    "metricas-aumentos",
+    "contratos-arrendamiento",
+    "historial-inmueble",
+    "auditoria-canon-aseguradoras",
+    "contracts-ending",
+    "notificaciones"
+  ]
+}

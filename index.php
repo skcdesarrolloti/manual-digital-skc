@@ -1,0 +1,60 @@
+<?php
+
+declare(strict_types=1);
+
+require __DIR__ . '/src/helpers.php';
+require __DIR__ . '/src/Manual.php';
+
+header('Content-Type: text/html; charset=UTF-8');
+header('X-Content-Type-Options: nosniff');
+header('Referrer-Policy: same-origin');
+
+$manual = new Manual(__DIR__);
+
+$app = (string) ($_GET['app'] ?? '');
+$slug = (string) ($_GET['m'] ?? '');
+$page = (string) ($_GET['p'] ?? '');
+
+$view = 'home';
+$data = [];
+$status = 200;
+
+if ($page === 'novedades') {
+    $view = 'novedades';
+    $filtroApp = $manual->hasApp($app) ? $app : null;
+    $data = ['filtroApp' => $filtroApp, 'dias' => $manual->allVersions($filtroApp)];
+} elseif ($page === 'buscar') {
+    $view = 'buscar';
+} elseif ($app !== '') {
+    if (!$manual->hasApp($app)) {
+        $view = '404';
+    } elseif ($slug === '') {
+        $view = 'app';
+    } else {
+        $mod = $manual->module($app, $slug);
+        if ($mod === null) {
+            $view = '404';
+        } else {
+            $view = 'modulo';
+            $data = ['mod' => $mod];
+        }
+    }
+}
+
+if ($view === '404') {
+    $status = 404;
+    http_response_code(404);
+}
+
+$appData = ($manual->hasApp($app) && in_array($view, ['app', 'modulo'], true)) ? $manual->app($app) : null;
+
+$titulo = match ($view) {
+    'modulo' => $data['mod']['titulo'] . ' · ' . ($appData['nombre'] ?? ''),
+    'app' => (string) ($appData['nombre'] ?? ''),
+    'novedades' => 'Novedades y versiones',
+    'buscar' => 'Buscar',
+    '404' => 'Página no encontrada',
+    default => 'Inicio',
+};
+
+require __DIR__ . '/views/layout.php';

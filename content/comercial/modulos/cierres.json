@@ -1,0 +1,130 @@
+{
+  "titulo": "Hojas de cierre",
+  "icono": "handshake",
+  "ruta": "Actividades comerciales › Registros › Hojas de cierre (todo el equipo) · Actividades comerciales › Mi portafolio › Mis cierres (solo las tuyas)",
+  "url": "?tab=cierres",
+  "resumen": "Es el listado de las hojas de cierre de negocio: el documento que resume el negocio de arriendo (propietario, arrendatario, condiciones y lista de chequeo) y que debe quedar aprobado para poder enviar el contrato de mandato a firma. Aquí ves en qué estado va cada hoja y la abres, la editas, la imprimes o desistes el negocio. Las hojas no se crean aquí: se crean desde el mandato.",
+  "quien": "Consultores y personal comercial cuyo cargo tenga la vista “Hojas de cierre”. Con el alcance “Solo sus hojas de cierre” ves únicamente las que tú hiciste (Mis cierres); con “Hojas de cierre de todo el equipo” ves también Registros › Hojas de cierre, con el filtro por consultor/a. Lo que puedes hacer dentro de cada hoja (editar, revisar servicios, aprobar, desistir) depende de los permisos de tu cargo en el panel inmobiliario.",
+  "pantalla": [
+    {
+      "titulo": "Encabezado",
+      "texto": "Muestra “Hojas de cierre” (las de todo el equipo) o “Mis cierres” (las que has hecho). Recuerda que las hojas se crean desde el mandato (en Mandatos o en la tarea) y que la revisión de servicios, la aprobación y lo demás se hacen en la misma hoja, con los permisos y políticas del panel inmobiliario."
+    },
+    {
+      "titulo": "Filtros",
+      "texto": "**Buscar** acepta el número de la hoja, el número del mandato, el código del inmueble, la dirección, el propietario o el arrendatario. **Consultor/a** (solo si ves todo el equipo y no estás en Mis cierres) muestra las de una persona. **Filtrar** aplica y **Limpiar** quita los filtros."
+    },
+    {
+      "titulo": "Pestañas por estado",
+      "texto": "Cada pestaña muestra su cantidad: **Todas**, **En verificación de servicios**, **Esperando respuesta**, **No aprobada**, **Aprobada**, **Realizada** y **Desistida**."
+    },
+    {
+      "titulo": "Qué significa cada estado",
+      "texto": "**En verificación de servicios**: la hoja se creó y falta la revisión de servicios públicos antes de la ocupación. **Esperando respuesta**: ya tiene la revisión de servicios y falta que la aprueben o no. **No aprobada**: la respondieron sin aprobar, con una observación; hay que corregirla. **Aprobada**: quedó aprobada y el mandato ya se puede enviar a firma. **Realizada**: el negocio ya tiene su contrato de arrendamiento creado. **Desistida**: el negocio se desistió."
+    },
+    {
+      "titulo": "Columnas de la tabla",
+      "texto": "**Hoja**: número, fecha, número del mandato y estado. **Tarea**: el número de la tarea relacionada; si tu cargo puede abrir tareas, abre su ventana. **Propietario y arrendatario**: los dos nombres del negocio. **Inmueble**: código (abre la ficha del inmueble) y dirección. **Revisión y respuesta**: quién revisó los servicios (o “Sin revisión de servicios”) y quién respondió la hoja. **Consultor/a**: quien hizo la hoja."
+    },
+    {
+      "titulo": "Acciones de cada fila",
+      "texto": "**Abrir hoja**: abre la hoja en una ventana del panel (se resalta cuando la hoja está En verificación de servicios, Esperando respuesta o No aprobada, es decir, cuando tiene algo pendiente). **Editar**: abre el formulario de la hoja para corregirla. **Imprimir**: abre la hoja y lanza la impresión. **Desistir**: abre la hoja y su ventana para desistir el negocio. **Editar** y **Desistir** solo aparecen mientras la hoja está En verificación de servicios, Esperando respuesta, No aprobada o Aprobada."
+    },
+    {
+      "titulo": "Ventana de la hoja",
+      "texto": "Todas las acciones abren la hoja del panel inmobiliario dentro de una ventana de este panel, sin volver a iniciar sesión. Arriba tiene el título (por ejemplo “Hoja de cierre #N · Mandato #M”), el botón **Abrir en otra pestaña** y la X para cerrar. Al cerrar, si guardaste algo dentro, el listado se actualiza solo."
+    },
+    {
+      "titulo": "Paginación",
+      "texto": "20 hojas por página, con **Anterior**, “Página X de Y” y **Siguiente**."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo encontrar una hoja de cierre",
+      "pasos": [
+        "Entra a Actividades comerciales › Mi portafolio › Mis cierres (o Registros › Hojas de cierre si ves las del equipo).",
+        "Escribe en **Buscar** el número de la hoja o del mandato, el código del inmueble, la dirección, o el nombre del propietario o del arrendatario.",
+        "Da clic en **Filtrar**.",
+        "Usa las pestañas de estado para acotar (por ejemplo **No aprobada**)."
+      ],
+      "nota": "Si no aparece nada verás “No hay hojas de cierre con estos filtros.”: da clic en **Limpiar**."
+    },
+    {
+      "titulo": "Cómo abrir una hoja de cierre",
+      "pasos": [
+        "En la fila de la hoja, da clic en **Abrir hoja**.",
+        "Espera el mensaje “Abriendo la hoja de cierre…”.",
+        "Revisa la hoja como documento: el resumen del negocio, sus secciones, la revisión de servicios, la lista de chequeo y quién la elaboró, verificó y autorizó.",
+        "Cierra con la X o con Esc."
+      ],
+      "nota": "Si la ventana pide iniciar sesión, entra una vez con tu mismo usuario."
+    },
+    {
+      "titulo": "Cómo saber qué hojas tienen algo pendiente",
+      "pasos": [
+        "Da clic en la pestaña **En verificación de servicios** para ver las que esperan la revisión de servicios.",
+        "Da clic en **Esperando respuesta** para ver las que esperan aprobación.",
+        "Da clic en **No aprobada** para ver las que debes corregir.",
+        "En esas hojas el botón **Abrir hoja** aparece resaltado."
+      ]
+    },
+    {
+      "titulo": "Cómo corregir una hoja no aprobada",
+      "pasos": [
+        "Da clic en la pestaña **No aprobada** y ubica la hoja.",
+        "Da clic en **Abrir hoja** y lee la observación con la que la respondieron.",
+        "Cierra, da clic en **Editar**, corrige los datos en el formulario y guarda.",
+        "Cierra la ventana: el listado se actualiza con el estado nuevo."
+      ],
+      "nota": "Si editas una hoja que ya estaba aprobada o no aprobada, vuelve a **Esperando respuesta** y hay que aprobarla de nuevo; la revisión de servicios se conserva."
+    },
+    {
+      "titulo": "Cómo imprimir una hoja de cierre",
+      "pasos": [
+        "En la fila de la hoja, da clic en **Imprimir**.",
+        "Se abre la hoja y enseguida la ventana de impresión del navegador.",
+        "Elige la impresora o “Guardar como PDF” y confirma."
+      ]
+    },
+    {
+      "titulo": "Cómo desistir un negocio desde el listado",
+      "pasos": [
+        "En la fila de la hoja, da clic en **Desistir**.",
+        "Se abre la hoja con la ventana para desistir el negocio.",
+        "Elige el motivo, escribe una observación si hace falta, marca la confirmación y guarda.",
+        "Cierra la ventana: la hoja pasa a la pestaña **Desistida**."
+      ],
+      "nota": "Si ves “Esta hoja no se puede desistir desde aquí: tu cargo no tiene ese permiso en el panel inmobiliario o la hoja ya no lo admite.”, pide el permiso a un administrador del panel inmobiliario. Desistir tiene efectos sobre el contrato, el estudio y el inmueble del negocio: hazlo solo cuando el negocio realmente se cayó."
+    },
+    {
+      "titulo": "Cómo abrir la tarea o el inmueble de una hoja",
+      "pasos": [
+        "En la columna **Tarea**, da clic en el número para abrir la ventana de la tarea.",
+        "En la columna **Inmueble**, da clic en el código para abrir la ficha del inmueble."
+      ]
+    },
+    {
+      "titulo": "Cómo crear una hoja de cierre nueva",
+      "pasos": [
+        "Las hojas se crean desde el mandato: entra a Mandatos (o Mis mandatos), o abre la tarea del cliente.",
+        "Da clic en **Crear hoja de cierre** en el mandato.",
+        "Sigue los pasos del módulo “Hoja de cierre (abrir y crear)”."
+      ]
+    }
+  ],
+  "consejos": [
+    "Revisa a diario la pestaña **No aprobada**: mientras la hoja no esté aprobada, el mandato no se puede enviar a firma.",
+    "Para saber en qué va un negocio, busca por el nombre del arrendatario o por el código del inmueble.",
+    "La columna **Revisión y respuesta** te dice con quién hablar si la hoja lleva mucho tiempo sin avanzar."
+  ],
+  "avisos": [
+    "Los avisos de la hoja (hoja creada, por responder, respondida y negocio desistido) los envía el panel inmobiliario a las personas configuradas allá; este listado no envía nada.",
+    "El estado de la hoja se refleja solo en el mandato: cuando queda **Aprobada**, el mandato muestra **Listo para enviar a firma**.",
+    "“Tu cargo no tiene permiso para abrir esta hoja de cierre.”: la hoja es de otra persona y tu cargo no ve las del equipo.",
+    "“La hoja de cierre #… está “…”: ya no se puede editar.”: la hoja está Realizada o Desistida.",
+    "“No tienes permiso para ver las hojas de cierre.”: pide a un administrador la vista “Hojas de cierre”.",
+    "Una hoja **Desistida** no se puede editar, revisar, aprobar ni desistir otra vez. Si el negocio se retoma, se crea una hoja nueva desde el mandato."
+  ],
+  "relacionados": ["hoja-cierre", "mandatos", "mandato", "estudios", "estudio-aseguradora", "detalle-tarea", "ficha-inmueble"]
+}

@@ -1,0 +1,107 @@
+{
+  "titulo": "Registrar aliado del Club PPH",
+  "icono": "person_add",
+  "ruta": "Actividades comerciales › Registrar › Club PPH",
+  "url": "?tab=club_pph&subtab=registrar",
+  "resumen": "Es el formulario para registrar un aliado nuevo en el Club PPH: un portero, conserje u otra persona de una propiedad horizontal (o un familiar, amistad o funcionario) que refiere inmuebles y clientes y acumula puntos. Al guardar, el sistema le asigna su tarjeta de bienvenida y lo deja como aliado Bronce activo.",
+  "quien": "Consultores y personal comercial cuyo cargo tenga la sección “Registrar aliado” del Club PPH y el permiso “Club PPH: registrar aliados nuevos”. Quien ve los aliados de todo el equipo puede además elegir a qué consultor/a queda asignado el aliado.",
+  "pantalla": [
+    {
+      "titulo": "Encabezado",
+      "texto": "Muestra el título “Registrar aliado”, una etiqueta con cuántos aliados tienes a tu cargo y, si tu cargo puede ver el listado, el botón **Ver aliados** que te lleva a él."
+    },
+    {
+      "titulo": "1 · Datos personales",
+      "texto": "Quién es el aliado y dónde vive: **Nombre completo**, **Cargo** (Asistente, Conserje, Electricista, Jardinero, Personal de limpieza, Plomero, Portero, Recepcionista, Tecnico de mantenimiento, Familiar, Amistad o Funcionario), **Sexo**, **Fecha de cumpleaños**, **Documento** (opcional), **Barrio de residencia** y **Municipio de residencia**. En barrio y municipio el sistema te sugiere opciones mientras escribes."
+    },
+    {
+      "titulo": "2 · Contacto y propiedad horizontal",
+      "texto": "Cómo contactarlo y dónde trabaja: **País** (viene Colombia elegida), **Número telefónico** (solo números), **Correo** (opcional), **Propiedad horizontal donde trabaja** y **Barrio de la propiedad horizontal**. Estos dos últimos campos se ocultan y no se piden cuando el cargo es Familiar, Amistad o Funcionario, porque no trabajan en una propiedad horizontal."
+    },
+    {
+      "titulo": "3 · Vinculación",
+      "texto": "**Consultor/a**: si ves todo el equipo puedes elegir a quién queda asignado (por defecto “Yo (quien registra)”); si no, el aliado queda a tu cargo. **¿Lo refirió otro aliado?** (Sí o No): con Sí aparece **Tarjeta del aliado que lo refirió**. **¿Desea pertenecer al fondo?** (Sí o No)."
+    },
+    {
+      "titulo": "Pie del formulario",
+      "texto": "Recuerda que los campos con * son obligatorios y tiene el botón **Registrar aliado**. Si falta algo, encima del botón aparece el mensaje con lo que debes completar."
+    },
+    {
+      "titulo": "Confirmación: Aliado registrado",
+      "texto": "Al guardar, el formulario se reemplaza por la confirmación “Aliado registrado”, con el mensaje del sistema y el número de la **Tarjeta de bienvenida** asignada. Botones: **Ver aliados** (va al listado) y **Registrar otro aliado** (deja el formulario en blanco para seguir registrando)."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo registrar un aliado",
+      "pasos": [
+        "Entra a Actividades comerciales › Registrar › Club PPH.",
+        "En **1 · Datos personales** escribe el nombre completo, elige el cargo y el sexo, pon la fecha de cumpleaños y escribe el barrio y el municipio donde vive.",
+        "En **2 · Contacto y propiedad horizontal** verifica el país, escribe el número telefónico y, si lo tiene, el correo. Escribe el nombre de la propiedad horizontal donde trabaja y su barrio.",
+        "En **3 · Vinculación** responde **¿Lo refirió otro aliado?** y **¿Desea pertenecer al fondo?**.",
+        "Da clic en **Registrar aliado** y espera el mensaje “Guardando el aliado”.",
+        "Anota el número de la **Tarjeta de bienvenida** que muestra la confirmación: es el número con el que el aliado se identifica en el club."
+      ],
+      "nota": "El aliado queda con membresía Bronce, activo y marcado sin tarjeta física. Cuando le entregues la tarjeta, márcalo desde **Editar** en el listado de aliados."
+    },
+    {
+      "titulo": "Cómo registrar a un familiar, una amistad o un funcionario",
+      "pasos": [
+        "En **Cargo** elige **Familiar**, **Amistad** o **Funcionario**.",
+        "Los campos de la propiedad horizontal desaparecen: no tienes que llenarlos.",
+        "Completa el resto del formulario y da clic en **Registrar aliado**."
+      ],
+      "nota": "En el listado, a estos aliados les aparece “No aplica” en la columna Propiedad horizontal."
+    },
+    {
+      "titulo": "Cómo registrar un aliado referido por otro aliado",
+      "pasos": [
+        "En **¿Lo refirió otro aliado?** elige **Sí**.",
+        "Escribe en **Tarjeta del aliado que lo refirió** el número de tarjeta de quien lo trajo.",
+        "Termina el formulario y da clic en **Registrar aliado**.",
+        "La confirmación te dice cuántos puntos recibió el aliado que lo refirió."
+      ],
+      "nota": "La tarjeta debe ser de un aliado activo; si no, verás “Escribe la tarjeta de un aliado activo que lo refirió.” Los puntos por referido dependen de la membresía de quien refiere y quedan en el Historial de puntos como tipo Referido."
+    },
+    {
+      "titulo": "Cómo asignar el aliado a otro consultor/a",
+      "pasos": [
+        "En **3 · Vinculación**, abre la lista **Consultor/a** (solo aparece si ves los aliados de todo el equipo).",
+        "Elige a la persona que quedará a cargo del aliado.",
+        "Da clic en **Registrar aliado**."
+      ],
+      "nota": "Si dejas “Yo (quien registra)”, el aliado queda a tu cargo. Cuando registras un aliado para otra persona, a esa persona le llega un aviso."
+    },
+    {
+      "titulo": "Qué hacer si el teléfono ya está registrado",
+      "pasos": [
+        "Si debajo del teléfono aparece “Este número ya está registrado en el Club PPH.”, el aliado ya existe o el número está mal escrito.",
+        "Verifica el número con la persona.",
+        "Si es el mismo, búscalo en el listado de aliados (da clic en **Ver aliados** y escribe el teléfono en **Buscar**) en lugar de registrarlo otra vez."
+      ],
+      "nota": "El sistema revisa el teléfono mientras lo escribes y no deja guardar dos aliados con el mismo número."
+    },
+    {
+      "titulo": "Cómo registrar varios aliados seguidos",
+      "pasos": [
+        "Después de guardar uno, en la confirmación da clic en **Registrar otro aliado**.",
+        "El formulario vuelve en blanco: llena los datos del siguiente."
+      ]
+    }
+  ],
+  "consejos": [
+    "Pide el número de celular con WhatsApp: desde el listado de aliados, el teléfono abre directamente una conversación de WhatsApp.",
+    "Pregunta siempre si lo refirió otro aliado y pide el número de tarjeta: así quien lo refirió recibe sus puntos.",
+    "Escribe el nombre de la propiedad horizontal como se conoce comúnmente; después podrás buscar aliados por ese nombre."
+  ],
+  "avisos": [
+    "Al registrar un aliado, el consultor/a a quien quedó asignado recibe un aviso por correo y WhatsApp (cuando lo registró otra persona), y las personas configuradas en Notificaciones internas para el Club PPH reciben el aviso por el canal que allí se eligió. El aviso trae un botón para ver al aliado en el panel.",
+    "“Completa: …”: falta un campo obligatorio; el mensaje dice cuál.",
+    "“Escribe un número telefónico válido (solo números).”: el teléfono debe tener entre 7 y 15 dígitos.",
+    "“Escribe una fecha de cumpleaños válida.”: la fecha no puede ser futura.",
+    "“Escribe un correo válido o déjalo vacío.”: el correo es opcional, pero si lo escribes debe estar bien.",
+    "“Indica si desea pertenecer al fondo.”: responde Sí o No en esa pregunta.",
+    "“Tu cargo no puede registrar aliados.” o “No tienes permiso para registrar aliados del Club PPH.”: pide a un administrador el permiso “Club PPH: registrar aliados nuevos”."
+  ],
+  "relacionados": ["club-pph", "club-pph-aliados", "anadir-aviso", "precaptacion-registrar", "configuracion"]
+}

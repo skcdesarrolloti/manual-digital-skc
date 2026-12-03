@@ -1,0 +1,86 @@
+{
+  "titulo": "Calculadora de aseo",
+  "icono": "cleaning_services",
+  "ruta": "Menú › Herramientas › Calculadora de aseo",
+  "url": "?tab=herramienta_aseo",
+  "resumen": "Cotiza el servicio de aseo de un inmueble según sus metros cuadrados, la jornada, la distancia y qué tan sucio está. Entrega el valor que se le cobra al cliente y permite descargar la cotización en PDF.",
+  "quien": "La usa quien cotiza o coordina servicios de aseo. Necesitas la opción **Calculadora de aseo** en Permisos por cargo. Los costos, márgenes y utilidades, y los PDF internos, solo se muestran a los cargos con la **vista interna** (verás la etiqueta **Vista interna: costos y utilidades**). Las tarifas se cambian en **Configuración › Calculadora de aseo**, que requiere su propio permiso.",
+  "pantalla": [
+    {
+      "titulo": "Datos del servicio",
+      "texto": "**Metros cuadrados (m²)**: área del inmueble (viene en 60). **Jornada**: Diurna, Nocturna, Dominical/Festivo Diurno o Dominical/Festivo Nocturno; cada opción muestra su recargo. **Distancia**: rango de kilómetros hasta el inmueble. **Grado de dificultad**: de 0 a 6, cada uno con su recargo (viene en 2 · Medio). **Tipo de trabajador**: Contratista o Funcionario de planta. **Cliente** e **Inmueble / dirección**: opcionales, salen en el PDF."
+    },
+    {
+      "titulo": "Guía de grados de dificultad",
+      "texto": "Es un desplegable que explica cada grado: 0 Muy bajo (limpieza de mantenimiento), 1 Bajo (polvo y uso normal), 2 Medio (suciedad moderada, grasa de cocina), 3 Medio alto (acumulación visible en cocina y baños), 4 Alto (suciedad fuerte o post-obra), 5 Muy alto (abandono prolongado) y 6 Extremo (riesgo biológico). En los grados 5 y 6 se cobran más insumos."
+    },
+    {
+      "titulo": "Protocolo de seguridad",
+      "texto": "Si eliges grado 4, 5 o 6 aparece un aviso rojo: esos grados requieren visita técnica previa o registro fotográfico detallado antes de confirmar el servicio."
+    },
+    {
+      "titulo": "Resultado",
+      "texto": "Después de calcular verás tres tarjetas: **Subtotal (sin IVA)**, **IVA** y **Total cliente**. Debajo, el bloque **Lo que ve el cliente** con **Servicio de limpieza**, **Transporte**, **Insumos profesionales**, **Subtotal**, **IVA** y **Total a pagar**."
+    },
+    {
+      "titulo": "Costos y márgenes (solo vista interna)",
+      "texto": "Bloque **Costos y márgenes**: mano de obra con las horas estimadas, transporte, insumos, **Costo directo**, **Precio contratista** y **Utilidad inmobiliaria**. Y un bloque amarillo, **Costos reales contratista** o **Utilidad real (funcionario)** según el tipo de trabajador, con el costo real de mano de obra, el auxilio de transporte real, los insumos y la **Utilidad real del servicio**."
+    },
+    {
+      "titulo": "Botones de PDF",
+      "texto": "**PDF cliente** descarga la cotización para el cliente. Con vista interna aparecen además **PDF inmobiliaria** (reporte interno con costos) y **PDF funcionario** (liquidación para quien presta el servicio). Están apagados hasta que calculas."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo cotizar un servicio de aseo",
+      "pasos": [
+        "Entra por **Herramientas › Calculadora de aseo**.",
+        "Escribe los **Metros cuadrados (m²)** del inmueble.",
+        "Elige la **Jornada** en la que se hará el servicio.",
+        "Elige la **Distancia** al inmueble.",
+        "Elige el **Grado de dificultad**. Si dudas, abre la **Guía de grados de dificultad**.",
+        "Elige el **Tipo de trabajador**.",
+        "Da clic en **Calcular costo**.",
+        "Lee el **Total cliente**: es el valor con IVA que se le informa al cliente."
+      ]
+    },
+    {
+      "titulo": "Cómo entregar la cotización en PDF",
+      "pasos": [
+        "Escribe el nombre en **Cliente** y la dirección en **Inmueble / dirección** para que salgan en el documento.",
+        "Da clic en **Calcular costo**.",
+        "Da clic en **PDF cliente**. El archivo se descarga en tu computador.",
+        "Envíalo al cliente por el medio que acostumbres; la herramienta no lo envía."
+      ],
+      "nota": "Si cambias cualquier dato después de calcular, los botones de PDF se apagan y aparece «Cambiaste los datos: calcula de nuevo para generar los PDF.»"
+    },
+    {
+      "titulo": "Cómo cambiar tarifas y parámetros (con permiso)",
+      "pasos": [
+        "Abre el menú **Configuración** de la barra superior y entra a **Calculadora de aseo**.",
+        "En **Variables globales** ajusta el salario, los porcentajes, los márgenes y el valor del pasaje. Los porcentajes se escriben como número (19 significa 19 %).",
+        "En **Insumos** edita el costo y el consumo por m² de cada producto; usa **Agregar fila** o la papelera para añadir o quitar.",
+        "En **Tarifas de transporte** define el valor por trayecto de cada rango de kilómetros.",
+        "En **Tramos de m² y horas** define cuántas horas toma cada rango de área.",
+        "Da clic en **Guardar configuración**."
+      ],
+      "nota": "El salario es un valor compartido con otras partes del sistema (actas, reportes administrativos y revisiones): cámbialo con cuidado."
+    }
+  ],
+  "consejos": [
+    "Los metros cuadrados aceptan decimales con coma o con punto (por ejemplo 60,5).",
+    "Con contratista el transporte que se cobra es el auxilio de transporte; con funcionario de planta se cobra la tarifa por distancia de ida y regreso.",
+    "Para áreas mayores al último tramo configurado se suma una hora por cada 50 m² adicionales.",
+    "Los valores de mano de obra, insumos y subtotal se redondean hacia arriba al mil más cercano."
+  ],
+  "avisos": [
+    "La calculadora no crea casos ni órdenes, y no avisa a nadie: solo calcula y genera el PDF.",
+    "Error «Ingresa los metros cuadrados del inmueble.»: el área está vacía o en cero.",
+    "Error «Selecciona la distancia.»: no hay un rango de distancia elegido.",
+    "Error «El margen de la inmobiliaria debe ser menor al 100 %. Revisa la configuración.»: hay que corregir el margen en Configuración.",
+    "Error «No hay tramos de m² configurados.»: faltan los tramos en Configuración.",
+    "Error «No se pudo generar el PDF…»: vuelve a intentar; si persiste, avisa a soporte."
+  ],
+  "relacionados": ["configuracion", "cotizaciones-mantenimiento", "ordenes-mantenimiento", "herramienta-mercado"]
+}

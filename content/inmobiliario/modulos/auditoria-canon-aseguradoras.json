@@ -1,0 +1,115 @@
+{
+  "titulo": "Auditoría Canon y Aseguradoras",
+  "icono": "verified_user",
+  "ruta": "Menú › Actividades de Cartera › Auditoría Canon y Aseguradoras",
+  "url": "?tab=auditoria_canon_aseguradoras",
+  "resumen": "Es la conciliación mensual que compara el canon, la administración y el IVA de cada contrato entre cuatro fuentes: la Plataforma, SIMI y las aseguradoras El Libertador, Fianza Bogotá y Unifianza. Marca con colores qué contratos coinciden, cuáles tienen un valor equivocado y a cuáles les falta un dato, para corregirlos a tiempo. Cada carga y cada observación quedan registradas.",
+  "quien": "El área de cartera y quien tenga el permiso de la pestaña **Auditoría Canon y Aseguradoras**. La zona para borrar auditorías de prueba solo la ve administración o desarrollo.",
+  "pantalla": [
+    {
+      "titulo": "Guía para nombrar los archivos",
+      "texto": "Recuadro que muestra cómo debe llamarse cada archivo. El nombre empieza por la fuente y termina con el mes y el año del periodo, separados por guion bajo: **simi_MM_AAAA**, **libertador_MM_AAAA**, **fianza_bogota_MM_AAAA** y **unifianza_MM_AAAA** (por ejemplo, simi_08_2026). El mes y el año deben coincidir con el periodo seleccionado."
+    },
+    {
+      "titulo": "Formulario de carga",
+      "texto": "**Periodo auditado** (mes y año), el campo **SIMI y extractos de aseguradoras** (permite elegir varios archivos .xls o .xlsx a la vez) y el botón **Auditar archivos**. La conciliación del mes se actualiza después de cada carga."
+    },
+    {
+      "titulo": "Resumen de la conciliación",
+      "texto": "Muestra el mes, cuántas fuentes van cargadas («N de 4 fuentes cargadas») y, por cada fuente, el nombre del archivo o **Pendiente**. Debajo, cuatro contadores: **Contratos revisados**, **Verde · correctos**, **Rojo · equivocados** y **Amarillo · anomalías**."
+    },
+    {
+      "titulo": "Filtros",
+      "texto": "**Periodo consolidado** (para consultar otro mes ya cargado), **Resultado** (Todos, Rojo · Incorrecto, Amarillo · Anomalía, Verde · Correcto), **Solicitud, contrato o persona** (búsqueda), **Filas** (cuántas por página) y el botón **Aplicar filtros**."
+    },
+    {
+      "titulo": "Herramientas administrativas",
+      "texto": "**Informe consolidado por correo**: campo **Correo destino** (uno o varios separados por coma) y botón **Enviar informe**; indica cuándo y quién hizo el último envío. Quien tiene el permiso ve además la **Zona de limpieza de pruebas**, que borra todas las auditorías del periodo."
+    },
+    {
+      "titulo": "Área de revisión: Comparación",
+      "texto": "Pestaña **Comparación** con una subpestaña por aseguradora (El Libertador, Fianza Bogotá, Unifianza y **Sin aseguradora asignada**). Cada subpestaña muestra sus contadores **Total**, **Rojos**, **Amarillos** y **Verdes**. La tabla tiene las columnas **Solicitud / contrato** (con el mandato), **Arrendatario e inmueble**, **Plataforma**, **SIMI**, la aseguradora y **Hallazgo y observación**. En cada fuente se ven **Canon**, **Administración** e **IVA** con su color."
+    },
+    {
+      "titulo": "Colores",
+      "texto": "**Verde**: el valor coincide. **Rojo**: el valor está equivocado frente a la referencia. **Amarillo**: falta un dato o una fuente (por ejemplo «No aparece», «Archivo pendiente» o «Sin aseguradora asignada»). Los valores de Plataforma se marcan como **Referencia**."
+    },
+    {
+      "titulo": "Área de revisión: Archivos procesados",
+      "texto": "Pestaña con el registro de cada carga vigente: periodo, fuente, nombre del archivo, funcionario que lo subió y cuántas filas quedaron verdes, rojas y amarillas."
+    },
+    {
+      "titulo": "Ventanas de corrección",
+      "texto": "**Editar datos de Plataforma** (corrige canon y administración del contrato de arrendamiento; no modifica el mandato), **Vincular mandatos faltantes** (contratos en estado Entregado sin mandato, con los mandatos candidatos) y **Completar números de solicitud** (contratos Entregado sin número de solicitud, con la solicitud sugerida)."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo cargar los archivos del mes",
+      "pasos": [
+        "Descarga el reporte de SIMI y el extracto de cada una de las tres aseguradoras, en .xls o .xlsx.",
+        "Cambia el nombre de cada archivo según la **Guía para nombrar los archivos**, con el mes y el año del periodo.",
+        "Entra por **Menú › Actividades de Cartera › Auditoría Canon y Aseguradoras**.",
+        "En **Periodo auditado** elige el mes y el año.",
+        "En **SIMI y extractos de aseguradoras** selecciona los cuatro archivos (puedes subirlos juntos o de a uno).",
+        "Da clic en **Auditar archivos** y espera a que termine.",
+        "Verifica en el resumen que diga «4 de 4 fuentes cargadas»."
+      ],
+      "nota": "Si un nombre no cumple la guía verás «Nombre no válido… Revisa la guía y el periodo seleccionado». Si algún archivo trae problemas, el aviso será «Carga finalizada con novedades»."
+    },
+    {
+      "titulo": "Cómo revisar las diferencias",
+      "pasos": [
+        "Mira los contadores: empieza por los **Rojos** y sigue con los **Amarillos**.",
+        "En **Resultado** elige **Rojo · Incorrecto** y da clic en **Aplicar filtros**.",
+        "En **Comparación**, da clic en la subpestaña de la aseguradora que vas a revisar.",
+        "En cada fila compara **Canon**, **Administración** e **IVA** entre Plataforma, SIMI y la aseguradora.",
+        "Lee la columna **Hallazgo y observación**: explica cuál es la diferencia.",
+        "Para buscar un contrato puntual, escribe la solicitud, el contrato o el nombre en **Solicitud, contrato o persona**."
+      ]
+    },
+    {
+      "titulo": "Cómo corregir un valor de la Plataforma",
+      "pasos": [
+        "En la fila, dentro de la columna **Plataforma**, da clic en **Corregir Plataforma**.",
+        "En la ventana **Editar datos de Plataforma** revisa los **Datos SIMI disponibles**.",
+        "Si SIMI es la referencia correcta para ese contrato, da clic en **Usar datos SIMI**; si no, escribe a mano **Canon en Plataforma** y **Administración en Plataforma**.",
+        "Da clic en **Guardar datos de Plataforma**. Verás «Valores de Plataforma actualizados» y la fila se vuelve a comparar."
+      ],
+      "nota": "Solo cambia los valores del contrato de arrendamiento. El mandato no se modifica."
+    },
+    {
+      "titulo": "Cómo completar un número de solicitud o vincular un mandato",
+      "pasos": [
+        "Si a la fila le falta la solicitud, escribe el número en **Completar solicitud** y da clic en **Guardar**. Si no lo tienes a mano, da clic en **Revisar por arrendatario** para ver la solicitud sugerida y luego en **Guardar solicitud**.",
+        "Si a la fila le falta el mandato, da clic en **Vincular mandato**.",
+        "En la ventana **Vincular mandatos faltantes** revisa los candidatos: muestran propietario, correo, dirección, aseguradora, canon, administración e IVA, y el motivo por el que se sugiere.",
+        "Da clic en **Vincular** en el mandato correcto y confirma la pregunta «¿Vincular este mandato al contrato de arrendamiento?»."
+      ],
+      "nota": "Sin número de solicitud el contrato no se puede cruzar con SIMI ni con los extractos; sin mandato no se puede comparar el IVA con datos reales."
+    },
+    {
+      "titulo": "Cómo dejar una observación y enviar el informe",
+      "pasos": [
+        "En la columna **Hallazgo y observación** de la fila, escribe en **Observación del funcionario** la explicación de la anomalía o la gestión que se requiere.",
+        "Da clic en **Guardar**. Queda con tu nombre y la fecha.",
+        "Cuando termines la revisión, ve a **Informe consolidado por correo**.",
+        "Escribe el **Correo destino** (varios separados por coma).",
+        "Da clic en **Enviar informe** y confirma. El informe incluye las filas rojas y amarillas con los valores de todas las fuentes y las observaciones guardadas."
+      ]
+    }
+  ],
+  "consejos": [
+    "Sube siempre los cuatro archivos del mismo periodo: con fuentes pendientes, muchos contratos quedarán en amarillo.",
+    "Si reemplazas un archivo, vuelve a subirlo con el mismo nombre y periodo; la conciliación se actualiza después de cada carga.",
+    "Antes de corregir la Plataforma con **Usar datos SIMI**, confirma que SIMI sí tiene el valor correcto.",
+    "Consulta meses anteriores con **Periodo consolidado**; en **Archivos procesados** ves quién cargó cada archivo."
+  ],
+  "avisos": [
+    "**Enviar informe** manda un correo con las diferencias y anomalías al destinatario que escribas.",
+    "Cada carga, corrección y observación queda registrada con el funcionario y la fecha.",
+    "Errores comunes: «Selecciona uno o varios archivos XLS o XLSX», «Nombre no válido…», «Escribe el correo destino del informe» y «No se pudo procesar el archivo».",
+    "La **Zona de limpieza de pruebas** borra todas las auditorías del periodo con sus filas e informes; pide escribir un texto de confirmación y solo está disponible para administración o desarrollo."
+  ],
+  "relacionados": ["gestiones-cobro", "contratos-arrendamiento", "contract-owners", "cartera-ocupaciones"]
+}

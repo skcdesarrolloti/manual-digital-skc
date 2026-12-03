@@ -1,0 +1,219 @@
+{
+  "titulo": "Contratos de arrendamiento",
+  "icono": "description",
+  "ruta": "Menú › Actividades contractuales › Contratos de arrendamiento",
+  "url": "?tab=contratos_arrendamiento",
+  "resumen": "Es la lista de todos los contratos de arrendamiento de la inmobiliaria. Desde aquí consultas las partes, las condiciones, los documentos y los historiales de cada contrato, creas el contrato a partir de un negocio aprobado, envías los anexos de bienvenida al propietario, arrendatario y codeudores, y marcas un contrato como recibido o desistido.",
+  "quien": "La ve quien tenga marcada la pestaña Contratos de arrendamiento en Permisos por cargo. Consultar está abierto a todos los que ven la pestaña. Crear contratos, enviar anexos (incluye reenviar actas y marcar anexos al día), marcar desistido y subir o eliminar documentos en la carpeta del contrato son permisos separados: si un botón no te aparece, tu cargo no tiene ese permiso.",
+  "pantalla": [
+    {
+      "titulo": "Encabezado y contador",
+      "texto": "Muestra el título **Contratos de arrendamiento** y, a la derecha, el número de **Contratos en la vista**: cuántos contratos hay en la pestaña y con los filtros que tienes puestos."
+    },
+    {
+      "titulo": "Pestañas por estado",
+      "texto": "**Todos**; **Anexos pendientes** (contratos entregados a los que no se les han enviado los anexos); **Por entregar** (contrato creado, inmueble aún sin entregar al arrendatario); **Entregado** (contrato en curso); **Por recibir** (el arrendatario va a devolver el inmueble); **Recibido** (el inmueble ya se devolvió); **Desistido** (el negocio no siguió); y **No asignado** (negocios que todavía no tienen número de contrato)."
+    },
+    {
+      "titulo": "Filtros",
+      "texto": "Puedes buscar por **Contrato** (código), **Inmueble** (número SIMI o código web), **Dirección**, **Propietario**, **Arrendatario** y **Codeudor** (estos tres por nombre o documento). En **Registros por página** eliges 30, 60 o 100. Da clic en **Filtrar** para aplicar y en **Limpiar filtros** para quitarlos. Los filtros se aplican a la pestaña de estado abierta."
+    },
+    {
+      "titulo": "Tabla de contratos",
+      "texto": "Columnas: **Contrato** (número y estado con color: verde Entregado, amarillo Por entregar o Por recibir, rosado Desistido, gris los demás), **Inmueble y dirección** (con el código web), **Propietario** (y copropietarios si los hay), **Arrendatario** (y cuántos codeudores tiene), **Vigencia** (fecha de inicio y hasta cuándo va; dice «Sin fechas» si no las tiene), **Anexos** y **Acciones**. Debajo, la paginación con **Anterior** y **Siguiente**."
+    },
+    {
+      "titulo": "Columna Anexos",
+      "texto": "**Enviados** (verde): ya se enviaron las actas de bienvenida y los anexos. **Pendientes** (amarillo): falta enviarlos. **No aplica** (gris): el contrato no tiene número o está desistido."
+    },
+    {
+      "titulo": "Columna Acciones: Siguiente paso",
+      "texto": "Es un solo botón destacado que te dice qué sigue según el estado: **Crear contrato** (registro No asignado), **Enviar anexos** (Entregado con anexos pendientes), **Marcar anexos al día** (Recibido con anexos pendientes) o **Marcar recibido** (Por recibir). Si no hay nada pendiente, no aparece."
+    },
+    {
+      "titulo": "Columna Acciones: menú Ver",
+      "texto": "Solo consulta, no cambia nada: **Documentación** (partes, condiciones y anexos), **Carpeta de documentos** (archivos del negocio: ver y subir), **Ficha del inmueble** e **Historial** (del contrato y del inmueble)."
+    },
+    {
+      "titulo": "Columna Acciones: menú Más",
+      "texto": "Acciones que cambian algo: **Enviar anexos** o **Reenviar anexos**; **Enviar** o **Reenviar actas copropiedad** (acta de ingreso y carta a la administración, solo en inmuebles de propiedad horizontal); **Crear caso** (nuevo caso con este contrato ya elegido); **Marcar recibido** (el inmueble se devolvió al terminar el contrato); y al final, en rojo, **Marcar desistido**. Una acción que ya está como Siguiente paso no se repite aquí. Los menús se cierran con Escape o dando clic afuera."
+    },
+    {
+      "titulo": "Ventana Documentación",
+      "texto": "Tiene cuatro bloques. **Contrato, inmueble y partes**: propietario titular, copropietarios con su participación, arrendatario y codeudores. **Condiciones económicas y aseguramiento**: canon mensual, administración, tasa de administración, derechos inmobiliarios y demás datos. **Documentos y expedientes**: botones para abrir, entre otros, las actas de bienvenida, el contrato de arrendamiento, el contrato de mandato, el inventario del inmueble, el acta de entrega, la revisión antes de la ocupación, el acta y la revisión de recibo, el caso del cliente, la hoja de cierre, el estudio de la aseguradora, la revisión preventiva, la revisión de servicios públicos, las cartas de aumento y el registro fotográfico. **Vista de anexos por actor**: lo que ve cada destinatario; el propietario no recibe el contrato de arrendamiento y los demás no reciben el contrato de mandato."
+    },
+    {
+      "titulo": "Ventana Ficha del inmueble",
+      "texto": "Muestra los datos del inmueble (código web, número SIMI, matrícula inmobiliaria, referencia catastral, barrio y ciudad, punto de referencia, áreas, habitaciones y baños, zonas sociales, servicios públicos con sus medidores) junto al canon y la administración del contrato y el precio de arriendo publicado. Incluye las fotos (clic para ampliar) y los botones **Ver ubicación en Google Maps** y **Ver inmueble en web**. Si el inmueble no tiene ficha, se muestran los datos registrados en el contrato."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo buscar un contrato",
+      "pasos": [
+        "Entra a **Actividades contractuales › Contratos de arrendamiento**.",
+        "Elige la pestaña de estado. Si no sabes en cuál está, usa **Todos**.",
+        "Escribe lo que sepas en los filtros: código del contrato, número del inmueble, dirección o el nombre o documento del propietario, arrendatario o codeudor.",
+        "Da clic en **Filtrar**.",
+        "Para empezar de nuevo, da clic en **Limpiar filtros**."
+      ]
+    },
+    {
+      "titulo": "Cómo consultar la documentación de un contrato",
+      "pasos": [
+        "En la fila del contrato, abre el menú **Ver** y elige **Documentación**.",
+        "Revisa las partes y las condiciones económicas.",
+        "En **Documentos y expedientes**, da clic en el documento que necesites. La mayoría se abre dentro del panel; el caso del cliente y el registro fotográfico se abren en otra pestaña.",
+        "En **Vista de anexos por actor** puedes ver exactamente lo que recibió el propietario, el arrendatario o cada codeudor."
+      ]
+    },
+    {
+      "titulo": "Cómo ver el historial del contrato y del inmueble",
+      "pasos": [
+        "En la fila del contrato, abre el menú **Ver** y elige **Historial**.",
+        "En la pestaña **Del contrato** ves las notas al contrato, los envíos de anexos y los cambios de estado.",
+        "En la pestaña **Del inmueble** ves el mismo informe del módulo Historial inmueble."
+      ],
+      "nota": "Si el contrato no tiene registros, la ventana lo dice: «Este contrato aún no tiene registros en su historial»."
+    },
+    {
+      "titulo": "Cómo usar la carpeta de documentos",
+      "pasos": [
+        "En la fila del contrato, abre el menú **Ver** y elige **Carpeta de documentos** (también está dentro de Documentación).",
+        "La carpeta reúne los archivos del contrato y los de su hoja de cierre, organizados por documento y por actor (propietarios, arrendatario, codeudores, inmueble, servicios públicos, copropiedad, aseguradora y adicionales).",
+        "Para ver un archivo, da clic sobre él. Los PDF y las imágenes se ven en la misma página.",
+        "Para subir, da clic en **Adjuntar** en el documento que corresponde y elige el archivo (PDF, imagen, Word o Excel, hasta 10 MB).",
+        "Para quitar un archivo, da clic en **Eliminar** y confirma la pregunta **¿Eliminar documento?**"
+      ],
+      "nota": "Un archivo eliminado deja de verse en la hoja y en la carpeta, pero queda registrado quién lo eliminó y aparece en la sección Eliminados. En contratos antiguos sin hoja de cierre en el panel, los documentos quedan solo en el contrato. Subir y eliminar requiere el permiso de la carpeta del contrato."
+    },
+    {
+      "titulo": "Cómo crear un contrato desde «No asignado»",
+      "pasos": [
+        "Abre la pestaña **No asignado** y ubica el negocio.",
+        "Da clic en **Crear contrato**. El formulario llega lleno con los datos de la hoja de cierre, el propietario, el arrendatario, la copropiedad y el estudio de la aseguradora.",
+        "En **Contrato e inmueble**, escribe el **# Contrato** y confirma el **# Inmueble SIMI**, la dirección, el tipo de inmueble, la destinación y la gestión.",
+        "Pega el enlace de la carpeta en **Registro fotográfico**. Con **Abrir carpeta** compruebas que abre bien.",
+        "Revisa las **Condiciones del contrato**: canon, administración, tasa de administración, derechos inmobiliarios, incremento pactado, meses de contrato, días de gracia y servicios públicos.",
+        "Completa **Parqueadero y depósito** y **Propiedad horizontal**. Si pertenece a una copropiedad, llena sus datos, las amenidades y los horarios de mudanza.",
+        "Revisa las tarjetas **Propietario** y **Arrendatario**, la información adicional del arrendatario (mascotas, vehículos y personas que conviven), los **Codeudores** y los **Acuerdos precontractuales**.",
+        "Lee el recuadro **Qué pasa al crear el contrato** y da clic en **Crear contrato de arrendamiento**.",
+        "La ventana confirma «Contrato # … creado» y cuántos correos, WhatsApp y avisos internos quedaron en cola."
+      ],
+      "nota": "Al crear: el contrato recibe su número y queda Por entregar, la hoja de cierre queda Realizada y se actualizan el mandato, los casos de entrega, la revisión de entrega, el inventario, los codeudores y la ficha del inmueble en la web. Si el contrato no tiene hoja de cierre vinculada, el formulario avisa y debes completar los datos a mano. Un registro que ya tiene número no se puede crear otra vez."
+    },
+    {
+      "titulo": "Cómo revisar los copropietarios y su participación al crear",
+      "pasos": [
+        "En el formulario de creación, busca el bloque **Copropietarios**. Aparece cuando el negocio tiene más de un propietario.",
+        "Lee de dónde vienen los datos: del contrato de mandato o de la hoja de cierre.",
+        "Verifica el **Propietario principal** con su porcentaje y la tarjeta de cada copropietario: nombre, documento, correo, celular y porcentaje.",
+        "Mira la etiqueta del total: **Suma 100 %** o **No suma 100 %**."
+      ],
+      "nota": "Los copropietarios son de solo lectura en este formulario. Si hay un dato o un porcentaje equivocado, corrígelo en la hoja de cierre o en el mandato antes de crear el contrato. Los datos del principal sí se editan en la tarjeta Propietario."
+    },
+    {
+      "titulo": "Cómo enviar los anexos del contrato",
+      "pasos": [
+        "Abre la pestaña **Anexos pendientes** y da clic en **Enviar anexos** en el contrato.",
+        "Escribe la **Fecha de inicio** y la **Fecha final** del contrato.",
+        "Confirma el enlace del **Registro fotográfico** (usa **Abrir carpeta** para comprobarlo).",
+        "Revisa las tarjetas **Acta de entrega** e **Inventario del inmueble**: puedes abrirlas desde ahí. Si el contrato tiene más de un inventario, todos aparecen y todos se incluyen en el envío.",
+        "Adjunta el **Contrato de arrendamiento** en PDF o Word, de máximo 10 MB. Si ya estaba cargado, verás **Ver contrato cargado** y solo adjuntas si quieres reemplazarlo.",
+        "Revisa nombre, documento, correo y celular del **Propietario** y del **Arrendatario**.",
+        "Elige el **Número de codeudores** y completa los datos de cada uno.",
+        "Lee **Qué se envía** y la lista de funcionarios que aparecen en las actas.",
+        "Da clic en **Generar actas y enviar anexos**.",
+        "La ventana confirma **Anexos enviados** y cuántos mensajes quedaron en cola. En cada actor tienes **Ver acta** y **Ver anexos**."
+      ],
+      "nota": "Se genera un acta de bienvenida por cada actor. El propietario recibe su acta, el registro fotográfico, el inventario, el acta de entrega y el contrato de mandato. El arrendatario y los codeudores reciben su acta, el contrato de arrendamiento, el registro fotográfico, el inventario y el acta de entrega, sin el contrato de mandato. Todos reciben correo y WhatsApp con el enlace a sus anexos."
+    },
+    {
+      "titulo": "Qué hacer si el envío de anexos no deja continuar",
+      "pasos": [
+        "Lee el mensaje rojo del formulario: nombra exactamente lo que falta.",
+        "Si dice que no se pueden enviar los anexos hasta registrar el acta de entrega o el inventario, primero hay que hacer ese documento; el botón de enviar queda apagado mientras falte.",
+        "Si dice «Indica la fecha de inicio y la fecha final» o «La fecha final debe ser posterior a la fecha de inicio», corrige las fechas.",
+        "Si dice «El registro fotográfico debe ser un enlace válido», pega el enlace completo de la carpeta.",
+        "Si dice «Adjunta el contrato de arrendamiento», «debe ser PDF o Word» o «supera 10 MB», cambia el archivo.",
+        "Si dice «Completa el nombre y el documento del …», «El correo del … no es válido» o «El celular del … no es válido», corrige los datos de la persona que nombra (propietario, arrendatario o codeudor).",
+        "Si en la lista de funcionarios aparece **Sin funcionario activo** en el representante legal, avisa a tu jefe: sin ese funcionario no se pueden firmar las actas y el envío se detiene."
+      ]
+    },
+    {
+      "titulo": "Cómo reenviar los anexos",
+      "pasos": [
+        "En la fila del contrato, abre el menú **Más** y elige **Reenviar anexos**.",
+        "Lee el aviso amarillo: los anexos ya se enviaron y, si continúas, se generan actas nuevas y se notifica otra vez a todos los actores.",
+        "Corrige lo que haga falta (por ejemplo, un correo o un celular) y da clic en **Generar actas y enviar anexos**."
+      ]
+    },
+    {
+      "titulo": "Cómo enviar o reenviar la notificación de ingreso y la carta a la copropiedad",
+      "pasos": [
+        "En un contrato de propiedad horizontal, abre el menú **Más** y elige **Enviar actas copropiedad** o **Reenviar actas copropiedad**.",
+        "Verás dos tarjetas: **Notificación de ingreso al arrendatario** y **Presentación del nuevo inquilino a la copropiedad**, cada una con el nombre y los datos de contacto.",
+        "Si el acta ya existe, da clic en **Ver acta** para revisarla. Si dice «Se generará al reenviar», se crea en ese momento con los datos del contrato y su hoja de cierre.",
+        "Deja marcada la casilla **Reenviar por correo y WhatsApp** en los destinatarios que quieras. Si alguno no tiene correo ni celular, su casilla queda apagada.",
+        "Da clic en **Reenviar actas**."
+      ],
+      "nota": "Estas dos actas se generan y envían solas al crear el contrato cuando el inmueble pertenece a una copropiedad. Los datos de contacto son los del contrato: si cambiaron, actualízalos antes. El reenvío queda en el historial del contrato y del inmueble."
+    },
+    {
+      "titulo": "Cómo marcar un contrato como recibido",
+      "pasos": [
+        "En la pestaña **Por recibir**, da clic en **Marcar recibido** (también está en el menú **Más**).",
+        "En la ventana **Contrato recibido**, confirma o cambia la **Fecha de recibo**. Es obligatoria.",
+        "Da clic en **Marcar recibido**."
+      ],
+      "nota": "El contrato queda como Recibido y sale de los pendientes; la fecha y tu nombre quedan en el historial. No se ofrece en contratos sin número, Por entregar, ya Recibidos o Desistidos."
+    },
+    {
+      "titulo": "Cómo marcar los anexos al día en un contrato recibido",
+      "pasos": [
+        "En un contrato **Recibido** con anexos pendientes, da clic en **Marcar anexos al día**.",
+        "Lee la pregunta «¿Marcar anexos al día del contrato # …?».",
+        "Escribe una **Observación** si quieres explicar por qué.",
+        "Da clic en **Sí, marcar al día**."
+      ],
+      "nota": "Los anexos quedan como enviados sin notificar a nadie. Sirve para limpiar contratos que ya terminaron y nunca tuvieron envío. El cambio queda en el historial del contrato y del inmueble."
+    },
+    {
+      "titulo": "Cómo marcar un contrato como desistido",
+      "pasos": [
+        "En la fila del contrato, abre el menú **Más** y elige **Marcar desistido** (en rojo, al final).",
+        "Lee el aviso con el número, el estado actual y la dirección del contrato.",
+        "Elige el **Motivo**.",
+        "Escribe una **Observación** si quieres dejar el detalle o el soporte.",
+        "Marca la casilla **Confirmo que el contrato no continuará y debe quedar como Desistido**.",
+        "Da clic en **Marcar como desistido**."
+      ],
+      "nota": "El cambio queda en el historial del contrato y del inmueble con el motivo y tu usuario, y se avisa a los funcionarios configurados. Si el contrato tiene hoja de cierre, la hoja también queda Desistida. A un contrato desistido no se le pueden enviar anexos."
+    },
+    {
+      "titulo": "Cómo crear un caso desde un contrato",
+      "pasos": [
+        "En la fila del contrato, abre el menú **Más** y elige **Crear caso**.",
+        "Se abre la ventana de nuevo caso con el contrato ya seleccionado.",
+        "Completa el resto del caso como de costumbre y guárdalo."
+      ]
+    }
+  ],
+  "consejos": [
+    "Empieza por el botón de **Siguiente paso**: te muestra lo que el contrato necesita ahora.",
+    "Antes de enviar anexos, comprueba que el inmueble ya tenga acta de entrega e inventario; sin ellos el envío no sale.",
+    "Revisa bien correos y celulares antes de enviar: los anexos y las actas llegan a esos datos.",
+    "Usa **Vista de anexos por actor** para ver lo mismo que ve el cliente y resolverle dudas por teléfono.",
+    "Después de crear un contrato, el siguiente trabajo es enviar sus anexos cuando el inmueble esté entregado."
+  ],
+  "avisos": [
+    "Al crear el contrato: aviso a los funcionarios configurados en Notificaciones internas › Contratos › Contrato de arrendamiento creado. En propiedad horizontal, además, el arrendatario recibe el acta de notificación de ingreso y la copropiedad la carta de presentación del nuevo inquilino, por correo y WhatsApp.",
+    "Al enviar anexos: cada actor recibe un correo con su acta adjunta (arrendatario y codeudores también el contrato de arrendamiento) y un WhatsApp con el botón Ver anexos. Los funcionarios configurados en Notificaciones internas › Contratos › Envío de anexos del contrato de arrendamiento reciben copia y un resumen con todas las actas.",
+    "Al marcar desistido: aviso a Notificaciones internas › Contratos › Contrato de arrendamiento desistido.",
+    "El enlace de anexos que recibe cada persona es personal: cada actor ve solo sus documentos.",
+    "Los números de «en cola» indican mensajes preparados para envío, no que ya fueron entregados.",
+    "Enviar anexos no cambia el estado del contrato; solo deja la columna Anexos en Enviados.",
+    "Mensajes de bloqueo frecuentes: «No tienes permiso para enviar anexos de contratos», «El contrato está desistido; no se pueden enviar anexos», «Este contrato ya tiene número asignado», «Los anexos de este contrato ya estaban al día»."
+  ],
+  "relacionados": ["hojas-cierre", "formulario-hoja-cierre", "contracts-ending", "contract-termination", "contract-non-renewal", "contract-owners", "nota-contrato", "historial-inmueble", "inventarios-entrega", "formulario-inventario", "nuevo-caso", "notificaciones"]
+}

@@ -1,0 +1,89 @@
+{
+  "titulo": "Inicio (Resumen general)",
+  "icono": "dashboard",
+  "ruta": "Menú › Inicio › Inicio (Resumen general)",
+  "url": "?tab=ini",
+  "resumen": "Es la página de bienvenida del panel. Te saluda, te muestra tu agenda de hoy, un resumen del estado de los casos y un directorio con todos los módulos a los que tienes acceso. Sirve para saber en un minuto qué tienes pendiente y llegar rápido a cualquier pantalla.",
+  "quien": "La ve cualquier funcionario que inicie sesión; no necesita un permiso especial. La tarjeta **Mi agenda** solo aparece si tu cargo tiene la opción Mi calendario. La tarjeta **Estado general** solo aparece si tu cargo puede ver Casos abiertos o Métricas. En **Accesos rápidos** salen únicamente los módulos que tu cargo tiene habilitados.",
+  "pantalla": [
+    {
+      "titulo": "Saludo y fecha",
+      "texto": "Arriba ves la fecha completa de hoy y un saludo con tu nombre que cambia según la hora: **Buenos días**, **Buenas tardes** o **Buenas noches**. Debajo dice «Dashboard administrativo · SKC SuCasa Inmobiliaria»."
+    },
+    {
+      "titulo": "Contadores del día",
+      "texto": "Junto al saludo aparecen tres botones con números: **eventos hoy** (todo lo que tienes agendado hoy), **pendientes hoy** (lo de hoy que aún no marcas como realizado; se pone en color de advertencia si hay alguno) y **vencidos sin cerrar** (eventos tuyos que terminaron hace más de 2 días y siguen sin marcarse como realizados; sale en rojo si hay alguno y en verde si estás al día). Al dar clic en cualquiera se abre **Mi calendario**. Solo aparecen si tienes acceso a Mi calendario."
+    },
+    {
+      "titulo": "Tarjeta Mi agenda (Hoy)",
+      "texto": "Lista tus eventos de hoy ordenados por hora. Cada fila muestra la hora de inicio y de fin, el título, la categoría (con su color) y un estado: **Realizado**, **Sin cerrar** (ya pasó la hora y no lo has marcado), **En curso** (está ocurriendo ahora) o **Pendiente** (aún no empieza). Si no hay nada dice «No tienes eventos agendados para hoy.». El enlace **Ver calendario** y cada fila te llevan a Mi calendario."
+    },
+    {
+      "titulo": "Tarjeta Estado general (Casos)",
+      "texto": "Muestra cuatro indicadores de los casos: **Abiertos**, **Vencidos** (en rojo si hay), **En riesgo** (en amarillo si hay) y **Sin cotización**. Debajo, unas barras con los temas que más casos abiertos tienen (hasta cinco). En la esquina dice **Actualizado** con la fecha y hora del último cálculo; estos números no son en tiempo real, se refrescan periódicamente."
+    },
+    {
+      "titulo": "Accesos rápidos",
+      "texto": "Es un directorio con todos los módulos del menú a los que tienes acceso, agrupados igual que el menú superior (por ejemplo Inicio, Gestión de Casos, Métricas) y con sus subgrupos. Cada acceso tiene su icono y su nombre; al pasar el cursor se ve una descripción corta. Arriba hay un buscador **Buscar un módulo…**."
+    },
+    {
+      "titulo": "Pestañas de calendario",
+      "texto": "Cuando desde Inicio abres un calendario, la página de bienvenida se reemplaza por las pestañas **Mi calendario**, **Calendario equipo** y **Vencimientos** (solo las que tu cargo tenga). La pestaña Vencimientos muestra un número con lo que está fuera de plazo."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo revisar tu día al entrar",
+      "pasos": [
+        "Entra al panel o ve a **Inicio › Inicio (Resumen general)**.",
+        "Mira los tres contadores junto al saludo: **eventos hoy**, **pendientes hoy** y **vencidos sin cerrar**.",
+        "Revisa la tarjeta **Mi agenda**: fíjate en las filas que digan **Sin cerrar**, porque son eventos que ya pasaron y no has marcado como realizados.",
+        "Da clic en una fila o en **Ver calendario** para abrir Mi calendario y gestionar el evento (marcarlo como realizado o trasladarlo)."
+      ],
+      "nota": "Si el contador **vencidos sin cerrar** es mayor que cero, ciérralos pronto: el calendario te avisará y pondrá un bloqueo cuando intentes crear eventos nuevos."
+    },
+    {
+      "titulo": "Cómo encontrar un módulo con el buscador",
+      "pasos": [
+        "Baja hasta **Accesos rápidos**.",
+        "Escribe en **Buscar un módulo…** una palabra del nombre, del grupo o de la descripción (por ejemplo «cotiz» o «contratos»).",
+        "La lista se filtra mientras escribes; los grupos sin coincidencias se ocultan.",
+        "Da clic en el acceso para abrir el módulo.",
+        "Borra el texto para volver a ver todos los accesos."
+      ],
+      "nota": "Si nada coincide verás «Ningún módulo coincide con la búsqueda.»."
+    },
+    {
+      "titulo": "Cómo leer la tarjeta Estado general",
+      "pasos": [
+        "Ubica la tarjeta **Estado general** al lado de Mi agenda.",
+        "Lee los cuatro números: **Abiertos**, **Vencidos**, **En riesgo** y **Sin cotización**.",
+        "Mira las barras de abajo para saber qué temas concentran más casos abiertos.",
+        "Revisa la hora de **Actualizado** para saber qué tan recientes son los datos.",
+        "Para ver el detalle caso por caso ve a Casos Abiertos o a Métricas de casos."
+      ]
+    },
+    {
+      "titulo": "Cómo volver a Inicio desde otra pantalla",
+      "pasos": [
+        "Abre el menú **Inicio** en la barra superior.",
+        "Elige **Inicio (Resumen general)**.",
+        "La página se muestra de inmediato; la agenda y los indicadores terminan de cargar unos segundos después."
+      ]
+    }
+  ],
+  "consejos": [
+    "Empieza cada jornada por Inicio: en un vistazo ves lo de hoy y lo que dejaste sin cerrar.",
+    "Los colores de los contadores te orientan: rojo es urgente, amarillo es para revisar y verde significa que estás al día.",
+    "Si no recuerdas en qué menú está una pantalla, el buscador de Accesos rápidos es la forma más rápida de llegar."
+  ],
+  "avisos": [
+    "Al entrar a Inicio pueden abrirse ventanas emergentes automáticas, según lo configurado para tu cargo en Configuración › Popups y avisos: **Vencimientos administrativos**, popups por tema, créditos a propietarios y contratos por desocupar.",
+    "Según tu cargo, esos popups pueden repetirse cada 1, 2 o 4 horas, salir solo al entrar a Inicio o una vez al día; y pueden limitarse al horario laboral.",
+    "Al cerrar un popup puede aparecer la pregunta «¿Estás seguro de cerrar?» con los botones **Seguir viendo** y **Sí, cerrar**; en algunos cargos aparece además el botón **No mostrar más hoy**, que se recuerda solo en ese navegador.",
+    "Si ves «Tu usuario no tiene un funcionario asociado; no hay agenda para mostrar.», pide al administrador que asocie tu usuario a un funcionario.",
+    "Si ves «No se pudo cargar tu agenda. Abre Mi calendario para verla.», entra directamente a Mi calendario.",
+    "Si en Accesos rápidos aparece «Tu perfil no tiene módulos asignados. Pide acceso al administrador del panel.», tu cargo aún no tiene permisos configurados."
+  ],
+  "relacionados": ["mine", "team", "due", "abiertos", "dashboard", "primeros-pasos", "configuracion"]
+}

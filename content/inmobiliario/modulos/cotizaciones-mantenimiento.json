@@ -1,0 +1,190 @@
+{
+  "titulo": "Cotizaciones de Mantenimiento",
+  "icono": "request_quote",
+  "ruta": "Menú › Actividades Administrativas › Cotizaciones de Mantenimiento",
+  "url": "?tab=cotizaciones_mantenimiento",
+  "resumen": "Es la lista de todas las cotizaciones de mantenimiento: las que faltan por enviar, las que esperan respuesta, las aprobadas y las desaprobadas. Desde aquí envías la cotización al propietario, arrendatario o copropiedad, registras su respuesta, configuras la financiación, y pasas a las órdenes y al acta. La cotización se crea desde la ventana del caso; aquí se le hace seguimiento.",
+  "quien": "Funcionarios con permiso para la pestaña Cotizaciones de Mantenimiento (normalmente mantenimiento y coordinación). Cada botón de la tarjeta depende de un permiso propio del cargo: editar, enviar, responder, marcar como aprobada, desaprobar/anular, cambiar financiamiento, ver o añadir órdenes y crear acta. Si no ves un botón, tu cargo no tiene ese permiso. Sin el permiso de «ver los de todos los funcionarios» solo ves tu portafolio: las cotizaciones que hiciste o que coordinas.",
+  "pantalla": [
+    {
+      "titulo": "Encabezado y pestañas de estado",
+      "texto": "Arriba ves el título **Cotizaciones de Mantenimiento** y el número total de cotizaciones de la vista. Debajo hay cinco pestañas con su contador: **Todos**, **Sin enviar** (guardadas pero aún no enviadas al destinatario), **Aprobadas**, **Desaprobadas** y **Esperando respuesta**. Da clic en una pestaña para ver solo ese grupo. Los contadores respetan los filtros que tengas puestos."
+    },
+    {
+      "titulo": "Indicadores",
+      "texto": "Una fila de cuadros resume lo que estás viendo: **Total**, **Sin enviar**, **Aprobadas**, **Desaprobadas**, **Esperando respuesta**, **Órdenes** (cuántas órdenes de mantenimiento tienen esas cotizaciones) y **Total cotizaciones** (la suma en pesos)."
+    },
+    {
+      "titulo": "Filtros",
+      "texto": "Puedes buscar por **Cotización** (número), **# caso**, **Fecha** (desde y hasta), **Destinatario**, **Funcionario**, **Inmueble SIMI**, **Contrato**, **Tipo mantenimiento** y **Categoria**. El campo **Ver** permite elegir entre **Todos los funcionarios** y **Mi portafolio** (lo que realizaste, coordinas o es de casos a tu cargo); si tu cargo no tiene el permiso de ver todo, aparece fijo en **Mi portafolio**. Da clic en **Filtrar** para aplicar y en **Limpiar** para quitar los filtros."
+    },
+    {
+      "titulo": "Tarjeta de cada cotización",
+      "texto": "Cada cotización es una tarjeta. Muestra el número (#), la dirección del inmueble, el caso, el inmueble y el contrato. A la derecha hay etiquetas: **Sin enviar** o **Fue enviada**, el estado (**Sin estado**, **Esperando respuesta**, **Aprobada** o **Desaprobada**) y, si aplica, **Adicional** (cotización que convive con otras del mismo caso). Debajo ves **Fecha**, **Destinatario**, **Contacto**, **Creada por** y cuántas **Ordenes** tiene."
+    },
+    {
+      "titulo": "Ver saldos, Ver totales y Ver cambios",
+      "texto": "**Ver saldos** despliega lo que queda disponible para órdenes en cada categoría: mano de obra, materiales, equipos y otros costos. **Ver totales** despliega el valor de cada categoría, la **Administración** con su porcentaje, el **IVA admon**, **Total admon + IVA** y el **Total cotización**. Debajo de la administración puede decir **Igual al sugerido** o **Sugerido X % · ajustado por** (quién lo cambió). **Ver cambios** solo aparece cuando la cotización se envió con un porcentaje de administración distinto al sugerido: abre el popup **Cambios de la cotización** con el registro de cada cambio, la fecha y el funcionario. Ese registro solo se ve en el panel; el cliente no lo ve."
+    },
+    {
+      "titulo": "Botones de la tarjeta",
+      "texto": "Según el estado y tus permisos pueden aparecer: **Configurar financiamiento**, **Solicitar crédito**, **Ver cotización**, **Copiar enlace directo**, **Editar cotización**, **Enviar cotización**, **Ver caso**, **Ver órdenes**, **Responder cotización**, **Marcar como aprobada**, **Desaprobar / anular cotización**, **Seguimiento reparaciones**, **Añadir orden**, **Crear acta de cotización**, **Gestionar acta** (con su estado: Sin firmar, Firmada, Archivada o Anulada) o **Ver acta**. Si la cotización está aprobada y ya no tiene saldo, aparece el aviso **Saldo agotado** y no se pueden añadir más órdenes."
+    },
+    {
+      "titulo": "Ventana Ver cotización",
+      "texto": "**Ver cotización** abre el documento completo tal como lo recibe el destinatario, con los saldos internos visibles solo para ti. Tiene los botones **Ampliar** (lo abre en una ventana aparte) e **Imprimir / guardar PDF**."
+    },
+    {
+      "titulo": "Página pública del destinatario",
+      "texto": "El destinatario recibe un enlace seguro que abre la cotización en una página con el logo de la inmobiliaria. Arriba ve el aviso **Responde esta cotización al final de la página** con el botón **Ir a responder**. Al final está la sección **Responder cotización**: su nombre (no se puede cambiar), **Respuesta** (Aprobar o Desaprobar cotización), **Motivo si desapruebas** (Por costo o Ejecución por cuenta propia), **Financiación si apruebas** (Sí o No), **¿A cuántos meses?** con la simulación de cuotas, **Observaciones** y el botón **Guardar respuesta**. Si ya fue respondida, solo muestra **Respuesta registrada** con el estado."
+    },
+    {
+      "titulo": "Paginación",
+      "texto": "Al final de la lista están los botones para pasar de página. Se muestran 20 cotizaciones por página, de la más reciente a la más antigua."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo encontrar una cotización",
+      "pasos": [
+        "Entra por el menú a **Actividades Administrativas › Cotizaciones de Mantenimiento**.",
+        "Elige la pestaña del estado que te interesa, por ejemplo **Sin enviar** o **Esperando respuesta**.",
+        "Escribe en los filtros el número de la cotización, el caso, el contrato, el inmueble o el nombre del destinatario.",
+        "Si tienes permiso de ver todo, usa **Ver** para cambiar entre **Todos los funcionarios** y **Mi portafolio**.",
+        "Da clic en **Filtrar**. Para volver a ver todo, da clic en **Limpiar**."
+      ],
+      "nota": "La cotización nueva se crea desde la ventana del caso (consulta «Detalle del caso»). Esta pantalla es para hacerle seguimiento."
+    },
+    {
+      "titulo": "Cómo editar una cotización con el asistente",
+      "pasos": [
+        "En la tarjeta da clic en **Editar cotización**. Solo aparece si la cotización no está desaprobada y tu cargo puede editar.",
+        "Se abre el asistente por pasos. En **Destinatario** elige quién aprobará la cotización y confirma nombre, correo, indicativo y celular.",
+        "En **Mano de obra** describe cada actividad con su unidad, cantidad y valor. Si no aplica, deja la fila vacía y continúa.",
+        "En **Materiales** arma una oferta por proveedor y pulsa **Generar oferta**. También puedes subir la imagen de la cotización del proveedor.",
+        "En **Equipos y otros** agrega maquinaria, transporte, aseo, escombros u otros cobros. Son opcionales.",
+        "En **Perturbación** indica la duración del trabajo y valora los criterios; el sistema calcula la bonificación sugerida. Cada criterio tiene un botón **Ver guía**.",
+        "En **Resumen** revisa los totales, escribe las observaciones y da clic en **Guardar cambios**."
+      ],
+      "nota": "Editar una cotización reinicia su envío y su respuesta: debes enviarla y que la aprueben otra vez antes de crear o editar órdenes. Al guardar se avisa por correo al creador y a los funcionarios configurados para ese aviso."
+    },
+    {
+      "titulo": "Cómo enviar la cotización al destinatario",
+      "pasos": [
+        "En una cotización **Sin enviar** da clic en **Enviar cotización**.",
+        "Revisa el **Subtotal trabajos** y el **% Administración**. Debajo aparece **Sugerido: X %**; si cambiaste el valor, el enlace **Usar sugerido** lo vuelve a poner.",
+        "Si quieres entender el porcentaje, da clic en **¿Por qué este %?**: muestra el valor de los trabajos, la tarifa base, el adicional por reparación pequeña, el honorario y el porcentaje resultante.",
+        "Revisa el **IVA administración**. Los valores **VR Administración**, **VR IVA administración** y **Total a enviar** se recalculan solos.",
+        "Confirma **Destinatario**, **Correo**, **Indicativo** y **Celular WhatsApp**. Todos son obligatorios.",
+        "Da clic en **Enviar por correo y WhatsApp**."
+      ],
+      "nota": "El porcentaje sugerido sale de las reglas definidas en Configuración (honorarios de cotización): los trabajos pequeños llevan un adicional y los grandes solo la tarifa base. Puedes cambiarlo, pero queda registrado quién lo ajustó y aparecerá el botón **Ver cambios**."
+    },
+    {
+      "titulo": "Cómo registrar la respuesta que te dio el destinatario",
+      "pasos": [
+        "Usa esta opción cuando el destinatario te respondió por teléfono, en persona o por otro medio y no desde su enlace.",
+        "En una cotización enviada y sin respuesta da clic en **Responder cotización**.",
+        "En **Respuesta** elige **Aprobada** o **Desaprobada**.",
+        "Si es **Desaprobada**, elige el **Motivo**: **Por costo** o **Ejecución por cuenta propia**.",
+        "Si es **Aprobada**, indica la **Financiación**: **Sí**, **No** o **No aplica / sin respuesta**. Con **Sí** escribe **¿A cuántos meses?**.",
+        "Escribe las **Observaciones** para el equipo.",
+        "Da clic en **Guardar y enviar**."
+      ],
+      "nota": "Solo se puede responder una cotización sin estado o en Esperando respuesta. Al guardar se avisa por correo y WhatsApp al creador de la cotización y a los funcionarios configurados en Notificaciones internas → Respuesta de cotización."
+    },
+    {
+      "titulo": "Cómo marcar una cotización como aprobada",
+      "pasos": [
+        "En la tarjeta da clic en **Marcar como aprobada** (requiere permiso especial).",
+        "Indica la **Fecha en que el propietario la aprobó**. Viene con la fecha de hoy; cámbiala si la aprobó otro día. No puede ser futura ni anterior a la creación de la cotización.",
+        "Si quieres, escribe una **Observación opcional** para dejar contexto interno.",
+        "Da clic en **Marcar aprobada**."
+      ],
+      "nota": "La fecha de aprobación define en qué mes se cuenta la administración. Al aprobar se habilitan los botones de órdenes y de acta de esa cotización."
+    },
+    {
+      "titulo": "Cómo configurar la financiación y pedir el crédito del propietario",
+      "pasos": [
+        "La cotización debe estar enviada o ya respondida. Da clic en **Configurar financiamiento** (el botón muestra el valor actual: Sí, No o Sin definir).",
+        "En **¿Requiere financiamiento?** elige **Sí** o **No**.",
+        "Si eliges **Sí**, escribe **¿A cuántos meses?**. El propietario puede pedir hasta 12 meses.",
+        "Debajo aparece la **Simulación de la financiación**: el valor a financiar, la cuota de cada plazo posible y el plan de pagos de los meses elegidos. Da clic en un plazo para escogerlo.",
+        "Revisa la **Evaluación para el funcionario**: plazo máximo según el contrato, ingreso neto mensual, cupo preaprobado y cuánto puede ir a la cuota, con marcas que indican si el plazo, la cuota y el valor caben.",
+        "Da clic en **Guardar financiamiento**.",
+        "Con financiación en **Sí** aparece el botón **Solicitar crédito** con el estado de la solicitud. Da clic para abrir el liquidador de créditos y continuar el estudio."
+      ],
+      "nota": "El crédito queda sujeto a estudio, verificación y aprobación. Si la financiación pasa a **No**, la solicitud de crédito pendiente se anula."
+    },
+    {
+      "titulo": "Cómo desaprobar o anular una cotización",
+      "pasos": [
+        "En una cotización sin respuesta da clic en **Desaprobar / anular cotización** (requiere permiso especial).",
+        "Elige el **Motivo**: **Por costo**, **Ejecución por cuenta propia**, **Duplicada** o **Error de registro**.",
+        "Escribe las **Observaciones a la cotización** para complementar el motivo.",
+        "Da clic en **Desaprobar / anular**."
+      ],
+      "nota": "La cotización no se borra: queda como **Desaprobada** con el motivo y la observación, y deja de ser la cotización vigente del caso. Una cotización desaprobada ya no se puede editar ni enviar."
+    },
+    {
+      "titulo": "Cotización adicional o de reemplazo: cuál elegir",
+      "pasos": [
+        "Cuando desde el caso añades una cotización y ya existe una activa, aparece el aviso **Este caso ya tiene una cotización activa**.",
+        "Elige **Agregar como adicional** si la anterior ya fue aprobada, facturada o digitada en contabilidad y aparecieron otros daños o detalles. La nueva se guarda aparte y la anterior no cambia.",
+        "Elige **Reemplazar la anterior** solo si la nueva la corrige o la sustituye. La anterior quedará **Desaprobada** con el motivo «Reemplazada por cotización».",
+        "Termina el asistente y guarda."
+      ],
+      "nota": "Cada cotización adicional tiene su propio envío, respuesta, órdenes y acta, y en la lista se distingue con la etiqueta **Adicional**. El caso siempre refleja la cotización más reciente."
+    },
+    {
+      "titulo": "Cómo hacer seguimiento cuando no responden",
+      "pasos": [
+        "Si necesitas reenviar el acceso, da clic en **Copiar enlace directo** y pégalo en el mensaje que le envíes al destinatario. Es el mismo enlace que recibió y vence en 180 días.",
+        "Cuando una cotización lleva más de 10 días calendario enviada y sin respuesta, aparece el botón **Seguimiento reparaciones**.",
+        "Da clic en **Seguimiento reparaciones**. El popup muestra la cotización y los días sin respuesta.",
+        "Da clic en **Generar, guardar y enviar**."
+      ],
+      "nota": "El seguimiento genera una carta con membrete, la anexa al caso y la envía por correo y WhatsApp al destinatario de la cotización."
+    },
+    {
+      "titulo": "Cómo pasar a las órdenes y al acta",
+      "pasos": [
+        "Con la cotización **Aprobada**, da clic en **Añadir orden** para crear una orden de mantenimiento contra el saldo de una categoría.",
+        "Da clic en **Ver órdenes** para abrir **Órdenes de la cotización**: cada orden muestra proveedor, categoría, fecha, valor y estado, con los botones **Ver orden**, **Generar documento para pago**, **Editar orden** y **Responder orden**.",
+        "Cuando el trabajo termine, da clic en **Crear acta de cotización**. Se abre el caso en el formulario del acta, ya asociada a esta cotización.",
+        "Si la cotización ya tiene acta, el botón cambia a **Gestionar acta** con su estado, o **Ver acta** si solo puedes consultarla."
+      ],
+      "nota": "El detalle de las órdenes está en «Órdenes de Mantenimiento» y el de las actas en «Actas de Satisfacción»."
+    }
+  ],
+  "consejos": [
+    "Empieza el día por la pestaña **Sin enviar**: son cotizaciones guardadas que el cliente todavía no ha recibido.",
+    "Antes de enviar, confirma correo y celular del destinatario en el popup: lo que escribas ahí es a donde llega la cotización.",
+    "Usa el porcentaje sugerido salvo que haya una razón clara; cualquier ajuste queda con tu nombre en el registro de cambios.",
+    "Si el cliente ya respondió desde su enlace, no necesitas registrar nada: la tarjeta cambia sola de estado.",
+    "Usa **Ver saldos** antes de añadir una orden para saber cuánto queda en cada categoría.",
+    "Si el destinatario dice que el enlace no abre, puede estar vencido: usa **Copiar enlace directo** y envíaselo de nuevo."
+  ],
+  "avisos": [
+    "Al enviar, el destinatario recibe un correo con el PDF de la cotización adjunto y un WhatsApp con el PDF y un botón seguro para ver y responder. El envío queda en el historial del caso.",
+    "Cuando el destinatario responde desde su página, o un funcionario registra la respuesta, se avisa por correo y WhatsApp al creador de la cotización y a los funcionarios configurados en Notificaciones internas → Respuesta de cotización.",
+    "Si la respuesta trae financiación **Sí**, se abre automáticamente la solicitud en el liquidador de créditos con el plazo elegido; con **No** se anula la solicitud pendiente.",
+    "Guardar o editar una cotización avisa por correo al creador y a los funcionarios del aviso «Cotización de mantenimiento guardada».",
+    "El resumen diario de tareas que reciben los funcionarios puede incluir el número de cotizaciones sin enviar.",
+    "Mensajes de bloqueo frecuentes: «Solo se puede cambiar una cotización sin estado o en Esperando respuesta», «Esta cotización ya fue respondida», «El plazo máximo es de 12 meses», «Completa un correo válido», «Completa un celular válido para WhatsApp».",
+    "En la página pública, si el enlace está vencido o dañado aparece «Enlace no válido o vencido» y el destinatario debe pedir uno nuevo a la inmobiliaria.",
+    "Si al enviar no se pudo dejar en cola ni el correo ni el WhatsApp, la cotización no se marca como enviada: revisa los datos de contacto e intenta de nuevo."
+  ],
+  "relacionados": [
+    "detalle-caso",
+    "ordenes-mantenimiento",
+    "actas-satisfaccion",
+    "credito-propietario",
+    "solicitud-credito",
+    "simulador-credito",
+    "metricas-cotizaciones",
+    "preventivas-pendientes",
+    "configuracion",
+    "notificaciones"
+  ]
+}

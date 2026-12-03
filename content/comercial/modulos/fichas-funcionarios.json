@@ -1,0 +1,56 @@
+{
+  "titulo": "Fichas de funcionarios",
+  "icono": "badge",
+  "ruta": "Menú › Promoción › Fichas de funcionarios",
+  "url": "?tab=fichas_funcionarios",
+  "resumen": "Aquí se guarda la imagen de presentación de cada funcionario. Esa imagen llega en el WhatsApp con el que el cliente conoce a su consultor/a asignado. Quien no tenga ficha envía en su lugar el banner de los correos.",
+  "quien": "Con acceso a Promoción › Fichas de funcionarios puedes ver las fichas. Para subir, reemplazar o quitar imágenes se necesita el permiso «Fichas de funcionarios: subir, reemplazar y quitar la imagen que llega a los clientes».",
+  "pantalla": [
+    {
+      "titulo": "Barra de búsqueda",
+      "texto": "El campo **Buscar funcionario** filtra las tarjetas mientras escribes, por nombre o correo. Al lado se indica cuántos funcionarios activos tienen ficha (por ejemplo «12 de 20 funcionarios activos tienen ficha»)."
+    },
+    {
+      "titulo": "Tarjetas de funcionarios",
+      "texto": "Hay una tarjeta por cada funcionario activo, con su ficha (o el recuadro «Sin ficha»), su nombre y su correo. Con el permiso de gestionar, cada tarjeta trae el campo **Subir imagen** (o **Reemplazar imagen** si ya tiene), el botón **Guardar** y, si ya tiene ficha, **Quitar**."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo subir la ficha de un funcionario",
+      "pasos": [
+        "Entra por Promoción › Fichas de funcionarios.",
+        "Escribe el nombre en **Buscar funcionario**.",
+        "En su tarjeta, en **Subir imagen**, elige el archivo de tu computador.",
+        "Pulsa **Guardar** y espera el mensaje «Ficha guardada.» sin cerrar la ventana."
+      ],
+      "nota": "Usa una imagen vertical u horizontal en JPG o PNG."
+    },
+    {
+      "titulo": "Cómo reemplazar una ficha",
+      "pasos": [
+        "Busca al funcionario.",
+        "En **Reemplazar imagen** elige la imagen nueva.",
+        "Pulsa **Guardar**. La nueva reemplaza a la anterior."
+      ]
+    },
+    {
+      "titulo": "Cómo quitar una ficha",
+      "pasos": [
+        "En la tarjeta del funcionario pulsa **Quitar**.",
+        "Confirma en la ventana «Quitar ficha» con el botón **Quitar**."
+      ],
+      "nota": "Desde ese momento sus clientes reciben el banner de los correos hasta que subas otra ficha."
+    }
+  ],
+  "consejos": [
+    "Revisa la ficha cuando cambie la imagen de marca o los datos de contacto del funcionario.",
+    "Cuando ingrese un funcionario nuevo, súbele la ficha antes de que empiece a recibir clientes."
+  ],
+  "avisos": [
+    "La ficha se envía al cliente por WhatsApp cuando se le presenta su consultor/a asignado; una imagen desactualizada le llega tal cual.",
+    "Solo aparecen los funcionarios activos.",
+    "Si no ves los botones para subir o quitar, te falta el permiso de gestionar fichas."
+  ],
+  "relacionados": ["banner-revista", "banco-piezas", "configuracion"]
+}

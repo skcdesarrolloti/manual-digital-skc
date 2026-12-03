@@ -1,0 +1,69 @@
+{
+  "titulo": "Campana de avisos",
+  "icono": "notifications",
+  "ruta": "Encabezado › Campana",
+  "url": "",
+  "resumen": "La campana del encabezado muestra las **Últimas Tareas Creadas**: una lista corta con las tareas comerciales más recientes para que te enteres de lo nuevo sin entrar a los listados. Desde ahí abres cualquiera de esas tareas con un clic.",
+  "quien": "Todos los funcionarios que entran al panel. Si tu cargo ve los indicadores de todo el equipo en Inicio, la campana muestra las últimas tareas del equipo; si no, solo las que están asignadas a ti.",
+  "pantalla": [
+    {
+      "titulo": "El botón de la campana",
+      "texto": "Está arriba a la derecha, entre **Ver guías** (o Configuración, si eres administrador) y tu nombre. Al pasar el cursor dice «Últimas tareas creadas». Cuando hay tareas recientes muestra un numerito amarillo con la cantidad que trae la lista (máximo 12)."
+    },
+    {
+      "titulo": "La lista desplegable",
+      "texto": "Al dar clic se abre un panel con el título **Últimas Tareas Creadas**, la cantidad de tareas y una frase que te dice qué estás viendo: «Últimas gestiones del equipo comercial» o «Tus gestiones comerciales asignadas». Arriba a la derecha tiene una X para cerrarlo."
+    },
+    {
+      "titulo": "Cada tarea de la lista",
+      "texto": "Muestra el **número de la tarea**, su **estado comercial** actual, el **asunto**, el **solicitante** (o el inmueble) y hace cuánto se creó («Hace un momento», «Hace 15m», «Hace 3h», «Hace 2d» o la fecha si tiene más de una semana). Si ves las tareas del equipo, también aparece el nombre del consultor responsable."
+    },
+    {
+      "titulo": "Pie: Ver todas las tareas",
+      "texto": "El enlace **Ver todas las tareas** te lleva al listado completo: **Tareas Abiertas** si ves al equipo, o **Mis tareas** si solo ves lo tuyo."
+    },
+    {
+      "titulo": "Cuando no hay nada",
+      "texto": "Si no hay tareas recientes, el panel muestra «No hay tareas recientes para mostrar» y la campana no tiene numerito."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo revisar las últimas tareas creadas",
+      "pasos": [
+        "Da clic en la campana del encabezado.",
+        "Lee la lista: las más recientes están arriba.",
+        "Fíjate en el estado: las que dicen **Nuevo** todavía no tienen primera gestión.",
+        "Cierra con la X o dando clic fuera del panel."
+      ]
+    },
+    {
+      "titulo": "Cómo abrir una tarea desde la campana",
+      "pasos": [
+        "Abre la campana.",
+        "Da clic sobre la tarea que quieres ver.",
+        "Se abre la ventana de la tarea con todo su detalle, encima de la pantalla donde estabas.",
+        "Gestiónala (responder, seguimiento, postergar, etc.) y cierra la ventana al terminar."
+      ]
+    },
+    {
+      "titulo": "Cómo ir al listado completo",
+      "pasos": [
+        "Abre la campana.",
+        "Da clic en **Ver todas las tareas**, al final del panel.",
+        "Usa los filtros del listado para encontrar la tarea que buscas."
+      ]
+    }
+  ],
+  "consejos": [
+    "Revisa la campana al empezar la jornada y después del almuerzo: es la forma más rápida de saber si te llegó algo nuevo.",
+    "El numerito indica cuántas tareas trae la lista, no cuántas te faltan por leer: no baja al abrirlas.",
+    "Para ver más de las 12 más recientes, usa **Ver todas las tareas**."
+  ],
+  "avisos": [
+    "La campana no envía correos ni WhatsApp: solo muestra dentro del panel las tareas creadas más recientemente.",
+    "La lista se arma al cargar la página; recarga la pestaña para ver tareas creadas después.",
+    "Si al dar clic en una tarea aparece un aviso de permiso, esa tarea no está a tu alcance: consulta con un administrador."
+  ],
+  "relacionados": ["primeros-pasos", "mis-tickets", "abiertos", "detalle-tarea", "inicio", "menu-usuario"]
+}

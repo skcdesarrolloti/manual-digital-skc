@@ -1,0 +1,80 @@
+{
+  "titulo": "Presupuesto y ejecución de funcionario",
+  "icono": "groups",
+  "ruta": "Menú › Métricas › Presupuesto y ejecución › Presupuesto y ejecución de funcionario",
+  "url": "?tab=presupuestos_funcionarios",
+  "resumen": "Permite consultar cómo va cada funcionario frente a sus metas, mes a mes y en lo que va del año. Es la misma información que cada persona ve en «Mis presupuestos y ejecuciones», pero eligiendo al funcionario.",
+  "quien": "Jefes, directores y gerencia. Necesitas la opción **Métricas › Presupuesto y ejecución de funcionario** en Permisos por cargo. Solo puedes consultar a los funcionarios que aparecen en la lista.",
+  "pantalla": [
+    {
+      "titulo": "Encabezado",
+      "texto": "Título **Presupuesto y ejecución de funcionario** con la frase «Cómo va cada funcionario frente a sus metas, mes a mes y en lo que va del año». A la derecha está el botón **Actualizar**."
+    },
+    {
+      "titulo": "Filtros",
+      "texto": "**Funcionario** (obligatorio: mientras no elijas uno, la pantalla dice «Selecciona un funcionario para ver sus presupuestos y ejecuciones»). **Vista**: **Mes** o **Acumulado**. **Año**: el actual o el anterior. **Mes**: el mes de corte."
+    },
+    {
+      "titulo": "Cumplimiento de revisiones",
+      "texto": "Si el funcionario tiene revisiones a cargo, aparecen las tarjetas **Cumplimiento revisiones preventivas** (mínimo 80 %) y **Cumplimiento revisión servicios públicos** (mínimo 95 %). Cada una muestra el porcentaje, una barra con la marca del mínimo y la etiqueta **✓ Cumple**, **◷ Mes en curso** o **✕ No cumple**. En vista **Mes** se ven **A tiempo**, **Hechas tarde**, **Pendientes** y **Total a realizar**; en **Acumulado**, **Realizadas**, **Pendientes** y **Total a realizar**. El recuadro **Cómo se calcula** muestra la cuenta exacta y la fecha de corte. En vista Mes se agrega la tabla **Cumplimiento mes a mes**."
+    },
+    {
+      "titulo": "Cumplimiento casos al día",
+      "texto": "Solo en vista **Mes** y si aplica al funcionario. Muestra el porcentaje de casos de mantenimiento y preventivos que están al día frente al mínimo de 85 %, cuántos faltan por poner al día y dos tablas, **Por funcionario** y **Por tema**, con **Casos**, **Al día**, **Atrasados** y **Cumplimiento**. Un caso está al día si se actualizó dentro del límite definido en Configurar Vencimientos."
+    },
+    {
+      "titulo": "Tarjetas de metas",
+      "texto": "**Actividades con meta**: actividades con presupuesto este año. **Metas cumplidas en el mes**: cuántas llegaron al 100 % de la meta del mes. **Metas cumplidas acumuladas**: cuántas llegaron al 100 % de enero al mes de corte."
+    },
+    {
+      "titulo": "Cómo va en el mes",
+      "texto": "Tabla con una fila por actividad: **Meta mes**, **Ejecutado mes**, **% mes**, **Meta acumulada**, **Ejecutado acumulado** y **% acumulado** con una barra. Las actividades que se miden en dinero llevan la nota «En valor». «Sin dato» significa que el sistema de Reportes no entregó esa ejecución."
+    },
+    {
+      "titulo": "Mes a mes",
+      "texto": "Tabla con el porcentaje de cumplimiento de cada actividad en cada mes, de enero al mes de corte."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo consultar las metas de un funcionario",
+      "pasos": [
+        "Entra por **Métricas › Presupuesto y ejecución de funcionario**.",
+        "Elige el **Funcionario**.",
+        "Deja **Vista** en **Mes** y elige el **Año** y el **Mes** que quieres revisar.",
+        "Lee primero las tarjetas de cumplimiento (revisiones y casos al día) y luego la tabla **Cómo va en …**.",
+        "Baja a **Mes a mes** para ver la tendencia del año."
+      ]
+    },
+    {
+      "titulo": "Cómo ver el acumulado del año",
+      "pasos": [
+        "Con el funcionario elegido, cambia **Vista** a **Acumulado**.",
+        "Las tarjetas de revisiones muestran lo realizado y lo pendiente de enero al mes de corte.",
+        "En la tabla de actividades mira las columnas **Meta acumulada**, **Ejecutado acumulado** y **% acumulado**."
+      ],
+      "nota": "En **Acumulado** no se muestra **Cumplimiento casos al día**, porque ese indicador es una foto del momento."
+    },
+    {
+      "titulo": "Cómo interpretar el cumplimiento de revisiones",
+      "pasos": [
+        "En vista **Mes**, cada revisión cuenta en el mes en que vencía y solo suma si se hizo a tiempo.",
+        "Las **Hechas tarde** no suman en el mes, pero sí en el acumulado.",
+        "**◷ Mes en curso** significa que el mes no ha cerrado: todavía no se considera incumplido.",
+        "El texto bajo el porcentaje dice cuántas revisiones faltan para llegar al mínimo, o «Mes cerrado por debajo del mínimo»."
+      ]
+    }
+  ],
+  "consejos": [
+    "Usa esta pantalla en las reuniones de seguimiento: con **Mes** ves el resultado puntual y con **Acumulado** si la persona se está recuperando o atrasando.",
+    "Si un funcionario dice que ve otra cifra, pídele abrir **Mis presupuestos y ejecuciones** con el mismo año y mes: deben coincidir.",
+    "Da clic en **Actualizar** para volver a consultar los datos."
+  ],
+  "avisos": [
+    "«Selecciona un funcionario para ver sus presupuestos y ejecuciones»: falta elegir funcionario.",
+    "«… no tiene presupuestos cargados para el año»: ese funcionario no tiene metas registradas.",
+    "«Reportes no entregó este cumplimiento»: el dato no llegó desde el sistema de Reportes; intenta más tarde con **Actualizar**.",
+    "Esta pantalla no tiene botón para exportar a Excel."
+  ],
+  "relacionados": ["mis-presupuestos", "dashboard", "metricas-preventivas", "metricas-servicios-publicos", "menu-usuario", "configuracion"]
+}

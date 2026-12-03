@@ -1,0 +1,90 @@
+{
+  "titulo": "Plantillas de correo",
+  "icono": "draft",
+  "ruta": "Menú › Notificaciones › Plantillas de correo",
+  "url": "?tab=plantillas_correo",
+  "resumen": "Aquí se guardan los correos ya diseñados que se usan en los Envíos masivos: la revista, anuncios y boletines. Se envían tal cual, con el nombre de cada persona donde pongas {{nombre}}; si la plantilla lleva {{mensaje}}, ahí va el texto que escribas al crear el envío.",
+  "quien": "Quien tenga habilitada la subpestaña Plantillas de correo dentro de Notificaciones puede verlas. Para crear, editar, duplicar, archivar y reactivar necesitas el permiso «Plantillas de correo: crear, editar, duplicar y archivar».",
+  "pantalla": [
+    {
+      "titulo": "Lista de plantillas",
+      "texto": "Cada plantilla es una tarjeta con su tipo (**Correo diseñado** si es un correo completo, o **Fragmento HTML** si es solo una parte), el nombre, el **Asunto**, la fecha en que fue **Modificada** y su **Tamaño**. Las archivadas llevan la etiqueta **Archivada**. Arriba dice cuántas plantillas activas hay."
+    },
+    {
+      "titulo": "Ver también las archivadas",
+      "texto": "El enlace **Ver también las archivadas** suma a la lista las plantillas archivadas; **Ocultar archivadas** vuelve a mostrar solo las activas."
+    },
+    {
+      "titulo": "Botones de cada tarjeta",
+      "texto": "**Ver** abre la vista previa del correo con su asunto. Con permiso de edición también ves **Editar**, **Duplicar** y **Archivar**; en una plantilla archivada el botón es **Reactivar**."
+    },
+    {
+      "titulo": "Editor de la plantilla",
+      "texto": "El botón **Nueva plantilla** (o **Editar**) abre el editor con **Nombre**, **Asunto** y **HTML del correo**. A medida que pegas o cambias el HTML, la **Vista previa** se actualiza en vivo. Se guarda con **Guardar plantilla**."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Crear una plantilla nueva",
+      "pasos": [
+        "Entra a Notificaciones › Plantillas de correo y da clic en **Nueva plantilla**.",
+        "Escribe el **Nombre** (para reconocerla en la lista) y el **Asunto** (lo que verá la persona en su bandeja).",
+        "En **HTML del correo** pega el correo completo que te entregó diseño, o un fragmento.",
+        "Revisa la **Vista previa** a la derecha.",
+        "Da clic en **Guardar plantilla**."
+      ],
+      "nota": "Al guardar, el sistema quita por seguridad los scripts y formularios que traiga el HTML."
+    },
+    {
+      "titulo": "Personalizar con el nombre de la persona",
+      "pasos": [
+        "Abre la plantilla con **Editar**.",
+        "Escribe {{nombre}} en el lugar donde debe ir el nombre. También puedes usar {{correo}}, {{ciudad}} y otros datos de la lista.",
+        "Si quieres un espacio para el texto que se escribe al crear el envío, agrega {{mensaje}}.",
+        "Da clic en **Guardar plantilla**."
+      ]
+    },
+    {
+      "titulo": "Hacer una versión nueva a partir de otra",
+      "pasos": [
+        "En la tarjeta de la plantilla da clic en **Duplicar**.",
+        "Abre la copia con **Editar**, cambia el nombre, el asunto y el contenido.",
+        "Da clic en **Guardar plantilla**."
+      ]
+    },
+    {
+      "titulo": "Archivar una plantilla que ya no se usa",
+      "pasos": [
+        "En la tarjeta da clic en **Archivar**.",
+        "Marca «Entiendo que deja de ofrecerse en las campañas. Las campañas ya enviadas no cambian y la puedo reactivar».",
+        "Da clic en **Archivar**."
+      ]
+    },
+    {
+      "titulo": "Reactivar una plantilla archivada",
+      "pasos": [
+        "Da clic en **Ver también las archivadas**.",
+        "En la tarjeta de la plantilla da clic en **Reactivar**. Vuelve a ofrecerse en los Envíos masivos."
+      ]
+    },
+    {
+      "titulo": "Usar la plantilla en un envío",
+      "pasos": [
+        "Ve a Notificaciones › Envíos masivos y da clic en **Nuevo envío**.",
+        "En el paso 2, en **Contenido del correo**, elige la plantilla.",
+        "Si dejas el asunto vacío se usa el de la plantilla."
+      ]
+    }
+  ],
+  "consejos": [
+    "Antes de usar una plantilla nueva en una campaña real, usa **Enviarme una prueba** en el asistente de Envíos masivos.",
+    "Duplica la plantilla del mes anterior en vez de empezar de cero: conservas el diseño y solo cambias el contenido.",
+    "Usa nombres claros, con el mes y el año, para no confundir versiones."
+  ],
+  "avisos": [
+    "Archivar no borra: la plantilla deja de ofrecerse en los envíos nuevos y se puede reactivar. Los envíos ya hechos no cambian.",
+    "Las plantillas solo sirven para correo; SMS y WhatsApp no las usan.",
+    "Si no ves los botones Editar, Duplicar y Archivar, pide a un administrador el permiso para editar plantillas de correo."
+  ],
+  "relacionados": ["campanas", "enviar-notificaciones", "banner-revista", "configuracion"]
+}

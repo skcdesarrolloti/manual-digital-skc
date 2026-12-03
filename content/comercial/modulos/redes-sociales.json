@@ -1,0 +1,116 @@
+{
+  "titulo": "Redes sociales",
+  "icono": "share",
+  "ruta": "Menú › Promoción › Redes sociales",
+  "url": "?tab=redes_sociales",
+  "resumen": "Reúne en un solo lugar las estadísticas de Instagram, Facebook, YouTube y TikTok de SKC SuCasa Inmobiliaria y los resultados de la publicidad en Meta: seguidores, alcance, interacciones, publicaciones, videos y audiencia. Cada indicador se compara con el periodo anterior para saber si la red va creciendo.",
+  "quien": "La usa el equipo de Promoción. Un administrador debe darte acceso a Promoción › Redes sociales. Dos permisos adicionales: «Redes sociales: ver la inversión en publicidad, el costo por clic y el CPM» (sin él no se ve el dinero invertido) y «Redes sociales: sincronizar y conectar o desconectar YouTube y TikTok» (sin él no aparecen los botones de sincronizar ni de conexión).",
+  "pantalla": [
+    {
+      "titulo": "Pestañas por red",
+      "texto": "Arriba eliges la red: **Instagram**, **Facebook**, **Publicidad en Meta**, **YouTube** y **TikTok**. Cada una tiene sus propios indicadores y listas."
+    },
+    {
+      "titulo": "Botones de sincronización y conexión",
+      "texto": "Solo con el permiso de sincronizar. **Sincronizar este rango** trae de la red los datos de las fechas elegidas (puede tardar unos minutos). En YouTube y TikTok aparecen además **Conectar cuenta** (o **Reconectar** si ya está conectada) y **Desconectar**."
+    },
+    {
+      "titulo": "Rango de fechas",
+      "texto": "Campos **Desde** y **Hasta** con el botón **Aplicar**, y tres atajos: **Últimos 30 días**, **Desde el año pasado** y **Últimos 90 días con datos** (el rango inicial). Debajo se indica la fecha del último dato guardado de esa red. Se pueden consultar hasta 2 años por vez."
+    },
+    {
+      "titulo": "Datos de la cuenta y comparación",
+      "texto": "Una línea muestra el nombre de la cuenta, el usuario y la **Última sincronización**; si la última sincronización falló, aparece el error en rojo. Otra nota dice contra qué periodo se está comparando y cuántos días del rango tienen datos guardados. Bajo cada indicador verás el cambio «% vs anterior», o «Sin base anterior» / «Sin datos previos» si no hay con qué comparar."
+    },
+    {
+      "titulo": "Instagram y Facebook",
+      "texto": "Indicadores: **Seguidores**, **Alcance** (en Facebook, **Visualizaciones**), **Interacciones**, **Tasa de interacción**, **Visitas al perfil**, **Publicaciones** y **Clics al sitio web**. Dos gráficos por día, semana o mes según el rango: alcance o visualizaciones, e interacciones. Luego **Publicaciones destacadas** (las de más interacciones), **Publicaciones realizadas** agrupadas por mes (cada mes se abre y se cierra) y **Audiencia** por Edad, Género, Ciudades y Países. Cada publicación tiene **Detalles** y **Ver** (la abre en la red)."
+    },
+    {
+      "titulo": "Publicidad en Meta",
+      "texto": "Indicadores: **Impresiones**, **Alcance**, **Clics**, **CTR** y, solo con el permiso de inversión, **Inversión** y **CPC**. Gráficos de impresiones y de clics en enlace. Dos listas: **Campañas** y **Anuncios**, cada una con el botón **Detalle**, que explica cada métrica (impresiones, alcance, clics, frecuencia…) y las acciones registradas (leads, conversaciones, guardados, reacciones, etc.). Una nota indica el periodo sincronizado; si no hay datos exactos para el rango, muestra el último periodo con actividad."
+    },
+    {
+      "titulo": "YouTube",
+      "texto": "Indicadores: **Vistas**, **Vistas con interés**, **Horas vistas**, **Duración promedio**, **Porcentaje visto**, **Suscriptores netos**, **Interacciones** y **Videos publicados**. Gráficos de vistas y de horas vistas. Tarjetas **Rendimiento por formato** (Shorts, Videos, En vivo) y **Descubrimiento y audiencia** (Fuentes de tráfico, Búsquedas en YouTube, Países principales, Dispositivos y Suscripción). Listas **Videos destacados** y **Videos publicados** por mes, con **Detalles** y **Ver**."
+    },
+    {
+      "titulo": "TikTok",
+      "texto": "Indicadores: **Vistas**, **Me gusta**, **Comentarios**, **Compartidos**, **Interacciones** y **Videos publicados**. Gráficos de vistas e interacciones y la lista **Videos publicados** por mes. Las cifras por video son los acumulados actuales de TikTok, agrupados por fecha de publicación."
+    },
+    {
+      "titulo": "Ventana de detalle",
+      "texto": "Al pulsar **Detalles** se abre una ventana con la imagen, el texto, todas las métricas de la publicación, video o anuncio y un botón para verlo en la red (**Ver publicación**, **Ver en YouTube**, **Ver en TikTok**). Se cierra con **Cerrar**."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo consultar el desempeño de una red",
+      "pasos": [
+        "Entra por Promoción › Redes sociales y elige la pestaña de la red.",
+        "Elige **Desde** y **Hasta** y pulsa **Aplicar**, o usa un atajo como **Últimos 30 días**.",
+        "Lee los indicadores y su cambio frente al periodo anterior.",
+        "Revisa los gráficos y baja a las publicaciones o videos."
+      ]
+    },
+    {
+      "titulo": "Cómo ver el detalle de una publicación o video",
+      "pasos": [
+        "En «Publicaciones destacadas», «Publicaciones realizadas» o «Videos publicados», abre el mes que te interesa.",
+        "Pulsa **Detalles** en la fila.",
+        "Revisa las métricas y, si quieres verla en la red, pulsa el botón de abajo.",
+        "Pulsa **Cerrar**."
+      ]
+    },
+    {
+      "titulo": "Cómo actualizar los datos de un rango",
+      "pasos": [
+        "Elige la red y aplica el rango de fechas que quieres actualizar.",
+        "Pulsa **Sincronizar este rango**. El botón cambia a «Sincronizando… puede tardar unos minutos».",
+        "Espera sin cerrar la página. Al terminar verás «Sincronización terminada.» y la pantalla se recarga."
+      ],
+      "nota": "Requiere el permiso «Redes sociales: sincronizar y conectar o desconectar YouTube y TikTok». Si la red devuelve advertencias, se muestran junto al mensaje."
+    },
+    {
+      "titulo": "Cómo conectar o reconectar YouTube o TikTok",
+      "pasos": [
+        "Abre la pestaña **YouTube** o **TikTok**.",
+        "Pulsa **Conectar cuenta** (o **Reconectar**).",
+        "Se abre la página de la red para autorizar el acceso: inicia sesión con la cuenta de la empresa y acepta.",
+        "Al volver, la pantalla muestra un aviso con el resultado."
+      ],
+      "nota": "Hazlo solo si eres responsable de las cuentas de la empresa."
+    },
+    {
+      "titulo": "Cómo desconectar una cuenta",
+      "pasos": [
+        "En YouTube o TikTok pulsa **Desconectar**.",
+        "Marca la casilla «Entiendo que esta red deja de sincronizarse hasta conectarla otra vez…».",
+        "Pulsa **Desconectar**."
+      ],
+      "nota": "Las estadísticas ya guardadas se conservan."
+    },
+    {
+      "titulo": "Cómo revisar los resultados de la publicidad",
+      "pasos": [
+        "Abre la pestaña **Publicidad en Meta** y aplica el rango.",
+        "Lee los indicadores (impresiones, alcance, clics, CTR).",
+        "En **Campañas** o **Anuncios** pulsa **Detalle** para ver las métricas explicadas y las acciones que generó."
+      ],
+      "nota": "La inversión, el costo por clic y el CPM solo los ve quien tiene el permiso."
+    }
+  ],
+  "consejos": [
+    "Si un indicador dice «N/D», la red no entregó esa métrica; no es un error del panel.",
+    "Mira la nota de comparación: si dice que faltan días con datos, sincroniza el rango antes de sacar conclusiones.",
+    "Para saber qué piezas de marca funcionaron mejor, vincula las publicaciones en el Banco de piezas."
+  ],
+  "avisos": [
+    "«Esta red no está conectada o todavía no se ha sincronizado.»: hay que conectarla o sincronizar.",
+    "«La última sincronización falló…»: vuelve a sincronizar o reconecta la cuenta; si persiste, avisa a sistemas.",
+    "El rango máximo es de 2 años; si eliges más, se recorta y aparece un aviso.",
+    "Facebook no entrega la audiencia de la página ni el alcance único por publicación.",
+    "TikTok entrega acumulados actuales por video, no cifras históricas día a día."
+  ],
+  "relacionados": ["banco-piezas", "analitica-web", "generador-utm"]
+}

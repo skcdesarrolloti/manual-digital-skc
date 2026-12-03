@@ -1,0 +1,116 @@
+{
+  "titulo": "Calendario equipo",
+  "icono": "groups",
+  "ruta": "Menú › Inicio › Calendario equipo",
+  "url": "?tab=team",
+  "resumen": "Es el calendario de todos los funcionarios operativos («Calendario operativo del equipo»). Sirve para revisar la disponibilidad de cada persona, agendarles eventos, reprogramarlos o cerrarlos, y sacar el informe de lo que se agendó en el día.",
+  "quien": "La ve quien tenga marcada la opción Calendario equipo en los permisos de su cargo (normalmente coordinadores y cargos administradores). Ese mismo permiso es el que permite leer y modificar la agenda de otros funcionarios. Quien no lo tiene solo gestiona lo propio y, de los demás, apenas ve franjas marcadas como **Ocupado**, sin detalle.",
+  "pantalla": [
+    {
+      "titulo": "Encabezado y botones",
+      "texto": "Muestra el título **Calendario operativo del equipo**, el total de elementos programados y los botones **Eventos pendientes** (vencidos sin cerrar del funcionario elegido), **Evento múltiple**, **Crear evento** e **Informe del día**. Aquí no está el botón Recordatorio: los recordatorios personales se crean desde Mi calendario."
+    },
+    {
+      "titulo": "Filtro por funcionario",
+      "texto": "El campo **Funcionario** deja elegir de quién quieres ver la agenda. Si lo dejas en **Selecciona funcionario** se muestra la agenda de todo el equipo junta. Al elegir a una persona, el calendario, los eventos pendientes y el formulario de creación trabajan sobre ella."
+    },
+    {
+      "titulo": "Demás filtros",
+      "texto": "**Categoría del evento** limita a una categoría. Las casillas **Eventos**, **Recordatorios**, **Pendientes** y **Realizados** deciden qué se ve; al entrar solo viene marcada **Pendientes**. **Filtrar** aplica y **Limpiar** reinicia."
+    },
+    {
+      "titulo": "Calendario (Mes, Semana, Día)",
+      "texto": "Funciona igual que Mi calendario: flechas para moverte, **Hoy**, y el selector **Mes / Semana / Día**. Cada evento lleva el color de su categoría; los festivos aparecen marcados."
+    },
+    {
+      "titulo": "Agenda del día y próximos",
+      "texto": "Al dar clic en un día, a la derecha se listan los eventos con el nombre del funcionario, horario, categoría y caso. Cada tarjeta trae **Ver evento**, **Ver caso**, **Editar**, **Marcar realizado** y **Trasladar evento**. Debajo, **Próximos en el mes** resume lo que viene."
+    },
+    {
+      "titulo": "Informe del día",
+      "texto": "Ventana con el resumen de los eventos **creados** en una fecha. Tiene filtros **Creado el día**, **Funcionario** y **Categoría** con el botón **Aplicar**; tarjetas con totales (creados, categorías, equipo asignado, programados para el mismo día, pendientes y realizados); y los listados **Eventos por categoría**, **Carga por funcionario** y el detalle de cuáles eventos se crearon. **Actualizar datos** vuelve a consultar."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo ver la agenda de un funcionario",
+      "pasos": [
+        "Entra a **Inicio › Calendario equipo**.",
+        "En **Funcionario** elige a la persona.",
+        "Da clic en **Filtrar**.",
+        "Navega por mes, semana o día y da clic en un día para ver el detalle a la derecha.",
+        "Para volver a ver a todo el equipo da clic en **Limpiar**."
+      ]
+    },
+    {
+      "titulo": "Cómo agendar un evento a otro funcionario",
+      "pasos": [
+        "Elige al funcionario en el filtro (así el formulario lo trae preseleccionado) y da clic en **Crear evento**.",
+        "Llena **Título del evento**, **Categoría** y **Ubicación**.",
+        "Confirma el **Funcionario responsable**.",
+        "Pon **Fecha**, **Hora inicio** y **Hora fin**.",
+        "Revisa **Disponibilidad en vivo**: muestra lo que esa persona ya tiene ese día y si hay **Cruce de horario detectado**.",
+        "Si necesitas ver su mes completo usa **Ver calendario completo del funcionario**.",
+        "Da clic en **+ Crear evento**."
+      ],
+      "nota": "Aplican las mismas reglas que en Mi calendario: nada en el pasado y siempre el mismo día entre las 8:00 a. m. y las 9:00 p. m."
+    },
+    {
+      "titulo": "Cómo agendar el mismo evento a varias personas",
+      "pasos": [
+        "Da clic en **Evento múltiple**.",
+        "Llena título, categoría, ubicación, fecha y horas.",
+        "En **Funcionarios responsables** busca y agrega a cada persona.",
+        "A la derecha revisa la agenda de cada uno; cada funcionario aparece en un bloque que puedes abrir.",
+        "Si además quieres varias fechas, marca **Evento recurrente / múltiples fechas**; la vista previa te dice cuántos eventos se crearán (fechas × funcionarios).",
+        "Da clic en **+ Crear evento**."
+      ],
+      "nota": "La recurrencia salta domingos y festivos. Cada funcionario recibe un solo correo con todas sus fechas."
+    },
+    {
+      "titulo": "Cómo reprogramar o cerrar el evento de un compañero",
+      "pasos": [
+        "Ubica el evento en la agenda del día.",
+        "Para moverlo da clic en **Trasladar evento**, pon la nueva fecha y horas, escribe el **Motivo del traslado** y da clic en **Guardar traslado**.",
+        "Para cerrarlo da clic en **Marcar realizado**, completa la **Observación de cierre** y confirma.",
+        "Para corregir título, ubicación o categoría usa **Editar** y luego **Guardar cambios**."
+      ],
+      "nota": "Un evento ya realizado no se puede trasladar. El motivo y la observación son obligatorios y quedan guardados."
+    },
+    {
+      "titulo": "Cómo revisar los eventos vencidos de un funcionario",
+      "pasos": [
+        "Elige al funcionario en el filtro.",
+        "Da clic en **Eventos pendientes**; el número del botón indica cuántos eventos suyos terminaron hace más de 2 días sin cerrarse.",
+        "En la ventana revisa el **Detalle de compromisos**.",
+        "Usa **Ver evento**, **Gestionar evento** (marcar realizado) o **Reprogramar** en cada uno."
+      ],
+      "nota": "Si no has elegido a nadie verás «Selecciona un funcionario para ver sus eventos pendientes.». Mientras esa persona tenga vencidos, al agendarle algo nuevo saldrá el aviso de bloqueo con la opción **Crear de todas formas**."
+    },
+    {
+      "titulo": "Cómo sacar el informe del día",
+      "pasos": [
+        "Da clic en **Informe del día**.",
+        "En **Creado el día** deja la fecha de hoy o elige otra.",
+        "Si quieres, filtra por **Funcionario** o **Categoría** y da clic en **Aplicar**.",
+        "Lee las tarjetas de totales y los listados por categoría y por funcionario.",
+        "Usa **Actualizar datos** para refrescar y **Cerrar** para salir."
+      ],
+      "nota": "El informe cuenta los eventos por la fecha en que se crearon, no por la fecha para la que quedaron programados."
+    }
+  ],
+  "consejos": [
+    "Antes de asignar una visita, mira la disponibilidad del funcionario: evita cruces y desplazamientos imposibles.",
+    "Revisa periódicamente **Eventos pendientes** de cada persona del equipo; los vencidos generan bloqueos al agendar.",
+    "Usa el filtro de categoría para ver, por ejemplo, solo las revisiones preventivas del mes.",
+    "Si alguien dice que no ve un evento, recuérdale marcar la casilla **Realizados** en sus filtros."
+  ],
+  "avisos": [
+    "Al agendar se envía un solo correo: el funcionario responsable como destinatario y, en copia, quien creó el evento y las personas configuradas en **Notificar a** de la categoría.",
+    "También se envía correo a esas mismas personas cuando un evento se traslada o se marca como realizado.",
+    "Si el evento es una cita ligada a un caso, además se avisa al solicitante del caso.",
+    "Sin el permiso de Calendario equipo no se puede agendar a otros («No tienes permiso para agendar en el calendario de otro funcionario.») ni modificar sus eventos («No tienes permiso para modificar este evento.»).",
+    "Las categorías que aparecen como opción son las marcadas como visibles en Configuración › Categorías del calendario; una categoría exclusiva del panel comercial no se puede usar aquí."
+  ],
+  "relacionados": ["mine", "due", "ini", "detalle-caso", "configuracion"]
+}

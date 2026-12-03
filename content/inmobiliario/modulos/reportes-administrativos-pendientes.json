@@ -1,0 +1,154 @@
+{
+  "titulo": "Reportes Administrativos",
+  "icono": "summarize",
+  "ruta": "Menú › Actividades Administrativas › Reportes Administrativos",
+  "url": "?tab=reportes_administrativos_pendientes",
+  "resumen": "Aquí se controla el cobro de las gestiones que hacen los funcionarios en los casos (revisiones, mantenimientos, transportes por visita y otros). Un reporte es el registro de una gestión con su valor de servicio y de transporte. En este módulo se aprueban los reportes, cada funcionario arma su cuenta de cobro y el área que paga lleva el control de lo pagado.",
+  "quien": "Necesitas el permiso de la pestaña Reportes Administrativos. Dentro, cada pestaña interna depende de un permiso propio del cargo: ver la pestaña Por aprobar, aprobar o desaprobar reportes, ver mis reportes y crear mis cuentas de cobro, crear reportes desde un caso y editar valores (gestión), consolidado de pagos, y ver todas las cuentas de cobro. Si tu cargo no tiene ninguna, verás el mensaje \"Tu cargo no tiene pestañas habilitadas en Reportes administrativos. Pide a un administrador que las active en Permisos.\"",
+  "pantalla": [
+    {
+      "titulo": "Encabezado y botones para crear",
+      "texto": "Muestra el título **Reportes Administrativos**. Si tu cargo tiene el permiso de gestión, a la derecha aparecen dos botones: **Añadir transporte por visita** y **Crear reporte administrativo**. Ambos abren una ventana que primero pide el número del caso."
+    },
+    {
+      "titulo": "Pestañas internas",
+      "texto": "Según tus permisos verás una o varias: **Por aprobar**, **Mis reportes**, **Consolidado de pagos** y **Cuentas de cobro**. Cada una carga su información al abrirla."
+    },
+    {
+      "titulo": "Pestaña Por aprobar",
+      "texto": "Lista los reportes en estado **Pendiente**, antes de pasar al consolidado. Arriba muestra cuántos reportes hay. Filtros: **Estado** (Pendiente, Todos, Aprobado, No aprobado), **Funcionario**, **Arrendatario**, **Inmueble**, **Categoría**, **Caso** y **Contrato**, con los botones **Filtrar** y **Limpiar**. Columnas: ID, Fecha, Categoría, Descripción, Valor, Inmueble, Contrato, Funcionario, Arrendatario, Caso y Acciones. En Acciones están **Ver caso**, **Aprobar** y **No aprobar**; los ya resueltos muestran la etiqueta **Aprobado** o **No aprobado**."
+    },
+    {
+      "titulo": "Pestaña Mis reportes",
+      "texto": "Muestra los reportes a tu nombre. Filtros: **Consecutivo**, **Tipo**, **Contrato**, **Inmueble**, **Arrendatario** y **Caso**; quien tiene permiso de gestión ve además el selector **Funcionario** para consultar los reportes de otra persona. Arriba hay cinco indicadores: **Reportes**, **Total**, **Servicios**, **Transportes** y **Seleccionados**. Debajo, cuatro estados con su cantidad: **No exportados** (aún sin cuenta de cobro), **En cuenta de cobro**, **Pagados** y **Mis cuentas de cobro**."
+    },
+    {
+      "titulo": "Tabla de Mis reportes",
+      "texto": "Columnas: Consecutivo, Fecha, Tipo, Servicio, Transporte, Total, Contrato, Inmueble, Arrendatario, Caso (al dar clic abre el caso sin salir del panel) y Observación (si la evidencia trae enlaces, aparecen como botones). En **No exportados** cada fila tiene una casilla para seleccionarla y el botón **Crear cuenta de cobro**. Con permiso de gestión, Servicio y Transporte son casillas editables con un botón **Guardar** por fila."
+    },
+    {
+      "titulo": "Pestaña Consolidado de pagos",
+      "texto": "Vista de quien paga. Filtros: **Funcionario** (Todos o uno), **Consecutivo**, **Caso**, **Contrato**, **Solicitud** e **Inmueble**. Indicadores iguales a los de Mis reportes. Estados: **No pagados** y **Pagados**. Columnas: Consecutivo, Fecha, Categoría, Caso, Contrato, Solicitud, Funcionario, Inmueble, Arrendatario, Servicio, Transporte, Total y Acciones (**Marcar pagado**, o la etiqueta **Pagado**). Botones: **Marcar seleccionados como pagados** y **Completar contrato/solicitud/arrendatario**. Tiene paginación con **Anterior** y **Siguiente**."
+    },
+    {
+      "titulo": "Pestaña Cuentas de cobro",
+      "texto": "Lista todas las cuentas de cobro creadas. Filtros: **Estado** (Todas, No pagadas, Pagadas), **N° cuenta**, **Funcionario**, **Desde** y **Hasta**. Indicadores: **Cuentas**, **Pagadas**, **Pendientes**, **Valor pendiente** y **Seleccionadas**. Columnas: Fecha, N° cuenta, Funcionario, Período, Reportes, Servicio, Transporte, Total, Estado (**Pagada** o **No pagada**) y Acciones: **Ver**, **PDF**, **Excel** y **Marcar pagada**."
+    },
+    {
+      "titulo": "Detalle de una cuenta de cobro",
+      "texto": "Al dar **Ver** se abre una ventana con Funcionario, Documento, Período, Estado, Servicio, Transporte, Total y fecha de creación, más la tabla de los reportes incluidos con su estado (**Pagado** o **Pendiente**). Abajo están **Descargar Excel**, **Ver PDF** y, si tienes permiso y no está pagada, **Marcar cuenta pagada**."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo aprobar o no aprobar un reporte",
+      "pasos": [
+        "Abre la pestaña **Por aprobar**.",
+        "Si necesitas, filtra por **Funcionario**, **Caso**, **Contrato** o **Categoría** y da clic en **Filtrar**.",
+        "Lee la **Descripción** y el **Valor** del reporte. Para revisar el caso da clic en **Ver caso**.",
+        "Da clic en **Aprobar** y confirma la pregunta \"¿Aprobar este reporte administrativo?\". El reporte pasa a los reportes del funcionario y al consolidado de pagos.",
+        "Si no procede, da clic en **No aprobar** y confirma \"¿Marcar este reporte como no aprobado?\"."
+      ],
+      "nota": "Si el reporte pedía cerrar el caso, el caso se cierra al aprobarlo. Un reporte que ya no está pendiente no se puede volver a aprobar (\"Este reporte ya no está pendiente.\")."
+    },
+    {
+      "titulo": "Cómo crear un reporte administrativo desde un caso",
+      "pasos": [
+        "Da clic en **Crear reporte administrativo** (parte superior derecha).",
+        "En la ventana escribe el **Número del caso**. Si corresponde, elige el **Funcionario del reporte** (a nombre de quién queda).",
+        "Da clic en **Continuar**. El sistema carga los datos del caso: contrato, inmueble, solicitud y arrendatario.",
+        "Elige el **Tipo de reporte** de la lista.",
+        "Revisa el **Valor servicio** (viene con el valor sugerido) y el **Transporte**, y corrígelos si hace falta. Abajo ves el **Total del reporte**.",
+        "En **Cerrar caso** elige **No** o **Sí, cerrar y finalizar**.",
+        "Escribe la **Evidencia escrita**: qué gestión se hizo.",
+        "Da clic en **Guardar reporte**. Aparece el mensaje \"Reporte #… creado.\""
+      ],
+      "nota": "Primero va el caso: sin un número de caso válido no se puede continuar. Si eliges cerrar el caso y este tiene un acta pendiente, el sistema no lo deja y te dice por qué."
+    },
+    {
+      "titulo": "Cómo añadir un transporte por visita",
+      "pasos": [
+        "Da clic en **Añadir transporte por visita**.",
+        "Escribe el **Número del caso**, elige el funcionario si aplica y da clic en **Continuar**.",
+        "Revisa el **Tipo de reporte** (el sistema propone el tipo de transporte) y el valor de **Transporte**, que viene con la tarifa sugerida.",
+        "Escribe la **Evidencia escrita** de la visita.",
+        "Da clic en **Guardar reporte**."
+      ],
+      "nota": "Este formulario solo registra transporte: no tiene valor de servicio ni opción de cerrar el caso."
+    },
+    {
+      "titulo": "Cómo crear tu cuenta de cobro",
+      "pasos": [
+        "Abre la pestaña **Mis reportes** y quédate en el estado **No exportados**.",
+        "Marca la casilla de cada reporte que vas a cobrar, o la casilla del encabezado para seleccionarlos todos. El indicador **Seleccionados** muestra cuántos llevas y cuánto suman.",
+        "Da clic en **Crear cuenta de cobro**.",
+        "Lee la confirmación y da clic en **Crear cuenta**.",
+        "El sistema registra la cuenta, genera el PDF y descarga el Excel. Los reportes pasan al estado **En cuenta de cobro**.",
+        "Para volver a ver o descargar la cuenta, entra al estado **Mis cuentas de cobro** y usa **Ver**, **PDF** o **Excel**."
+      ],
+      "nota": "Un reporte solo puede estar en una cuenta de cobro. Si alguno ya fue incluido en otra, el sistema pide recargar la lista."
+    },
+    {
+      "titulo": "Cómo corregir el valor de un reporte",
+      "pasos": [
+        "Abre **Mis reportes**. Si el reporte es de otra persona, elígela en el selector **Funcionario**.",
+        "En el estado **No exportados** ubica el reporte.",
+        "Cambia el valor en la casilla **Servicio** o **Transporte**. El total de la fila se actualiza.",
+        "Da clic en **Guardar** en esa misma fila. Aparece \"Valores actualizados.\""
+      ],
+      "nota": "Solo lo puede hacer quien tiene permiso de gestión, y solo mientras el reporte no esté en una cuenta de cobro ni pagado."
+    },
+    {
+      "titulo": "Cómo marcar reportes como pagados",
+      "pasos": [
+        "Abre la pestaña **Consolidado de pagos** y quédate en **No pagados**.",
+        "Filtra por **Funcionario** o por otro dato si lo necesitas.",
+        "Para pagar uno solo, da clic en **Marcar pagado** en su fila.",
+        "Para pagar varios, marca sus casillas y da clic en **Marcar seleccionados como pagados**.",
+        "Confirma con **Sí, marcar**. Los reportes pasan al estado **Pagados**."
+      ]
+    },
+    {
+      "titulo": "Cómo pagar una cuenta de cobro completa",
+      "pasos": [
+        "Abre la pestaña **Cuentas de cobro**.",
+        "Filtra por **Estado: No pagadas**, por funcionario o por fechas.",
+        "Da clic en **Ver** para revisar los reportes incluidos, o en **PDF** / **Excel** para descargar el soporte.",
+        "Da clic en **Marcar pagada** en la fila (o marca varias y usa **Marcar seleccionadas como pagadas**).",
+        "Confirma. La cuenta queda **Pagada** y todos sus reportes quedan pagados."
+      ]
+    },
+    {
+      "titulo": "Cómo completar datos faltantes de los reportes",
+      "pasos": [
+        "En **Consolidado de pagos** mira el botón **Completar contrato/solicitud/arrendatario**. Si trae un número entre paréntesis, esos reportes tienen datos vacíos.",
+        "Da clic en el botón y confirma con **Ejecutar**.",
+        "El sistema llena contrato, solicitud y arrendatario usando el contrato de arrendamiento de cada reporte y te dice cuántos actualizó."
+      ]
+    }
+  ],
+  "consejos": [
+    "Escribe una evidencia clara y completa: es lo que lee quien aprueba y quien paga.",
+    "Antes de crear la cuenta de cobro revisa los valores de cada reporte; después de incluirlo en una cuenta ya no se pueden cambiar.",
+    "Los valores se escriben sin decimales; el sistema pone los puntos de miles.",
+    "Si no ves los botones para crear reportes o el selector de funcionario, es porque tu cargo solo puede ver sus propios reportes."
+  ],
+  "avisos": [
+    "Al crear un reporte desde un caso queda una anotación en el historial del caso. Si elegiste cerrar, el caso queda Cerrado y Finalizado.",
+    "Las revisiones preventivas guardadas generan automáticamente su reporte de cobro (categoría Revisión preventiva), sin tener que crearlo aquí.",
+    "Antes de cada acción importante (crear cuenta, marcar pagado, completar datos) el sistema pide confirmación.",
+    "\"Solo puedes ver tus propios reportes.\": intentaste consultar a otro funcionario sin permiso de gestión.",
+    "\"El reporte ya está en una cuenta de cobro o pagado; no se pueden cambiar sus valores.\"",
+    "\"Ingresa el valor del servicio o del transporte.\", \"La evidencia escrita es obligatoria.\" y \"El tipo de reporte es obligatorio.\": falta un dato al guardar el reporte.",
+    "\"No se encontró el caso #….\": el número de caso no existe.",
+    "\"Algunos reportes ya están en otra cuenta de cobro o no te pertenecen. Recarga la lista e intenta de nuevo.\""
+  ],
+  "relacionados": [
+    "detalle-caso",
+    "preventivas-pendientes",
+    "formulario-revision-preventiva",
+    "actas-satisfaccion",
+    "configuracion",
+    "abiertos"
+  ]
+}

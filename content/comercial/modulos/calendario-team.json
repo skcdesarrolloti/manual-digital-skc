@@ -1,0 +1,105 @@
+{
+  "titulo": "Calendario equipo",
+  "icono": "groups",
+  "ruta": "Menú › Calendario › Calendario equipo",
+  "url": "?tab=calendario&subtab=team",
+  "resumen": "Muestra en un solo calendario la agenda de todos los funcionarios comerciales habilitados. Sirve para saber quién está ocupado, programarle eventos a otra persona o a varias a la vez y hacer seguimiento a lo que cada uno tiene pendiente. Funciona igual que Mi calendario, con algunas opciones adicionales.",
+  "quien": "Funcionarios con la vista «Calendario del equipo» habilitada (normalmente coordinadores, directores y administradores). Quien la tiene puede agendar en el calendario de otros y modificar los eventos de cualquier funcionario habilitado. Si no la ves, pide a un administrador que te la active.",
+  "pantalla": [
+    {
+      "titulo": "Qué cambia frente a Mi calendario",
+      "texto": "La pantalla, las vistas **Mes**, **Semana** y **Día**, el panel del día, **Próximos** y las acciones sobre cada evento (marcar realizado, trasladar, editar, cancelar, ver tarea) son las mismas que en Mi calendario. Lo que cambia: ves los eventos de todo el equipo, cada evento muestra el nombre de su funcionario, aparece un selector de funcionario, el botón **Para varios** y, en el formulario, el campo **Responsable**."
+    },
+    {
+      "titulo": "Botones del encabezado",
+      "texto": "**Sin cerrar** muestra los eventos vencidos del funcionario que tengas elegido en el filtro. **Informe del día** resume lo agendado en una fecha para todo el equipo o para una persona. **Para varios** crea un mismo evento para varios funcionarios. **Nuevo evento** abre el formulario para una sola persona (allí también puedes cambiar el tipo a Recordatorio)."
+    },
+    {
+      "titulo": "Filtro de funcionario y alcance",
+      "texto": "En la barra de filtros está la lista de funcionarios, que arranca en **Todo el equipo**; al elegir un nombre ves solo su agenda. Al lado, el selector **Equipo** / **Solo yo** cambia rápidamente entre la agenda de todos y la tuya. Los demás filtros son los de siempre: categoría, **Eventos**, **Recordatorios**, **Pendientes**, **Realizados** y **Limpiar filtros**."
+    },
+    {
+      "titulo": "Quiénes aparecen",
+      "texto": "En la lista salen los funcionarios activos de los cargos que el administrador eligió en Configuración › Calendario comercial. Si falta alguien, es porque su cargo no está incluido allí."
+    },
+    {
+      "titulo": "Disponibilidad al agendar",
+      "texto": "Cuando eliges responsable, fecha y hora en el formulario, el sistema consulta la agenda de esa persona y muestra «Horario disponible» o «Horario ocupado» con la cantidad de eventos que se cruzan. **Ver agenda del día** despliega todo lo que tiene ese día. Con varios funcionarios marcados, la lista indica de quién es cada evento."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo ver la agenda de un funcionario",
+      "pasos": [
+        "Entra por el menú **Calendario** y elige **Calendario equipo** (o da clic en la pestaña **Equipo** dentro del calendario).",
+        "En la lista de funcionarios elige el nombre de la persona.",
+        "Cambia a **Semana** o **Día** para ver sus horarios con detalle.",
+        "Para volver a ver a todos, elige **Todo el equipo**."
+      ]
+    },
+    {
+      "titulo": "Cómo programarle un evento a otro funcionario",
+      "pasos": [
+        "Da clic en **Nuevo evento**.",
+        "Elige la **Categoría** y, en **Responsable**, el funcionario al que le quedará el evento.",
+        "Indica fecha, hora, duración y ubicación.",
+        "Revisa el aviso «Horario disponible» u «Horario ocupado» antes de guardar.",
+        "Si quieres relacionarlo con una tarea, búscala en **Tarea relacionada**: se listan las tareas abiertas del responsable elegido.",
+        "Da clic en **Crear evento**."
+      ],
+      "nota": "El responsable recibe un correo con el detalle del evento. Si esa persona tiene eventos vencidos sin cerrar, el sistema lo avisa y pregunta si deseas crearlo de todas formas; queda registrado."
+    },
+    {
+      "titulo": "Cómo crear un mismo evento para varios funcionarios",
+      "pasos": [
+        "Da clic en **Para varios**.",
+        "Escribe el título y elige la categoría.",
+        "En **Funcionarios** marca a todas las personas que deben asistir.",
+        "Indica fecha, hora, duración y ubicación. El aviso de disponibilidad revisa la agenda de todos los marcados.",
+        "Si se repite, abre **Más opciones** y configura **Repetir** y **Hasta**.",
+        "Da clic en **Crear evento**. El sistema confirma cuántos eventos registró."
+      ],
+      "nota": "Se crea un evento independiente por cada funcionario y por cada fecha, y cada persona cierra el suyo. Máximo 400 eventos por vez. En esta modalidad no hay recordatorios ni tarea relacionada."
+    },
+    {
+      "titulo": "Cómo revisar los eventos vencidos de un funcionario",
+      "pasos": [
+        "Elige a la persona en la lista de funcionarios.",
+        "Da clic en **Sin cerrar**. El número en rojo indica cuántos eventos vencidos tiene.",
+        "En la ventana «Eventos pendientes» usa **Marcar realizado**, **Reprogramar**, **Cancelar**, **Gestionar evento** o **Ver caso** según corresponda."
+      ],
+      "nota": "Con **Todo el equipo** seleccionado, el sistema pide «Selecciona un funcionario para ver sus eventos pendientes»."
+    },
+    {
+      "titulo": "Cómo sacar el informe del día del equipo",
+      "pasos": [
+        "Da clic en **Informe del día**.",
+        "Elige la fecha en **Creado el día**.",
+        "Deja **Todos los funcionarios visibles** o elige uno, y filtra por categoría si quieres.",
+        "Revisa «Carga por funcionario» para ver cuántos eventos se le agendaron a cada persona y «Eventos por categoría» para ver en qué se fue el día."
+      ]
+    },
+    {
+      "titulo": "Cómo trasladar, editar o cerrar el evento de otra persona",
+      "pasos": [
+        "Ubica el evento en el calendario y selecciona su día.",
+        "Usa los mismos íconos que en Mi calendario: **Marcar realizado**, **Trasladar**, **Editar** o abre el detalle para **Cancelar evento**.",
+        "Completa la ventana correspondiente y guarda."
+      ],
+      "nota": "Los pasos detallados de cada acción están en Mi calendario. El correo de confirmación le llega al responsable del evento."
+    }
+  ],
+  "consejos": [
+    "Antes de asignar una cita mira la vista **Día** del funcionario: se ve de inmediato qué huecos tiene.",
+    "Usa **Solo yo** para volver a tu agenda sin salir de la pantalla del equipo.",
+    "Para reuniones de todo el grupo usa **Para varios** en vez de crear el evento persona por persona."
+  ],
+  "avisos": [
+    "Cada funcionario recibe un correo cuando se le agenda, traslada, cierra o cancela un evento.",
+    "Algunas categorías tienen personas adicionales que reciben copia del correo de un evento nuevo; lo define el administrador en Configuración › Calendario comercial.",
+    "Mensaje «Ese funcionario no está habilitado en el calendario comercial»: su cargo no está entre los del calendario; pide a un administrador que lo incluya.",
+    "Mensaje «No hay funcionarios habilitados para el calendario comercial»: falta configurar los cargos del calendario.",
+    "Quien no tiene esta vista solo puede agendar en su propio calendario y modificar sus propios eventos."
+  ],
+  "relacionados": ["calendario-mine", "calendario-due", "detalle-tarea", "configuracion"]
+}

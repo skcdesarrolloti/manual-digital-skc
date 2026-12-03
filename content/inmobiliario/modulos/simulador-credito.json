@@ -1,0 +1,87 @@
+{
+  "titulo": "Simulador de crédito",
+  "icono": "calculate",
+  "ruta": "Menú › Herramientas › Simulador de crédito",
+  "url": "?tab=simulador_credito",
+  "resumen": "Calculadora para mostrarle a un propietario, arrendatario u otra persona cuánto pagaría de cuota por un crédito, según el valor, el plazo y la tasa. Muestra la cuota, el total de intereses, un comparativo de plazos y el plan de pagos completo. No registra solicitudes: solo sirve para dar información.",
+  "quien": "Cualquier funcionario con permiso para la herramienta **Simulador de crédito**. No necesita permisos de créditos.",
+  "pantalla": [
+    {
+      "titulo": "Recuadro «Tasa vigente»",
+      "texto": "Arriba del formulario. Muestra la **Tasa de la simulación** (la que se usa por defecto), la **Tasa de referencia** de Créditos y cuándo se cambió, la **Usura** (anual y su equivalente mensual, con el periodo en que rige) y la **Última actualización**. Si la usura guardada ya no rige hoy, aparece un aviso para que confirmes la tasa antes de darle cifras al cliente."
+    },
+    {
+      "titulo": "Datos del crédito",
+      "texto": "**Valor del crédito**, **Plazo (meses)** (debajo indica el tope de la política), **Tasa mensual N.M.V. (%)** (llega con la tasa de referencia y debajo indica la usura mensual), **Fecha de desembolso** (por defecto hoy) y **Destinación** (Sin especificar, Servicios públicos, Cuotas de administración, Reparaciones y mantenimiento o Libre inversión)."
+    },
+    {
+      "titulo": "Cliente (opcional, sale en el PDF)",
+      "texto": "**Tipo de cliente** (Propietario, Arrendatario, Codeudor u Otra persona), **Nombre**, **Cédula o NIT** y **Observaciones** (un detalle para el cliente). No son obligatorios; si los llenas aparecen en el PDF."
+    },
+    {
+      "titulo": "Botón «Simular»",
+      "texto": "Calcula el resultado con los datos escritos. Si cambias cualquier dato después, verás el mensaje «Cambiaste los datos: simula de nuevo para copiar el resumen o generar el PDF»."
+    },
+    {
+      "titulo": "Resultado",
+      "texto": "Cuatro tarjetas: **Cuota mensual**, **Total intereses**, **Total a pagar** y **Tasa** (mensual y su equivalente efectivo anual). Debajo, las fechas de la primera y la última cuota y, si aplica, advertencias sobre la tasa o el plazo."
+    },
+    {
+      "titulo": "Cuota según el plazo",
+      "texto": "Tabla que compara varios plazos con las columnas **Plazo**, **Cuota mensual**, **Total intereses** y **Total a pagar**. El plazo simulado sale resaltado. Al dar clic en otro plazo, se simula con ese."
+    },
+    {
+      "titulo": "Plan de pagos",
+      "texto": "Tabla con una fila por cuota: **Cuota**, **Vence**, **Valor cuota**, **Intereses**, **Abono a capital** y **Saldo**."
+    },
+    {
+      "titulo": "Botones «Copiar resumen» y «PDF para el cliente»",
+      "texto": "Se activan después de simular. **Copiar resumen** deja un texto listo para pegar en WhatsApp o en un correo. **PDF para el cliente** genera el documento con la simulación."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo simular un crédito",
+      "pasos": [
+        "Entra por **Menú › Herramientas › Simulador de crédito**.",
+        "Revisa el recuadro **Tasa vigente** para confirmar que la usura está al día.",
+        "Escribe el **Valor del crédito** (por ejemplo 2.500.000).",
+        "Escribe el **Plazo (meses)**. Ten en cuenta el tope de la política que aparece debajo.",
+        "Deja la **Tasa mensual N.M.V. (%)** que trae el simulador, o cámbiala si te indicaron otra.",
+        "Elige la **Fecha de desembolso**: del 1 al 15 la primera cuota vence ese mismo mes; desde el 16, el mes siguiente.",
+        "Si quieres, elige la **Destinación**.",
+        "Da clic en **Simular** y lee la cuota, los intereses y el total a pagar."
+      ]
+    },
+    {
+      "titulo": "Cómo comparar plazos",
+      "pasos": [
+        "Después de simular, baja hasta **Cuota según el plazo**.",
+        "Compara cómo cambia la cuota y el total de intereses con cada plazo: a más meses, cuota más baja pero más intereses.",
+        "Da clic en el plazo que le interese al cliente. El simulador cambia el plazo y vuelve a calcular con ese."
+      ]
+    },
+    {
+      "titulo": "Cómo compartir la simulación con el cliente",
+      "pasos": [
+        "Si quieres que el documento salga a nombre del cliente, llena **Tipo de cliente**, **Nombre**, **Cédula o NIT** y **Observaciones**.",
+        "Da clic en **Simular** (si cambiaste algo, hay que simular de nuevo).",
+        "Para enviarlo por chat, da clic en **Copiar resumen** y pega el texto en WhatsApp o en el correo.",
+        "Para entregar un documento, da clic en **PDF para el cliente** y espera el mensaje «Generando PDF…»."
+      ],
+      "nota": "La simulación no crea ninguna solicitud. Para registrar la solicitud de un propietario usa el botón **Solicitud de crédito** de la barra superior."
+    }
+  ],
+  "consejos": [
+    "Aclárale siempre al cliente que es una simulación: la aprobación depende del estudio del crédito.",
+    "Si el recuadro avisa que la usura guardada no rige hoy, confirma la tasa antes de dar cifras. Quien tenga permiso puede dar clic en **Actualizar usura** en el liquidador de créditos.",
+    "Usa la tabla **Cuota según el plazo** para ayudarle al cliente a elegir una cuota que pueda pagar."
+  ],
+  "avisos": [
+    "No envía correos ni WhatsApp por sí solo y no guarda nada: eres tú quien comparte el resumen o el PDF.",
+    "Si la tasa de referencia supera la usura, el simulador avisa «La tasa de referencia supera la usura: se simula con la usura».",
+    "Si no se puede consultar la tasa de usura oficial, se usa la última tasa guardada y el recuadro lo informa.",
+    "Si falla el documento verás «No se pudo generar el PDF»."
+  ],
+  "relacionados": ["solicitud-credito", "credito-propietario", "simulador-ingreso-neto"]
+}

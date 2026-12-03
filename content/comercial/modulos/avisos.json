@@ -1,0 +1,112 @@
+{
+  "titulo": "Avisos pendientes (avisos en fachada)",
+  "icono": "signpost",
+  "ruta": "Menú › Actividades comerciales › Mi portafolio › Avisos pendientes",
+  "url": "?tab=avisos",
+  "resumen": "Es el control de los avisos en fachada de los inmuebles públicos. Muestra qué avisos necesitan retoque, qué inmuebles pidieron aviso y todavía no lo tienen, y arma las rutas por barrio o por ruta para salir a campo.",
+  "quien": "Lo usa quien tiene la vista «Avisos en fachada». Según tu cargo ves solo tus avisos o los de todo el equipo; las pestañas de rutas solo aparecen para quien ve todo el equipo. Para registrar el aviso o el retoque se usa Añadir aviso, que tiene su propio permiso.",
+  "pantalla": [
+    {
+      "titulo": "Encabezado",
+      "texto": "Muestra «Módulo Operativo», la fecha y el título. Si entras por Mi portafolio se llama **Avisos pendientes** y trae los retoques y avisos que tienes pendientes. En el control completo se llama «Avisos en fachada» o, si ves todo el equipo, «Avisos en fachada del equipo»."
+    },
+    {
+      "titulo": "Panel de avisos en fachada y sus pestañas",
+      "texto": "Una etiqueta indica el total de avisos del filtro. Debajo están las pestañas: **Retoque de avisos** (inmuebles que ya tienen aviso y hay que retocarlo cada cierto tiempo), **Avisos nuevos** (inmuebles que desean aviso y aún no lo tienen), **Rutas x barrio** y **Rutas x ruta** (las dos últimas, solo con vista de equipo)."
+    },
+    {
+      "titulo": "Filtros",
+      "texto": "**Código**, **Gestión** (Todas, Arriendo o Venta), **Barrio** y **Estado**: Todos, Pendientes, Vencido, Alerta, Al día, Nuevo atrasado o Nuevo al día. «Pendientes» reúne lo que pide acción: lo vencido, lo que está por vencer y lo atrasado. Si eliges «Nuevo atrasado» o «Nuevo al día» se abre la pestaña Avisos nuevos. **Filtrar Avisos** aplica el filtro y **Limpiar** lo borra."
+    },
+    {
+      "titulo": "Tabla de Retoque de avisos",
+      "texto": "Columnas: **Código**, **Funcionario**, **Barrio**, **Gestión**, **Estado**, **Días** (días transcurridos / máximo), **Maps** (enlace **Ver mapa** si el inmueble tiene ubicación guardada) y **Acción** (botón **Detalle**). Estados: «OK» (aviso al día), «Alerta» en ámbar (retoque por vencer) y «Vencido» en rojo (retoque vencido)."
+    },
+    {
+      "titulo": "Tabla de Avisos nuevos",
+      "texto": "Columnas: **Código**, **Funcionario**, **Barrio**, **Captación** (fecha en que se captó el inmueble), **Gestión**, **Días / Max**, **Estado**, **Maps** y **Acción** (**Detalle**). Estados: «A Tiempo» (aún dentro del plazo para instalar el aviso) y «Atrasado» en rojo."
+    },
+    {
+      "titulo": "Cómo se calculan los estados",
+      "texto": "Solo cuentan los inmuebles públicos que desean aviso. **Retoques**: los días se cuentan desde el último retoque o, si no hay, desde que se instaló el aviso. El máximo depende del negocio (normalmente 45 días en arriendo, 60 en venta y 70 en arriendo y venta; lo define la administración). Pasa a «Alerta» cuando faltan 10 días o menos y a «Vencido» al llegar al máximo. **Avisos nuevos**: los días se cuentan desde la captación; pasa a «Atrasado» cuando supera el plazo de instalación (normalmente 5 días)."
+    },
+    {
+      "titulo": "Detalle del aviso",
+      "texto": "El botón **Detalle** abre una ventana con el estado actual, los días que lleva frente al máximo y la fecha base, y los datos: Funcionario, Celular funcionario, Tipo, Gestión, Fecha base, Barrio, Ruta, Dirección y Punto de referencia. Abajo tiene **Ver en Google Maps** (si hay ubicación) y **Ficha del inmueble**."
+    },
+    {
+      "titulo": "Rutas x barrio y Rutas x ruta",
+      "texto": "Agrupan los avisos por barrio o por ruta, en bloques que se abren y se cierran, cada uno con su cantidad de avisos. La tabla de cada bloque trae: Ruta (o Barrio), Dirección, Punto ref., Cód., Funcionario, Celular, Tipo y el enlace **Mapa**. El botón **Copiar tabla** copia el bloque para pegarlo en un mensaje o en una hoja de cálculo."
+    },
+    {
+      "titulo": "Accesos en el menú",
+      "texto": "En el menú Actividades comerciales, bajo el nombre del control, hay accesos directos: **Retoques Vencidos**, **Avisos por Vencer**, **Nuevos sin Colocar** y **Rutas Operativas**."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo ver tus avisos pendientes",
+      "pasos": [
+        "Abre Menú › Actividades comerciales › Mi portafolio › **Avisos pendientes**.",
+        "La pestaña **Retoque de avisos** abre con el estado Pendientes: tus retoques vencidos y por vencer.",
+        "Da clic en **Avisos nuevos** para ver los inmuebles que pidieron aviso y aún no lo tienen.",
+        "Empieza por los que están en rojo."
+      ],
+      "nota": "Para ver también los que están al día, cambia **Estado** a Todos y da clic en **Filtrar Avisos**."
+    },
+    {
+      "titulo": "Cómo filtrar por barrio o por estado",
+      "pasos": [
+        "Elige el **Barrio** que vas a recorrer.",
+        "Elige el **Estado** (por ejemplo Vencido o Alerta).",
+        "Si quieres, elige la **Gestión** o escribe un **Código**.",
+        "Da clic en **Filtrar Avisos**.",
+        "Usa **Limpiar** para quitar los filtros."
+      ]
+    },
+    {
+      "titulo": "Cómo ver el detalle de un aviso y llegar al inmueble",
+      "pasos": [
+        "En la fila da clic en **Detalle**.",
+        "Lee la dirección y el punto de referencia.",
+        "Da clic en **Ver en Google Maps** para abrir la ubicación.",
+        "Si necesitas más datos (propietario, llaves), da clic en **Ficha del inmueble**."
+      ],
+      "nota": "El enlace del mapa solo aparece cuando el inmueble tiene una ubicación guardada; se guarda al registrar un aviso o un retoque con el GPS."
+    },
+    {
+      "titulo": "Cómo armar la ruta del día",
+      "pasos": [
+        "Da clic en la pestaña **Rutas x ruta** (o **Rutas x barrio**).",
+        "Si quieres, filtra por estado para dejar solo lo vencido o lo que está por vencer.",
+        "Abre el bloque de la ruta o del barrio que vas a recorrer.",
+        "Da clic en **Copiar tabla** y pégala donde la necesites, por ejemplo en un mensaje para quien hace el recorrido.",
+        "Usa el enlace **Mapa** de cada fila para llegar a cada inmueble."
+      ],
+      "nota": "Estas pestañas solo aparecen si tu cargo ve los avisos de todo el equipo."
+    },
+    {
+      "titulo": "Cómo dejar un aviso al día",
+      "pasos": [
+        "Ve al inmueble y retoca o instala el aviso.",
+        "Para un retoque, abre Menú › Actividades comerciales › Registrar › **Añadir aviso** y elige **Retoque de aviso**.",
+        "Para un aviso nuevo, abre la tarea del inmueble y usa el botón **Aviso nuevo** (o Añadir aviso › **Aviso nuevo** con el número de la tarea).",
+        "Toma las fotos, captura la ubicación y guarda.",
+        "Vuelve a este control: el retoque reinicia los días y el aviso nuevo pasa de la pestaña Avisos nuevos a Retoque de avisos."
+      ]
+    }
+  ],
+  "consejos": [
+    "Agrupa los retoques por ruta o por barrio para hacerlos en un solo recorrido.",
+    "Atiende primero los «Nuevo atrasado»: son inmuebles publicados que pidieron aviso y siguen sin él.",
+    "Antes de salir, revisa el punto de referencia en el Detalle; ahorra tiempo en campo.",
+    "Si al llegar el inmueble ya está arrendado o vendido, regístralo como retoque sin aviso pegado con ese motivo: el inmueble se despublica y sale de este control."
+  ],
+  "avisos": [
+    "Este control solo muestra inmuebles públicos marcados con ¿Desea aviso? = Sí.",
+    "Esta pantalla es de consulta: el aviso o el retoque se registra en Añadir aviso o desde la tarea.",
+    "En Inicio puede aparecer la alerta «Avisos nuevos atrasados» cuando hay inmuebles que pidieron aviso y siguen pendientes por instalación.",
+    "Si no ves las pestañas de rutas, tu cargo solo ve sus propios avisos."
+  ],
+  "relacionados": ["anadir-aviso", "actualizaciones", "ficha-inmueble", "inmuebles", "mis-reportes-avisos", "reportes-avisos", "inicio"]
+}

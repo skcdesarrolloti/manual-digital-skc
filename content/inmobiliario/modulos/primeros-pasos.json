@@ -1,0 +1,154 @@
+{
+  "titulo": "Primeros pasos",
+  "icono": "rocket_launch",
+  "ruta": "Inicio de sesión y estructura general del panel",
+  "url": "",
+  "resumen": "Aquí aprendes a entrar al Dashboard Administrativo, a reconocer cada parte de la pantalla y a moverte por el menú. También explica qué pasa cuando la sesión se cierra sola, qué son los avisos que aparecen al entrar y cómo funciona la campana de notificaciones.",
+  "quien": "Todos los funcionarios que usan el panel. Cada persona ve solo las opciones que su cargo tiene permitidas; si te falta una, pídela a quien administra los permisos.",
+  "pantalla": [
+    {
+      "titulo": "Pantalla de inicio de sesión",
+      "texto": "Muestra el título **Iniciar sesión** y el texto «Ingresa con tus credenciales institucionales». Tiene dos campos, **Usuario** y **Contraseña**, y el botón **Iniciar sesión**. Si algo falla, aparece un recuadro de error encima del formulario."
+    },
+    {
+      "titulo": "Barra superior",
+      "texto": "Siempre está visible arriba. A la izquierda está el logo con el texto **Dashboard Administrativo**: al dar clic vuelves al inicio del panel. A la derecha están, en orden: **Nuevo Caso**, **Añadir nota al contrato**, **Solicitud de crédito**, **Configuración**, la campana de **Notificaciones operativas** y tu nombre con tu cargo (menú del usuario)."
+    },
+    {
+      "titulo": "Botones de acción rápida",
+      "texto": "**Nuevo Caso** abre el formulario para crear un caso. **Añadir nota al contrato** deja una nota en el historial de un contrato de arrendamiento. **Solicitud de crédito** registra la solicitud de crédito de un propietario; este botón solo aparece si tu cargo tiene ese permiso. Los tres abren una ventana encima de lo que estés viendo, sin sacarte de la pantalla."
+    },
+    {
+      "titulo": "Configuración",
+      "texto": "Botón con un engranaje que despliega la lista **Configuración Operativa**: permisos, popups y avisos, vencimientos, temas, categorías del calendario, notificaciones internas, guías y más. Varias opciones solo aparecen si tu cargo tiene el permiso."
+    },
+    {
+      "titulo": "Campana de Notificaciones operativas",
+      "texto": "Muestra un punto ámbar cuando hay casos activos. Al abrirla ves cuántos **casos activos** hay y la lista de los 8 más recientes. Son casos abiertos (nuevos o en proceso) de las áreas operativas: Mantenimiento, Servicios públicos, Preventiva, Entrega, Recibo, Certificaciones, Contable y Contractual. Cada renglón trae el número del caso, el área, el asunto, el funcionario responsable (o «Sin asignar») y hace cuánto se creó («Hace 20 min», «Hace 3h», «Hace 2d»)."
+    },
+    {
+      "titulo": "Etiquetas de la campana",
+      "texto": "**Sin asignar** (ámbar): el caso todavía no tiene responsable. **Tu caso** (verde): está asignado a ti. **Nuevo** (azul): está asignado a otra persona y aún no tiene estado administrativo; si ya lo tiene, en lugar de «Nuevo» se muestra ese estado. Si no hay nada pendiente, la campana dice «Sin notificaciones operativas. Todos los casos están al día o gestionados»."
+    },
+    {
+      "titulo": "Menú principal",
+      "texto": "Es la fila de botones redondeados debajo de la barra superior. Está organizado por grupos que se despliegan al dar clic: **Inicio**, **Gestión de Casos**, **Actividades Administrativas**, **Actividades de Cartera**, **Actividades contractuales**, **Notificaciones**, **Herramientas** y **Métricas**. Dentro de algunos grupos las opciones están separadas por subtítulos (por ejemplo Mantenimiento, Proceso de Entrega o Servicios Públicos). El grupo donde estás queda resaltado en azul oscuro."
+    },
+    {
+      "titulo": "Menú en el celular",
+      "texto": "En pantallas angostas la fila de grupos se reemplaza por un botón **Menú**. Al tocarlo se despliegan las mismas opciones, con los mismos nombres, en forma de lista. En la barra superior los botones se ven solo con su ícono."
+    },
+    {
+      "titulo": "Menú del usuario",
+      "texto": "Arriba a la derecha, con tu nombre y tu cargo. Desde ahí entras a tus casos asignados, tus políticas, tus funciones, tus actividades, tus presupuestos y a **Cerrar sesión**."
+    },
+    {
+      "titulo": "Popups de alertas al entrar",
+      "texto": "Según tu cargo, al entrar a **Inicio** pueden abrirse ventanas con lo que tienes vencido o para hoy: el popup general de **vencimientos administrativos** (con tarjetas por tipo y la lista **Casos con mayor tiempo de atraso**), popups por tema (Preventivas, Servicios públicos, Mantenimiento, Contractual, Casos jurídicos), **Créditos a propietarios** y **Contratos por desocupar**. Salen uno después de cerrar el otro."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo entrar al panel",
+      "pasos": [
+        "Abre la dirección del panel que te entregó la inmobiliaria.",
+        "Escribe tu **Usuario** y tu **Contraseña**.",
+        "Da clic en **Iniciar sesión**.",
+        "Si los datos son correctos entras a **Inicio**. Si llegaste desde un enlace a un caso, una cotización u otro documento, después de entrar el panel te lleva directo a ese lugar."
+      ],
+      "nota": "Si ves «Usuario o contraseña incorrectos», revisa mayúsculas y vuelve a escribir. Si ves «Token de seguridad inválido. Recarga la página», recarga la página e intenta de nuevo."
+    },
+    {
+      "titulo": "Qué hacer si el panel bloquea el ingreso por muchos intentos",
+      "pasos": [
+        "Después de varios intentos fallidos seguidos aparece el mensaje «Demasiados intentos fallidos. Intenta nuevamente en X minutos».",
+        "Espera el tiempo que indica el mensaje (el bloqueo dura como máximo 15 minutos). No sigas intentando mientras tanto.",
+        "Pasado ese tiempo, vuelve a entrar con calma. Si no recuerdas tu contraseña, pide ayuda a quien administra los usuarios."
+      ]
+    },
+    {
+      "titulo": "Cómo moverte por el menú",
+      "pasos": [
+        "Da clic en un grupo del menú principal, por ejemplo **Gestión de Casos**.",
+        "Se despliega la lista de opciones, cada una con su nombre y una frase corta que explica para qué sirve.",
+        "Da clic en la opción que necesitas. La pantalla cambia sin salir del panel.",
+        "En el celular toca primero **Menú** y luego elige la opción."
+      ],
+      "nota": "Si no ves un grupo o una opción es porque tu cargo no la tiene permitida. No es un error."
+    },
+    {
+      "titulo": "Cómo usar la campana de notificaciones",
+      "pasos": [
+        "Da clic en la campana de la barra superior.",
+        "Revisa la lista. Fíjate en la etiqueta de cada caso: **Sin asignar**, **Tu caso** o **Nuevo**.",
+        "Da clic sobre un caso para abrirlo. Se abre la ventana del caso encima de lo que estás viendo.",
+        "Si el caso es tuyo, el panel lo busca en **Mis Casos**. Si es de otra persona o no tiene responsable, lo busca en **Casos Abiertos**, en la pestaña del área del caso.",
+        "Para ver la lista completa da clic en **Ver todos los casos abiertos →**, al final de la campana."
+      ],
+      "nota": "La campana solo muestra los 8 casos más recientes. El número de «casos activos» es el total."
+    },
+    {
+      "titulo": "Qué hacer cuando la sesión se cierra por inactividad",
+      "pasos": [
+        "Si dejas el panel quieto mucho tiempo, la pantalla se bloquea con el aviso **Tu sesión terminó**: «La sesión venció por inactividad o por una renovación del servidor».",
+        "Si tenías un formulario abierto, el aviso dice **Tu trabajo no se perdió**: el panel guarda lo que estabas escribiendo.",
+        "Da clic en **Iniciar sesión nuevamente** (o espera 12 segundos y el panel te lleva solo).",
+        "Escribe tu usuario y contraseña.",
+        "Al entrar vuelves a la pantalla donde estabas y aparece el mensaje «Recuperamos el formulario que estabas editando». Revisa los datos y guarda."
+      ],
+      "nota": "Mientras el aviso está en pantalla no puedes usar el panel ni cerrarlo con la tecla Escape. Si tienes el panel abierto en varias pestañas del navegador, el aviso sale en todas."
+    },
+    {
+      "titulo": "Qué hacer si aparece «Actualiza la página»",
+      "pasos": [
+        "Este aviso sale cuando una pestaña estuvo abierta mucho tiempo. Tu sesión sigue activa.",
+        "Da clic en **Actualizar la página** (o espera unos segundos y se actualiza sola).",
+        "Sigue trabajando normalmente. No tienes que volver a escribir tu contraseña y el formulario que tenías abierto se recupera."
+      ]
+    },
+    {
+      "titulo": "Cómo atender los popups de alertas al entrar",
+      "pasos": [
+        "Lee el popup: las tarjetas muestran los totales de tu cargo y la lista muestra los casos más atrasados.",
+        "Da clic en el botón de una fila para abrir el caso o la tarea y atenderla.",
+        "Usa **Ver calendario** para ir al calendario de vencimientos.",
+        "Cuando termines, da clic en **Cerrar**. Según cómo esté configurado tu cargo, el panel pide confirmar el cierre o permite marcar **No mostrar más hoy**.",
+        "Si hay más popups (por tema, créditos o contratos por desocupar), salen uno por uno al cerrar el anterior."
+      ],
+      "nota": "Los popups vuelven a salir cada cierto tiempo (cada 1, 2 o 4 horas, solo al entrar a Inicio o una vez al día, según tu cargo) y no interrumpen si estás escribiendo o tienes otra ventana abierta. Fuera del horario laboral pueden no salir."
+    },
+    {
+      "titulo": "Cómo entrar desde un enlace que te llegó por correo o WhatsApp",
+      "pasos": [
+        "Algunos avisos a funcionarios (por ejemplo una hoja de cierre por responder o un acta) traen un enlace personal.",
+        "Da clic en el enlace. Si el enlace trae ingreso automático, abre directo el documento sin pedir usuario ni contraseña.",
+        "Si el enlace no trae ingreso automático, el panel te pide iniciar sesión y luego te lleva al documento."
+      ],
+      "nota": "El enlace con ingreso automático es personal y tiene vigencia limitada (30 días en los avisos de hoja de cierre). No lo reenvíes: quien lo abra entra con tu nombre."
+    },
+    {
+      "titulo": "Cómo cerrar sesión",
+      "pasos": [
+        "Da clic en tu nombre, arriba a la derecha.",
+        "Da clic en **Cerrar sesión**, al final de la lista.",
+        "El panel vuelve a la pantalla de inicio de sesión."
+      ]
+    }
+  ],
+  "consejos": [
+    "Cierra sesión siempre que uses un computador compartido.",
+    "Si no encuentras una opción del menú, primero confirma con tu jefe o con quien administra los permisos si tu cargo debe tenerla.",
+    "Empieza el día revisando la campana y el popup de vencimientos: te dicen qué está sin responsable y qué está atrasado.",
+    "En **Configuración › Guías del Sistema** hay una guía de referencia con el significado de cada estado de los casos.",
+    "No dependas del guardado automático de formularios: es una ayuda para cuando la sesión vence, pero lo seguro es guardar tu trabajo."
+  ],
+  "avisos": [
+    "«Usuario o contraseña incorrectos»: los datos no coinciden.",
+    "«Demasiados intentos fallidos. Intenta nuevamente en X minutos»: bloqueo temporal por muchos intentos.",
+    "«Tu sesión terminó»: la sesión venció por inactividad; hay que volver a entrar.",
+    "«Actualiza la página»: la pestaña estuvo abierta mucho tiempo; basta con recargar.",
+    "Recordatorio diario: si tu cargo lo tiene activo, recibes un correo o un WhatsApp al día con tus tareas vencidas o que vencen hoy. No se envía en festivos y, si no tienes tareas, no llega nada.",
+    "El globo con número junto a **Vencimientos** en el menú indica cuántas tareas tienes en control."
+  ],
+  "relacionados": ["ini", "nuevo-caso", "nota-contrato", "solicitud-credito", "configuracion", "menu-usuario", "abiertos", "mis-tickets", "due", "notificaciones"]
+}

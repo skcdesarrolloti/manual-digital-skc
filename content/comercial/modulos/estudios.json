@@ -1,0 +1,116 @@
+{
+  "titulo": "Estudios de aseguradora",
+  "icono": "verified_user",
+  "ruta": "Actividades comerciales › Registros › Estudios (todo el equipo) · Actividades comerciales › Mi portafolio › Mis estudios (solo los tuyos)",
+  "url": "?tab=estudios",
+  "resumen": "Es el listado de todos los estudios que se han enviado a una aseguradora para aprobar a un futuro arrendatario. Sirve para saber en qué va cada estudio, responder los que esperan respuesta sin abrir la tarea, ver el detalle, copiar el enlace de seguimiento del cliente y desistir un negocio aprobado que se cayó. Los estudios no se crean aquí: se crean desde la tarea del cliente.",
+  "quien": "Consultores y personal comercial cuyo cargo tenga la vista “Estudios de aseguradora”. Si tu cargo está en “Solo sus estudios” verás únicamente los que tú registraste (entrada Mis estudios); con “Estudios de todo el equipo” ves también Registros › Estudios con el filtro por consultor/a. Los botones Responder y Desistir negocio dependen de permisos aparte.",
+  "pantalla": [
+    {
+      "titulo": "Encabezado",
+      "texto": "Muestra el título “Estudios de aseguradora” (todo el equipo) o “Mis estudios” (solo los que tú has registrado) y recuerda que los estudios se crean y se editan desde la ventana de cada tarea con el botón **Estudio de aseguradora**; los que esperan respuesta también se responden desde aquí con **Responder**."
+    },
+    {
+      "titulo": "Filtros",
+      "texto": "**Buscar** acepta el nombre del cliente, su celular, su correo, el número de solicitud, el número del estudio, el número de la tarea o el código del inmueble. **Aseguradora** deja solo los estudios de una aseguradora. **Consultor/a** (solo si ves todo el equipo y no estás en Mis estudios) muestra los de una persona. **Desde** y **Hasta** limitan por fecha. Da clic en **Filtrar** para aplicar y en **Limpiar** para quitar todos los filtros."
+    },
+    {
+      "titulo": "Pestañas por estado",
+      "texto": "Encima de la tabla hay un botón por cada estado con la cantidad de estudios: **Todos**, **Esperando respuesta**, **Aplazado**, **Aprobado**, **Entregado**, **Negocio desistido**, **Rechazado** y **Desistido**. Al dar clic en uno, la tabla se queda solo con ese estado. Las cantidades respetan los demás filtros."
+    },
+    {
+      "titulo": "Qué significa cada estado",
+      "texto": "**Esperando respuesta**: el estudio se envió y la aseguradora aún no responde. **Aplazado**: la aseguradora pidió información o documentos adicionales; el estudio sigue vivo. **Aprobado**: la aseguradora aprobó y ya existe el caso de entrega; el inmueble todavía no se entrega. **Entregado**: el estudio fue aprobado y el inmueble ya se entregó. **Negocio desistido**: el estudio fue aprobado pero el negocio no continuó. **Rechazado**: la aseguradora no aprobó. **Desistido**: el estudio se desistió antes de tener aprobación."
+    },
+    {
+      "titulo": "Columnas de la tabla",
+      "texto": "**Estudio**: número, fecha y estado. **Cliente**: nombre, celular y correo. **Aseguradora**: aseguradora, número de solicitud y valor del canon. **Inmueble**: código (al dar clic abre la ficha interna del inmueble), tipo, dirección, barrio y estado; dice “Sin inmueble” mientras el estudio no esté aprobado. **Tarea**: número de la tarea de donde nació el estudio; al dar clic se abre la ventana de la tarea (si tu cargo puede abrir tareas). **Consultor/a**: quien registró el estudio."
+    },
+    {
+      "titulo": "Acciones de cada fila",
+      "texto": "**Responder** (solo en estudios en “Esperando respuesta” o “Aplazado”): abre encima del listado el mismo formulario de respuesta que tiene la tarea. **Ver**: abre el estudio en una ventana con su estado, avance y datos internos. **Enlace**: copia el enlace de seguimiento del cliente. **Desistir negocio** (solo en estudios aprobados que aún no se entregan y si tu cargo tiene ese permiso): abre el formulario para desistir."
+    },
+    {
+      "titulo": "Paginación",
+      "texto": "Se muestran 25 estudios por página. Abajo aparecen **Anterior**, “Página X de Y” y **Siguiente** cuando hay más de una página."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo encontrar un estudio",
+      "pasos": [
+        "Entra a Actividades comerciales › Registros › Estudios (o Mi portafolio › Mis estudios).",
+        "Escribe en **Buscar** el nombre del cliente, su celular, el número de solicitud, el número del estudio, el de la tarea o el código del inmueble.",
+        "Si quieres, elige una **Aseguradora**, un **Consultor/a** o un rango de fechas en **Desde** y **Hasta**.",
+        "Da clic en **Filtrar**.",
+        "Para volver a ver todo, da clic en **Limpiar**."
+      ],
+      "nota": "La dirección de la página conserva los filtros, así que puedes guardarla o compartirla con un compañero."
+    },
+    {
+      "titulo": "Cómo ver solo los estudios pendientes de respuesta",
+      "pasos": [
+        "Abre el listado de estudios.",
+        "Da clic en la pestaña **Esperando respuesta** (o **Aplazado** para los que tienen documentos pendientes).",
+        "Revisa la cantidad que aparece al lado del nombre: son los que debes gestionar."
+      ]
+    },
+    {
+      "titulo": "Cómo responder un estudio sin abrir la tarea",
+      "pasos": [
+        "Ubica el estudio en el listado (debe estar en “Esperando respuesta” o “Aplazado”).",
+        "Da clic en **Responder**. Se abre una ventana con el resumen del estudio (cliente, aseguradora, solicitud y tarea).",
+        "Elige la **Respuesta de la aseguradora** y completa lo que pida el formulario (lo que falta, el motivo o los pasos de la aprobación).",
+        "Da clic en **Guardar respuesta y avisar al cliente**.",
+        "La ventana se cierra y la tabla se recarga sola con el estado nuevo."
+      ],
+      "nota": "El formulario es exactamente el mismo de la tarea. El detalle de cada respuesta está en el módulo “Estudio de aseguradora (desde la tarea)”."
+    },
+    {
+      "titulo": "Cómo ver el detalle de un estudio",
+      "pasos": [
+        "Da clic en **Ver** en la fila del estudio.",
+        "Se abre una ventana con el estado explicado, el avance (enviado a la aseguradora, respuesta, entrega del inmueble), los datos del estudio y los datos internos que solo ve el equipo: tarea, quién lo registró, contacto del cliente, llaves, propietario, caso de entrega, contrato de arrendamiento, contrato de mandato y documentos.",
+        "Con **Copiar enlace del cliente** copias el enlace de seguimiento; con **Abrir** lo ves en una pestaña aparte.",
+        "Cierra con la X o con la tecla Esc."
+      ]
+    },
+    {
+      "titulo": "Cómo compartir al cliente el enlace de su estudio",
+      "pasos": [
+        "Da clic en **Enlace** en la fila del estudio.",
+        "El sistema confirma: “Enlace copiado. Compártelo con el cliente.”",
+        "Pega el enlace en el chat o correo donde hablas con el cliente."
+      ],
+      "nota": "El cliente ya recibe ese enlace automáticamente por correo y WhatsApp; cópialo solo si te lo vuelve a pedir. En esa página el cliente consulta el estado: no sube documentos ahí."
+    },
+    {
+      "titulo": "Cómo abrir la ficha del inmueble o la tarea del estudio",
+      "pasos": [
+        "En la columna **Inmueble**, da clic en el código (con el ícono de casa) para abrir la ficha interna del inmueble.",
+        "En la columna **Tarea**, da clic en el número para abrir la ventana de la tarea y seguir la gestión desde allí (editar el estudio, crear el mandato, etc.)."
+      ]
+    },
+    {
+      "titulo": "Cómo desistir un negocio aprobado desde el listado",
+      "pasos": [
+        "Ubica el estudio en la pestaña **Aprobado**.",
+        "Da clic en **Desistir negocio**.",
+        "Lee la advertencia, elige el **Motivo**, escribe una **Observación** si hace falta y marca “Entiendo que esta acción no se puede deshacer desde el panel.”",
+        "Da clic en **Desistir negocio**. La tabla se recarga."
+      ],
+      "nota": "El botón solo aparece si el estudio está aprobado, tiene caso de entrega y el inmueble aún no se ha entregado."
+    }
+  ],
+  "consejos": [
+    "Usa Mis estudios para tu seguimiento diario y la pestaña **Esperando respuesta** como tu lista de pendientes.",
+    "Si no ves el botón **Responder**, el estudio ya fue respondido, no tiene tarea asociada o tu cargo no puede abrir tareas.",
+    "Si en el menú no aparece Registros › Estudios pero sí Mis estudios, es porque tu cargo solo ve sus propios estudios: es la misma pantalla."
+  ],
+  "avisos": [
+    "Un estudio aprobado cambia solo a **Entregado** cuando el contrato de arrendamiento queda entregado, y a **Negocio desistido** cuando el contrato se desiste.",
+    "Cada respuesta que registres desde aquí le avisa al cliente por correo y WhatsApp, igual que si la registraras desde la tarea.",
+    "Si al filtrar ves “No hay estudios con estos filtros”, revisa la pestaña de estado seleccionada y da clic en **Limpiar**."
+  ],
+  "relacionados": ["estudio-aseguradora", "detalle-tarea", "cotizaciones", "mandatos", "mandato", "cierres", "ficha-inmueble"]
+}

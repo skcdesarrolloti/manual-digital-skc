@@ -1,0 +1,83 @@
+{
+  "titulo": "Mis reportes de avisos",
+  "icono": "signpost",
+  "ruta": "Menú › Reportes › Mis reportes de avisos",
+  "url": "?tab=mis_reportes_avisos",
+  "resumen": "Muestra tus reportes por retoques de aviso: cada vez que registras un retoque con el aviso pegado, el panel crea un reporte a tu nombre. Aquí los exportas a Excel para cobrarlos y sigues cuáles están pendientes de pago y cuáles ya te pagaron. Estos reportes no usan cuenta de cobro.",
+  "quien": "La usa cada funcionario que pega o retoca avisos, solo para sus propios reportes: nunca ves los de otra persona. El menú Reportes no viene activo por defecto; un administrador debe darte acceso a Reportes y a la sección Mis reportes de avisos. No necesitas ningún permiso adicional para exportar.",
+  "pantalla": [
+    {
+      "titulo": "El ciclo de un reporte de aviso",
+      "texto": "1) Registras el retoque con el aviso pegado y el panel crea el reporte: queda en **Sin exportar**. 2) Seleccionas tus reportes y pulsas **Exportar a Excel**: se descarga el archivo y pasan a **Exportados** (pendientes de pago). 3) Entregas el Excel a quien paga. 4) Quien paga los marca como pagados en Reportes de avisos, escribiendo el nombre de quien autoriza. 5) Tus reportes pasan a **Pagados**."
+    },
+    {
+      "titulo": "Estados (botones de arriba)",
+      "texto": "Tres botones con su contador: **Sin exportar** (aún no los has cobrado), **Exportados** (ya descargaste el Excel y están pendientes de pago) y **Pagados**. La pantalla abre en **Sin exportar**."
+    },
+    {
+      "titulo": "Resumen y filtros",
+      "texto": "Dos tarjetas muestran la cantidad de **Reportes** y el **Total** del estado elegido. Los filtros son **Inmueble**, **Desde** y **Hasta**; se aplican con **Filtrar** y se borran con el botón de la flecha circular (Limpiar filtros)."
+    },
+    {
+      "titulo": "Tabla de reportes",
+      "texto": "Columnas: Consecutivo, Fecha, Tarea, Inmueble, Valor, Observación y Aviso. En **Sin exportar** cada fila tiene una casilla y arriba hay una casilla para marcarlas todas. La barra de selección muestra cuántos llevas y cuánto suman, junto al botón **Exportar a Excel**."
+    },
+    {
+      "titulo": "Ventana Ver aviso",
+      "texto": "El botón **Ver aviso** de cada fila abre la evidencia del aviso: número y tipo de aviso, fecha, funcionario, inmueble, barrio, ruta, punto de referencia, tipo y categoría del inmueble y si se pegó el aviso. Debajo están las fotos (da clic en una para ampliarla y otra vez para reducirla). Si el aviso tiene página pública verás **Abrir página pública** y **Copiar enlace**, y si tiene ubicación, **Ver ubicación en Google Maps**."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo exportar tus reportes para cobrarlos",
+      "pasos": [
+        "Entra por el menú Reportes › Mis reportes de avisos. Se abre en **Sin exportar**.",
+        "Revisa que estén todos tus retoques y que cada uno tenga su aviso.",
+        "Marca la casilla de cada reporte que vas a cobrar, o la casilla de arriba para marcarlos todos.",
+        "Pulsa **Exportar a Excel**.",
+        "Lee la ventana «Exportar reportes de avisos»: indica cuántos reportes son y el total. Pulsa **Exportar**.",
+        "Se descarga el Excel y aparece «Reportes exportados. Quedaron pendientes de pago.».",
+        "Entrega ese archivo a quien paga."
+      ],
+      "nota": "Un reporte solo se puede exportar una vez. Guarda bien el archivo descargado, porque no podrás volver a generarlo desde esta pantalla."
+    },
+    {
+      "titulo": "Cómo ver la evidencia de un aviso",
+      "pasos": [
+        "En la fila del reporte pulsa **Ver aviso**.",
+        "Revisa los datos y las fotos. Da clic en una foto para verla grande.",
+        "Si necesitas compartirlo, usa **Copiar enlace** o **Abrir página pública**.",
+        "Cierra la ventana con la X."
+      ],
+      "nota": "En reportes antiguos puede aparecer «Este reporte no tiene el aviso guardado»: es normal, no afecta el cobro."
+    },
+    {
+      "titulo": "Cómo saber si ya te pagaron",
+      "pasos": [
+        "Pulsa el estado **Exportados**: lo que siga ahí está pendiente de pago.",
+        "Pulsa el estado **Pagados** para ver lo que ya te pagaron y su total.",
+        "Usa **Desde** y **Hasta** para revisar un período."
+      ]
+    },
+    {
+      "titulo": "Cómo buscar los reportes de un inmueble",
+      "pasos": [
+        "Elige el estado donde debería estar el reporte.",
+        "Escribe el código en **Inmueble** y pulsa **Filtrar**.",
+        "Para ver todo otra vez, pulsa Limpiar filtros."
+      ]
+    }
+  ],
+  "consejos": [
+    "Exporta de una sola vez todos los reportes que vas a cobrar: así entregas un único archivo.",
+    "Antes de exportar, abre **Ver aviso** en los reportes dudosos para confirmar que las fotos quedaron bien.",
+    "Si te falta un reporte, revisa que el retoque se haya registrado con el aviso pegado."
+  ],
+  "avisos": [
+    "Después de exportar no hay marcha atrás: los reportes pasan a **Exportados** y ya no aparecen en **Sin exportar**.",
+    "«Selecciona al menos un reporte.»: marca alguna casilla antes de exportar.",
+    "Quien tiene el permiso puede eliminar un reporte de aviso no pagado, dejando el motivo en el historial del inmueble. Si un reporte desaparece, consulta con coordinación.",
+    "El panel no envía el Excel por ti ni avisa por correo cuando te pagan: revisa el estado **Pagados**."
+  ],
+  "relacionados": ["reportes-avisos", "mis-reportes", "anadir-aviso", "avisos", "detalle-tarea"]
+}

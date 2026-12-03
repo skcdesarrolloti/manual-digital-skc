@@ -1,0 +1,19 @@
+{
+  "nombre": "Dashboard Comercial",
+  "descripcion": "Panel del equipo comercial de SKC SuCasa Inmobiliaria: tareas de clientes, calendario, llamadas, precaptaciones, cotizaciones, estudios, mandatos, inmuebles, promoción, reportes, notificaciones y herramientas de cálculo en un solo lugar.",
+  "url_base": "https://sucasainmobiliaria.com.co/dashboard-comercial/public/index.php",
+  "grupos": [
+    {"titulo": "Primeros pasos", "icono": "flag", "modulos": ["primeros-pasos", "guias", "campana-avisos"]},
+    {"titulo": "Inicio", "icono": "home", "modulos": ["inicio", "avisos-emergentes"]},
+    {"titulo": "Calendario", "icono": "calendar_month", "modulos": ["calendario-mine", "calendario-team", "calendario-due"]},
+    {"titulo": "Tareas", "icono": "task_alt", "modulos": ["mis-tickets", "abiertos", "postergados", "cerrados", "detalle-tarea"]},
+    {"titulo": "Actividades comerciales", "icono": "work", "modulos": ["llamadas", "precaptacion-registrar", "precaptacion-mias", "precaptacion-listado", "cotizaciones", "cotizar-inmuebles", "estudios", "estudio-aseguradora", "mandatos", "mandato", "cierres", "hoja-cierre", "club-pph", "club-pph-registrar", "club-pph-aliados"]},
+    {"titulo": "Inmuebles", "icono": "domain", "modulos": ["inmuebles", "ficha-inmueble", "ingresar-inmueble", "actualizaciones", "avisos", "anadir-aviso"]},
+    {"titulo": "Promoción", "icono": "campaign", "modulos": ["analitica-web", "actividad-portales", "material-pop", "redes-sociales", "banco-piezas", "fichas-funcionarios", "videos-inmuebles", "banner-revista"]},
+    {"titulo": "Reportes", "icono": "receipt_long", "modulos": ["mis-reportes", "reportes-consolidado", "cuentas-cobro", "mis-reportes-avisos", "reportes-avisos", "comisiones-arriendo"]},
+    {"titulo": "Notificaciones", "icono": "send", "modulos": ["enviar-notificaciones", "campanas", "plantillas-correo"]},
+    {"titulo": "Herramientas", "icono": "calculate", "modulos": ["simulador-ingreso-neto", "ganancia-ocasional", "calculadora-mercado", "calculadora-aseo", "generador-utm", "plan-estrategico"]},
+    {"titulo": "Mi cuenta", "icono": "account_circle", "modulos": ["menu-usuario"]},
+    {"titulo": "Configuración", "icono": "settings", "modulos": ["configuracion"]}
+  ]
+}

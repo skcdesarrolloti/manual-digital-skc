@@ -1,0 +1,107 @@
+{
+  "titulo": "Mis reportes",
+  "icono": "assignment_ind",
+  "ruta": "Menú › Reportes › Mis reportes",
+  "url": "?tab=mis_reportes",
+  "resumen": "Reúne tus reportes comerciales, es decir, los valores que la empresa te reconoce por tus gestiones. Desde aquí los agrupas en una cuenta de cobro, la descargas en PDF o Excel y sigues su estado hasta que te la pagan. También cobras aquí la comisión por los inmuebles que captaste y se arrendaron por primera vez.",
+  "quien": "La usa cada funcionario comercial para sus propios reportes: aquí nunca ves los de otra persona. El menú Reportes no viene activo por defecto; un administrador debe darte acceso a Reportes y a la sección Mis reportes. No hace falta ningún permiso adicional para crear tu cuenta de cobro.",
+  "pantalla": [
+    {
+      "titulo": "El ciclo completo de un reporte",
+      "texto": "1) El panel genera el reporte con tu gestión y queda en **Sin exportar**. 2) Tú seleccionas los reportes y pulsas **Crear cuenta de cobro**: pasan a **En cobro**. 3) Descargas la cuenta en **PDF** o **Excel** y la envías a gerencia. 4) Quien tiene el permiso de pagos la revisa en Cuentas de cobro o en el Consolidado y la marca como pagada. 5) Tus reportes pasan a **Pagados** y la cuenta queda **Pagada**."
+    },
+    {
+      "titulo": "Estados (botones de arriba)",
+      "texto": "Cinco botones, cada uno con su contador: **Sin exportar** (reportes que aún no has metido en una cuenta), **En cobro** (ya están en una cuenta de cobro, pendientes de pago), **Pagados**, **Mis cuentas** (tus cuentas de cobro) y **Arriendos por cobrar** (comisiones por primer arriendo que puedes cobrar)."
+    },
+    {
+      "titulo": "Resumen y filtros",
+      "texto": "Dos tarjetas muestran la cantidad de **Reportes** y el **Total** del estado en el que estás. Los filtros son **Consecutivo**, **Tipo**, **Tarea**, **Inmueble**, **Desde** y **Hasta**; se aplican con **Filtrar** y se borran con el botón de la flecha circular (Limpiar filtros)."
+    },
+    {
+      "titulo": "Aviso de fecha límite",
+      "texto": "En **Sin exportar** aparece un recuadro: «Envía tu cuenta a gerencia a más tardar el…» con el día límite, que es el sábado de la semana. Los reportes cuya fecha límite ya pasó llevan la etiqueta roja **Fuera de plazo**: puedes cobrarlos, pero la cuenta quedará marcada."
+    },
+    {
+      "titulo": "Tabla de reportes",
+      "texto": "Columnas: Consecutivo, Fecha, Tipo, Tarea, Inmueble, Valor y Observación. El número de la tarea abre la tarea y el código abre la ficha del inmueble (si tu cargo puede verlas). En **Sin exportar** cada fila tiene una casilla para seleccionarla y hay una casilla arriba para marcar todas. La barra de selección muestra cuántos llevas y cuánto suman, junto al botón **Crear cuenta de cobro**."
+    },
+    {
+      "titulo": "Mis cuentas",
+      "texto": "Lista tus cuentas de cobro: N° cuenta, Fecha, Período, Reportes, Total y Estado (**Pendiente** o **Pagada**, y **Fuera de plazo** si aplica). En Acciones: **Ver** (abre el detalle con sus reportes), **PDF** y **Excel** (descargan la cuenta)."
+    },
+    {
+      "titulo": "Arriendos por cobrar",
+      "texto": "Lista los inmuebles que captaste y se arrendaron por primera vez. Un recuadro explica qué te corresponde y el total por cobrar. Columnas: Inmueble, Contrato, Entregado, Tarea, Canon y Comisión. Cada fila tiene el botón **Cobrar**, o un texto en rojo con el motivo por el que no se puede cobrar."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo crear tu cuenta de cobro",
+      "pasos": [
+        "Entra por el menú Reportes › Mis reportes. Se abre en **Sin exportar**.",
+        "Revisa que estén todos tus reportes y que los valores sean correctos.",
+        "Marca la casilla de cada reporte que vas a cobrar, o la casilla de arriba para marcarlos todos.",
+        "Pulsa **Crear cuenta de cobro**.",
+        "Lee la confirmación: indica cuántos reportes incluye y el total. Pulsa **Crear cuenta**.",
+        "Verás «Cuenta de cobro … creada.». Los reportes pasan a **En cobro**."
+      ],
+      "nota": "Después de crear la cuenta no se puede cambiar lo que incluye. Si un valor está mal, pide a quien tiene el permiso que lo corrija antes de crearla."
+    },
+    {
+      "titulo": "Cómo descargar y enviar tu cuenta",
+      "pasos": [
+        "Pulsa el estado **Mis cuentas**.",
+        "En la fila de la cuenta pulsa **PDF** (o **Excel**). Espera a que termine «Generando PDF».",
+        "Envía el archivo a gerencia antes de la fecha límite."
+      ]
+    },
+    {
+      "titulo": "Cómo revisar qué incluye una cuenta",
+      "pasos": [
+        "En **Mis cuentas** pulsa **Ver**.",
+        "Se abre una ventana con el funcionario, el período, el total y la tabla de reportes incluidos.",
+        "Ciérrala con la X."
+      ]
+    },
+    {
+      "titulo": "Cómo saber si ya te pagaron",
+      "pasos": [
+        "En **Mis cuentas**, mira la columna Estado: **Pendiente** o **Pagada**.",
+        "También puedes entrar al estado **Pagados** para ver los reportes ya pagados y su total.",
+        "Lo que siga en **En cobro** está pendiente de pago."
+      ]
+    },
+    {
+      "titulo": "Cómo cobrar la comisión de un primer arriendo",
+      "pasos": [
+        "Pulsa el estado **Arriendos por cobrar**.",
+        "Busca el inmueble y pulsa **Cobrar**.",
+        "Confirma en la ventana «Cobrar comisión de arriendo» con el botón **Cobrar**.",
+        "Se crea un reporte que queda en **Sin exportar**. Inclúyelo en tu próxima cuenta de cobro."
+      ],
+      "nota": "El valor lo calcula el sistema con los datos del contrato; no se escribe a mano."
+    },
+    {
+      "titulo": "Cómo buscar un reporte",
+      "pasos": [
+        "Elige el estado donde debería estar.",
+        "Escribe el consecutivo, el tipo, la tarea o el inmueble, o elige fechas.",
+        "Pulsa **Filtrar**. Para ver todo otra vez, pulsa Limpiar filtros."
+      ]
+    }
+  ],
+  "consejos": [
+    "Crea tu cuenta cada semana, antes del día límite que muestra la pantalla, para que no quede marcada fuera de plazo.",
+    "Antes de crear la cuenta revisa uno por uno los valores: después ya no se pueden corregir.",
+    "Si te falta un reporte, revisa la tarea o el inmueble correspondiente y consulta con coordinación."
+  ],
+  "avisos": [
+    "Los reportes con la etiqueta **Fuera de plazo** se pueden cobrar, pero la cuenta queda marcada y así la ve quien paga.",
+    "«Algunos reportes ya están en otra cuenta de cobro o no te pertenecen.»: recarga la lista y vuelve a seleccionar.",
+    "«Tu usuario no tiene un id de empleado asociado.»: pide a un administrador que revise tu usuario.",
+    "En Arriendos por cobrar, si en lugar del botón aparece «El contrato no tiene canon.» u otro motivo, avísale a gerencia.",
+    "El panel no envía la cuenta por ti: debes descargarla y entregarla."
+  ],
+  "relacionados": ["cuentas-cobro", "reportes-consolidado", "comisiones-arriendo", "mis-reportes-avisos", "detalle-tarea"]
+}

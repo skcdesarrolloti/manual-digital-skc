@@ -1,0 +1,119 @@
+{
+  "titulo": "Simulador de ingreso neto",
+  "icono": "savings",
+  "ruta": "Menú › Herramientas › Simulador de ingreso neto",
+  "url": "?tab=simulador_ingreso_neto",
+  "resumen": "Calcula cuánto le queda al propietario cada mes después de la comisión, la garantía y los seguros, con las tarifas vigentes de la empresa. Con ese ingreso muestra el crédito preaprobado al que podría acceder para ponerse al día con servicios públicos, administración o reparaciones. El resultado se comparte por WhatsApp o en un PDF para el propietario.",
+  "quien": "La usan los consultores comerciales al asesorar propietarios. Necesitas que un administrador te active el menú Herramientas y, dentro de él, el Simulador de ingreso neto del propietario. Es una herramienta de consulta: nada de lo que escribes se guarda ni cambia contratos.",
+  "pantalla": [
+    {
+      "titulo": "Paso 1 · Propietario",
+      "texto": "Dos botones eligen el tipo: **Registrado en SuCasa** (lo buscas por documento y se cargan sus inmuebles) o **Aún no registrado** (escribes sus datos a mano). En el primer caso escribe la **Cédula o NIT del propietario** y pulsa **Buscar**. Debajo están los datos obligatorios: **Nombre completo**, **Cédula o NIT**, **Celular** y **Correo**. Un mensaje te cuenta qué se encontró, por ejemplo cuántos contratos entregados, por entregar e inmuebles registrados sin contrato tiene. Si el propietario ya tiene créditos aprobados vigentes, aparece una alerta que advierte que el crédito disponible será menor."
+    },
+    {
+      "titulo": "Paso 2 · Ingreso neto por inmueble",
+      "texto": "Cada inmueble es una tarjeta. Los contratos de un propietario registrado llegan ya llenos con su canon, la comisión de su mandato y sus coberturas; tú completas lo que falte. Con **Agregar inmueble** añades una tarjeta vacía y con la X de la tarjeta (Quitar inmueble) la eliminas."
+    },
+    {
+      "titulo": "Campos de cada inmueble",
+      "texto": "**Canon mensual**; **Duración del contrato** (en meses: define el plazo máximo del crédito); **Administración** (la comisión y la garantía se calculan sobre canon más administración); **Tasa de comisión** (llega con la tarifa vigente o la del mandato y se puede cambiar); **Tipo de garantía** (con aseguradora, póliza Berkley o póliza Seguros Mundial); **Aseguradora** (cuando eliges garantía con aseguradora); los interruptores **Aplicar garantía inmobiliaria**, **Incluir seguro de servicios públicos** y **El canon lleva IVA**; **Valor asegurado de servicios** y **Forma de pago del seguro** (1 pago de contado o hasta 12 cuotas), que aparecen cuando aplica el seguro; y **Otros descuentos** mensuales. Una nota bajo los campos muestra las tarifas que se están aplicando."
+    },
+    {
+      "titulo": "Resultado de cada inmueble",
+      "texto": "La tarjeta muestra el desglose: Canon mensual, (−) Comisión de administración, (−) Garantía inmobiliaria, (−) Póliza de servicios públicos, (−) Otros descuentos y, en contratos de propietarios registrados, (−) Ajuste al descuento mínimo cuando aplica. El pie de la tarjeta muestra el **Ingreso neto mensual** del inmueble. La sección desplegable **Lo que recibe mes a mes** enseña el neto de cada uno de los 12 meses, porque la póliza de servicios públicos se descuenta solo en los meses de sus cuotas."
+    },
+    {
+      "titulo": "Avisos dentro de la tarjeta",
+      "texto": "La tarjeta te avisa si la póliza de servicios públicos del contrato ya está pagada o cuántas cuotas le faltan; si el contrato no tiene fecha de inicio y no se puede saber si ya la pagó; si es un «Contrato por entregar» (debes escribir canon y administración); si es un «Inmueble registrado sin contrato ni mandato» (revísalo y quítalo si no está en arriendo); si la duración del contrato es menor al mínimo; y «Sin póliza de servicios públicos: este contrato no cumple las condiciones para la aprobación del crédito»."
+    },
+    {
+      "titulo": "Paso 3 · Lo que puede resolver con su crédito preaprobado",
+      "texto": "Pregunta si el propietario necesita ponerse al día con algún gasto del inmueble: botones **Sí, necesita** y **No por ahora**. Si eliges que sí, escribe cuánto necesita para servicios públicos, cuotas de administración, reparaciones y mantenimiento, u otros usos. Un mensaje indica si el crédito lo cubre todo y cuánto le sobra, o hasta dónde alcanza. En **Observaciones para el propietario** puedes escribir una nota opcional que sale en el PDF y en el mensaje."
+    },
+    {
+      "titulo": "Panel de resumen (a la derecha)",
+      "texto": "Muestra el **Ingreso neto mensual del propietario** (suma de todos sus inmuebles, promedio de 12 meses), el **Crédito preaprobado hasta**, y los renglones Inmuebles, Canon mensual, Descuentos promedio / mes, Plazo máximo estimado y Tasa de interés estimada con su fecha de actualización. Debajo están los botones **Ver PDF para el propietario** y **Copiar mensaje para WhatsApp**, y la aclaración de que son valores de referencia y no una aprobación."
+    },
+    {
+      "titulo": "Vista previa del PDF",
+      "texto": "**Ver PDF para el propietario** abre una ventana con la vista previa. El documento lleva el membrete, el ingreso neto y el crédito preaprobado, el detalle por inmueble, lo que recibe mes a mes, lo que puede resolver con el crédito (si lo llenaste), las condiciones para aprobar el crédito y el aviso de que no es una aprobación. Cierra con tu nombre, cargo, celular y correo. Desde ahí pulsas **Descargar PDF** o **Cerrar**."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo simular a un propietario que ya tiene contratos",
+      "pasos": [
+        "Entra por el menú Herramientas › Simulador de ingreso neto.",
+        "Deja elegido **Registrado en SuCasa**.",
+        "Escribe la cédula o el NIT (mínimo 4 caracteres) y pulsa **Buscar**.",
+        "Lee el mensaje con lo que se encontró y revisa que nombre, documento, celular y correo estén completos.",
+        "Revisa cada tarjeta de inmueble: canon, administración, garantía y seguro.",
+        "Completa lo que falte, por ejemplo el valor asegurado de servicios o el canon de un contrato por entregar.",
+        "Mira el ingreso neto y el crédito preaprobado en el panel de la derecha."
+      ]
+    },
+    {
+      "titulo": "Cómo simular a un propietario que aún no está registrado",
+      "pasos": [
+        "Pulsa **Aún no registrado**.",
+        "Escribe nombre completo, cédula o NIT, celular y correo.",
+        "Pulsa **Agregar inmueble**.",
+        "Escribe el canon mensual, la duración del contrato y la administración.",
+        "Elige el tipo de garantía y, si aplica, la aseguradora.",
+        "Activa **Incluir seguro de servicios públicos** si lo va a tomar; escribe el valor asegurado y elige la forma de pago.",
+        "Repite con **Agregar inmueble** si tiene más de uno."
+      ]
+    },
+    {
+      "titulo": "Cómo mostrarle al propietario lo que resuelve con el crédito",
+      "pasos": [
+        "En el paso 3 pregúntale si tiene algo pendiente con su inmueble.",
+        "Si responde que sí, pulsa **Sí, necesita**.",
+        "Escribe cuánto necesita en cada casilla (servicios, administración, reparaciones, otros).",
+        "Lee el mensaje de abajo: te dice si el crédito cubre todo o qué parte cubre."
+      ]
+    },
+    {
+      "titulo": "Cómo enviar el resultado por WhatsApp",
+      "pasos": [
+        "Con la simulación lista, pulsa **Copiar mensaje para WhatsApp**.",
+        "El botón cambia a «Mensaje copiado» por un momento.",
+        "Abre el chat del propietario en WhatsApp y pega el mensaje.",
+        "Revísalo antes de enviarlo: incluye cada inmueble con su canon y su neto, el ingreso neto mensual, el crédito preaprobado y la nota de que son valores de referencia."
+      ],
+      "nota": "El panel no envía el mensaje: solo lo copia para que tú lo pegues."
+    },
+    {
+      "titulo": "Cómo generar el PDF para el propietario",
+      "pasos": [
+        "Verifica que estén los cuatro datos del propietario y que cada inmueble tenga canon.",
+        "Pulsa **Ver PDF para el propietario** y espera la vista previa.",
+        "Revisa el documento en la ventana.",
+        "Pulsa **Descargar PDF** y envíalo o entrégalo al propietario."
+      ]
+    },
+    {
+      "titulo": "Cómo quitar un inmueble de la simulación",
+      "pasos": [
+        "Ubica la tarjeta del inmueble.",
+        "Pulsa la X de la esquina (Quitar inmueble).",
+        "El resumen se recalcula solo."
+      ]
+    }
+  ],
+  "consejos": [
+    "Todo se recalcula mientras escribes: prueba distintas formas de pago del seguro para mostrarle al propietario cómo cambia lo que recibe.",
+    "Abre **Lo que recibe mes a mes** para explicar por qué los primeros meses recibe menos cuando la póliza va en cuotas.",
+    "Si el propietario registrado trae inmuebles que no están en arriendo, quítalos para que el crédito no quede inflado.",
+    "Aclárale siempre que es una simulación: el crédito queda sujeto a estudio y aprobación."
+  ],
+  "avisos": [
+    "«No encontramos a este propietario…»: no tiene contratos ni está registrado. Usa **Aún no registrado** o agrega un inmueble.",
+    "«Agrega al menos un inmueble con su canon.», «Escribe el canon del inmueble N o quítalo.» y «El ingreso neto es $0: revisa el canon y los descuentos.» impiden copiar el mensaje o ver el PDF hasta corregir.",
+    "«Escribe el nombre / la cédula o NIT / el celular / el correo del propietario: es obligatorio y aparece en el PDF.» y «El correo del propietario no es válido.».",
+    "«Indica el valor asegurado de servicios públicos.»: activaste el seguro pero falta el valor asegurado.",
+    "La herramienta no registra nada: si cierras o recargas la página, la simulación se pierde.",
+    "Las tarifas y la tasa de interés las administra la empresa y pueden cambiar; la pantalla siempre muestra las vigentes."
+  ],
+  "relacionados": ["ganancia-ocasional", "calculadora-mercado", "mandatos", "cotizaciones", "estudios"]
+}

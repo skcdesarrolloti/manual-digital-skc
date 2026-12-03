@@ -1,0 +1,90 @@
+{
+  "titulo": "Costo-beneficio mantenimiento",
+  "icono": "balance",
+  "ruta": "Menú › Métricas › Mantenimiento › Costo-beneficio mantenimiento",
+  "url": "?tab=metricas_costo_beneficio",
+  "resumen": "Compara lo que la inmobiliaria gana por administración en las cotizaciones de mantenimiento aprobadas con lo que paga por las revisiones correctivas y preventivas. Sirve para saber si el proceso de mantenimiento deja beneficio y cuánto ingresa por cada peso gastado.",
+  "quien": "Gerencia, dirección y coordinación de mantenimiento. Necesitas la opción **Métricas › Costo-beneficio mantenimiento** en Permisos por cargo.",
+  "pantalla": [
+    {
+      "titulo": "Encabezado y botones",
+      "texto": "Título **Costo-beneficio mantenimiento**. A la derecha se indica la hora de los datos («Datos de las …»), el botón **Exportar mes a mes** (aparece cuando el periodo tiene varios meses) y **Actualizar**."
+    },
+    {
+      "titulo": "Pestañas de tipo",
+      "texto": "**General** (todo), **Correctiva** y **Preventiva**. Al cambiar de pestaña, toda la pantalla se recalcula solo con ese tipo de mantenimiento."
+    },
+    {
+      "titulo": "Periodo",
+      "texto": "**Mes actual**, **Por mes** (eliges el **Mes**), **Anual** (eliges el **Año**) y **Acumulado** (eliges **Desde** y **Hasta**)."
+    },
+    {
+      "titulo": "Resultado",
+      "texto": "Cuatro tarjetas. **Ingresos**: administración ganada y número de cotizaciones aprobadas, contadas en el mes de su fecha de respuesta. **Gastos**: pagos a funcionarios y número de reportes. **Beneficio neto**: ingresos menos gastos (rojo si es negativo). **Relación beneficio/costo**: «Por cada $1 de gasto ingresan $…»; en rojo si es menor que 1."
+    },
+    {
+      "titulo": "Composición del gasto",
+      "texto": "**Servicios** (revisiones y mantenimientos), **Transporte** (transporte de los reportes), **Pagado** (reportes ya pagados), **En cuenta de cobro** (cobrados, pendientes de pago) y **Sin cobrar** (aún no están en una cuenta de cobro). Debajo, una nota indica de qué funcionario son los gastos que se cuentan, cuántos reportes no corresponden a esta vista y qué registros no entran en ningún periodo por no tener fecha."
+    },
+    {
+      "titulo": "Ingresos y gastos mes a mes",
+      "texto": "Aparece en **Anual** y **Acumulado**. Es una gráfica de barras con ingresos y gastos de cada mes; pasa el cursor para ver las cifras y toca un mes para ver su detalle. Debajo está la tabla **Mes a mes** con **Cotizaciones aprobadas**, **Ingresos**, **Reportes**, **Gastos**, **Beneficio neto** y **Relación B/C**, con fila de Total. El nombre de cada mes también es un enlace a su detalle."
+    },
+    {
+      "titulo": "Gasto por funcionario y Gasto por tipo",
+      "texto": "**Gasto por funcionario**: reportes, servicios, transporte y total de cada funcionario. **Gasto por tipo**: reportes, total y **% del gasto** de cada tipo."
+    },
+    {
+      "titulo": "Detalle",
+      "texto": "Dos pestañas con su cantidad: **Ingresos** y **Gastos**, y un buscador por número, caso, inmueble o funcionario. **Ingresos** lista cada cotización con fecha de aprobación, caso, contrato, inmueble, tipo, **Valor total**, **Administración** y el botón **Ver caso**. **Gastos** lista cada reporte con fecha, caso, inmueble, funcionario, tipo, estado de pago (**Pagado**, **En cuenta de cobro** o **Sin cobrar**), **Servicio**, **Transporte** y **Total**."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo saber si el mantenimiento dejó beneficio en el mes",
+      "pasos": [
+        "Entra por **Métricas › Costo-beneficio mantenimiento**. Abre en **Mes actual** y en la pestaña **General**.",
+        "Mira **Beneficio neto**: verde es ganancia, rojo es pérdida.",
+        "Mira **Relación beneficio/costo**: si es menor que 1, se gastó más de lo que ingresó.",
+        "Cambia a **Correctiva** o **Preventiva** para ver cuál de las dos pesa más en el resultado."
+      ]
+    },
+    {
+      "titulo": "Cómo comparar varios meses",
+      "pasos": [
+        "Da clic en **Anual** y elige el año, o en **Acumulado** y elige **Desde** y **Hasta**.",
+        "Revisa la gráfica **Ingresos y gastos mes a mes** y la tabla **Mes a mes**.",
+        "Toca un mes (en la gráfica o en la tabla) para ver solo ese mes con su detalle."
+      ]
+    },
+    {
+      "titulo": "Cómo revisar el detalle y abrir un caso",
+      "pasos": [
+        "Baja a **Detalle**.",
+        "En **Ingresos** busca la cotización por número, caso o inmueble y da clic en **Ver caso** para abrir el caso.",
+        "En **Gastos** revisa cada reporte y su estado de pago."
+      ]
+    },
+    {
+      "titulo": "Cómo exportar",
+      "pasos": [
+        "Elige **Anual** o **Acumulado** para que haya varios meses.",
+        "Da clic en **Exportar mes a mes**.",
+        "Se descarga un archivo que abre en Excel con mes, cotizaciones aprobadas, ingresos, reportes, gastos, beneficio neto y relación beneficio/costo."
+      ],
+      "nota": "El botón no aparece cuando el periodo es un solo mes."
+    }
+  ],
+  "consejos": [
+    "Los gastos se cuentan en el mes de la fecha del reporte, esté o no pagado.",
+    "Los ingresos son la misma «administración ganada» que ves en Métricas › Cotizaciones.",
+    "Lee la nota bajo **Composición del gasto**: explica qué reportes se excluyen y qué registros no tienen fecha."
+  ],
+  "avisos": [
+    "«Cargando costo-beneficio…» mientras se consultan los datos.",
+    "«No se pudo cargar el costo-beneficio»: da clic en **Actualizar**.",
+    "«No hay gastos en este periodo»: no hay reportes con esos filtros.",
+    "«No entran en ningún periodo…»: hay cotizaciones aprobadas sin fecha de respuesta o reportes sin fecha; corrígelos para que cuenten."
+  ],
+  "relacionados": ["metricas-cotizaciones", "metricas-preventivas", "metricas-costo-entrega-recibo", "cotizaciones-mantenimiento", "reportes-administrativos-pendientes", "dashboard"]
+}

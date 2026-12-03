@@ -1,0 +1,189 @@
+{
+  "titulo": "Hoja de cierre de negocio",
+  "icono": "handshake",
+  "ruta": "Botón «Añadir cierre» del mandato del inmueble · Menú › Actividades Administrativas › Hojas de Cierre › Ver",
+  "url": "",
+  "resumen": "La hoja de cierre es el documento donde se dejan por escrito las condiciones de un negocio de arriendo antes de hacer el contrato: quiénes son las partes, cuánto se paga, qué documentos se entregaron y qué políticas se cumplen. Pasa por tres manos: quien la elabora, quien revisa los servicios públicos y quien la aprueba.",
+  "quien": "Añadir y editar hojas requiere los permisos de añadir y de editar hoja de cierre de negocio. La revisión de servicios antes de la ocupación y desistir el negocio están, por defecto, abiertos a todos los cargos. Aprobar o no aprobar es, por defecto, solo para cargos administradores. Quien recibe un aviso por correo o WhatsApp puede abrir la hoja con el botón del mensaje, sin iniciar sesión; ese enlace es personal y lo que guarde queda a su nombre.",
+  "pantalla": [
+    {
+      "titulo": "Paso 1: Datos del negocio",
+      "texto": "Es el formulario principal. Trae precargados los datos del mandato y se organiza en bloques: número de caso, tipo de inmueble, **Gestion** (siempre «Arriendo», bloqueada), destinación y condiciones del negocio; dirección y servicios públicos; propiedad horizontal y copropiedad con sus horarios; parqueadero y depósito; propietarios; arrendatario; mascotas, vehículos y personas; codeudores; y acuerdos. Cada campo trae un texto de ayuda. Los campos marcados «también en el mandato» actualizan el mandato al guardar."
+    },
+    {
+      "titulo": "Condiciones del negocio",
+      "texto": "**Canon**, **Administracion**, **¿El canon incluye iva?**, **Iva del canon** (solo aparece si el canon incluye IVA), **Meses de contrato**, **Porcentaje de comision**, **Incremento pactado**, **Derechos inmobiliarios** y **Dias de gracia**. Los valores van en pesos, por ejemplo 1.200.000. La administración vacía o en cero queda como «No aplica»."
+    },
+    {
+      "titulo": "Propietarios y participación",
+      "texto": "Hay un bloque por cada persona: el propietario principal y cada copropietario del mandato. De cada uno se pide tipo de persona, tipo y número de documento, nombre, correo, celular, representante legal si es empresa y su **Participación**. Los porcentajes deben sumar 100; el botón **Repartir en partes iguales** los calcula por ti."
+    },
+    {
+      "titulo": "Arrendatario",
+      "texto": "Tiene el buscador **Buscar arrendatario** (por nombre, documento o celular) y el botón **Crear arrendatario**. Al elegir uno se llenan sus datos y aparece la marca **Ficha registrada**. Los datos se pueden corregir en la hoja; al guardar se actualiza la ficha del arrendatario."
+    },
+    {
+      "titulo": "Codeudores",
+      "texto": "En **Número de codeudores** eliges Ninguno, 1, 2, 3 o 4. Por cada codeudor se abre un bloque con nombre, documento, correo, celular y dirección, todos obligatorios."
+    },
+    {
+      "titulo": "Paso 2: Lista de chequeo",
+      "texto": "Es la lista de documentos y requisitos del negocio. A cada ítem le marcas un estado (**Cumple**, **No cumple** o **No aplica**) y, si quieres, una observación. Varios ítems llegan con un estado sugerido según los datos del mandato y lo que escribiste en el paso 1; debajo dice «Sugerido: …» y de dónde sale. Lo que tú eliges a mano no se cambia."
+    },
+    {
+      "titulo": "Políticas del ítem",
+      "texto": "Los ítems que tienen políticas de la empresa muestran una guía debajo del estado: las políticas (con **Ver política** las lees completas), la **Regla** escrita y en qué estados hay que justificar. Si el ítem incumple, la guía se pone en rojo y aparece la casilla **Justificación de la excepción**."
+    },
+    {
+      "titulo": "Documentos",
+      "texto": "Los ítems que son documentos tienen el botón **Adjuntar**. Se aceptan PDF, imágenes, Word y Excel de hasta 10 MB; las fotos se comprimen solas. Los documentos del propietario se suben por cada propietario. Una barra con botones por actor (cada propietario, arrendatario, codeudores, inmueble, servicios públicos, copropiedad, aseguradora y adicionales) muestra cuántos archivos hay y cuántos ítems en Cumple no tienen archivo. Al final está **Documentos adicionales** para otros soportes."
+    },
+    {
+      "titulo": "Botones del formulario",
+      "texto": "**Siguiente: lista de chequeo** pasa del paso 1 al 2 (antes revisa que no falten campos obligatorios). **Anterior** regresa al paso 1. El botón final dice **Añadir hoja de cierre** cuando es nueva y **Guardar cambios** cuando editas."
+    },
+    {
+      "titulo": "Vista de la hoja (documento)",
+      "texto": "Es la hoja lista para leer e imprimir: membrete, resumen del negocio, datos del estudio y entrega, propietarios y participación, revisión de servicios públicos, **Lista de chequeo y documentos** con el conteo de cumple / no cumple / no aplica, y el cierre **Realizado por** con quién elaboró, verificó y autorizó, la fecha y su firma si está cargada. Arriba tiene los botones **Editar hoja**, **Revisar servicios**, **Ir a responder**, **Desistir negocio** e **Imprimir**, según el estado y tus permisos."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo añadir una hoja de cierre",
+      "pasos": [
+        "En la tarjeta del mandato del inmueble, da clic en **Añadir cierre**. Si no tienes sesión abierta en el panel, te la pide y luego vuelve a la hoja.",
+        "Revisa los datos que ya vienen llenos y completa las **condiciones del negocio**: canon, administración, IVA, meses, comisión e incremento.",
+        "Marca los servicios públicos del inmueble y escribe su número (NIC de la luz, póliza del agua, contrato del gas).",
+        "Responde si pertenece a propiedad horizontal. Si eliges Sí, completa la copropiedad, el administrador, el correo, el celular, las zonas sociales y los horarios de mudanza.",
+        "Responde las preguntas de parqueadero y depósito.",
+        "Completa los propietarios, el arrendatario, los codeudores y los acuerdos.",
+        "Da clic en **Siguiente: lista de chequeo**. Si falta algo, sale la lista «Revisa estos campos» con los nombres de lo que debes completar.",
+        "Marca el estado de cada ítem, adjunta los documentos y escribe las observaciones que hagan falta.",
+        "Da clic en **Añadir hoja de cierre**."
+      ],
+      "nota": "La hoja nueva queda en «En verificacion de servicios». Se avisa a los funcionarios encargados de la revisión de servicios y a ti te llega una copia con el botón Ver hoja de cierre."
+    },
+    {
+      "titulo": "Cómo elegir o crear el arrendatario",
+      "pasos": [
+        "En la sección **Arrendatario**, escribe en **Buscar arrendatario** el nombre, el documento o el celular.",
+        "Si aparece, da clic sobre él: sus datos se llenan solos.",
+        "Si no existe, da clic en **Crear arrendatario**. Se abre una ventana con sus datos.",
+        "Escribe el documento sin puntos ni espacios y completa los demás campos.",
+        "Da clic en **Registrar y usar en la hoja**.",
+        "Si el documento ya estaba registrado, no se crea otro: da clic en **Usar este arrendatario** y corrige sus datos en los campos de la hoja."
+      ],
+      "nota": "Al arrendatario nuevo le llega un correo de bienvenida con las instrucciones para entrar a su cuenta. Si la ventana dice «Revisa estos datos del arrendatario», corrige los campos que nombra (por ejemplo, celular solo con números o cumpleaños en fecha pasada)."
+    },
+    {
+      "titulo": "Cómo registrar copropietarios y repartir la participación",
+      "pasos": [
+        "En **Propietarios**, revisa el bloque del propietario principal y el de cada copropietario que trae el mandato.",
+        "Completa de cada uno el tipo de persona, documento, nombre, correo y celular. Si es empresa, escribe también el representante legal y su documento.",
+        "Escribe el porcentaje de cada uno en **Participación**, o da clic en **Repartir en partes iguales**.",
+        "Verifica que los porcentajes sumen 100. Si no suman, la hoja no deja continuar."
+      ],
+      "nota": "Los datos de los copropietarios son tan obligatorios como los del principal. Al guardar, los cambios pasan también al mandato, y un copropietario que no tenía ficha queda registrado como propietario."
+    },
+    {
+      "titulo": "Cómo llenar la lista de chequeo con políticas",
+      "pasos": [
+        "En el paso 2, revisa los estados sugeridos y cámbialos si no corresponden a la realidad.",
+        "En los demás ítems, elige **Cumple**, **No cumple** o **No aplica**.",
+        "Si marcas a mano un estado que incumple una política, se abre la ventana **Esta selección incumple una política** con el texto de la política.",
+        "Si te equivocaste, da clic en **Corregir selección** (o presiona Escape) y el ítem vuelve al estado anterior.",
+        "Si el negocio de verdad incumple, da clic en **Continuar con la excepción** y escribe la justificación, de al menos 10 caracteres."
+      ],
+      "nota": "Cuando el incumplimiento viene sugerido, la ventana no se abre, pero la casilla de justificación aparece en rojo y también es obligatoria. Quien aprueba verá todas las justificaciones en rojo al inicio de la hoja."
+    },
+    {
+      "titulo": "Cómo adjuntar los documentos y qué pasa si falta uno obligatorio",
+      "pasos": [
+        "En el ítem del documento, da clic en **Adjuntar** y elige el archivo. También puedes usar la barra de actores para ver solo los documentos de una persona.",
+        "Para quitar un archivo, da clic en el icono de eliminar y confirma. El archivo no se borra del todo: queda registrado quién y cuándo lo eliminó.",
+        "Si un documento obligatorio queda en **Cumple** sin archivo, aparece el aviso **Archivo obligatorio**: adjúntalo o escribe la razón en **Por qué no se adjunta ahora**.",
+        "Al guardar, si hay documentos en Cumple sin archivo, sale la lista **Hay documentos en «Cumple» sin archivo**. Da clic en **Revisar** para volver a ellos o en **Guardar sin esos archivos** para seguir."
+      ],
+      "nota": "Son obligatorios, entre otros: certificado de tradición, facturas de agua, energía y gas, autorización de mora, documentos del propietario, documentos de identidad y de existencia del arrendatario y los codeudores, certificación bancaria y cuota de la copropiedad, y el asegurable. Cuáles son obligatorios se define en Configuración › Configuración hoja de cierre. El mismo archivo no se puede subir dos veces en la misma casilla."
+    },
+    {
+      "titulo": "Cómo recuperar un borrador",
+      "pasos": [
+        "Mientras llenas la hoja o la revisión de servicios, lo que escribes se guarda solo en tu navegador, incluidas las filas de mascotas, vehículos y personas.",
+        "Si cierras la página o se vence la sesión, vuelve a abrir la misma hoja en el mismo computador y navegador.",
+        "Aparece el aviso **Hay un borrador sin guardar** con su fecha. Da clic en **Recuperar** para seguir donde ibas, o en **Descartar** para empezar de cero."
+      ],
+      "nota": "El borrador vive solo en ese navegador (no pasa a otro equipo) y se borra al guardar con éxito o a los 7 días. Mientras no elijas Recuperar o Descartar, lo nuevo que escribas no se guarda como borrador."
+    },
+    {
+      "titulo": "Cómo hacer la revisión de servicios públicos antes de la ocupación",
+      "pasos": [
+        "Abre la revisión con el botón **Realizar revisión de servicios** del aviso que te llegó, con **Revisar servicios** en la lista de Hojas de Cierre o desde la hoja.",
+        "Por cada servicio del inmueble, marca **Revisar este servicio**.",
+        "Escribe o confirma el número del servicio (NIC, póliza o contrato), el medidor y la **Fecha de corte**.",
+        "Elige el **Resultado en tiempo** (Al dia, 30 dias, 60 dias o Estado critico) y escribe el resultado en valores.",
+        "Da clic en **Registrar revisión**."
+      ],
+      "nota": "Debes marcar al menos un servicio. Al guardar, la hoja pasa a «Esperando respuesta», se avisa a quienes la aprueban y el propietario y los copropietarios reciben el resultado por correo y WhatsApp. La revisión se puede repetir mientras la hoja no esté aprobada."
+    },
+    {
+      "titulo": "Cómo aprobar o no aprobar una hoja",
+      "pasos": [
+        "Abre la hoja con el botón **Responder hoja de cierre** del aviso, o con **Responder** en la lista.",
+        "Si al inicio hay un bloque rojo **Incumple N políticas**, lee cada ítem, la política, la regla y la justificación. Los archivos obligatorios que faltan también salen en rojo.",
+        "Baja a **Responder la hoja de cierre** (o da clic en **Ir a responder**).",
+        "Escribe la **Observación**. Es obligatoria si no vas a aprobar: la recibe quien hizo la hoja para corregirla.",
+        "Da clic en **Aprobar** o en **No aprobar**.",
+        "Confirma el mensaje «¿Confirmas que la hoja queda aprobada / no aprobada? Se avisará a quien la hizo»."
+      ],
+      "nota": "Mientras no exista la revisión de servicios, la hoja muestra «Podrás aprobarla o no cuando se registre la revisión de servicios públicos». Una hoja Aprobada no admite otra respuesta; una No aprobada sí se puede volver a responder."
+    },
+    {
+      "titulo": "Cómo editar una hoja ya creada",
+      "pasos": [
+        "Abre la hoja con **Ver** y da clic en **Editar hoja**.",
+        "Cambia lo necesario en el paso 1 o en la lista de chequeo.",
+        "Da clic en **Guardar cambios**."
+      ],
+      "nota": "Si la hoja estaba Aprobada o No aprobada, el formulario muestra una advertencia: al guardar vuelve a «Esperando respuesta» y se avisa para aprobarla de nuevo. La revisión de servicios se conserva. Las hojas Realizadas (ya tienen contrato) y las Desistidas no se pueden editar."
+    },
+    {
+      "titulo": "Cómo desistir un negocio desde la hoja",
+      "pasos": [
+        "Abre la hoja con **Ver** y da clic en **Desistir negocio**. El botón aparece en los estados En verificación, Esperando respuesta, No aprobada y Aprobada, y solo si entraste con tu sesión del panel.",
+        "Elige el **Motivo** de la lista.",
+        "Escribe una **Observación** si quieres (va en el historial y en el aviso).",
+        "Lee lo que va a pasar y marca la casilla **Confirmo que el negocio se desistió. No se puede deshacer desde el panel.**",
+        "Da clic en **Desistir negocio**."
+      ],
+      "nota": "Al confirmar: la hoja queda Desistida, el contrato «No asignado» del negocio queda Desistido, el inmueble vuelve a En borrador para revisarlo y publicarlo de nuevo, el estudio de aseguradora se actualiza y el caso de entrega se cierra como Desistido. Si el motivo es «Cambio de inmueble», el estudio queda en Esperando respuesta para usarlo en otro inmueble. Una hoja que ya tiene contrato con número se desiste en Contratos de arrendamiento con Marcar desistido."
+    },
+    {
+      "titulo": "Cómo imprimir la hoja con firmas",
+      "pasos": [
+        "Abre la hoja con **Ver**.",
+        "Verifica al final el bloque **Realizado por**: quién elaboró, quién verificó los servicios y quién autorizó, con fecha y firma.",
+        "Da clic en **Imprimir**. El documento sale con membrete y pie de la empresa, sin botones ni formularios."
+      ],
+      "nota": "La firma de cada funcionario aparece solo si tiene su imagen de firma cargada en su ficha."
+    }
+  ],
+  "consejos": [
+    "Antes de pasar a la lista de chequeo, verifica en el paso 1 los servicios, la propiedad horizontal y el tipo de persona: de ahí salen muchas sugerencias de la lista.",
+    "Si vuelves al paso 1 y cambias un dato, las sugerencias que no tocaste se recalculan solas.",
+    "El término mínimo del contrato es de 12 meses: con menos, el ítem del término queda en No cumple y pide justificación.",
+    "No necesitas tener todos los archivos para guardar: puedes subirlos después desde la hoja o desde la carpeta de documentos del contrato.",
+    "Los archivos PDF e imágenes se pueden ver dentro de la misma hoja, sin descargarlos."
+  ],
+  "avisos": [
+    "Al crear la hoja: correo y WhatsApp a los funcionarios configurados en Notificaciones internas › Hoja de cierre creada, cada uno con su botón para hacer la revisión, y copia a quien la creó.",
+    "Al registrar la revisión de servicios: correo y WhatsApp al propietario y a los copropietarios con el resultado, y a los funcionarios de Notificaciones internas › Hoja de cierre por responder. Ese aviso dice cuántas excepciones tiene la hoja.",
+    "Al responder: correo y WhatsApp a los funcionarios de Notificaciones internas › Hoja de cierre respondida y a quien hizo la hoja. El correo lleva los documentos adjuntos hasta 15 MB; los que no caben se nombran en el correo y se ven en la hoja.",
+    "Al desistir desde la hoja: correo a Notificaciones internas › Negocio desistido y a quien hizo la hoja.",
+    "Editar una hoja no envía avisos, salvo que estuviera Aprobada o No aprobada.",
+    "Los enlaces de los avisos vencen: 30 días para revisar o responder y 180 días para ver. Si sale «El enlace no es válido o ya venció», pide uno nuevo o entra por el panel. Si el funcionario ya no está activo, su enlace deja de abrir.",
+    "Si la sesión se vence mientras guardas, sale «Tu sesión venció. Lo escrito quedó como borrador en este navegador»: inicia sesión y recupéralo.",
+    "Todos los cambios (creación, revisión, respuesta, desistimiento) quedan anotados en el historial del inmueble."
+  ],
+  "relacionados": ["hojas-cierre", "contratos-arrendamiento", "formulario-revision-servicios-publicos", "notificaciones", "configuracion", "gestor-organizacional", "historial-inmueble"]
+}

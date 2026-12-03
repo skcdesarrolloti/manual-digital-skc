@@ -1,0 +1,100 @@
+{
+  "titulo": "Casos",
+  "icono": "confirmation_number",
+  "ruta": "Menú › Métricas › Casos",
+  "url": "?tab=dashboard",
+  "resumen": "Es el tablero de indicadores de los casos. Muestra si los casos están al día, cuánta carga hay hoy y cuántos casos se crean y se cierran en el periodo que elijas, con el detalle por funcionario, por tema y por estado.",
+  "quien": "Lo usan coordinadores, directores y gerencia para hacer seguimiento al equipo. Necesitas la opción **Métricas › Casos** en Permisos por cargo.",
+  "pantalla": [
+    {
+      "titulo": "Encabezado y botones",
+      "texto": "Arriba a la derecha se indica la hora de los datos («Datos de las …»). **Exportar CSV** descarga la tabla de casos por funcionario. **Actualizar** vuelve a consultar los casos (los datos se guardan unos minutos para que la pantalla abra rápido)."
+    },
+    {
+      "titulo": "Cumplimiento casos al día",
+      "texto": "Tarjeta superior marcada como «Foto de Reportes · no cambia con los filtros». Muestra el porcentaje de casos de mantenimiento y preventivos de todos los funcionarios que están al día, con la etiqueta **✓ Cumple** o **✕ No cumple** frente al mínimo de 85 % y cuántos casos faltan por poner al día. Un caso está al día si se actualizó dentro del límite definido en Configurar Vencimientos. Al abrir **Ver por funcionario y por tema** salen dos tablas con Casos, Al día, Atrasados y Cumplimiento."
+    },
+    {
+      "titulo": "Filtros",
+      "texto": "**Periodo**: **Mes actual**, **Por mes** (eliges el mes), **Anual** (eliges el año) o **Acumulado** (eliges **Desde** y **Hasta**). Además puedes filtrar por **Tema**, **Departamento** y **Funcionario**. **Limpiar filtros** vuelve al mes actual sin filtros. El periodo solo afecta lo creado y cerrado; lo que se mide «hoy» no cambia con el periodo."
+    },
+    {
+      "titulo": "Lectura rápida",
+      "texto": "Frases que resumen la situación con un ícono: verde si va bien, reloj amarillo si requiere atención y rojo si hay un problema. Dice cuántos casos abiertos hay hoy y cuántos llevan más de 30 días, si la carga subió o bajó en el periodo, quién tiene más carga, cuál es el tema con más abiertos y cuántos casos están postergados."
+    },
+    {
+      "titulo": "Tarjetas de indicadores",
+      "texto": "**Casos creados**: los creados en el periodo. **Cerrados**: los cerrados en el periodo, sin importar cuándo se crearon. **Balance**: creados menos cerrados; positivo significa que entran más de los que salen. **Abiertos hoy**: nuevos y en proceso, de cualquier fecha. **Más de 30 días**: abiertos hoy con más de 30 días desde su creación. **Postergados hoy**: no cuentan como abiertos."
+    },
+    {
+      "titulo": "Gráficas",
+      "texto": "**Estado de los creados en el periodo**: una barra dividida por colores en Nuevos, En proceso, Postergados y Cerrados. **Antigüedad de los abiertos hoy**: barras de Hasta 7 días, 8 a 30 días, 31 a 90 días y Más de 90 días. **Casos creados**: barras por día (o por mes si el periodo es largo); la barra más alta muestra su número. **Estado por funcionario**: una barra por funcionario con los mismos colores. Pasa el cursor sobre cualquier barra para ver la cifra exacta."
+    },
+    {
+      "titulo": "Por estado administrativo",
+      "texto": "Tabla con cada estado administrativo, el número de casos creados en el periodo que lo tienen y su porcentaje."
+    },
+    {
+      "titulo": "Casos por funcionario",
+      "texto": "Tabla con una fila por funcionario: **Abiertos hoy**, **Más de 30 días**, **Creados**, **Nuevos**, **En proceso**, **Postergados**, **Cerrados** y **% cerrados**, con fila de Total. Las dos primeras columnas son de hoy; las demás, de los creados en el periodo. Un funcionario que ya no trabaja en la empresa aparece con la nota (retirado)."
+    },
+    {
+      "titulo": "Casos por tema",
+      "texto": "Tabla con cada tema y sus casos **Creados**, **Abiertos**, **Postergados** y **Cerrados** en el periodo, ordenada de mayor a menor."
+    },
+    {
+      "titulo": "Notas al pie",
+      "texto": "Explican cómo se cuenta: los casos no guardan fecha de cierre, así que «Cerrados» usa la última actualización del caso cerrado y la antigüedad se mide desde la creación. También avisa si hay casos de funcionarios que no están configurados en los filtros del panel o casos sin fecha de creación, que no se cuentan."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo revisar cómo va el mes",
+      "pasos": [
+        "Entra por **Métricas › Casos**. Abre en **Mes actual**.",
+        "Lee primero la **Lectura rápida**.",
+        "Mira la tarjeta **Balance**: si es positiva y roja, se están creando más casos de los que se cierran.",
+        "Mira **Más de 30 días**: son los casos que más urge mover.",
+        "Baja a **Casos por funcionario** para ver quién tiene más abiertos hoy."
+      ]
+    },
+    {
+      "titulo": "Cómo ver los indicadores de un solo funcionario",
+      "pasos": [
+        "En la tabla **Casos por funcionario** da clic en el nombre del funcionario, o elígelo en el filtro **Funcionario**.",
+        "Toda la pantalla (tarjetas, gráficas y tablas) se recalcula solo con sus casos.",
+        "Para quitar el filtro, da clic otra vez en su nombre o en **Limpiar filtros**."
+      ]
+    },
+    {
+      "titulo": "Cómo comparar un mes anterior o un rango de meses",
+      "pasos": [
+        "En **Periodo** da clic en **Por mes** y elige el mes, o en **Acumulado** y elige **Desde** y **Hasta**.",
+        "Para ver un año completo usa **Anual** y elige el año (del año en curso se cuenta hasta el mes actual).",
+        "Revisa la gráfica **Casos creados**: en periodos largos las barras son por mes."
+      ]
+    },
+    {
+      "titulo": "Cómo exportar la tabla por funcionario",
+      "pasos": [
+        "Deja aplicados el periodo y los filtros que necesitas.",
+        "Da clic en **Exportar CSV**.",
+        "Abre el archivo descargado con Excel."
+      ],
+      "nota": "El archivo trae las mismas columnas de la tabla Casos por funcionario para el periodo elegido."
+    }
+  ],
+  "consejos": [
+    "Los postergados no cuentan como abiertos: revísalos aparte para que no se queden olvidados.",
+    "Si acabas de cerrar o reasignar casos y no ves el cambio, da clic en **Actualizar**.",
+    "La tarjeta de cumplimiento de arriba es una foto general: no cambia aunque filtres por tema, departamento o funcionario.",
+    "Usa el filtro **Tema** junto con la tabla por funcionario para saber quién atiende más casos de un tema específico."
+  ],
+  "avisos": [
+    "Esta pantalla es solo de consulta: no modifica casos ni envía avisos.",
+    "Si el cumplimiento no está disponible aparece «Reportes no entregó este cumplimiento.»; el resto del tablero sigue funcionando.",
+    "Error «No tienes permiso para ver métricas.»: tu cargo no tiene esta opción.",
+    "Error «No se pudieron cargar las métricas de casos.»: da clic en **Actualizar** o intenta más tarde."
+  ],
+  "relacionados": ["abiertos", "mis-tickets", "postergados", "cerrados", "team", "due", "presupuestos-funcionarios", "mis-presupuestos"]
+}

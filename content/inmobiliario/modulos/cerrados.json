@@ -1,0 +1,113 @@
+{
+  "titulo": "Casos Cerrados",
+  "icono": "task_alt",
+  "ruta": "Menú › Gestión de Casos › Casos Cerrados",
+  "url": "?tab=cerrados",
+  "resumen": "Es el archivo de los casos que ya terminaron: los que están en estado Cerrado, Resuelto o Finalizado. Sirve para consultar qué se hizo en un caso, revisar su historial y, si hace falta, reabrirlo.",
+  "quien": "La ve quien tenga marcada la opción Casos cerrados en los permisos de su cargo. Para reabrir un caso se necesita además el permiso de activar casos, y para exportar a Excel el permiso de exportar casos.",
+  "pantalla": [
+    {
+      "titulo": "Pestañas por tema",
+      "texto": "Los casos cerrados se separan en las mismas pestañas de siempre: **Mantenimiento**, **Preventiva**, **Entrega**, **Recibo**, **Contractual**, **Servicios públicos**, **Contable** y **Certificaciones**. Al entrar, el sistema abre la primera pestaña que tenga casos cerrados."
+    },
+    {
+      "titulo": "Encabezado de la pestaña",
+      "texto": "Muestra el nombre del tema, la palabra **Cerrados** y, a la derecha, cuántos casos cerrados hay en esa pestaña. Aquí no hay tarjetas de indicadores."
+    },
+    {
+      "titulo": "Filtros de Mantenimiento",
+      "texto": "**Estado administrativo**, **Vista** (fijo en «Cerrados»), **Ordenar por**, **Funcionario**, **Inmueble SIMI**, **Contrato**, **# caso**, **Asunto**, **Arrendatario**, **Propietario**, **Barrio**, **Fecha** (desde – hasta), **Magnitud caso**, **Revisión**, **Perturbación**, **Cotización** (al elegir «Con cotización» aparecen **Fue enviada**, **Estado cotización** y **Financiamiento de cotización**), **Estado de actualización**, **Sin actualizar desde gestión**, **Tuvo seguimiento** y **Ejecutado por** (Inmobiliaria, Propietario, Arrendatario, Copropiedad, Externo o Sin definir). Botones: **Filtrar**, **Exportar Excel** y **Limpiar**."
+    },
+    {
+      "titulo": "Filtros de las demás pestañas",
+      "texto": "**Vista** (fijo en «Cerrados»), **Estado administrativo**, **Funcionario**, **Inmueble SIMI**, **Contrato**, **# caso**, **Asunto**, **Arrendatario**, **Propietario**, **Barrio**, **Ordenar por**, **Fecha**, **Sin actualizar desde gestión** y **Tuvo seguimiento**. En **Servicios públicos** se suma **Tipo de caso** (Solicitudes normales o Críticos (72 h)); en **Entrega**, **Número aseguradora** y **Consultor de entrega**; en **Preventiva**, los filtros de magnitud, revisión, perturbación, cotización, daños, estado de actualización y ejecutado por. Botones: **Filtrar** y **Limpiar**."
+    },
+    {
+      "titulo": "Tarjeta de cada caso",
+      "texto": "Muestra el número del caso, la etiqueta de magnitud, hace cuánto se creó, el tema, el título, el contrato, el inmueble SIMI, el inquilino o propietario, el funcionario que lo tenía a cargo (**Asignado**) y el **Estado**. También conserva las etiquetas de tiempo (**En ejec:** y **Sin act:**) y, en mantenimiento y preventiva, **Con Cotización** o **Sin Cotización**."
+    },
+    {
+      "titulo": "Botones de la tarjeta",
+      "texto": "**Ver Detalle** abre la ventana del caso con todo su historial, respuestas y adjuntos. **Activar caso** lo reabre para volver a gestionarlo."
+    },
+    {
+      "titulo": "Paginación",
+      "texto": "Al final de la lista: «Página X de Y | Total: N» y los botones para ir a la primera, anterior, siguiente y última página. Se muestran 10 casos por página."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo buscar un caso cerrado",
+      "pasos": [
+        "Entra a **Gestión de Casos › Casos Cerrados**.",
+        "Da clic en la pestaña del tema del caso.",
+        "Escribe el número en **# caso**, o filtra por **Contrato**, **Inmueble SIMI**, **Arrendatario** o **Propietario**.",
+        "Da clic en **Filtrar**.",
+        "Da clic en **Ver Detalle** para consultarlo."
+      ],
+      "nota": "Si no sabes de qué tema era, repite la búsqueda en las otras pestañas."
+    },
+    {
+      "titulo": "Cómo ver los casos cerrados en un periodo",
+      "pasos": [
+        "Abre la pestaña del tema.",
+        "En **Fecha**, elige la fecha **Desde** y la fecha **Hasta**.",
+        "Si quieres, elige también un **Funcionario**.",
+        "Da clic en **Filtrar**.",
+        "El número del encabezado te dice cuántos casos cumplen el filtro."
+      ]
+    },
+    {
+      "titulo": "Cómo consultar qué se hizo en un caso cerrado",
+      "pasos": [
+        "Ubica la tarjeta y da clic en **Ver Detalle**.",
+        "Lee la descripción y el historial: allí están las respuestas, notas, seguimientos y adjuntos.",
+        "Cierra la ventana al terminar."
+      ],
+      "nota": "La ventana del caso se explica en el módulo Detalle del caso."
+    },
+    {
+      "titulo": "Cómo reabrir un caso cerrado",
+      "pasos": [
+        "Ubica la tarjeta del caso.",
+        "Da clic en **Activar caso**.",
+        "En la ventana **Activar caso**, escribe en **Mensaje de activación** el motivo de la reapertura (es obligatorio).",
+        "Da clic en **Activar**.",
+        "Verás el aviso «Caso activado.» y el caso saldrá de esta lista."
+      ],
+      "nota": "El caso vuelve a Casos Abiertos en estado En proceso, y el motivo queda anotado en su historial con tu nombre y la fecha. Si el caso se cerró con un acta firmada, debes activarlo antes de poder registrar nuevas respuestas."
+    },
+    {
+      "titulo": "Cómo exportar a Excel los cerrados de mantenimiento",
+      "pasos": [
+        "Abre la pestaña **Mantenimiento**.",
+        "Aplica los filtros que necesites (por ejemplo, un rango de fechas).",
+        "Da clic en **Exportar Excel**.",
+        "El archivo se genera en una pestaña nueva del navegador."
+      ],
+      "nota": "Solo está disponible en la pestaña Mantenimiento y para los cargos con permiso de exportar."
+    },
+    {
+      "titulo": "Cómo ver quién ejecutó las reparaciones cerradas",
+      "pasos": [
+        "Abre la pestaña **Mantenimiento**.",
+        "En **Ejecutado por** elige **Inmobiliaria**, **Propietario**, **Arrendatario**, **Copropiedad**, **Externo** o **Sin definir**.",
+        "La lista se actualiza con los casos cerrados que ejecutó esa parte."
+      ]
+    }
+  ],
+  "consejos": [
+    "Antes de crear un caso nuevo por un problema que se repite, busca aquí si ya hubo uno igual para el mismo inmueble.",
+    "Reabre un caso solo si se trata del mismo asunto; si es un problema distinto, crea un caso nuevo.",
+    "Tus propios casos cerrados también los ves en Mis Casos, en la pestaña Cerrados.",
+    "Para revisar todo lo ocurrido en un inmueble, sin importar el caso, usa el Historial del inmueble."
+  ],
+  "avisos": [
+    "Aquí aparecen los casos en estado Cerrado, Resuelto o Finalizado.",
+    "Si no tienes permiso para activar, verás «No tienes permiso para activar casos.»",
+    "Si el caso tiene un acta pendiente de firma, el sistema no deja cambiar su proceso hasta que se firme o se anule el acta.",
+    "Activar un caso no envía correos ni WhatsApp; solo deja el registro en el historial del caso.",
+    "Si no hay resultados verás «No se encontraron casos.»"
+  ],
+  "relacionados": ["detalle-caso", "abiertos", "mis-tickets", "postergados", "actas-satisfaccion", "historial-inmueble", "dashboard"]
+}

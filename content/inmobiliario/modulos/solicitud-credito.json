@@ -1,0 +1,90 @@
+{
+  "titulo": "Solicitud de crédito",
+  "icono": "payments",
+  "ruta": "Barra superior › Solicitud de crédito",
+  "url": "",
+  "resumen": "Es el botón de la barra superior para registrar lo que pide un propietario cuando quiere un crédito y no viene de una cotización. Solo deja la solicitud anotada en estado pendiente: todavía no se aprueba nada. Después un analista la estudia y la aprueba o rechaza en el liquidador de créditos.",
+  "quien": "Funcionarios con el permiso de **crear créditos manuales**. Si no lo tienes, el botón **Solicitud de crédito** no aparece en la barra superior.",
+  "pantalla": [
+    {
+      "titulo": "Botón de la barra superior",
+      "texto": "El botón **Solicitud de crédito** está arriba, en la barra del panel, y se puede usar desde cualquier pantalla. Al dar clic abre la ventana **Nueva solicitud de crédito**."
+    },
+    {
+      "titulo": "Paso 1: ¿Para quién es el crédito?",
+      "texto": "Opciones **Propietario**, **Arrendatario**, **Codeudor**, **Externo** y **Funcionario**. Por ahora solo está habilitado **Propietario**; las demás aparecen apagadas con la etiqueta **Próximamente**."
+    },
+    {
+      "titulo": "Paso 2: Documento o nombre del propietario",
+      "texto": "Campo **Cédula, NIT o nombre** y botón **Buscar**. Con el documento, el sistema encuentra los contratos de arrendamiento donde esa persona es propietaria (aunque sean varios propietarios). Con el nombre, muestra las personas que coinciden para que elijas una. Debajo aparece un recuadro con el **Cupo preaprobado por verificar** y el **Plazo máximo**."
+    },
+    {
+      "titulo": "Paso 3: Datos de la solicitud",
+      "texto": "Aparece después de encontrar al propietario. Tiene **Valor solicitado**, **Plazo solicitado (meses)** y **Destinación** (Servicios públicos, Cuotas de administración, Reparaciones y mantenimiento o Libre inversión). Debajo hay una explicación de qué ingreso se toma y quién firma según la destinación, y el aviso de que los valores son de referencia."
+    },
+    {
+      "titulo": "Guías de cada paso",
+      "texto": "Cada paso tiene un desplegable **Guía: ¿qué significa cada dato?** que explica qué escribir, qué encuentra la búsqueda, qué es el cupo preaprobado y qué pasa al registrar."
+    },
+    {
+      "titulo": "Botón «Registrar solicitud» y confirmación",
+      "texto": "Al registrar aparece la ventana **Solicitud registrada** con el número del crédito y dos botones: **Ver solicitud** (abre el liquidador) y **Cerrar**."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo buscar al propietario",
+      "pasos": [
+        "Da clic en **Solicitud de crédito** en la barra superior.",
+        "Deja marcado **Propietario** en **¿Para quién es el crédito?**.",
+        "En **Cédula, NIT o nombre** escribe el documento (con o sin puntos) o el nombre del propietario. Necesitas mínimo 4 números o 3 letras.",
+        "Da clic en **Buscar**.",
+        "Si buscaste por nombre y hay varias personas, verás «Encontramos N propietarios con ese nombre: elige uno». Da clic en la persona correcta.",
+        "El sistema carga sus contratos y deja como principal el de vigencia más larga."
+      ],
+      "nota": "Solo se encuentran propietarios con contratos en estado Entregado o Por entregar. Si no aparece, revisa el número: el mensaje será «No encontramos contratos Entregado o Por entregar donde este documento sea de un propietario»."
+    },
+    {
+      "titulo": "Cómo leer el cupo preaprobado antes de registrar",
+      "pasos": [
+        "Después de buscar, mira el recuadro que aparece debajo del documento.",
+        "**Cupo preaprobado por verificar** es el valor máximo de referencia que se puede solicitar, calculado con todos los contratos del propietario. Si ya tiene créditos vigentes, muestra lo que le queda disponible.",
+        "**Plazo máximo** son los meses máximos según la vigencia de sus contratos. Si dice **Sin cuotas** el recuadro se pone rojo: sus contratos no dan plazo.",
+        "Usa estos dos datos para orientar al propietario sobre cuánto y a cuántos meses puede pedir."
+      ],
+      "nota": "Son valores de referencia: no son una aprobación ni un compromiso de desembolso. El crédito queda sujeto a estudio, verificación y aprobación. Si quieres mostrarle al propietario la cuota y el plan de pagos antes de registrar, usa el **Simulador de crédito** del menú Herramientas."
+    },
+    {
+      "titulo": "Cómo registrar la solicitud",
+      "pasos": [
+        "En **Valor solicitado** escribe cuánto pide el propietario.",
+        "En **Plazo solicitado (meses)** escribe en cuántos meses quiere pagar. No puede superar el plazo máximo del recuadro.",
+        "En **Destinación** elige para qué es el dinero.",
+        "Lee la explicación que aparece debajo: en un crédito del inmueble (servicios públicos, cuotas de administración o reparaciones) se toma el 100 % del ingreso neto del contrato y firman **todos los copropietarios**; en **Libre inversión** se toma solo la participación de la persona y firma **solo ella**.",
+        "Da clic en **Registrar solicitud**.",
+        "En la ventana **Solicitud registrada** da clic en **Ver solicitud** si vas a estudiarla tú, o en **Cerrar**."
+      ],
+      "nota": "Si los contratos no dan cuotas porque la fecha de fin está desactualizada (por ejemplo, el contrato fue renovado), el sistema deja registrar hasta un tope de meses y avisa que el analista revisará la fecha fin en el liquidador."
+    },
+    {
+      "titulo": "Qué pasa después de registrar",
+      "pasos": [
+        "La solicitud queda en estado **Pendiente** y aparece en **Menú › Actividades Administrativas › Créditos › Propietarios** con origen **Manual**.",
+        "El analista la abre en el liquidador, revisa contrato, ingreso, políticas y cobertura, y la aprueba o la rechaza.",
+        "Si se aprueba, el propietario firma el pagaré desde un enlace y luego recibe la carta de aprobación con el plan de pagos."
+      ]
+    }
+  ],
+  "consejos": [
+    "Busca por documento siempre que lo tengas: es más exacto que el nombre.",
+    "Registra lo que el propietario pidió, aunque creas que no cumple: el estudio y la decisión son del analista.",
+    "Si el plazo te sale en rojo con «El plazo máximo es de N cuotas… Corrige el plazo», baja los meses hasta ese máximo para poder registrar."
+  ],
+  "avisos": [
+    "Al registrar, el propietario puede recibir un correo y un WhatsApp que confirman la solicitud (valor, plazo, destinación y contrato) y que aclaran que queda sujeta a estudio. Depende de la configuración de créditos.",
+    "Los funcionarios configurados en las notificaciones internas de créditos reciben el aviso de la nueva solicitud.",
+    "Las solicitudes sin decidir aparecen en el calendario de pendientes como **Solicitudes de crédito**.",
+    "Errores comunes: «Busca al propietario por documento», «Escribe el valor solicitado», «Escribe el plazo solicitado en meses» y «El plazo supera el máximo de N cuotas»."
+  ],
+  "relacionados": ["credito-propietario", "simulador-credito", "simulador-ingreso-neto", "primeros-pasos"]
+}

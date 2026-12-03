@@ -1,0 +1,101 @@
+{
+  "titulo": "Tareas postergadas",
+  "icono": "hourglass_empty",
+  "ruta": "Actividades comerciales › Gestión de tareas › Tareas Postergadas",
+  "url": "?tab=postergados",
+  "resumen": "Lista las tareas comerciales que están en pausa hasta una fecha. Sirve para saber cuáles se pausaron, por qué, hasta cuándo, y para retomarlas antes si hace falta. Cada tarea postergada vuelve sola a gestión el día programado.",
+  "quien": "Funcionarios con la vista Tareas postergadas habilitada. Con alcance de todo el equipo ves las de todos y puedes filtrar por responsable; si tu cargo solo ve lo suyo, salen únicamente tus tareas. Tus propias postergadas también están en Mis tareas, pestaña Postergadas.",
+  "pantalla": [
+    {
+      "titulo": "Encabezado de la página",
+      "texto": "Muestra el título **Tareas Comerciales Postergadas** con la descripción «Gestiones pausadas que deben retomarse posteriormente», la fecha y el botón **Exportar Vista** (si tienes permiso para exportar tareas)."
+    },
+    {
+      "titulo": "Embudo de Tareas por Estado",
+      "texto": "Tiene los estados de esta etapa con su contador: **Postergado** (la oportunidad permanece pausada hasta una nueva gestión) y **Aplazado** (la gestión se movió temporalmente a una fecha posterior; es un estado de tareas antiguas). **Todos** muestra el total. Solo aparecen los estados que tienen tareas."
+    },
+    {
+      "titulo": "Filtros Operativos de Tareas",
+      "texto": "Los mismos de las demás listas: **Búsqueda rápida**, **ID Tarea**, **Responsable** (solo con alcance de todo el equipo), **Tema de ayuda**, **Tipo Gestión**, **Zona / Barrio** y, en **Opciones Avanzadas**, **Solicitante**, **Correo**, **Celular**, **Fecha Desde** y **Fecha Hasta**. **Aplicar Filtros** busca y **Restablecer** limpia. El filtro **Semáforo SLA** no tiene efecto aquí porque las postergadas no cuentan plazo."
+    },
+    {
+      "titulo": "Tabla y columnas",
+      "texto": "Columnas: **ID / Código**, **Tarea & Solicitante**, **Responsable**, **Inmueble / Zona**, **Estado comercial**, **Semáforo de Tiempo** y **Acciones** (WhatsApp al cliente y abrir el detalle). Encima están **Ordenar**, **Actualizar vista** y **Exportar CSV**; abajo, la paginación de 24 tareas por página."
+    },
+    {
+      "titulo": "Semáforo de las postergadas",
+      "texto": "En vez de días de atención muestra hasta cuándo está en pausa: **Hasta dd/mm/aaaa** y una etiqueta con lo que falta (**Faltan N días**, **Mañana** u **Hoy**). La barra se va llenando durante el último mes antes de la fecha. Si dice **Sin fecha para retomar**, es una tarea que se postergó antes de que existiera la fecha obligatoria."
+    },
+    {
+      "titulo": "Orden de la lista",
+      "texto": "Por defecto salen por **Actividad más reciente**. En **Ordenar** puedes elegir **Próximas a retomar** (primero las que vuelven más pronto; las que no tienen fecha van al final), **Más tiempo sin actividad**, **Creadas: más recientes primero** o **Creadas: más antiguas primero**."
+    },
+    {
+      "titulo": "Cómo vuelve una tarea a gestión",
+      "texto": "De dos formas. Automática: el día de la fecha para retomar, a las 7:00 a. m. hora de Colombia (si es domingo o festivo, el siguiente día hábil), la tarea pasa sola al estado **Nuevo**, queda una nota interna en su historial y le llega un correo a su responsable. Manual: cualquier persona con permiso abre la tarea y usa **Activar**, eligiendo el estado con el que retoma."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo ver qué tareas están por volver",
+      "pasos": [
+        "Entra a **Actividades comerciales › Gestión de tareas › Tareas Postergadas**.",
+        "En **Ordenar** elige **Próximas a retomar**.",
+        "Lee en el semáforo la fecha (**Hasta…**) y lo que falta (**Hoy**, **Mañana**, **Faltan N días**).",
+        "Abre la tarea para leer en el historial el motivo de la postergación."
+      ],
+      "nota": "Las postergadas también aparecen en el Calendario de vencimientos, en el día en que se retoman."
+    },
+    {
+      "titulo": "Cómo retomar una tarea antes de la fecha",
+      "pasos": [
+        "Abre la tarea dando clic en su asunto.",
+        "En **Gestión Operativa** da clic en **Activar**.",
+        "Elige el **Estado comercial** con el que retoma (por defecto **Nuevo**) y escribe el **Motivo / Observaciones**.",
+        "Da clic en **Activar tarea ahora**.",
+        "La tarea sale de esta lista, vuelve a Tareas abiertas y se borra su fecha para retomar."
+      ],
+      "nota": "Al activarla, el cliente recibe el motivo por correo y WhatsApp, y se avisa a los funcionarios marcados en Notificaciones internas."
+    },
+    {
+      "titulo": "Cómo postergar una tarea (se hace desde la tarea)",
+      "pasos": [
+        "Abre la tarea desde Mis tareas o Tareas abiertas.",
+        "En **Gestión Operativa** da clic en **Postergar**.",
+        "Elige la fecha en **Retomar la tarea el** (cualquier día desde mañana) y escribe el motivo.",
+        "Da clic en **Postergar tarea**. La tarea pasa a esta lista con el estado Postergado."
+      ],
+      "nota": "El paso a paso completo, con lo que recibe el cliente, está en el módulo de la ventana de detalle de la tarea."
+    },
+    {
+      "titulo": "Cómo revisar las postergadas de un consultor",
+      "pasos": [
+        "Elige al consultor en el filtro **Responsable** y da clic en **Aplicar Filtros**.",
+        "Ordena por **Próximas a retomar** para ver cuándo le van a regresar.",
+        "Si alguna lleva demasiado tiempo en pausa, ábrela y deja un **Seguimiento** para que el consultor la revise."
+      ],
+      "nota": "El filtro Responsable solo aparece si tu cargo ve las tareas de todo el equipo."
+    },
+    {
+      "titulo": "Cómo exportar la lista",
+      "pasos": [
+        "Aplica filtros y orden.",
+        "Da clic en **Exportar Vista** o en el ícono **Exportar CSV**.",
+        "Abre el archivo descargado en Excel."
+      ],
+      "nota": "Solo se exportan las filas de la página que estás viendo."
+    }
+  ],
+  "consejos": [
+    "Posterga solo cuando de verdad no hay nada que hacer hasta una fecha (el cliente viaja, el inmueble se desocupa después…). Mientras está postergada, la tarea no cuenta plazo.",
+    "Escribe un motivo claro: el cliente lo recibe tal cual por correo y WhatsApp.",
+    "Elige una fecha realista: ese día la tarea vuelve a Nuevo y empieza a contar su plazo otra vez."
+  ],
+  "avisos": [
+    "El día programado a las 7:00 a. m. (día hábil) la tarea vuelve sola a **Nuevo**, con una nota interna y un correo a su responsable.",
+    "Al postergar, el cliente recibe correo y WhatsApp con el motivo y la fecha en que se retoma; también se avisa a los funcionarios de Notificaciones internas y al responsable si la postergó otra persona.",
+    "Al activar, el cliente recibe correo y WhatsApp con el motivo.",
+    "Mientras la tarea está postergada el cliente puede seguir viendo su tarea con su enlace."
+  ],
+  "relacionados": ["detalle-tarea", "mis-tickets", "abiertos", "cerrados", "calendario-due"]
+}

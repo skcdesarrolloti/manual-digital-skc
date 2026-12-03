@@ -1,0 +1,141 @@
+{
+  "titulo": "Mis precaptaciones",
+  "icono": "add_home_work",
+  "ruta": "Actividades comerciales › Mi portafolio › Mis precaptaciones",
+  "url": "?tab=precaptacion&subtab=mias",
+  "resumen": "Es tu bandeja de trabajo de precaptaciones: solo las que están a tu cargo. Desde aquí llamas a cada contacto, registras el resultado de la llamada, programas la siguiente y creas la tarea comercial cuando la oportunidad lo merece.",
+  "quien": "Quien tiene habilitada la vista Precaptación. Para registrar resultados necesitas el permiso «Editar resultados de precaptación» y para convertirlas en tarea, «Crear tarea desde precaptación». Sin esos permisos solo puedes consultar.",
+  "pantalla": [
+    {
+      "titulo": "Encabezado",
+      "texto": "Título Mis precaptaciones, una etiqueta con el total y el botón **↓ Exportar CSV**, que descarga el listado con los filtros que tengas puestos."
+    },
+    {
+      "titulo": "Tarjetas de resumen",
+      "texto": "Cuatro tarjetas: **Total precaptaciones**, **Sin información / Pendientes** (las que faltan por depurar, con su porcentaje), **Duplicadas identificadas** y **Conversión a tarea** (porcentaje y cuántas tienen tarea)."
+    },
+    {
+      "titulo": "Pestañas por estado del contacto",
+      "texto": "Botones con su conteo: **Todos**, **Por llamar**, **No contestó**, **Contactado**, **En seguimiento**, **Pendiente de crear tarea**, **Cerrada** y **Convertida a tarea**. Un clic filtra la tabla. Debajo, el desplegable **¿Qué significa cada estado?** explica cada uno."
+    },
+    {
+      "titulo": "Filtros",
+      "texto": "A la vista: **Buscar** (contacto, dirección, barrio, referencia o tarea), **Estado del contacto**, **Agenda de llamadas** (Llamadas programadas, vencidas, de hoy o por vencer en 24 horas), **Tipo de inmueble** y **Barrio**. Con **Más filtros** se abren: fechas Desde / Hasta, **Celular**, **Tarea** (número), **Contactado?**, **¿Merece tarea?**, **¿Tiene tarea?**, **Ruta** y **Categoría**. Botones **Filtrar** y **Limpiar filtros**; al lado se indica cuántos filtros están activos."
+    },
+    {
+      "titulo": "Tabla",
+      "texto": "Columnas: **Acciones**, **Evidencia** (miniatura de la foto; clic para verla en grande y pasar entre fotos), **Fechas** (Registro y Última respuesta), **Barrio**, **Tipo de inmueble**, **Categoría**, **Contacto / Resultado** (estado, «Llamadas: N · Sin respuesta: N/3», la próxima llamada y el último resultado), **Razón / Detalle** y **Tarea**. Arriba eliges **Filas por página** (10, 25, 50 o 100) y abajo está la paginación."
+    },
+    {
+      "titulo": "Botones de cada fila",
+      "texto": "**Detalles** abre toda la información y el historial. **Editar** abre el formulario para registrar el resultado (desaparece cuando la precaptación está cerrada o ya tiene tarea). **Crear tarea** aparece solo cuando el estado es Pendiente de crear tarea."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Registrar el resultado de una llamada",
+      "pasos": [
+        "Busca la precaptación (por ejemplo en la pestaña **Por llamar**) y pulsa **Editar**.",
+        "En **Tipo de gestión** deja «Llamada realizada».",
+        "Corrige si hace falta el **Contacto**, el **Correo** y el **Celular**.",
+        "Elige la **Razón** y escribe en **Resultado** lo que pasó en la llamada (es obligatorio).",
+        "En **Resultado del contacto** elige **Contestó** o **No contestó**.",
+        "En **¿Merece tarea o seguir llamando?** elige Si, No o Seguir llamando, según el caso.",
+        "Pulsa **Guardar respuesta**. Verás el aviso «Guardado» y la fila se actualiza con el nuevo estado."
+      ],
+      "nota": "Guardar una gestión no significa que la persona haya contestado: por eso el resultado del contacto se elige aparte."
+    },
+    {
+      "titulo": "Cuando el contacto no contestó",
+      "pasos": [
+        "En **Resultado del contacto** elige **No contestó**: el sistema deja la opción en Seguir llamando.",
+        "Programa la **Próxima llamada** con fecha y hora futuras.",
+        "Guarda. La precaptación pasa a «No contestó» y suma un intento sin respuesta (lo ves como «Sin respuesta: 1/3»)."
+      ],
+      "nota": "Al tercer intento seguido sin respuesta, la precaptación se cierra automáticamente con el motivo «Sin contacto: 3 intentos agotados». Si la persona contesta en algún intento, el contador de sin respuesta vuelve a cero."
+    },
+    {
+      "titulo": "Dejar una precaptación en seguimiento",
+      "pasos": [
+        "Registra la llamada con **Contestó**.",
+        "En **¿Merece tarea o seguir llamando?** elige **Seguir llamando**.",
+        "Indica la **Próxima llamada** (obligatoria, con fecha y hora futuras).",
+        "Guarda. Queda «En seguimiento» y la llamada aparece en tu agenda y en los pendientes de Inicio."
+      ]
+    },
+    {
+      "titulo": "Descartar una oportunidad (No merece tarea)",
+      "pasos": [
+        "Registra la llamada con **Contestó** y elige **No**.",
+        "Aparece **Motivo de cierre**, obligatorio: No interesado, Teléfono inválido, Duplicada, Sin información u Otro.",
+        "Guarda. La precaptación queda **Cerrada** y ya no se puede editar."
+      ],
+      "nota": "Si la precaptación es de origen Club PPH, antes de guardar el sistema pide «Confirmar puntos PPH»: al marcar No con el contacto contestado se registran al aliado los puntos por inmueble no efectivo, una sola vez. Si aún vas a insistir, usa Seguir llamando."
+    },
+    {
+      "titulo": "Crear la tarea comercial desde la precaptación",
+      "pasos": [
+        "Registra la llamada con **Contestó** y elige **Si** en ¿Merece tarea…? Aparece **Asignar a** para escoger al responsable.",
+        "Al guardar se abre el formulario **Crear tarea comercial**. Si lo cierras con **Continuar después**, la precaptación queda en «Pendiente de crear tarea» y tendrás el botón **Crear tarea** en su fila.",
+        "Revisa **Asignar a**. El nombre, correo y celular del solicitante vienen de la precaptación y no se cambian aquí.",
+        "Elige **País / indicativo**, **Tipo de inmueble** y **Destinación**. La prioridad (Prioridad comercial), el tema (Captación) y el medio (el origen de la precaptación) vienen fijos.",
+        "Ajusta el **Asunto** y el **Resumen**: vienen sugeridos con el tipo de inmueble, la dirección, el barrio y el origen.",
+        "Pulsa **Crear tarea comercial**. Verás «Tarea creada» y la tarea se abre en otra pestaña."
+      ],
+      "nota": "La precaptación pasa a «Convertida a tarea» y su gestión continúa desde la tarea. Solo quien tiene el permiso de crear tareas ve la opción Si."
+    },
+    {
+      "titulo": "Corregir datos sin gastar un intento",
+      "pasos": [
+        "Pulsa **Editar**.",
+        "En **Tipo de gestión** elige «Actualizar datos (no consume intento)».",
+        "Corrige contacto, correo o celular, y describe el cambio en **Resultado**.",
+        "Deja **Resultado del contacto** en «Sin llamada realizada» y guarda."
+      ],
+      "nota": "Una actualización de datos conserva el estado, el resultado de la última llamada y la cita programada."
+    },
+    {
+      "titulo": "Ver los detalles y el historial de gestión",
+      "pasos": [
+        "Pulsa **Detalles** en la fila.",
+        "Arriba ves la foto, el contacto, la dirección y el estado.",
+        "Debajo, tres bloques: **Inmueble y ubicación**, **Información de contacto** y **Gestión comercial** (fechas, captador, responsable de llamadas, llamadas registradas, intentos sin respuesta, motivo de cierre, estado de la tarea, etc.).",
+        "Al final, **Historial de gestiones**: cada gestión con fecha, tipo, ciclo, quién la hizo, si contestó, la decisión, la razón, el resultado y la próxima llamada.",
+        "Cierra con **Cerrar**."
+      ],
+      "nota": "Si dice «No hay gestiones confirmadas en este módulo. El estado anterior es histórico y debe verificarse», es un registro antiguo: confírmalo con una llamada."
+    },
+    {
+      "titulo": "Ver las llamadas que tienes para hoy o vencidas",
+      "pasos": [
+        "En **Agenda de llamadas** elige «Llamadas de hoy», «Llamadas vencidas» o «Por vencer en 24 horas».",
+        "Pulsa **Filtrar**.",
+        "Atiende primero las vencidas."
+      ]
+    },
+    {
+      "titulo": "Exportar tu listado",
+      "pasos": [
+        "Aplica los filtros que necesites.",
+        "Pulsa **↓ Exportar CSV**. Se descarga un archivo con las precaptaciones filtradas, que puedes abrir en Excel."
+      ]
+    }
+  ],
+  "consejos": [
+    "Trabaja en orden: Por llamar, No contestó (con llamada vencida) y En seguimiento.",
+    "Programa siempre la próxima llamada con una hora realista: el sistema te la recordará en Inicio y en el calendario.",
+    "Escribe en Resultado todo lo que te dijeron; es lo que verá quien reciba la tarea.",
+    "Una precaptación cerrada solo la puede reabrir un administrador, con un motivo."
+  ],
+  "avisos": [
+    "En Inicio, el bloque de precaptaciones muestra tus Por llamar, Sin respuesta, Llamadas vencidas y Tareas por crear; si tienes llamadas vencidas, al entrar se abre el aviso de pendientes.",
+    "Las llamadas con próxima fecha programada aparecen en el calendario comercial.",
+    "Al crear la tarea, el responsable recibe el correo de nueva tarea asignada y el contacto recibe la confirmación por correo y WhatsApp (si tiene esos datos y no bloqueó el canal), igual que una tarea creada desde Llamadas.",
+    "«Otra gestión se guardó mientras editabas. Recarga el listado antes de continuar»: alguien más actualizó el mismo registro; recarga y vuelve a intentarlo.",
+    "«Confirma el contacto antes de crear una tarea»: no puedes marcar Si si el contacto no contestó.",
+    "«La próxima llamada debe tener una fecha y hora futuras» y «Programa la próxima llamada para continuar el seguimiento».",
+    "«El registro está cerrado. Un administrador debe reabrirlo antes de registrar llamadas».",
+    "«Esta precaptación ya tiene una tarea y no se puede editar»."
+  ],
+  "relacionados": ["precaptacion-registrar", "precaptacion-listado", "detalle-tarea", "mis-tickets", "inicio", "calendario-mine", "club-pph"]
+}

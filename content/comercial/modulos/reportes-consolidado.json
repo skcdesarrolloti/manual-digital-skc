@@ -1,0 +1,97 @@
+{
+  "titulo": "Consolidado de reportes",
+  "icono": "summarize",
+  "ruta": "Menú › Reportes › Consolidado de reportes",
+  "url": "?tab=reportes_consolidado",
+  "resumen": "Reúne los reportes comerciales de todo el equipo en un solo lugar, separados en tres estados: los que aún no están en una cuenta de cobro, los que están pendientes de pago y los ya pagados. Desde aquí se corrigen valores antes de que el funcionario cobre y se marcan los pagos.",
+  "quien": "La usan gerencia, coordinación y quien paga. El menú Reportes no viene activo por defecto: un administrador debe darte acceso a Reportes y a la sección Consolidado de reportes. Para cambiar valores necesitas además el permiso «Reportes comerciales: corregir el valor de reportes sin exportar», y para marcar pagos el permiso «Reportes comerciales: marcar reportes y cuentas de cobro como pagados». Sin esos permisos solo consultas.",
+  "pantalla": [
+    {
+      "titulo": "El ciclo de un reporte visto desde el consolidado",
+      "texto": "1) El panel crea el reporte con la gestión del funcionario y aparece en **Sin exportar**. 2) El funcionario lo incluye en una cuenta de cobro desde Mis reportes y pasa a **Pendientes de pago**. 3) Quien paga lo marca como pagado aquí o desde Cuentas de cobro y pasa a **Pagados**."
+    },
+    {
+      "titulo": "Estados (botones de arriba)",
+      "texto": "Tres botones con su contador: **Sin exportar** (reportes que el funcionario todavía no ha metido en una cuenta de cobro), **Pendientes de pago** (ya están en una cuenta de cobro) y **Pagados**. Al abrir la pantalla empiezas en **Sin exportar**. Junto al título verás cuántos reportes hay en el estado elegido."
+    },
+    {
+      "titulo": "Resumen y filtros",
+      "texto": "Dos tarjetas muestran la cantidad de **Reportes** y el **Total** del estado en el que estás, teniendo en cuenta los filtros. Los filtros son **Consecutivo**, **Funcionario** (lista desplegable), **Tipo**, **Tarea**, **Inmueble**, **Desde** y **Hasta**. Se aplican con **Filtrar** y se borran con el botón de la flecha circular (Limpiar filtros)."
+    },
+    {
+      "titulo": "Tabla de reportes",
+      "texto": "Columnas: Consecutivo, Fecha, Tipo, Funcionario, Tarea, Inmueble, Valor y Observación. La etiqueta roja **Fuera de plazo** junto a la fecha indica que ya pasó el día límite para cobrar ese reporte. El número de la tarea abre la tarea y el código abre la ficha del inmueble (si tu cargo puede verlas). Cuando el reporte no tiene inmueble escrito se muestra el de su tarea, con la aclaración «(de la tarea)». Si hay muchos reportes, abajo aparecen los botones **Anterior** y **Siguiente** con el número de página."
+    },
+    {
+      "titulo": "Corregir valores (estado Sin exportar)",
+      "texto": "Si tienes el permiso para corregir valores, en **Sin exportar** la columna Valor es una casilla que puedes editar. Escribe el valor nuevo y sal de la casilla: se guarda solo y aparece «Valor actualizado.». Solo se puede corregir mientras el reporte no esté en una cuenta de cobro."
+    },
+    {
+      "titulo": "Marcar pagos (estado Pendientes de pago)",
+      "texto": "Si tienes el permiso de pagos, en **Pendientes de pago** cada fila tiene una casilla y arriba hay una casilla para marcarlas todas. La barra de selección muestra cuántos llevas y cuánto suman, con dos botones: **Marcar como pagados** (solo los seleccionados) y **Marcar todos pagados (N)**, que paga todos los pendientes que cumplen los filtros, de todas las páginas."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo revisar lo que el equipo tiene por cobrar",
+      "pasos": [
+        "Entra por el menú Reportes › Consolidado de reportes. Se abre en **Sin exportar**.",
+        "Si quieres ver a una sola persona, elígela en **Funcionario** y pulsa **Filtrar**.",
+        "Revisa el tipo, la tarea, el inmueble, el valor y la observación de cada reporte.",
+        "Abre la tarea o la ficha del inmueble desde la fila si necesitas verificar la gestión."
+      ]
+    },
+    {
+      "titulo": "Cómo corregir el valor de un reporte",
+      "pasos": [
+        "Pulsa el estado **Sin exportar**.",
+        "Busca el reporte (puedes filtrar por consecutivo o funcionario).",
+        "Da clic en la casilla de la columna Valor, escribe el valor correcto y pulsa fuera de la casilla o la tecla Tab.",
+        "Espera el mensaje «Valor actualizado.»."
+      ],
+      "nota": "Si aparece «El reporte ya está en una cuenta de cobro o pagado; no se puede cambiar su valor.», el funcionario ya lo incluyó en su cuenta y el valor queda como está."
+    },
+    {
+      "titulo": "Cómo marcar como pagados algunos reportes",
+      "pasos": [
+        "Pulsa el estado **Pendientes de pago**.",
+        "Filtra si lo necesitas (por funcionario, fechas, tipo…).",
+        "Marca la casilla de cada reporte que se pagó, o la casilla de arriba para marcar todos los de la página.",
+        "Pulsa **Marcar como pagados**.",
+        "Lee la confirmación con la cantidad y el total, y pulsa **Marcar pagados**.",
+        "Los reportes pasan al estado **Pagados**."
+      ]
+    },
+    {
+      "titulo": "Cómo marcar como pagados todos los pendientes de una vez",
+      "pasos": [
+        "Pulsa el estado **Pendientes de pago**.",
+        "Aplica los filtros que definen lo que se pagó (por ejemplo un funcionario y un rango de fechas). Sin filtros se incluyen todos los pendientes.",
+        "Pulsa **Marcar todos pagados (N)**: el número entre paréntesis es la cantidad que se va a pagar.",
+        "Lee con cuidado la ventana «Marcar todos como pagados»: indica la cantidad, el total y que incluye todas las páginas.",
+        "Pulsa **Marcar todos pagados** para confirmar."
+      ],
+      "nota": "Esta acción no se puede deshacer. Revisa los filtros y el total antes de confirmar."
+    },
+    {
+      "titulo": "Cómo consultar lo que ya se pagó",
+      "pasos": [
+        "Pulsa el estado **Pagados**.",
+        "Filtra por funcionario, fechas, tarea o inmueble.",
+        "Mira en las tarjetas de arriba la cantidad de reportes y el total pagado con esos filtros."
+      ]
+    }
+  ],
+  "consejos": [
+    "Corrige los valores antes del día límite de la semana: cuando el funcionario crea su cuenta de cobro ya no se pueden cambiar.",
+    "Si vas a pagar una cuenta de cobro completa, es más fácil hacerlo desde Cuentas de cobro: marcas la cuenta y se pagan todos sus reportes.",
+    "Usa el filtro Funcionario junto con Desde y Hasta para cuadrar lo pagado en un período."
+  ],
+  "avisos": [
+    "Los botones para pagar solo aparecen en **Pendientes de pago** y si tienes el permiso de pagos; la casilla para corregir el valor solo aparece en **Sin exportar** y con el permiso de corrección.",
+    "Desde el consolidado no se crean cuentas de cobro: cada funcionario crea la suya en Mis reportes.",
+    "**Marcar todos pagados** actúa sobre todas las páginas, no solo sobre lo que ves en pantalla.",
+    "El panel no envía correo ni mensaje al funcionario cuando se marca un pago: él lo ve en Mis reportes."
+  ],
+  "relacionados": ["mis-reportes", "cuentas-cobro", "comisiones-arriendo", "reportes-avisos", "detalle-tarea", "ficha-inmueble"]
+}

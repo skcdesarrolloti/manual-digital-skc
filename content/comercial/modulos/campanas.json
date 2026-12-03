@@ -1,0 +1,143 @@
+{
+  "titulo": "Envíos masivos",
+  "icono": "campaign",
+  "ruta": "Menú › Notificaciones › Envíos masivos",
+  "url": "?tab=campanas",
+  "resumen": "Sirve para enviar un mismo mensaje por correo, SMS o WhatsApp a listas completas de contactos, programado por lotes para que no salga todo de golpe. Cada envío pertenece a una campaña, y el informe de la campaña suma entregas, correos abiertos, visitas al sitio web e inmuebles vistos.",
+  "quien": "Quien tenga habilitada la subpestaña Envíos masivos dentro de Notificaciones. Para crear, enviar, pausar, reanudar, reintentar o cancelar necesitas el permiso «Envíos masivos: crear, enviar, pausar, reanudar, reintentar y cancelar». Para eliminar envíos terminados o cancelados necesitas, además, el permiso de eliminar envíos masivos. Sin esos permisos solo puedes consultar.",
+  "pantalla": [
+    {
+      "titulo": "Indicadores",
+      "texto": "Cuatro tarjetas resumen todo: **Campañas** (cuántas hay, cuántos envíos y cuántos están sin campaña), **Mensajes enviados** (y cuántos fallaron), **En cola** (pendientes o en pausa) y **Correos abiertos** (porcentaje y cantidad sobre los correos que se pueden medir)."
+    },
+    {
+      "titulo": "Tabla Campañas",
+      "texto": "Una campaña es la iniciativa de mercadeo (por ejemplo, la revista de un mes). Suma todos sus envíos, sin importar a qué lista o por qué canal salieron. Columnas: **Campaña**, **Envíos**, **Enviados** (enviados / total), **Abiertos**, **Último** y el botón **Ver campaña**, que abre su informe."
+    },
+    {
+      "titulo": "Tabla Envíos",
+      "texto": "Lista cada envío del más reciente al más antiguo, con su nombre, los canales y la campaña a la que pertenece (o «Sin campaña»). Columnas: **Envío**, **Estado** (Activa, En pausa, Cancelada o terminada), **Enviados**, **Fallidos**, **En cola**, **Abiertos**, **Última actividad** y **Acción** (**Ver envío**). Los envíos hechos en el panel anterior se marcan como «Panel anterior»."
+    },
+    {
+      "titulo": "Asistente Nuevo envío",
+      "texto": "El botón **Nuevo envío** abre un asistente de tres pasos. **1. A quién**: campaña, canal (Correo, SMS o WhatsApp), tipo de mensaje (Informativa, Promocional, Marketing o Notificación) y las listas de destinatarios. **2. Qué mensaje**: el contenido del correo (mensaje general o una plantilla diseñada), el asunto y el mensaje. **3. Cuándo**: mensajes por lote, minutos entre lotes y máximo por día. Te mueves con **Atrás** y **Siguiente**."
+    },
+    {
+      "titulo": "Paso 3: cálculo, vista previa y programación",
+      "texto": "En el último paso el sistema calcula y muestra una tabla por lista con **En la lista**, **Reciben** y **Se saltan**, más el total. Explica por qué se saltan: ya la recibieron, no aceptan este tipo de mensaje, sin correo o celular válido, mensaje vacío o SMS muy largo, o repetidos en otra lista. También dice cuándo empezaría y cuándo terminaría el envío y muestra «Así lo recibe…» con un ejemplo real. Botones: **Enviarme una prueba** (solo correo), **Recalcular** y **Programar envío**."
+    },
+    {
+      "titulo": "Informe de la campaña",
+      "texto": "**Ver campaña** muestra: Envíos, Enviados, Fallidos, En cola, Correos abiertos y, si hay datos, Visitas al sitio (visitas y personas). Debajo están los **Envíos de la campaña** (cada uno con **Ver envío**) y los **Inmuebles más vistos desde esta campaña**."
+    },
+    {
+      "titulo": "Informe del envío",
+      "texto": "**Ver envío** muestra Enviados, Fallidos, En cola, Correos abiertos, Visitas al sitio, Próximo lote y Excluidos; el canal, el asunto y las listas; el detalle **Por lista y canal** con las cantidades por estado; y los **Últimos fallidos** con el motivo del error. Si tienes permiso, aquí están los botones de acción: **Pausar**, **Reanudar**, **Reintentar fallidos**, **Cancelar lo pendiente**, **Asignar a una campaña** (o **Cambiar campaña**), **Renombrar** y **Eliminar**."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Programar un envío masivo por correo",
+      "pasos": [
+        "Entra a Notificaciones › Envíos masivos y da clic en **Nuevo envío**.",
+        "En **Campaña** elige una existente, o elige **+ Campaña nueva** y escribe su nombre. Usa la misma campaña para todas sus listas.",
+        "Deja el **Canal** en Correo y elige el **Tipo de mensaje**.",
+        "Marca una o varias **Listas** de destinatarios y da clic en **Siguiente**.",
+        "En **Contenido del correo** elige «Mensaje general (saludo, tu mensaje y firma)» o una plantilla diseñada.",
+        "Escribe el **Asunto** (si elegiste una plantilla y lo dejas vacío, se usa el asunto de la plantilla) y el **Mensaje**. Da clic en **Siguiente**.",
+        "Revisa el ritmo: **Mensajes por lote**, **Minutos entre lotes** y **Máximo por día**.",
+        "Mira el cálculo: cuántos reciben, cuántos se saltan y por qué, y las fechas estimadas de inicio y fin.",
+        "Da clic en **Enviarme una prueba** para recibir el correo y revisarlo.",
+        "Marca la casilla «Entiendo que se programarán N mensajes…» y da clic en **Programar envío**. No cierres la ventana mientras se preparan los lotes."
+      ],
+      "nota": "Si cambias algo después del cálculo, da clic en **Recalcular** antes de programar."
+    },
+    {
+      "titulo": "Usar variables para personalizar el mensaje",
+      "pasos": [
+        "En el campo Mensaje escribe la variable entre llaves dobles donde quieras el dato: {{nombre}}, {{correo}}, {{celular}}, {{documento}}, {{ciudad}} o cualquier otro dato de la lista.",
+        "Avanza al paso 3 y revisa «Así lo recibe…» para confirmar que el dato se reemplazó.",
+        "Si aparece el aviso «Estas variables no existen en la lista y quedarán tal cual», corrige el nombre de la variable y da clic en **Recalcular**."
+      ]
+    },
+    {
+      "titulo": "Programar un envío por SMS o WhatsApp",
+      "pasos": [
+        "En el paso 1 cambia el **Canal** a SMS o WhatsApp.",
+        "Elige la campaña y las listas, y da clic en **Siguiente**.",
+        "Escribe el mensaje. En SMS se antepone el nombre de la empresa y el total no puede pasar de 160 caracteres; el contador te avisa.",
+        "Revisa el cálculo del paso 3 y programa el envío."
+      ],
+      "nota": "El asunto, las plantillas diseñadas y **Enviarme una prueba** solo existen para correo."
+    },
+    {
+      "titulo": "Pausar y reanudar un envío",
+      "pasos": [
+        "En la tabla Envíos da clic en **Ver envío**.",
+        "Da clic en **Pausar**. Los mensajes que faltan quedan en cola sin salir.",
+        "Cuando quieras continuar, abre de nuevo el envío y da clic en **Reanudar**."
+      ]
+    },
+    {
+      "titulo": "Reintentar los mensajes que fallaron",
+      "pasos": [
+        "Abre el envío con **Ver envío** y revisa **Últimos fallidos** para ver el motivo.",
+        "Si el fallo se puede corregir, da clic en **Reintentar fallidos**.",
+        "Si una persona no debe recibir la campaña, da clic en **Excluir** en su fila y confirma: no la recibirá, tampoco si se vuelve a enviar."
+      ]
+    },
+    {
+      "titulo": "Cancelar lo que falta por enviar",
+      "pasos": [
+        "Abre el envío con **Ver envío** y da clic en **Cancelar lo pendiente**.",
+        "Escribe el motivo si lo deseas.",
+        "Marca «Entiendo que los mensajes que faltan no se enviarán. Los enviados no cambian y quedan en el historial» y da clic en **Confirmar**."
+      ]
+    },
+    {
+      "titulo": "Asignar un envío a una campaña o cambiarlo de campaña",
+      "pasos": [
+        "Abre el envío y da clic en **Asignar a una campaña** (o **Cambiar campaña** si ya tiene una).",
+        "Elige la campaña o crea una nueva.",
+        "Da clic en **Guardar**. El envío se suma al informe de esa campaña; los mensajes ya enviados no cambian."
+      ]
+    },
+    {
+      "titulo": "Renombrar un envío",
+      "pasos": [
+        "Abre el envío y da clic en **Renombrar**.",
+        "Escribe el **Nombre nuevo** y da clic en **Guardar**. El historial y los mensajes en cola siguen con el envío."
+      ]
+    },
+    {
+      "titulo": "Eliminar un envío terminado o cancelado",
+      "pasos": [
+        "Abre el envío. El botón **Eliminar** solo aparece si tienes el permiso y el envío ya no tiene mensajes en cola.",
+        "Da clic en **Eliminar**.",
+        "Marca «Entiendo que el envío y el historial de sus mensajes se borran definitivamente. No se puede deshacer» y da clic en **Confirmar**."
+      ]
+    },
+    {
+      "titulo": "Medir el resultado de una campaña",
+      "pasos": [
+        "En la tabla Campañas da clic en **Ver campaña**.",
+        "Revisa enviados, fallidos, en cola y el porcentaje de correos abiertos.",
+        "Mira **Visitas al sitio** y los **Inmuebles más vistos desde esta campaña** para saber qué interesó."
+      ]
+    }
+  ],
+  "consejos": [
+    "Una campaña nueva creada aquí también queda disponible en el Generador UTM, así los enlaces y los envíos suman al mismo informe.",
+    "Para un contacto puntual o un grupo pequeño usa Enviar notificaciones; Envíos masivos es para listas completas.",
+    "Envíate siempre una prueba del correo antes de programar.",
+    "Si eliges una plantilla diseñada, el campo Mensaje solo se usa cuando la plantilla tiene el espacio {{mensaje}}."
+  ],
+  "avisos": [
+    "Los envíos solo salen de lunes a sábado, de 7:00 a 19:00, y por lotes. Un envío grande puede tardar varios días.",
+    "Se respeta lo que cada persona aceptó recibir: quien no acepta ese tipo de mensaje se salta.",
+    "Una misma persona no recibe dos veces la misma campaña: los que ya la recibieron y los repetidos en otra lista se saltan.",
+    "Antes de continuar el sistema te pide elegir la campaña («Elige la campaña del envío o crea una nueva») y al menos una lista («Elige al menos una lista»).",
+    "Cancelar y eliminar no se pueden deshacer. Los mensajes ya enviados no se pueden retirar."
+  ],
+  "relacionados": ["plantillas-correo", "enviar-notificaciones", "generador-utm", "analitica-web", "configuracion"]
+}

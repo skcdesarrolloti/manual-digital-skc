@@ -1,0 +1,134 @@
+{
+  "titulo": "Inicio",
+  "icono": "home",
+  "ruta": "Menú › Inicio",
+  "url": "?tab=inicio",
+  "resumen": "Inicio es el tablero de control del panel, titulado «Centro de Control & Servicios Comerciales». Reúne en una sola pantalla lo que está atrasado o pendiente (tareas, actualización de inmuebles, avisos en fachada y precaptaciones), cuánto se está cumpliendo y los accesos directos a cada sección para ir a resolverlo.",
+  "quien": "Los cargos que tienen habilitada la vista Inicio. Según el alcance que le dio el administrador a tu cargo, las cifras son solo de tus tareas e indicadores o de todo el equipo. El bloque de precaptaciones solo aparece si tu cargo puede ver Precaptación.",
+  "pantalla": [
+    {
+      "titulo": "Franja de bienvenida",
+      "texto": "Arriba verás «Monitor Operativo en Vivo», la fecha de hoy, el título **Centro de Control & Servicios Comerciales** y un saludo con tu nombre. A la derecha hay tres botones: **Aviso de Pendientes (N)**, que solo aparece si hay algo pendiente y abre los avisos emergentes (el número suma tareas atrasadas, inmuebles por actualizar y avisos en fachada pendientes); **Auditar Atrasados (N)**, que abre el panel lateral con las tareas atrasadas; e **Ir a Gestión de Tareas**, que te lleva a Tareas Abiertas."
+    },
+    {
+      "titulo": "Tarjeta «Tareas Atrasadas»",
+      "texto": "Marcada como Alerta Crítica. Muestra el porcentaje de atraso, un círculo con el porcentaje de tareas **Al Día**, y en grande cuántas están atrasadas sobre el total de abiertas, además de cuántos casos van al día. Una tarea está atrasada cuando superó el tiempo de atención definido para su tema. Botones: **Ver desglose por consultor/a** (abre el panel lateral), **Ver aviso** (abre el aviso emergente de tareas) y **Gestionar Ahora** (abre Tareas Abiertas filtradas por atrasadas)."
+    },
+    {
+      "titulo": "Tarjeta «Actualización Inmuebles»",
+      "texto": "Controla la vigencia del inventario. Muestra cuántas fichas de inmuebles públicos hay, un círculo con el porcentaje de **Vigentes** y tres contadores: **Al Día**, **En Alerta** y **Vencidos** (inmuebles que superaron el plazo sin contacto verificado con el propietario). Botones: **Filtrar críticos** (abre Actualizaciones en estado Alerta), **Ver aviso** (aviso emergente de inmuebles) y **Auditar Inmuebles** (abre Actualizaciones)."
+    },
+    {
+      "titulo": "Tarjeta «Avisos en Fachada»",
+      "texto": "Controla la publicidad exterior. Muestra un círculo con el porcentaje de avisos **Óptimos** y tres contadores: **Retoques vencidos**, **Avisos por vencer** y **Nuevos sin colocar**. Botones: **Logística motorizada** y **Ver Rutas Operativas** (ambos abren Avisos en fachada) y **Ver aviso** (aviso emergente de avisos)."
+    },
+    {
+      "titulo": "Bloque «Llamadas y oportunidades pendientes» (precaptaciones)",
+      "texto": "Aparece si tu cargo ve Precaptación. Indica si las cifras son «Total global del equipo» o «Mis registros asignados». Tiene cuatro contadores que funcionan como accesos: **Por llamar**, **Sin respuesta**, **Llamadas vencidas** y **Tareas por crear**; cada uno abre el listado de precaptaciones ya filtrado (texto «Gestionar →»). Debajo hay accesos a las llamadas de **Hoy** y a las que están **Por vencer en 24 horas**. El botón **Ver pendientes (N)** abre el aviso emergente de precaptaciones."
+    },
+    {
+      "titulo": "Sección «Avisos de lo Pendiente & Prioridades del Día»",
+      "texto": "Resume en palabras lo que hay que atender hoy. Arriba dice **Acción Requerida** o **Al Día**. Si no hay nada pendiente verás «¡Todo el módulo comercial se encuentra al día!». Si hay pendientes, muestra tres recuadros: **Atención de Clientes** (cuántas solicitudes superaron el tiempo de atención, o el porcentaje de cumplimiento si todo va bien) con los botones **Ver popup** y **Gestionar Tareas**; **Actualización Inmuebles** (cuántos vencidos y cuántos en alerta) con **Ver popup** y **Auditar Inmuebles**; y **Avisos en Fachada** (cuántos con retoque vencido y cuántos nuevos sin instalar) con **Ver popup** y **Ver Rutas**. Cada recuadro dice cuántos pendientes hay o **Al día**."
+    },
+    {
+      "titulo": "Sección «Accesos Rápidos a Módulos»",
+      "texto": "Cuatro tarjetas grandes de navegación directa: **Tareas Abiertas** (con el número de tareas abiertas; enlace «Abrir tareas»), **Mis Tareas Asignadas** (con el número de tus tareas; «Ver mi cartera»), **Actualizar Inmuebles** («Ir a inmuebles», abre Actualizaciones) y **Avisos en Fachada** («Ir a avisos»)."
+    },
+    {
+      "titulo": "Panel lateral «Auditoría: Tareas Atrasadas»",
+      "texto": "Se desliza desde la derecha al dar clic en **Auditar Atrasados** o en **Ver desglose por consultor/a**. Muestra la **Meta de Cumplimiento: 85%** frente al cumplimiento **Actual**, cuántos puntos de diferencia hay y cuántos clientes esperan respuesta. Debajo, la **Distribución por consultor comercial**: cada consultor con tareas atrasadas, cuántas tiene y el botón **Ver cartera**, que abre Tareas Abiertas filtradas por esa persona y por atrasadas. Si no hay, dice «No hay consultores con tareas atrasadas actualmente». Al final trae una **Acción Operativa Sugerida** y los botones **Cerrar** y **Gestionar Todo** (abre todas las tareas atrasadas)."
+    },
+    {
+      "titulo": "Alcance: solo lo tuyo o todo el equipo",
+      "texto": "Inicio tiene dos alcances que el administrador asigna por cargo: «Solo sus tareas e indicadores» o «Indicadores de todo el equipo». Con el primero, las tarjetas, los avisos y la campana cuentan únicamente lo que está a tu nombre; con el segundo, lo de todos los consultores. No hay un interruptor en la pantalla para cambiarlo."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo empezar el día en Inicio",
+      "pasos": [
+        "Entra al panel; si te salen avisos emergentes, léelos y ciérralos (o usa su botón para ir a gestionar).",
+        "Mira la tarjeta **Tareas Atrasadas**: el número grande son las que ya pasaron el tiempo de atención.",
+        "Revisa **Actualización Inmuebles** y **Avisos en Fachada** para saber si tienes vencidos.",
+        "Baja a **Avisos de lo Pendiente & Prioridades del Día** y empieza por lo que diga más pendientes.",
+        "Usa el botón de cada recuadro para ir directo a la lista filtrada."
+      ]
+    },
+    {
+      "titulo": "Cómo gestionar las tareas atrasadas",
+      "pasos": [
+        "En la tarjeta **Tareas Atrasadas** da clic en **Gestionar Ahora** (o en **Gestionar Tareas** del recuadro Atención de Clientes).",
+        "Se abre Tareas Abiertas mostrando solo las atrasadas.",
+        "Abre cada tarea y regístrale una gestión: responde al cliente, haz seguimiento, postérgala con fecha o ciérrala según corresponda.",
+        "Vuelve a Inicio para confirmar que el contador bajó."
+      ]
+    },
+    {
+      "titulo": "Cómo ver qué consultor tiene tareas atrasadas",
+      "pasos": [
+        "Da clic en **Auditar Atrasados** (arriba) o en **Ver desglose por consultor/a** (tarjeta de tareas).",
+        "En el panel lateral revisa la lista **Distribución por consultor comercial**.",
+        "Da clic en **Ver cartera** junto a un consultor para abrir sus tareas atrasadas.",
+        "Para ver todas a la vez, usa **Gestionar Todo**.",
+        "Cierra el panel con la X, con **Cerrar** o dando clic fuera de él."
+      ],
+      "nota": "Si tu cargo solo ve lo suyo, el desglose se limita a tus propias tareas."
+    },
+    {
+      "titulo": "Cómo revisar los inmuebles por actualizar",
+      "pasos": [
+        "En la tarjeta **Actualización Inmuebles** mira cuántos están **En Alerta** y cuántos **Vencidos**.",
+        "Da clic en **Filtrar críticos** para ver los que están en alerta, o en **Auditar Inmuebles** para ver todos.",
+        "En la pantalla de Actualizaciones, contacta al propietario y registra la actualización de cada inmueble."
+      ]
+    },
+    {
+      "titulo": "Cómo revisar los avisos en fachada pendientes",
+      "pasos": [
+        "En la tarjeta **Avisos en Fachada** mira los contadores de retoques vencidos, avisos por vencer y nuevos sin colocar.",
+        "Da clic en **Ver Rutas Operativas** o en **Logística motorizada**.",
+        "En Avisos en fachada organiza la ruta y registra cada aviso o retoque cuando lo hagas."
+      ]
+    },
+    {
+      "titulo": "Cómo atender las precaptaciones pendientes desde Inicio",
+      "pasos": [
+        "Ubica el bloque **Llamadas y oportunidades pendientes**.",
+        "Da clic en el contador que quieras atender: **Por llamar**, **Sin respuesta**, **Llamadas vencidas** o **Tareas por crear**.",
+        "Se abre el listado de precaptaciones ya filtrado; gestiona cada registro.",
+        "Para ver un resumen con los registros más urgentes, usa **Ver pendientes (N)**."
+      ]
+    },
+    {
+      "titulo": "Cómo volver a ver un aviso emergente que ya cerraste",
+      "pasos": [
+        "Da clic en **Aviso de Pendientes (N)**, arriba, para abrir el de tareas.",
+        "O da clic en **Ver aviso** en la tarjeta que te interesa (tareas, inmuebles o avisos).",
+        "O usa **Ver popup** en los recuadros de Prioridades del Día."
+      ]
+    },
+    {
+      "titulo": "Cómo saltar a una sección con los accesos rápidos",
+      "pasos": [
+        "Baja hasta **Accesos Rápidos a Módulos**.",
+        "Da clic en la tarjeta: Tareas Abiertas, Mis Tareas Asignadas, Actualizar Inmuebles o Avisos en Fachada.",
+        "Para volver, da clic en **Inicio** en el menú."
+      ],
+      "nota": "Si tu cargo no tiene permiso para la sección de una tarjeta, verás la página «No tienes permiso para entrar a esta página»."
+    }
+  ],
+  "consejos": [
+    "El círculo de cada tarjeta es la parte que va bien (al día, vigentes, óptimos): entre más lleno, mejor.",
+    "Atiende primero lo **vencido** y después lo que está **en alerta**: lo que está en alerta todavía se puede resolver a tiempo.",
+    "Una tarea deja de contar como atrasada cuando le registras una gestión; no basta con abrirla.",
+    "Si eres coordinador, usa el panel lateral para repartir o hacer seguimiento a quien tiene más atrasos.",
+    "Las cifras se calculan al cargar la página: recarga la pestaña para ver los números actualizados después de gestionar."
+  ],
+  "avisos": [
+    "Al entrar a Inicio se abren solos los avisos emergentes de lo que tengas pendiente (tareas atrasadas, inmuebles por actualizar, avisos en fachada y llamadas de precaptación vencidas).",
+    "Inicio no envía correos ni WhatsApp: es un tablero de consulta.",
+    "Si tus cifras no coinciden con las de un compañero, revisa el alcance: puede que uno vea solo lo suyo y el otro a todo el equipo.",
+    "Los plazos de atención de las tareas y los días de vigencia de inmuebles y avisos los define un administrador en Configuración."
+  ],
+  "relacionados": ["avisos-emergentes", "primeros-pasos", "campana-avisos", "mis-tickets", "abiertos", "actualizaciones", "avisos", "precaptacion-listado", "calendario-due", "configuracion"]
+}

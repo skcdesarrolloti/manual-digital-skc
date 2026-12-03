@@ -1,0 +1,93 @@
+{
+  "titulo": "Historial inmueble",
+  "icono": "history",
+  "ruta": "Menú › Actividades Administrativas › Historial inmueble",
+  "url": "?tab=historial_inmueble",
+  "resumen": "Informe que reúne en una sola línea de tiempo todo lo que ha pasado con un inmueble: contratos, casos, revisiones, cotizaciones, gestiones de cobro y demás movimientos. Sirve para responder rápido a un propietario o para entender los antecedentes antes de tomar una decisión. Se puede descargar en PDF.",
+  "quien": "Los funcionarios cuyo cargo tiene activo el permiso de la pestaña Historial inmueble. Es solo de consulta: aquí no se modifica nada.",
+  "pantalla": [
+    {
+      "titulo": "Buscador",
+      "texto": "Tiene dos campos: **Número de contrato** (por ejemplo 660) y **Código web / inmueble** (por ejemplo 3825). Basta con llenar uno de los dos. El botón **Consultar historial** arma el informe y **Descargar PDF** (se activa después de consultar) lo baja como documento. Debajo hay una línea de estado que dice \"Ingresa un contrato o un código web / inmueble para consultar.\", luego \"Consultando historial del inmueble...\" y al final \"Informe generado\" con la fecha y hora."
+    },
+    {
+      "titulo": "Encabezado e indicadores del informe",
+      "texto": "El informe abre con el título **Historial del inmueble**, el código, la dirección y la fecha en que se generó. Debajo hay cinco indicadores: **Movimientos**, **Contratos**, **Casos**, **Revisiones** (preventivas, correctivas y de servicios públicos) y **Cotizaciones**."
+    },
+    {
+      "titulo": "Datos del inmueble",
+      "texto": "Bloque **Identificación** con: Código web / inmueble, Dirección, Barrio / ciudad, Propietario, Tipo, Matrícula inmobiliaria y Referencia catastral. Si un dato no existe dice **Sin registrar**."
+    },
+    {
+      "titulo": "Contratos vinculados",
+      "texto": "Lista de los contratos de arrendamiento y de administración del inmueble. Cada uno muestra el tipo, el número, el arrendatario y etiquetas con el estado, el canon y las fechas **Desde** y **Hasta**."
+    },
+    {
+      "titulo": "Línea de tiempo",
+      "texto": "Todos los movimientos ordenados y agrupados por mes. Cada movimiento trae la fecha (y la hora si existe), una etiqueta de color con la fuente de donde viene, el título, el detalle (si es largo aparece **Ver más**) y etiquetas de referencia como el número de caso o de contrato. Arriba tiene el campo **Buscar** y los botones de filtro por fuente: **Todo** y uno por cada fuente con registros, con su cantidad."
+    },
+    {
+      "titulo": "Fuentes de información",
+      "texto": "Las fuentes posibles son: Historial del inmueble, Gestiones de cobro, Casos, Contratos de arrendamiento, Contratos de administración, Cierres, Servicios públicos, Revisiones preventivas, Revisiones correctivas, Cotizaciones de mantenimiento, Estudios de aseguradora, Actualizaciones, Llamadas o interesados y Recaptaciones. Cada una tiene su propio color."
+    },
+    {
+      "titulo": "Detalle por fuente",
+      "texto": "Al final hay un bloque desplegable por cada fuente con registros. Al abrirlo muestra una tabla con **Fecha**, **Registro**, **Referencia** y **Detalle**. Si la fuente tiene muchos registros se muestran los más recientes y una nota lo indica. El informe cierra con el sello **Realizado por**, con el nombre de quien lo generó."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo consultar el historial de un inmueble",
+      "pasos": [
+        "Entra a **Menú › Actividades Administrativas › Historial inmueble**.",
+        "Escribe el **Número de contrato** o el **Código web / inmueble**. No necesitas los dos.",
+        "Da clic en **Consultar historial**.",
+        "Espera a que la línea de estado diga \"Informe generado\" y revisa el informe que aparece debajo."
+      ],
+      "nota": "Si escribes los dos datos y no corresponden al mismo inmueble, el sistema te avisa a qué código pertenece ese contrato para que corrijas."
+    },
+    {
+      "titulo": "Cómo encontrar un movimiento específico",
+      "pasos": [
+        "Con el informe abierto, baja hasta **Línea de tiempo del inmueble**.",
+        "Para ver solo un tipo de movimiento, da clic en el botón de esa fuente (por ejemplo **Casos** o **Revisiones preventivas**). Para volver a ver todo, da clic en **Todo**.",
+        "Para buscar algo puntual, escribe en **Buscar** el número de caso o contrato, una palabra del detalle o una fecha con formato dd/mm/aaaa.",
+        "Mira el contador: indica cuántos movimientos se están mostrando del total. Los números de cada botón de fuente también se ajustan a lo que buscaste.",
+        "Si un detalle está cortado, da clic en **Ver más** para leerlo completo."
+      ],
+      "nota": "Si aparece \"Ningún movimiento coincide\", borra la búsqueda o cambia de fuente. La búsqueda no distingue mayúsculas ni tildes."
+    },
+    {
+      "titulo": "Cómo descargar el informe en PDF",
+      "pasos": [
+        "Consulta primero el inmueble con **Consultar historial**.",
+        "Da clic en **Descargar PDF**.",
+        "Abre el archivo descargado. Trae la misma información del informe en pantalla, con todas las fuentes desplegadas y el sello de quien lo generó."
+      ],
+      "nota": "El PDF siempre incluye el historial completo, aunque en pantalla tengas un filtro o una búsqueda activa."
+    }
+  ],
+  "consejos": [
+    "Si no conoces el código del inmueble, busca por el número de contrato: el sistema encuentra el inmueble a partir de él.",
+    "Usa el filtro **Casos** junto con la búsqueda por número para ubicar rápido un caso antiguo.",
+    "El mismo informe se abre desde el botón **Historial inmueble** de Contratos de arrendamiento, así que no necesitas copiar el número a mano.",
+    "El informe es una foto del momento: si acabas de registrar algo, vuelve a dar clic en **Consultar historial** para verlo."
+  ],
+  "avisos": [
+    "Este módulo no envía correos ni WhatsApp y no guarda cambios: es solo consulta.",
+    "\"Escribe un contrato o un código web/inmueble.\": diste clic en consultar con los dos campos vacíos.",
+    "\"No se encontro el contrato …. Revisa el numero e intenta nuevamente.\": ese número de contrato no existe.",
+    "\"No se encontro el codigo web/inmueble …. Revisa el codigo e intenta nuevamente.\": ese código no existe.",
+    "\"El contrato … corresponde al codigo/inmueble …, no al codigo …. Revisa los filtros.\": escribiste un contrato y un código que no son del mismo inmueble.",
+    "\"Consulta primero un inmueble para generar el PDF.\": intentaste descargar sin haber consultado.",
+    "\"No tienes permiso para consultar historial de inmuebles.\": tu cargo no tiene acceso."
+  ],
+  "relacionados": [
+    "contratos-arrendamiento",
+    "detalle-caso",
+    "preventivas-pendientes",
+    "cotizaciones-mantenimiento",
+    "gestiones-cobro",
+    "cartas-aumento"
+  ]
+}

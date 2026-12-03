@@ -1,0 +1,160 @@
+{
+  "titulo": "Formulario de revisión preventiva",
+  "icono": "fact_check",
+  "ruta": "Dentro de un caso › Acciones del caso › Complementarias › Crear / Gestionar revisión preventiva",
+  "url": "",
+  "resumen": "Formulario por pasos que el funcionario diligencia durante la visita anual al inmueble: estado de la estructura, instalaciones, espacios, cumplimiento del contrato, daños encontrados con fotos y cobro de la revisión. Al guardarlo se genera un informe que luego se envía al propietario y al arrendatario. La revisión correctiva usa el mismo registro de daños, pero se hace en los casos de mantenimiento.",
+  "quien": "Lo diligencia el funcionario que hace la visita. Su cargo necesita el permiso de gestionar revisión preventiva (o gestionar revisión correctiva, para la correctiva). Para enviar el informe al cliente se necesita el permiso de enviar revisión preventiva, que se asigna aparte. El botón de la preventiva solo aparece en casos preventivos y el de la correctiva solo en casos de mantenimiento. El propietario y el arrendatario no necesitan usuario: abren el informe con el enlace que reciben.",
+  "pantalla": [
+    {
+      "titulo": "Barra de pasos",
+      "texto": "Arriba están los siete pasos numerados: **Datos**, **Estructura**, **Instalaciones**, **Espacios**, **Contrato**, **Daños** y **Cobro y envío**, con una barra de avance. Puedes dar clic en un paso para ir directo a él. Abajo están los botones **Anterior** y **Siguiente**; en el último paso aparece **Crear revisión preventiva**."
+    },
+    {
+      "titulo": "Paso 1: Datos",
+      "texto": "Muestra Caso, Contrato, Inmueble simi, Dirección, Propietario y Arrendatario. Tiene los botones **Ver inventario** y **Ver registro fotográfico** para comparar con el estado en que se entregó el inmueble; si el contrato no los tiene, lo indica."
+    },
+    {
+      "titulo": "Pasos 2 a 4: recorrido del inmueble",
+      "texto": "Cada paso tiene bloques de preguntas que se responden **Sí** o **No**, con un campo de **Observaciones** opcional por bloque. **Estructura**: paredes, techos y pinturas; cubiertas y cielos rasos; suelos; escaleras y barandillas. **Instalaciones**: eléctricas (enchufes e interruptores, tablero, iluminación, cableado) y fontanería (grifos y tuberías, sanitarios, calentador). **Espacios**: calefacción, aires acondicionados y ventilación; puertas y ventanas; mobiliario y electrodomésticos; zonas comunes. Cada grupo tiene el botón **Todo sin novedad**."
+    },
+    {
+      "titulo": "Paso 5: Contrato",
+      "texto": "Preguntas desde el punto de vista del contrato: el uso principal que se le da al inmueble (obligatorio), quiénes lo habitan, si hay modificaciones no autorizadas o daños causados por el inquilino, y si el inquilino ha notificado problemas y se han resuelto a tiempo."
+    },
+    {
+      "titulo": "Paso 6: Daños",
+      "texto": "Pregunta obligatoria **¿Encontró daños en el inmueble?** con las opciones **Sí, encontré daños** y **No se encontraron daños**. Si respondes Sí, aparece una ficha por cada daño (**Daño #1**, **Daño #2**…) con: **Índice**, **Área afectada**, **Descripción del daño**, **Consecuencia**, **Nivel del daño**, **Tiempo de atención**, **¿A quién corresponde el daño?** y **Registro fotográfico**. Botones **Agregar otro daño** y **Quitar este daño**."
+    },
+    {
+      "titulo": "Paso 7: Cobro y envío",
+      "texto": "Muestra la **Tarifa de revisión**, el selector **Transporte** (Sin transporte o los valores configurados) y el **Total a cobrar**. Tiene el campo **Recomendaciones generales** y el **Resumen antes de guardar**: preguntas respondidas, hallazgos que requieren atención y daños registrados."
+    },
+    {
+      "titulo": "Revisión ya registrada",
+      "texto": "Cuando el caso ya tiene revisión, en lugar del formulario se ve la tarjeta **Revisión preventiva registrada** con el número, la fecha, quién la hizo, si hubo daños, cuántos hallazgos tuvo, si ya fue enviada o está pendiente de envío y el cobro generado. Botones: **Ver informe**, **Descargar PDF**, **Enviar**, **Editar** y **Eliminar**."
+    },
+    {
+      "titulo": "Formulario de envío",
+      "texto": "Al dar **Enviar** se abre **Enviar revisión preventiva** con el resumen (Caso, Contrato, Daños encontrados, Hallazgos), el botón **Ver informe antes de enviar**, las preguntas de **Pagos, uso y renovación del contrato**, el campo **Recomendaciones y/o sugerencias**, la pregunta **¿Cerrar el caso?** y el bloque **Notificar**, con casillas de **Correo** y **WhatsApp** para el propietario y el arrendatario."
+    },
+    {
+      "titulo": "Informe que ve el cliente",
+      "texto": "El propietario y el arrendatario abren una página con el título de la revisión y los botones **Imprimir** y **Descargar PDF**. Contiene **Datos de la revisión**, **Resumen**, las respuestas de cada grupo de preguntas, **Daños encontrados** (con descripción, consecuencia, nivel y fotos que se amplían al tocarlas) y **Recomendaciones**. Es solo de consulta: el cliente no firma ni responde en esta página."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo diligenciar una revisión preventiva",
+      "pasos": [
+        "Abre el caso preventivo. En las acciones del caso entra a **Complementarias** y da clic en **Crear / Gestionar revisión preventiva**.",
+        "En el paso **Datos** verifica contrato, inmueble y dirección. Abre **Ver inventario** y **Ver registro fotográfico** para tener la referencia de cómo se entregó.",
+        "Da clic en **Siguiente** y recorre **Estructura**, **Instalaciones** y **Espacios** respondiendo **Sí** o **No** a cada pregunta.",
+        "Si un grupo completo está bien, da clic en **Todo sin novedad**: el sistema marca las preguntas pendientes como sin novedad. Después ajusta a mano las que sí tengan hallazgos.",
+        "Escribe en **Observaciones** lo que quieras dejar anotado de cada bloque.",
+        "En el paso **Contrato** describe el uso principal del inmueble, escribe quiénes lo habitan y responde las demás preguntas.",
+        "En **Daños** indica si encontraste daños y, si los hay, regístralos uno por uno.",
+        "En **Cobro y envío** elige el **Transporte**, escribe las **Recomendaciones generales** y revisa el **Resumen antes de guardar**.",
+        "Da clic en **Crear revisión preventiva**."
+      ],
+      "nota": "Si falta una respuesta obligatoria, el sistema te lleva a la pregunta y te dice cuál es. Cada caso admite una sola revisión preventiva: para cambiarla usa **Editar**."
+    },
+    {
+      "titulo": "Cómo registrar un daño con sus fotos",
+      "pasos": [
+        "En el paso **Daños** marca **Sí, encontré daños**.",
+        "En **Índice** elige el tipo: elementos arquitectónicos, elementos estructurales, otros inconvenientes (accesos y usos conexos) o servicios públicos.",
+        "En **Área afectada** elige o escribe el área. La lista cambia según el índice: por ejemplo muros, cielos rasos, cubiertas, instalaciones, puertas y ventanas, pisos, o vigas y columnas.",
+        "Escribe la **Descripción del daño** y la **Consecuencia** (qué puede pasar si no se atiende).",
+        "Elige el **Nivel del daño**: Muy leve, Leve, Moderado, Fuerte o Severo.",
+        "Elige el **Tiempo de atención**: De inmediato, 2 días u 8 días.",
+        "Si ya se sabe, elige **¿A quién corresponde el daño?** (Propietario, Arrendatario, Administración, Fabricante o Constructor); si no, déjalo en **Por definir**.",
+        "En **Registro fotográfico** selecciona las fotos del daño. Puedes subir varias; se comprimen solas antes de guardarse.",
+        "Para otro daño da clic en **Agregar otro daño** y repite."
+      ],
+      "nota": "Se aceptan fotos JPG, PNG o WebP. La revisión admite máximo 30 daños y debe conservar al menos uno si respondiste que sí hubo daños."
+    },
+    {
+      "titulo": "Cómo retomar una revisión que quedó a medias",
+      "pasos": [
+        "Vuelve a abrir el mismo caso en el mismo equipo y navegador.",
+        "Entra otra vez a **Crear / Gestionar revisión preventiva**.",
+        "El sistema recupera lo que llevabas y muestra el mensaje \"Restauré el borrador de este caso, incluidas las fotos de la revisión preventiva.\"",
+        "Continúa desde el paso donde ibas y guarda al terminar."
+      ],
+      "nota": "El borrador se guarda solo en el navegador donde estabas trabajando; no se ve desde otro equipo ni desde otro navegador."
+    },
+    {
+      "titulo": "Cómo enviar el informe al propietario y al arrendatario",
+      "pasos": [
+        "En la tarjeta **Revisión preventiva registrada** da clic en **Enviar** (también puedes usar **Complementarias › Enviar revisión preventiva**).",
+        "Da clic en **Ver informe antes de enviar** y revísalo.",
+        "Responde **Pagos y finanzas**, **Condiciones del uso** y **Renovación del contrato**.",
+        "Escribe las **Recomendaciones y/o sugerencias**.",
+        "En **¿Cerrar el caso?** elige **Sí, cerrar el caso** o **No, dejarlo activo**. Si la revisión registró daños, lo normal es dejarlo activo para gestionar la cotización.",
+        "En **Notificar** marca **Correo** y/o **WhatsApp** para el propietario y para el arrendatario. Si un contacto no tiene correo o celular registrado, su casilla aparece desactivada.",
+        "Da clic en **Enviar revisión preventiva** y confirma en la ventana **¿Enviar la revisión preventiva?**, que te recuerda a quién se enviará y si el caso quedará cerrado."
+      ],
+      "nota": "Una revisión solo se puede enviar una vez. Después del envío verás **Revisión preventiva enviada** con los botones **Ver informe** y **Descargar PDF**."
+    },
+    {
+      "titulo": "Cómo editar o eliminar una revisión",
+      "pasos": [
+        "Abre el caso y entra a **Crear / Gestionar revisión preventiva**.",
+        "Para corregir, da clic en **Editar**, cambia lo necesario en los pasos y da clic en **Actualizar revisión preventiva**. Para salir sin guardar usa **Cancelar edición**.",
+        "Para borrarla, da clic en **Eliminar** y confirma."
+      ],
+      "nota": "Editar no genera un cobro nuevo: solo permite ajustar el transporte mientras el cobro no se haya exportado ni pagado. Si el cobro ya fue exportado o pagado, la revisión no se puede eliminar."
+    },
+    {
+      "titulo": "Cómo registrar una revisión correctiva",
+      "pasos": [
+        "Abre el caso de mantenimiento y en las acciones del caso entra a la revisión correctiva.",
+        "Verifica los datos de contrato, inmueble, dirección, propietario y arrendatario.",
+        "En **Nueva revisión correctiva** llena cada daño con los mismos campos de la preventiva: Índice, Área afectada, Descripción del daño, Consecuencia, Nivel del daño, Tiempo de atención, a quién corresponde y fotos.",
+        "Usa **Agregar otro daño** si hay más de uno.",
+        "Da clic en **Guardar revisión correctiva**.",
+        "En **Revisiones correctivas registradas** puedes usar **Ver informe**, **Editar** o **Eliminar**."
+      ],
+      "nota": "La correctiva no tiene preguntas de checklist ni pasos: es solo el registro de daños. Su informe muestra Datos de la revisión, Resumen y Daños encontrados con las evidencias."
+    },
+    {
+      "titulo": "Qué recibe y qué puede hacer el cliente",
+      "pasos": [
+        "El propietario o arrendatario recibe un correo con el informe en PDF adjunto y un botón para verlo en línea. Si se marcó WhatsApp, recibe también un mensaje con el PDF y el botón **Ver informe**.",
+        "Al abrir el enlace ve el informe completo sin necesidad de usuario ni contraseña.",
+        "Puede tocar las fotos para ampliarlas, usar **Imprimir** o **Descargar PDF**.",
+        "Si el enlace ya venció, verá el mensaje \"Enlace no válido o vencido\" y deberá pedir uno nuevo a la inmobiliaria."
+      ],
+      "nota": "Para darle un enlace nuevo, usa **Copiar enlace** en la lista de revisiones realizadas."
+    }
+  ],
+  "consejos": [
+    "Lleva abiertos el inventario y el registro fotográfico: son la referencia para saber si un daño es nuevo.",
+    "Usa **Todo sin novedad** para avanzar rápido, pero revisa después cada pregunta con hallazgo: el botón solo llena las que estaban sin responder.",
+    "Describe el daño y su consecuencia con palabras que entienda el propietario: ese texto sale tal cual en el informe.",
+    "Toma las fotos con buena luz y sube varias por daño; no hay límite de cantidad.",
+    "Elige bien el transporte antes de guardar: después solo se puede ajustar mientras el cobro esté pendiente."
+  ],
+  "avisos": [
+    "Al crear la revisión preventiva se registra un único cobro en Reportes administrativos (tarifa de revisión más transporte). Las cotizaciones que salgan de esa revisión no generan otro cobro.",
+    "Al guardar, el caso queda marcado con revisión preventiva e inspeccionado, y se anota en el historial del caso y del inmueble.",
+    "Se envía un correo al creador de la revisión y a los funcionarios configurados en las notificaciones internas de revisión preventiva creada.",
+    "Al enviar, se notifica por correo (y WhatsApp si se marcó) al propietario y al arrendatario elegidos, con el PDF; también al creador y a los funcionarios de las notificaciones internas de revisión preventiva enviada. Si se eligió cerrar, el caso queda cerrado.",
+    "Al guardar una revisión correctiva se envía un correo al creador, al propietario y a los funcionarios configurados para revisión correctiva creada.",
+    "\"No está configurada la tarifa de revisión…\": un administrador debe configurarla antes de poder crear revisiones.",
+    "\"Este caso ya tiene revisión preventiva. Usa Editar para modificarla.\"",
+    "\"Registra al menos un daño o marca que no se encontraron daños.\" e \"Indica si encontraste daños en el inmueble.\": falta completar el paso de daños.",
+    "\"No se puede eliminar: el cobro administrativo de esta revisión ya fue exportado o pagado.\"",
+    "Si el PDF no se puede generar, el WhatsApp no sale y el panel lo avisa; los correos sí se envían."
+  ],
+  "relacionados": [
+    "preventivas-pendientes",
+    "detalle-caso",
+    "reportes-administrativos-pendientes",
+    "cotizaciones-mantenimiento",
+    "formulario-inventario",
+    "metricas-preventivas",
+    "historial-inmueble"
+  ]
+}

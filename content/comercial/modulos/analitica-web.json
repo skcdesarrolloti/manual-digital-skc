@@ -1,0 +1,84 @@
+{
+  "titulo": "Analítica web",
+  "icono": "monitoring",
+  "ruta": "Menú › Promoción › Analítica web",
+  "url": "?tab=analitica_web",
+  "resumen": "Muestra cuántas visitas recibe el sitio web de SKC SuCasa Inmobiliaria y de dónde vienen: campañas, medios, páginas, ciudades e inmuebles más vistos. Sirve para saber qué campañas y qué medios están trayendo gente al sitio. Es una pantalla de consulta: aquí no se edita nada.",
+  "quien": "La usa el equipo de Promoción y quien necesite medir campañas. El menú Promoción no viene activo por defecto: un administrador debe darte acceso a Promoción y a la sección Analítica web. Para ver la IP y el navegador de cada visita hace falta, además, el permiso «Promoción: ver IP y navegador en logs y actividad de portales».",
+  "pantalla": [
+    {
+      "titulo": "Aviso de actualización de datos",
+      "texto": "Arriba aparece una línea que dice hasta qué fecha y hora están procesadas las visitas («Datos procesados hasta el…»). Si el sistema todavía está procesando visitas verás «Actualizando datos…» con el botón **Volver a cargar**; mientras tanto los indicadores se ven atenuados porque las cifras pueden estar incompletas. La pantalla se pone al día sola al abrirla."
+    },
+    {
+      "titulo": "Filtros",
+      "texto": "Tiene cuatro filtros: **Desde**, **Hasta**, **Campaña** y **Medio**. Los cambios no se aplican solos: debes pulsar **Aplicar**. El botón **Últimos 30 días** borra los filtros y vuelve al rango inicial. Puedes consultar hasta 12 meses; si eliges más, el sistema recorta el rango y te avisa desde qué fecha muestra."
+    },
+    {
+      "titulo": "Indicadores",
+      "texto": "Cuatro tarjetas: **Visitas** (total del rango), **Visitantes únicos** (personas distintas, contadas por dirección IP, que se guarda cifrada), **Visitas de usuarios registrados** (con el porcentaje que representan) y **Campañas con visitas**. Debajo, una nota indica cuántas visitas no se cuentan por ser de robots o internas de la oficina; ese ajuste lo hace un administrador en Configuración › Analítica web."
+    },
+    {
+      "titulo": "Gráfico «Visitas por día»",
+      "texto": "Barras con las visitas de cada día del rango elegido. Sirve para ver picos (por ejemplo, el día que salió una campaña)."
+    },
+    {
+      "titulo": "Listas de los 10 primeros",
+      "texto": "Siete tablas, cada una con los 10 valores con más visitas y una barra que compara su tamaño: **Campañas** y **Medios** (con visitas y visitantes únicos), **Páginas más vistas**, **Sitios de referencia** (desde qué sitio llegó la persona), **Países**, **Ciudades** e **Inmuebles más vistos**."
+    },
+    {
+      "titulo": "Composición de la audiencia y calidad del tráfico",
+      "texto": "Dos tarjetas con barras: una compara las visitas de usuarios **Registrados** contra las de **Visitantes**, y la otra muestra cuántas visitas hace en promedio cada persona («visitas por persona»)."
+    },
+    {
+      "titulo": "Cruces por campaña",
+      "texto": "Tres tablas con los 15 primeros resultados, sin contar las visitas normales del sitio: **Campaña y canal** (campaña, fuente, medio, visitas y únicos), **Inmuebles por campaña** (qué inmuebles se vieron desde cada campaña) y **Ubicación por campaña** (ciudad y país)."
+    },
+    {
+      "titulo": "Registros",
+      "texto": "Al final está el detalle visita por visita. No se carga solo: pulsa **Cargar registros**. Muestra Fecha, Campaña, Medio, Página, Referencia y Ubicación, de la más reciente a la más antigua, 25 por página, con los botones **Anteriores** y **Siguientes**. Los registros abarcan como máximo 90 días. Las columnas IP y Navegador solo salen si tienes el permiso."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo ver las visitas de un periodo",
+      "pasos": [
+        "Entra por el menú Promoción › Analítica web.",
+        "En **Desde** y **Hasta** elige las fechas (máximo 12 meses).",
+        "Pulsa **Aplicar**.",
+        "Lee los indicadores y el gráfico «Visitas por día»."
+      ],
+      "nota": "Si la fecha inicial es posterior a la final, la pantalla te avisa y no aplica el filtro."
+    },
+    {
+      "titulo": "Cómo medir una campaña o un medio",
+      "pasos": [
+        "En el filtro **Campaña** elige la campaña (o en **Medio** el medio que quieres revisar).",
+        "Pulsa **Aplicar**.",
+        "Revisa las visitas y visitantes únicos, el gráfico por día y las tablas «Inmuebles por campaña» y «Ubicación por campaña».",
+        "Para volver a ver todo, pulsa **Últimos 30 días**."
+      ],
+      "nota": "Las campañas aparecen aquí cuando los enlaces compartidos llevan sus datos de campaña; créalos con el Generador UTM."
+    },
+    {
+      "titulo": "Cómo revisar las visitas una por una",
+      "pasos": [
+        "Aplica primero el rango y los filtros que te interesan.",
+        "Baja hasta la sección **Registros** y pulsa **Cargar registros**.",
+        "Usa **Siguientes** y **Anteriores** para pasar de página."
+      ]
+    }
+  ],
+  "consejos": [
+    "Si los indicadores se ven atenuados, espera un momento y pulsa **Volver a cargar**: el sistema aún está procesando visitas.",
+    "Compara siempre rangos del mismo tamaño (por ejemplo, 30 días contra 30 días).",
+    "«Visitantes únicos» cuenta personas; «Visitas» cuenta cada vez que alguien abre una página."
+  ],
+  "avisos": [
+    "El sitio solo registra vistas de página; no se registran clics, por eso no hay sección de eventos.",
+    "Los robots y las visitas internas de la oficina normalmente no se cuentan; la nota bajo los indicadores dice cuántas se dejaron por fuera.",
+    "El rango máximo es de 12 meses y los registros detallados de 90 días.",
+    "Si aparece un mensaje de que la analítica se está actualizando y las cifras no están disponibles, avisa a sistemas."
+  ],
+  "relacionados": ["generador-utm", "actividad-portales", "redes-sociales", "configuracion"]
+}

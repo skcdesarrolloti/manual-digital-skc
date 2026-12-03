@@ -1,0 +1,222 @@
+{
+  "titulo": "Gestor organizacional",
+  "icono": "account_tree",
+  "ruta": "Menú › Actividades contractuales › Gestor organizacional",
+  "url": "?tab=gestor_organizacional",
+  "resumen": "Es el lugar donde está organizada la empresa: las áreas, los cargos, las políticas, las funciones y los funcionarios. Cada persona encuentra aquí su cargo, su perfil, las políticas que debe leer y confirmar, y las funciones que le corresponden. Quienes administran la organización también crean y actualizan esos registros, publican nuevas versiones de las políticas, revisan quién las leyó y trasladan registros de un funcionario a otro.",
+  "quien": "Todo funcionario ve esta opción del menú y su pestaña **Mi gestión**. La pestaña **Gestión por cargo** también la ven todos, pero solo deja consultar el cargo propio y los cargos que se tienen a cargo. Las pestañas **Áreas**, **Cargos**, **Políticas**, **Funciones**, **Funcionarios** y **Bitácora** aparecen solo si tu cargo tiene permiso para ver los registros del Gestor. Los botones para crear y editar, para eliminar o desactivar, la pestaña **Traslados** y el botón **Exportar políticas PDF** dependen cada uno de un permiso aparte. Esos permisos se asignan por cargo en Configuración › Permisos por cargo, en el grupo Gestor organizacional.",
+  "pantalla": [
+    {
+      "titulo": "Encabezado y pestañas",
+      "texto": "Arriba ves el título **Gestor organizacional** y tu nombre. Debajo está la fila de pestañas: **Mi gestión**, **Gestión por cargo**, **Áreas**, **Cargos**, **Políticas**, **Funciones**, **Funcionarios**, **Traslados** y **Bitácora**. Solo aparecen las que tu cargo puede usar; si no tienes permisos adicionales verás únicamente las dos primeras. Después de guardar, eliminar o trasladar aparece una franja con el resultado justo debajo de las pestañas. Todo lo que se abre (formularios, fichas, confirmaciones) lo hace en ventanas emergentes que se cierran con la **X**, con **Cerrar** o **Cancelar**, o con la tecla Esc."
+    },
+    {
+      "titulo": "Pestaña Mi gestión",
+      "texto": "Muestra tu nombre, la frase «Tu cargo, tus políticas y tus funciones» y el botón **Descargar gestión completa**. Debajo hay secciones que se abren y cierran con un clic, cada una con un número que indica cuántos elementos tiene. **Mi información del cargo** muestra el nombre de tu cargo, su misión y el botón **Ver mi perfil**. **Mi equipo (cargos a cargo)** aparece solo si tu cargo tiene otros cargos a cargo: al abrir cada cargo se carga su información, sus políticas y sus funciones. **Mis políticas** agrupa por área las políticas vigentes de tu cargo; cada una muestra código, versión, audiencia, un extracto y la etiqueta **Por confirmar lectura** o **Leída**, con los botones **Leer política** y **Leí y entiendo**. Si tienes políticas sin confirmar, el título lo indica (por ejemplo «3 por confirmar») y la sección aparece abierta. **Mis funciones** agrupa por área las funciones de tu cargo, con su frecuencia. Las secciones de políticas y funciones tienen un buscador (**Buscar…**) y un filtro **Todas las áreas**; lo que no tiene área queda bajo «Sin área asignada»."
+    },
+    {
+      "titulo": "Pestaña Gestión por cargo",
+      "texto": "Tiene una lista **Cargo** («Selecciona un cargo») y el botón **Descargar gestión del cargo**, que se activa cuando eliges uno. Al elegir un cargo ves lo mismo que en Mi gestión pero de ese cargo: **Información del cargo** (con **Ver perfil**), **Políticas** y **Funciones**, con buscador y filtro de área. Un texto te indica tu alcance: «Puedes consultar tu cargo y los que tienes a cargo» o, si tu cargo tiene permiso para ver los registros, «Puedes consultar cualquier cargo». Aquí no se confirma la lectura de políticas: eso se hace en Mi gestión."
+    },
+    {
+      "titulo": "Pestañas de registros: Áreas, Cargos, Funciones y Funcionarios",
+      "texto": "Las cuatro funcionan igual. Arriba están el botón **Nuevo registro** (si puedes crear) y los filtros: **Título** y **Detalle** buscan por texto y la lista se actualiza sola un momento después de escribir; según la pestaña hay además **Área**, **Cargo** y, en Funcionarios, **Estado** (Activos, Inactivos o Todos). Debajo está la tabla con tres columnas: el registro, sus relaciones y **Acciones**. En **Áreas** se ve el nombre, el responsable y la descripción. En **Cargos**, el nombre, la misión, las áreas y los cargos que «Tiene a cargo». En **Funciones**, el texto de la función, su frecuencia y las áreas y cargos a los que aplica. En **Funcionarios**, el nombre, correo, celular, rol, sucursal, sus áreas y cargos, y la etiqueta **Activo** o **Inactivo**. Los íconos de Acciones son: **Perfil del cargo** (solo en Cargos), **Editar** (lápiz) y **Eliminar** (caneca); en Funcionarios, en lugar de Eliminar aparece **Desactivar**, y solo en los que están activos. Si no hay coincidencias dice «No hay registros con estos filtros». Si hay demasiados registros se muestran los más recientes y un aviso pide usar los filtros para acotar."
+    },
+    {
+      "titulo": "Pestaña Políticas",
+      "texto": "Además de **Título** (busca por título o código), **Detalle** (busca dentro del texto), **Área** y **Cargo**, tiene los filtros **Estado** (Borrador, Vigente, Derogada o Sin estado), **Audiencia** (Empleados, Proveedores, Ambos o Sin audiencia) y la casilla **Sin área asignada**. Arriba están **Nuevo registro** y **Exportar políticas PDF**. Cada fila muestra el título, las etiquetas de código, versión (por ejemplo v2), estado y audiencia, un extracto del texto, la fecha de actualización y las áreas y cargos a los que aplica. Los íconos de Acciones son: **Ver política** (ojo), **Historial de versiones** (reloj), **Confirmaciones de lectura**, **Nueva versión** (flecha hacia arriba), **Editar** y **Eliminar**."
+    },
+    {
+      "titulo": "Ficha de una política",
+      "texto": "Se abre con **Ver política**, con **Leer política** o con **Leer**. Muestra el título, las etiquetas, los datos de control que tenga (código, versión, estado, audiencia, vigente desde, revisión, próxima revisión, responsable, categoría, política base, fecha de actualización), las áreas y cargos, y el texto completo. Si ya la confirmaste, indica la versión y la fecha en que lo hiciste. Abajo, según tu caso, aparecen **Leí y entiendo** (si la política es de tu cargo, está vigente y no la has confirmado), **Historial** y **Lecturas** (si puedes ver los registros), y **Editar** y **Nueva versión** (si puedes administrar)."
+    },
+    {
+      "titulo": "Historial y Lecturas de una política",
+      "texto": "**Historial** lista cada versión guardada, la más reciente abierta: número de versión, qué pasó (Creada, Editada, Nueva versión o Versión inicial), fecha, quién lo hizo, el motivo si lo hubo y el texto que tenía en ese momento. Al final puede aparecer la bitácora de esa política. **Lecturas** indica la versión vigente y cuántos funcionarios con la política asignada la confirmaron, en dos columnas: **Confirmaron**, con nombre y fecha (si alguien ya no tiene la política asignada, lo aclara), y **Faltan**, con nombre y cargo. Cuentan como pendientes los funcionarios activos que tienen un cargo de la política."
+    },
+    {
+      "titulo": "Pestaña Traslados",
+      "texto": "A la izquierda está el formulario **Traslado de registros por funcionario**. En **1. Funcionarios** eliges **Origen** y **Destino** con un buscador; en Origen aparecen también los inactivos (marcados como inactivo) y en Destino solo los activos. En **2. Tipo de traslado** eliges qué mover: **Inmuebles**, **Precaptación**, **Retoques** o **Tickets**; para Inmuebles aparece además **Tipo de negocio** (Venta, Arriendo, Arriendo/Venta o Todos). Luego eliges **Todos los registros filtrados** o **Solo los registros seleccionados**, escribes el **Motivo / nota** (opcional) y usas **Previsualizar** o **Ejecutar traslado**. La previsualización muestra cuántos registros se encontraron y una tabla con casillas y el botón **Seleccionar todos** (lista hasta 300 registros). A la derecha, **Últimos traslados** muestra de quién a quién se pasó, la fecha, cuántos registros, el motivo y el detalle."
+    },
+    {
+      "titulo": "Pestaña Bitácora",
+      "texto": "Lista quién creó, editó, eliminó o desactivó cada registro del Gestor: qué se hizo, la fecha y el nombre de la persona. El filtro **Tipo** deja ver solo los movimientos de Área, Cargo, Política, Función o Funcionario (la lista también conserva los tipos Proceso y Compensación, que ya no se usan, para consultar movimientos antiguos). Si no hay nada dice «Sin movimientos registrados»."
+    },
+    {
+      "titulo": "Mis políticas y Mis funciones (menú del usuario)",
+      "texto": "En el menú con tu nombre, arriba a la derecha, están los accesos **Mis políticas** y **Mis funciones**. Cada uno abre una ventana sobre la pantalla en la que estés, sin sacarte de ella. **Mis políticas** muestra un resumen de cuántas te faltan por confirmar, los filtros **Por confirmar**, **Leídas** y **Todas** (cada uno con su cantidad), un buscador, y la lista con las pendientes primero; cada política trae código, versión, su etiqueta de estado de lectura y los botones **Leer** y **Leí y entiendo**. **Mis funciones** muestra tu cargo, el total de funciones y la lista agrupada por frecuencia (las que no la tienen van al final, en «Sin frecuencia definida»), con buscador y, si hay varias frecuencias, un filtro por cada una. Ambas ventanas tienen el botón **Ver en Mi gestión**, que te lleva a la pestaña Mi gestión con esa sección abierta."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo consultar tu cargo, tu perfil y tus funciones",
+      "pasos": [
+        "Entra a **Actividades contractuales › Gestor organizacional**. Se abre la pestaña **Mi gestión**.",
+        "En **Mi información del cargo** lee el nombre y la misión de tu cargo.",
+        "Da clic en **Ver mi perfil** para ver el perfil completo: función principal, misión, KPIs, competencias técnicas y blandas, requisitos académicos, experiencia requerida, tipo de contrato, modalidad de trabajo, valores institucionales y beneficios. Solo se muestran los apartados que tengan información.",
+        "Abre la sección **Mis funciones** para ver las funciones de tu cargo, agrupadas por área y con su frecuencia.",
+        "Si la lista es larga, escribe una palabra en **Buscar…** o elige un área en **Todas las áreas**.",
+        "Si tienes personas a cargo, abre **Mi equipo (cargos a cargo)** y da clic en un cargo para ver su información, sus políticas y sus funciones."
+      ],
+      "nota": "Si aparece «Sin cargo asignado» o no ves políticas ni funciones, pide a quien administra el Gestor que revise el cargo de tu ficha de funcionario."
+    },
+    {
+      "titulo": "Cómo leer una política y confirmar que la leíste",
+      "pasos": [
+        "En **Mi gestión**, abre la sección **Mis políticas**. Las pendientes tienen la etiqueta **Por confirmar lectura**.",
+        "Da clic en **Leer política** para abrir el texto completo.",
+        "Cuando termines de leer, da clic en **Leí y entiendo** dentro de la misma ficha. Queda la etiqueta **Leída** con la versión y la fecha.",
+        "También puedes confirmar desde la lista con el botón **Leí y entiendo** de la política: se abre la ventana **Confirmar lectura** con el título y la versión; da clic otra vez en **Leí y entiendo** para confirmar o en **Cancelar** para salir."
+      ],
+      "nota": "La confirmación vale para la versión que leíste. Si la política cambia de versión, vuelve a aparecer como pendiente y debes confirmarla de nuevo."
+    },
+    {
+      "titulo": "Cómo usar Mis políticas y Mis funciones desde el menú del usuario",
+      "pasos": [
+        "Da clic en tu nombre, arriba a la derecha, y elige **Mis políticas** o **Mis funciones**.",
+        "En **Mis políticas**, usa **Por confirmar**, **Leídas** o **Todas** para filtrar, o escribe en **Buscar…**.",
+        "Da clic en **Leer** para abrir la política completa, y en **Leí y entiendo** para confirmar la lectura. Los contadores se actualizan al instante.",
+        "En **Mis funciones**, revisa la lista por frecuencia y usa el buscador o los filtros de frecuencia para encontrar una función.",
+        "Si quieres ver todo junto, da clic en **Ver en Mi gestión**. Para volver a lo que estabas haciendo, da clic en **Cerrar**."
+      ]
+    },
+    {
+      "titulo": "Cómo descargar tu gestión completa o la de un cargo",
+      "pasos": [
+        "Para la tuya: en **Mi gestión** da clic en **Descargar gestión completa**.",
+        "Para la de un cargo: abre **Gestión por cargo**, elige el cargo en la lista y da clic en **Descargar gestión del cargo**.",
+        "Espera mientras aparece «Generando el PDF…». El documento **Reporte integral de gestión** se muestra en una ventana.",
+        "Da clic en **Descargar** para guardarlo en tu equipo, o en **Cerrar** si solo querías verlo."
+      ],
+      "nota": "El reporte trae el cargo y su perfil, las políticas y las funciones. Al final indica quién lo generó y cuándo."
+    },
+    {
+      "titulo": "Cómo crear o editar un área, un cargo o una función",
+      "pasos": [
+        "Abre la pestaña **Áreas**, **Cargos** o **Funciones**.",
+        "Para crear, da clic en **Nuevo registro**. Para cambiar uno existente, búscalo con los filtros y da clic en el lápiz (**Editar**).",
+        "En un área llena **Nombre** (obligatorio), **Responsable** y **Descripción**.",
+        "En un cargo llena **Nombre del cargo** (obligatorio), **Áreas**, **Equipo a cargo** (los cargos que dependen de este), **Misión**, **Función principal** y **KPIs**.",
+        "En una función escribe la **Función** (obligatorio), elige los **Cargos** y las **Áreas** a los que aplica y escribe la **Frecuencia** (por ejemplo, Semanal).",
+        "En los campos de selección múltiple escribe para buscar, da clic en cada opción para agregarla y usa la **×** para quitarla.",
+        "Da clic en **Guardar**. Aparece el mensaje de confirmación y la lista se actualiza."
+      ],
+      "nota": "Si falta un dato obligatorio verás «Completa los campos obligatorios». El **Equipo a cargo** de un cargo es lo que define qué cargos ve esa persona en **Mi equipo** y en **Gestión por cargo**. La frecuencia de una función es la que agrupa la vista **Mis funciones**."
+    },
+    {
+      "titulo": "Cómo crear una política",
+      "pasos": [
+        "Abre la pestaña **Políticas** y da clic en **Nuevo registro**.",
+        "Escribe el **Título** (obligatorio).",
+        "Elige las **Áreas** y los **Cargos** a los que aplica. Los funcionarios de esos cargos la verán en Mi gestión.",
+        "Revisa el **Código**: se propone solo al elegir el área, con el formato POL-área-número. Puedes escribir otro o dar clic en **Sugerir** para que el sistema proponga uno. No puede repetirse.",
+        "Elige el **Estado**: **Borrador** (todavía no se publica), **Vigente** (la que aplica) o **Derogada** (ya no aplica). Borrador y Derogada no aparecen en Mi gestión.",
+        "Elige la **Audiencia**: **Empleados**, **Proveedores** o **Ambos**. Si es la versión para proveedores de una política de empleados, selecciónala en **Política base (versión de empleados)**.",
+        "Si aplica, llena **Responsable**, **Vigente desde**, **Fecha de revisión**, **Próxima revisión** y **Categoría**.",
+        "Escribe el **Texto de la política** en el editor. Puedes usar títulos, negrita, cursiva, subrayado, listas numeradas o con viñetas, citas y enlaces.",
+        "Da clic en **Vista previa** para ver cómo quedará y luego en **Cerrar**.",
+        "Da clic en **Guardar**. La política nace en la versión 1."
+      ],
+      "nota": "El título y el texto son obligatorios. La próxima revisión no puede ser anterior a la fecha de revisión. Si el código ya lo tiene otra política, el sistema te avisa y no guarda."
+    },
+    {
+      "titulo": "Cómo corregir una política o publicar una nueva versión",
+      "pasos": [
+        "Para una corrección menor (ortografía, un dato, las áreas o cargos): da clic en el lápiz (**Editar**), haz el cambio y da clic en **Guardar**. La versión se mantiene y las lecturas ya confirmadas siguen valiendo.",
+        "Para un cambio de fondo: da clic en **Nueva versión** (flecha hacia arriba) en la fila, o en el botón **Nueva versión** de la ficha de la política.",
+        "Lee el aviso: indica qué número de versión se publicará y que los funcionarios deberán confirmar de nuevo la lectura.",
+        "Escribe el **Motivo del cambio**: qué cambia en esta versión y por qué. Es obligatorio.",
+        "Ajusta el texto y los demás datos, y revisa con **Vista previa**.",
+        "Da clic en **Publicar versión** (el botón muestra el número nuevo)."
+      ],
+      "nota": "Cada guardado deja una copia en el **Historial** con autor, fecha y motivo. Al publicar una versión nueva, la política vuelve a quedar **Por confirmar lectura** para todos sus funcionarios."
+    },
+    {
+      "titulo": "Cómo revisar quién ha leído una política y su historial",
+      "pasos": [
+        "En la pestaña **Políticas**, busca la política con los filtros.",
+        "Da clic en **Confirmaciones de lectura**. Verás la versión vigente y cuántos funcionarios la confirmaron.",
+        "Revisa la columna **Faltan** para saber a quién recordarle, con su cargo. La columna **Confirmaron** muestra la fecha de cada confirmación.",
+        "Da clic en **Historial de versiones** para ver cada versión anterior, quién la guardó, el motivo y el texto que tenía.",
+        "Si necesitas el texto completo actual, da clic en **Ver política**."
+      ],
+      "nota": "Usa la lista de **Faltan** para hacer seguimiento a quienes no han confirmado."
+    },
+    {
+      "titulo": "Cómo exportar las políticas a PDF",
+      "pasos": [
+        "En la pestaña **Políticas**, aplica los filtros de lo que quieres incluir (por ejemplo, un área, estado Vigente o audiencia Proveedores). Sin filtros se exportan todas las de la lista.",
+        "Da clic en **Exportar políticas PDF**.",
+        "Espera a que se genere. El documento **Políticas organizacionales** se abre en una ventana.",
+        "Da clic en **Descargar** para guardarlo."
+      ],
+      "nota": "El PDF agrupa las políticas por área y trae de cada una el código, la versión, el estado, la audiencia, el texto y los cargos. El botón solo aparece si tu cargo tiene permiso para exportar."
+    },
+    {
+      "titulo": "Cómo crear, editar o desactivar un funcionario",
+      "pasos": [
+        "Abre la pestaña **Funcionarios**. Usa los filtros para comprobar que la persona no exista ya (pon **Estado** en Inactivos por si fue desactivada).",
+        "Para crear, da clic en **Nuevo registro**. Lee el aviso de arriba del formulario: aquí se guarda la ficha del funcionario, pero su usuario del sitio web (WordPress) no se crea ni se actualiza desde el panel.",
+        "Llena **Nombre** (obligatorio), **Documento**, **Correo**, **Correo DIAN** y **Celular**.",
+        "En **ID del usuario de WordPress** puedes escribir el número del usuario; si lo dejas vacío, el sistema lo busca por el correo. El usuario debe existir antes.",
+        "Elige **Rol**, **Gestión** (Arriendo, Arriendo/Venta o Venta), **Sucursal**, **Rol academia**, **Áreas** y **Cargos**. Si no eliges áreas, se usan las de sus cargos.",
+        "Deja **Estado** en **Activo** y da clic en **Guardar**.",
+        "Para editar, da clic en el lápiz, cambia lo necesario y guarda. Para reactivar a alguien, edítalo y pon **Estado** en **Activo**.",
+        "Para desactivar, da clic en **Desactivar** en su fila, lee la ventana **Desactivar funcionario** y confirma con **Sí, desactivar**."
+      ],
+      "nota": "Un funcionario no se elimina: se desactiva. Al quedar inactivo ya no entra al panel ni aparece en las listas de funcionarios activos, pero su información se conserva. Nadie puede desactivarse a sí mismo. Si cambia el rol o la sucursal de la persona, ese cambio también hay que hacerlo en el usuario del sitio web."
+    },
+    {
+      "titulo": "Cómo eliminar un área, un cargo, una política o una función",
+      "pasos": [
+        "Busca el registro en su pestaña y da clic en la caneca (**Eliminar**).",
+        "Lee la ventana de confirmación: nombra el registro y, si otros registros todavía lo usan, lo avisa con «Todavía le apuntan» y la cantidad (por ejemplo, funcionarios, políticas, funciones o cargos que lo tienen a cargo; en una política, reglas de la lista de chequeo de la hoja de cierre o versiones para proveedores).",
+        "Si hay registros que lo usan, da clic en **Cancelar**, corrige primero esos registros (asígnales otra área, cargo o política) y vuelve a intentarlo.",
+        "Si estás seguro, da clic en **Sí, eliminar**."
+      ],
+      "nota": "Eliminar no se puede deshacer. El sistema no impide eliminar un registro que otros usan: esos otros quedan apuntando a algo que ya no existe. Por eso conviene corregirlos antes. Toda eliminación queda en la **Bitácora** con tu nombre y una copia del registro."
+    },
+    {
+      "titulo": "Cómo trasladar registros de un funcionario a otro",
+      "pasos": [
+        "Abre la pestaña **Traslados**.",
+        "En **Origen** busca y elige al funcionario que hoy tiene los registros. En **Destino** elige a quien los va a recibir (debe estar activo).",
+        "En **2. Tipo de traslado** elige **Inmuebles**, **Precaptación**, **Retoques** o **Tickets**. Para inmuebles puedes limitar por **Tipo de negocio**.",
+        "Da clic en **Previsualizar** para ver cuántos registros hay y cuáles son.",
+        "Si vas a pasar todo, deja marcado **Todos los registros filtrados**. Si solo vas a pasar algunos, marca sus casillas en la tabla (o **Seleccionar todos**); la opción cambia sola a **Solo los registros seleccionados**.",
+        "Escribe el **Motivo / nota** para que quede constancia (es opcional, pero recomendable).",
+        "Da clic en **Ejecutar traslado**. Se abre **Confirmar traslado** con la cantidad de registros, el tipo y los nombres de origen y destino.",
+        "Verifica los datos y da clic en **Sí, trasladar**. Al terminar aparece el mensaje con el total trasladado y el movimiento queda en **Últimos traslados**."
+      ],
+      "nota": "Se traslada un tipo de registro a la vez: repite el proceso para cada tipo. El traslado se hace en una sola operación: si algo falla, no se mueve nada. En los tickets solo cambia el funcionario asignado, no su estado."
+    }
+  ],
+  "consejos": [
+    "Revisa **Mis políticas** con frecuencia: el título de la sección te dice cuántas tienes por confirmar.",
+    "Antes de usar **Nueva versión**, pregúntate si el cambio obliga a que todos vuelvan a leer la política. Si es solo una corrección de forma, usa **Editar**.",
+    "Deja una política en **Borrador** mientras la redactas: así nadie la ve en Mi gestión hasta que la pases a **Vigente**.",
+    "Usa siempre **Previsualizar** antes de **Ejecutar traslado**, para confirmar que la cantidad y los registros son los que esperas.",
+    "Si una persona se retira, primero traslada sus registros a quien la reemplaza y después desactívala.",
+    "En los filtros de texto no hace falta oprimir Enter: la lista se actualiza sola al dejar de escribir.",
+    "La casilla **Sin área asignada** de Políticas sirve para encontrar las políticas que faltan por clasificar."
+  ],
+  "avisos": [
+    "Al confirmar una lectura aparece el aviso «Lectura confirmada.» y queda guardado quién confirmó, qué versión y en qué fecha.",
+    "Publicar una nueva versión de una política deja otra vez pendiente la confirmación de lectura de todos sus funcionarios.",
+    "Todo lo que se crea, edita, elimina o desactiva queda en la **Bitácora** con el nombre de quien lo hizo. Los traslados quedan en **Últimos traslados**.",
+    "Al guardar un funcionario, el mensaje recuerda que su usuario del sitio web (rol, sucursal y demás datos) no se actualiza desde el panel.",
+    "Al crear un funcionario, si no existe un usuario del sitio web con ese número o ese correo, el sistema no lo guarda y pide crearlo primero allá. Tampoco deja usar un usuario que ya pertenece a otro funcionario.",
+    "Errores comunes en políticas: «Escribe el título de la política», «Escribe el texto de la política», «Escribe el motivo del cambio de versión», el código repetido y «La próxima revisión no puede ser anterior a la fecha de revisión».",
+    "Errores comunes en traslados: «Selecciona el funcionario origen», «Selecciona el funcionario origen y el destino», «El origen y el destino no pueden ser el mismo funcionario», «Selecciona al menos un registro o cambia a todos los registros filtrados» y «El funcionario destino está inactivo».",
+    "Si intentas desactivar tu propia ficha verás «No puedes desactivarte a ti mismo».",
+    "Si alguien eliminó un registro mientras lo tenías en pantalla verás «El registro ya no existe. Actualiza la lista».",
+    "Si tu cargo no tiene el permiso correspondiente, los botones no aparecen; y si aun así se intenta la acción, el sistema responde que tu cargo no tiene permiso."
+  ],
+  "relacionados": [
+    "menu-usuario",
+    "configuracion",
+    "primeros-pasos",
+    "formulario-hoja-cierre",
+    "hojas-cierre"
+  ]
+}

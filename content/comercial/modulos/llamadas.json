@@ -1,0 +1,164 @@
+{
+  "titulo": "Llamadas",
+  "icono": "call",
+  "ruta": "Actividades comerciales › Registrar › Llamadas",
+  "url": "?tab=llamadas",
+  "resumen": "Aquí registras cada contacto que llega a la inmobiliaria (por llamada, WhatsApp, redes, Club PPH u otro medio) y decides si merece una tarea comercial. Cada llamada es una solicitud con su propio medio; si la misma persona vuelve por otra cosa o por otro medio, se registra una nueva solicitud y todo queda en el historial del contacto.",
+  "quien": "Lo usa quien tiene habilitada la vista Llamadas. Según tu cargo ves solo tus llamadas (las asignadas a ti y las que registraste) o las de todo el equipo. Registrar, editar y crear la tarea son permisos separados: si no ves el botón, pide a un administrador el permiso para «Registrar llamadas y nuevas solicitudes de un contacto», «Editar llamadas» o «Crear tarea desde una llamada».",
+  "pantalla": [
+    {
+      "titulo": "Encabezado y botón Registrar llamada",
+      "texto": "Arriba ves el título Llamadas y una frase que te dice si estás viendo «Las llamadas de todo el equipo» o «Tus llamadas: las asignadas a ti y las que registraste». A la derecha está el botón **Registrar llamada**, que abre el formulario en una ventana."
+    },
+    {
+      "titulo": "Filtros",
+      "texto": "**Buscar** (nombre, celular, correo o número de llamada), **Medio**, **Motivo**, **Estado** (Pendientes de crear tarea, Con tarea, No merecen tarea), **¿Comisionista?**, **¿Cliente inmediato?** (Inmediatos o Para más adelante), **Mes que necesita**, **Responsable** (solo si ves todo el equipo), **Desde** y **Hasta** (fechas) y **Aliado Club PPH** (tarjeta o nombre). Pulsa **Filtrar** para aplicar y **Limpiar** para quitarlos todos."
+    },
+    {
+      "titulo": "Contadores rápidos",
+      "texto": "Debajo de los filtros hay botones con totales: **Llamadas**, **Pendientes de crear tarea**, **Con tarea**, **Comisionistas** y **Para más adelante**. Al dar clic en uno, la lista se filtra por ese grupo (clic otra vez en Comisionistas o Para más adelante lo quita). El último, **Clientes dados por Club PPH**, es solo informativo."
+    },
+    {
+      "titulo": "Tabla de llamadas",
+      "texto": "Hay una fila por persona. Columnas: **Fecha**; **Contacto** (nombre, celular, correo, las etiquetas Comisionista y «Para [mes]» o «Para más adelante», y un botón «N solicitudes» si la persona tiene varias); **Motivo** (con el tipo de inmueble y el código si lo hay); **Medio** (y el aliado y la tarjeta si llegó por Club PPH); **Responsable**; **Tarea** y las acciones. Se muestran 24 por página, con los botones **Anterior** y **Siguiente**."
+    },
+    {
+      "titulo": "Columna Tarea",
+      "texto": "Si la llamada ya tiene tarea, ves su número (clic para abrirla) y su estado. Si se marcó que no la merece, dice «No merece tarea». Si la merece y aún no la tiene, aparece el botón **Crear tarea** (o la etiqueta «Pendiente» si no tienes permiso para crearla)."
+    },
+    {
+      "titulo": "Acciones de cada fila",
+      "texto": "Tres íconos: **Historial del contacto** (reloj), **Editar llamada** (lápiz, solo si puedes editarla) y **Nueva solicitud de este contacto** (teléfono con +)."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Registrar una llamada",
+      "pasos": [
+        "Da clic en **Registrar llamada**.",
+        "En **Contacto** escribe el **Celular** (sin indicativo), el **Nombre**, el **Correo** y elige el **País**. Si quieres, agrega **Celular WhatsApp** y **Usuario WhatsApp**.",
+        "Si el número ya existe, aparece un aviso: «Este número ya tiene N solicitudes registradas. Esta se guardará como una solicitud nueva, con su propio medio». Puedes pulsar **Usar sus datos** para traer nombre, correo y país, o **Ver historial**.",
+        "En **Origen** elige el **Medio** por el que llegó. Revísalo bien: una vez guardado no se puede cambiar.",
+        "En **Solicitud** confirma la **Fecha** (no puede ser futura) y elige el **Motivo**.",
+        "Completa lo que el formulario te vaya pidiendo según el motivo (código del inmueble, tipo, destinación, uso, barrio, presupuesto, factores importantes).",
+        "Si el motivo es Arriendo, Venta o Arriendo o venta, responde en **Tipo de cliente**: **¿Es comisionista?** y **¿Cliente inmediato?**. Si no es inmediato, elige el **Mes en que necesita el inmueble**.",
+        "Revisa la **Descripción**: se arma sola con lo que eliges; si la escribes tú, se respeta lo tuyo.",
+        "En **Asignación** responde **¿Merece tarea?** y elige en **Asignar a** al funcionario responsable.",
+        "Pulsa **Guardar llamada**. Verás el aviso «Llamada registrada.». Si marcaste que merece tarea, se abre enseguida el formulario **Crear tarea**."
+      ],
+      "nota": "Si guardas dos veces seguidas el mismo contacto con el mismo motivo y medio, el sistema lo bloquea con el mensaje «Esta llamada ya se registró hace un momento. Revisa el listado antes de volver a guardarla»."
+    },
+    {
+      "titulo": "Qué campos aparecen según el motivo",
+      "pasos": [
+        "Arriendo, Venta o Arriendo o venta: primero se pregunta **¿Pregunta por un inmueble con código?**. Con Sí, escribe el **Código del inmueble**: el sistema lo busca y llena tipo, destinación, uso y barrio (el barrio queda fijo porque es el del inmueble). Con No, llenas esos datos a mano.",
+        "En esos mismos motivos se pregunta **¿El cliente cuenta con presupuesto?**. Con Sí escribes el **Presupuesto**; con No, queda anotado en la descripción que aún no lo tiene definido.",
+        "También en esos motivos puedes marcar los **Factores importantes** y debes llenar **Tipo de cliente**.",
+        "Captación o Recaptación: se pregunta **¿Para qué ofrece el inmueble?** (Arriendo, Venta o Arriendo o venta) y solo se piden tipo de inmueble, destinación y barrio.",
+        "Otros motivos: se muestran tipo de inmueble, destinación, uso y barrio, sin código ni presupuesto."
+      ],
+      "nota": "Si el código no existe verás «No encontramos el inmueble… Revisa el código o llena los datos a mano»."
+    },
+    {
+      "titulo": "Usar el Llenado inteligente (IA)",
+      "pasos": [
+        "Al registrar una llamada, arriba del formulario está el recuadro **Llenado inteligente**.",
+        "Escribe o pega en **Lo que dijo el cliente** lo que te contó (nombre, celular, correo, qué busca, barrio, presupuesto, por dónde nos encontró).",
+        "O pulsa **Dictar** y habla con normalidad; el botón cambia a **Detener**. El dictado funciona en Chrome o Edge y necesita permiso de micrófono e internet.",
+        "También puedes adjuntar **Capturas del chat** de WhatsApp: pégalas con Ctrl + V, arrástralas o elígelas. Máximo 3 imágenes JPG, PNG o WebP, de hasta 4 MB cada una. Cada miniatura tiene una X para quitarla.",
+        "Pulsa **Completar formulario**. La IA lee el texto o las capturas y llena los campos que encuentra; los campos llenados se resaltan un momento.",
+        "Lee el mensaje de resultado: «Se llenó: …» y, si aplica, «Falta: …». Completa lo que falte.",
+        "Revisa todo antes de guardar: la IA marca por defecto no comisionista, cliente inmediato y que merece tarea."
+      ],
+      "nota": "Necesitas al menos una captura o unas 15 letras de texto. Las capturas solo se usan para leer el chat; no quedan guardadas."
+    },
+    {
+      "titulo": "Registrar una llamada que llegó por el Club PPH",
+      "pasos": [
+        "En **Medio** elige Club PPH. Aparece el campo **Tarjeta del aliado Club PPH**, que es obligatorio.",
+        "Escribe el número de tarjeta del aliado que refirió al cliente. Al salir del campo, el sistema muestra «Aliado: [nombre]» si la encuentra.",
+        "Termina el formulario y guarda. El aliado queda ligado a este cliente para poder sumarle sus puntos, y tanto la llamada como la tarea guardan el aliado y su tarjeta."
+      ],
+      "nota": "Mensajes posibles: «No encontramos un aliado del Club PPH con esa tarjeta», «El aliado de esa tarjeta está inactivo en el Club PPH» o «Esa tarjeta está asignada a varios aliados. Pide a administración que la corrija antes de registrar la llamada»."
+    },
+    {
+      "titulo": "Crear la tarea desde la llamada",
+      "pasos": [
+        "Si acabas de guardar una llamada que merece tarea, el formulario **Crear tarea** se abre solo. Si la dejaste para después, búscala en la tabla y pulsa **Crear tarea** en la columna Tarea.",
+        "Si el contacto tiene varias solicitudes sin tarea, el sistema pregunta «¿De qué solicitud es la tarea?»: elige con **Crear tarea de esta solicitud**.",
+        "Arriba ves el medio bloqueado: la tarea conserva el medio de su llamada.",
+        "Revisa los datos del **Solicitante** (nombre, correo, celular, WhatsApp).",
+        "En **Tarea** confirma **Asignar a** (viene el responsable de la llamada; si lo cambias, la llamada queda con el nuevo responsable), la **Prioridad** y el **Tema**.",
+        "Completa los datos del inmueble. En Captación o Recaptación puedes escribir el **Precio**; en arriendo o venta, el código, el presupuesto y los factores.",
+        "Revisa el **Asunto** y el **Resumen**: se arman solos con los datos. El botón **Armar con los datos** vuelve a generarlos (si ya escribiste algo, pregunta «¿Reemplazar la descripción?»).",
+        "Pulsa **Crear tarea**. Verás «Tarea #… creada.» y, si tienes permiso para verla, se abre la tarea."
+      ],
+      "nota": "**Crear más tarde** cierra el formulario sin crear nada; la llamada queda en «Pendientes de crear tarea». Una llamada solo puede tener una tarea: si la persona pide otra cosa, registra una nueva solicitud."
+    },
+    {
+      "titulo": "Registrar una Nueva solicitud de un contacto que ya existe",
+      "pasos": [
+        "En la fila del contacto pulsa el ícono **Nueva solicitud de este contacto** (también está el botón **Nueva solicitud** al editar la llamada y al final del historial del contacto).",
+        "Se abre el formulario con los datos personales ya llenos.",
+        "Elige el **Medio** por el que llegó esta vez y completa la solicitud (motivo, inmueble, asignación).",
+        "Si este contacto ya mereció tarea antes, no se pregunta «¿Merece tarea?»: al guardar se abre su tarea para la persona asignada.",
+        "Pulsa **Guardar llamada**."
+      ]
+    },
+    {
+      "titulo": "Editar una llamada",
+      "pasos": [
+        "Pulsa el ícono del lápiz (**Editar llamada**) en la fila.",
+        "Corrige los datos personales del contacto: celular, nombre, correo, país y datos de WhatsApp. Es lo único que se puede cambiar.",
+        "El medio aparece con candado: el medio, el motivo, el inmueble y la asignación pertenecen a esa solicitud. Si algo de eso cambió, usa **Nueva solicitud**.",
+        "Si la llamada es antigua y no tenía medio, aquí puedes completarlo una sola vez.",
+        "Pulsa **Guardar cambios**. Verás «Llamada actualizada.»."
+      ]
+    },
+    {
+      "titulo": "Cambiar una llamada a «Ahora sí merece tarea»",
+      "pasos": [
+        "Abre con el lápiz una llamada que quedó como «No merece tarea» y que no tiene tarea.",
+        "En la sección **Tarea** marca la casilla **Ahora sí merece tarea**.",
+        "Pulsa **Guardar cambios**: se abre el formulario para crear su tarea."
+      ],
+      "nota": "Márcalo solo si es la misma solicitud (mismo motivo, inmueble y medio). Si el cliente pide algo distinto, usa **Nueva solicitud**. El cambio no se puede devolver a «No»."
+    },
+    {
+      "titulo": "Ver el historial del contacto",
+      "pasos": [
+        "Pulsa el ícono del reloj (**Historial del contacto**) o el botón «N solicitudes» debajo del nombre.",
+        "Verás todas las solicitudes de esa persona, agrupadas por su celular: fecha, motivo, medio, responsable, aliado (si aplica) y descripción.",
+        "Cada solicitud muestra su tarea y el estado, «No merece tarea» o «Sin tarea». Si puedes, ahí mismo tienes el botón **Crear tarea** para la que aún no la tiene.",
+        "Da clic en el número de una tarea tuya para abrirla.",
+        "Al final está el botón **Nueva solicitud**."
+      ]
+    },
+    {
+      "titulo": "Encontrar las llamadas pendientes de tarea",
+      "pasos": [
+        "Da clic en el contador **Pendientes de crear tarea** (o elige ese valor en el filtro **Estado**).",
+        "Recorre la lista y pulsa **Crear tarea** en cada una.",
+        "Para volver a ver todo, da clic en el contador **Llamadas** o en **Limpiar**."
+      ]
+    }
+  ],
+  "consejos": [
+    "Escribe siempre primero el celular: así el sistema te avisa si la persona ya tiene solicitudes y evitas duplicar datos.",
+    "El medio no se puede cambiar después de guardar. Si te equivocaste de medio, tendrás que registrar una nueva solicitud.",
+    "Los valores de dinero se escriben solo con números; el sistema pone los puntos de miles.",
+    "Puedes cerrar cualquier ventana con la X, con **Cancelar** o con la tecla Esc.",
+    "Los filtros quedan en la dirección de la página: puedes guardar o compartir ese enlace para volver a la misma búsqueda."
+  ],
+  "avisos": [
+    "Al crear la tarea, el funcionario asignado recibe un correo «Nueva tarea #… asignada» con el botón Ver tarea, y un WhatsApp si así está configurado.",
+    "El cliente recibe un correo «Tarea #… agendada» con el botón **Ver y responder** y un WhatsApp de confirmación, salvo que en su ficha tenga bloqueado ese canal. Desde ese enlace puede ver su conversación y escribirle a la inmobiliaria.",
+    "Las personas marcadas en Configuración › Notificaciones internas reciben copia de la tarea creada.",
+    "Registrar la llamada sola (sin tarea) no envía avisos.",
+    "Si la llamada pregunta por un inmueble con código, al crear la tarea queda una anotación en el historial de ese inmueble.",
+    "Errores frecuentes: «Escribe el celular sin indicativo (solo números)», «Escribe un correo válido», «Selecciona el medio por el que llegó el contacto: después no se puede cambiar», «La fecha de la llamada no puede ser futura», «Selecciona un funcionario activo para asignar la llamada».",
+    "Si intentas abrir una llamada ajena sin ver todo el equipo, aparece «Esta llamada es de otro funcionario».",
+    "Dictado: si el micrófono está bloqueado, revisa el permiso del sitio en el candado de la barra de direcciones y recarga la página."
+  ],
+  "relacionados": ["detalle-tarea", "mis-tickets", "abiertos", "club-pph", "club-pph-aliados", "cotizar-inmuebles", "precaptacion-registrar"]
+}

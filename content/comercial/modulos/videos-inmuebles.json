@@ -1,0 +1,73 @@
+{
+  "titulo": "Videos de inmuebles",
+  "icono": "movie",
+  "ruta": "Menú › Promoción › Videos de inmuebles",
+  "url": "?tab=videos_inmuebles",
+  "resumen": "Define el diseño del video que los consultores crean desde las fotos o el video de recorrido de un inmueble: cómo se ve la portada y qué imagen sale al cierre. Se cambia cuando se renueva la imagen del mes. Lo que guardes aplica a los videos nuevos, no a los ya creados.",
+  "quien": "Con acceso a Promoción › Videos de inmuebles puedes ver el diseño actual. Para cambiarlo se necesita el permiso «Videos de inmuebles: cambiar el diseño de la portada y las imágenes de cierre». Sin él, la pantalla muestra «Solo puedes ver este diseño».",
+  "pantalla": [
+    {
+      "titulo": "Portada",
+      "texto": "En la portada del video, la foto principal del inmueble va de fondo, aclarada; encima van el marco y el tipo de inmueble con la franja del negocio, el barrio y el código. Aquí ajustas: **Marco de la portada** (un PNG transparente de 1080 × 1920 px con el logo y los adornos del mes; sin marco se usan el logo y las esquinas de la marca), tres colores (**Tipo de inmueble**, **Franja del negocio** y **Texto de la franja**) y dos barras: **Aclarado de la foto** (más alto, más blanca se ve la foto detrás del texto) y **Altura del texto** (50 % lo deja en el centro; menos lo sube y más lo baja)."
+    },
+    {
+      "titulo": "Cierre",
+      "texto": "Es la última escena del video: una imagen vertical de 1080 × 1920 px en JPG o PNG. **Cierre general** se usa en todos los tipos de inmueble que no tengan una imagen propia. Si no hay ninguna imagen, el video cierra con una tarjeta con el celular comercial de la empresa."
+    },
+    {
+      "titulo": "Cierre por tipo de inmueble (opcional)",
+      "texto": "Un desplegable con un espacio por cada tipo de inmueble, para poner un cierre distinto a algunos tipos. Los que queden vacíos usan el cierre general. El título indica cuántos hay configurados."
+    },
+    {
+      "titulo": "Guardar",
+      "texto": "Cada espacio de imagen tiene **Subir imagen** y **Quitar**. Las imágenes se suben al elegirlas, pero solo quedan en uso al pulsar **Guardar** al final de la página."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo cambiar el marco del mes",
+      "pasos": [
+        "Entra por Promoción › Videos de inmuebles.",
+        "En **Marco de la portada** pulsa **Subir imagen** y elige el PNG transparente de 1080 × 1920 px.",
+        "Espera el texto «Imagen subida. Pulsa Guardar para usarla.».",
+        "Pulsa **Guardar**."
+      ]
+    },
+    {
+      "titulo": "Cómo ajustar colores y posición del texto",
+      "pasos": [
+        "Da clic en cada cuadro de color y elige el tono para el tipo de inmueble, la franja y el texto de la franja.",
+        "Mueve **Aclarado de la foto** y **Altura del texto**; el porcentaje se ve junto al nombre.",
+        "Pulsa **Guardar**."
+      ],
+      "nota": "Para comprobar el resultado, crea un video de prueba desde un inmueble."
+    },
+    {
+      "titulo": "Cómo cambiar la imagen de cierre",
+      "pasos": [
+        "En **Cierre general** pulsa **Subir imagen** y elige la imagen vertical (JPG o PNG).",
+        "Si algún tipo de inmueble necesita un cierre distinto, abre **Cierre por tipo de inmueble** y sube la imagen en ese tipo.",
+        "Pulsa **Guardar**."
+      ]
+    },
+    {
+      "titulo": "Cómo quitar una imagen",
+      "pasos": [
+        "Pulsa **Quitar** en el espacio de la imagen. Verás «Se quitará al pulsar Guardar.».",
+        "Pulsa **Guardar** para confirmar."
+      ],
+      "nota": "Si sales de la página sin guardar, la imagen anterior sigue en uso."
+    }
+  ],
+  "consejos": [
+    "Respeta el tamaño 1080 × 1920 px: los videos son verticales y otra medida se ve cortada o deformada.",
+    "El marco debe ser PNG con fondo transparente para que se vea la foto del inmueble detrás.",
+    "Avisa a los consultores cuando cambies el diseño para que los videos nuevos salgan con la imagen del mes."
+  ],
+  "avisos": [
+    "Los cambios solo aplican a los videos que se creen después de guardar.",
+    "Subir una imagen no la deja en uso: siempre hay que pulsar **Guardar**.",
+    "Si no tienes el permiso, los campos aparecen bloqueados y no hay botón Guardar."
+  ],
+  "relacionados": ["ficha-inmueble", "ingresar-inmueble", "banner-revista", "banco-piezas"]
+}

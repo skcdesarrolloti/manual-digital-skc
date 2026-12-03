@@ -1,0 +1,156 @@
+{
+    "titulo": "Revisiones de Servicios Públicos",
+    "icono": "receipt_long",
+    "ruta": "Menú › Actividades Administrativas › Revisiones de Servicios Públicos",
+    "url": "?tab=servicios_publicos_pendientes",
+    "resumen": "Es el tablero para controlar la revisión trimestral de los servicios públicos (energía, agua y gas) de los contratos entregados. Muestra qué contratos tienen la revisión pendiente, las revisiones ya realizadas con sus actas, los casos de servicios en estado crítico y las plantillas de las actas.",
+    "quien": "Funcionarios que tienen activa la pestaña **Revisiones de Servicios Públicos** en los permisos de su cargo. Algunas acciones son solo para cargos administradores: **Ajustar fecha**, **Programar para otro mes** y la configuración del seguimiento crítico.",
+    "pantalla": [
+        {
+            "titulo": "Pestañas internas",
+            "texto": "Arriba hay cuatro pestañas: **Pendientes** (con un contador de contratos), **Revisiones realizadas**, **Servicios públicos en estado crítico** y **Plantillas de actas**."
+        },
+        {
+            "titulo": "Pendientes: encabezado e indicadores",
+            "texto": "El título es **Servicios Públicos — Pendientes**, con los botones **Exportar Excel** (descarga el resultado filtrado) y **Sincronizar revisiones** (recarga el listado y los indicadores). Las tarjetas muestran **Contratos pendientes**, **Sin configurar** (contratos sin servicios, que no cuentan como pendientes), **Corte operativo**, **Vencen este mes** y **Pendientes hasta la fecha**."
+        },
+        {
+            "titulo": "Pendientes: filtros",
+            "texto": "En **Filtros de búsqueda avanzada** puedes elegir **Mes de vencimiento**, **Año de vencimiento**, **Inmueble**, **Propietario**, **Arrendatario** y **Contrato**, con los botones **Filtrar contratos** y **Limpiar filtros**. Debajo hay un **Filtro rápido** con las opciones **Vencidos**, **Esta semana** y **Próximo mes**, que se aplica sobre lo que ya está cargado."
+        },
+        {
+            "titulo": "Pendientes: listado de contratos",
+            "texto": "La tabla **Listado de contratos con revisión pendiente** está ordenada por la fecha límite de la siguiente revisión. Columnas: casilla de selección, **Contrato**, **Inmueble**, **Dirección del inmueble**, **Propietario**, **Arrendatario**, **Inicio**, **Entrega**, **Últ. revisión**, **Sig. revisión** y **Acciones**. Puedes elegir cuántas filas mostrar y pasar de página con **Anterior** y **Siguiente**."
+        },
+        {
+            "titulo": "Pendientes: botones de cada contrato",
+            "texto": "**Agregar revisión / editar servicios** abre el formulario de revisión. **Contrato recibido** marca el contrato como recibido y lo saca de los pendientes. **Programar para otro mes** y **Ajustar fecha** (solo administradores) cambian la programación de la revisión."
+        },
+        {
+            "titulo": "Pendientes: grupo Sin servicios configurados / por verificar",
+            "texto": "Es un grupo aparte, que se puede abrir, con los contratos que no tienen servicios registrados. No cuentan como revisiones pendientes y no dependen del filtro de mes. Cada uno tiene el botón **Configurar servicios** para completar o corregir sus datos."
+        },
+        {
+            "titulo": "Revisiones realizadas",
+            "texto": "Muestra indicadores (**Revisiones realizadas**, **Al día**, **En mora 30–60 días**, **Estado crítico** con sus casos abiertos), filtros por **Contrato**, **Inmueble SIMI**, **Arrendatario**, **Propietario**, **Desde** y **Hasta**, el botón **Exportar Excel** (exporta la página actual) y la tabla **Historial de revisiones realizadas**, que se puede ordenar por más recientes o más antiguas. Cada fila tiene **Ver revisión**, **Copiar enlace**, las actas emitidas y, si hubo servicio crítico, **Ver caso · 72 horas**."
+        },
+        {
+            "titulo": "Servicios públicos en estado crítico",
+            "texto": "Lista los casos creados por revisiones con algún servicio en estado crítico. Tiene indicadores (**Casos abiertos**, **Casos cerrados**, **Casos vencidos**, **Antecedentes históricos**), filtros por contrato, inmueble SIMI, arrendatario y **Estado del seguimiento**, y el botón **Actualizar**. Cada fila muestra la revisión y el caso, los servicios con su referencia y la deuda reportada, y la fecha límite con su estado (**Caso abierto**, **Caso cerrado**, **Antecedente histórico** o **Plazo vencido**). Botones: **Ver caso · 72 horas** y **Copiar enlace de revisión**."
+        },
+        {
+            "titulo": "Plantillas de actas",
+            "texto": "Permite cambiar el texto de las actas que se generan en cada revisión: Al día, Mora 30 días, Mora 60 días y Crítico (superior a 90 días). Tiene **Tipo de acta**, **Título del acta**, **Contenido del acta** con botones de negrita, cursiva y subrayado, el botón **Variables**, **Vista previa** y **Guardar plantilla**. Los administradores ven además la sección **Seguimiento crítico · WhatsApp, correo y calendario**."
+        }
+    ],
+    "tareas": [
+        {
+            "titulo": "Cómo encontrar los contratos con revisión pendiente",
+            "pasos": [
+                "Entra por el menú a **Actividades Administrativas** y elige **Revisiones de Servicios Públicos**. Se abre la pestaña **Pendientes**.",
+                "Elige el **Mes de vencimiento** y el **Año de vencimiento**, o escribe el contrato, el inmueble, el propietario o el arrendatario.",
+                "Da clic en **Filtrar contratos**.",
+                "Si quieres ver solo lo urgente, toca el filtro rápido **Vencidos** o **Esta semana**.",
+                "Revisa la columna **Sig. revisión** para saber cuándo vence cada contrato."
+            ]
+        },
+        {
+            "titulo": "Cómo configurar los servicios de un contrato sin servicios",
+            "pasos": [
+                "En **Pendientes**, abre el grupo **Sin servicios configurados / por verificar**.",
+                "Ubica el contrato y da clic en **Configurar servicios**.",
+                "Activa los servicios que realmente tiene el inmueble y escribe su cuenta y su número de medidor.",
+                "Guarda. Si no marcaste ningún servicio para revisar, solo se guarda la configuración: no se crea revisión, acta ni correo."
+            ]
+        },
+        {
+            "titulo": "Cómo marcar un contrato como recibido",
+            "pasos": [
+                "En **Pendientes**, ubica el contrato y da clic en **Contrato recibido**.",
+                "En la ventana **Contrato recibido**, revisa o cambia la **Fecha de recibo**.",
+                "Da clic en **Marcar recibido**."
+            ],
+            "nota": "El contrato queda como Recibido / Ex y sale de los pendientes. La fecha y el funcionario quedan en el historial."
+        },
+        {
+            "titulo": "Cómo programar la revisión para otro mes (administradores)",
+            "pasos": [
+                "Para un solo contrato, da clic en **Programar para otro mes** en su fila. Para varios, marca sus casillas; también puedes usar **Seleccionar todos los resultados**.",
+                "En el cuadro **Programar seleccionados**, elige el **Mes y año de destino**. Debe ser el mes actual o uno futuro.",
+                "Escribe el **Motivo**.",
+                "Da clic en **Confirmar programación**, revisa el resumen (cantidad de contratos, mes, año y motivo) y confirma.",
+                "Si te equivocaste al seleccionar, usa **Limpiar selección**."
+            ],
+            "nota": "La selección se conserva al cambiar de página, pero se borra al filtrar de nuevo o recargar. Se pueden programar hasta 500 contratos por operación. No cambia la fecha de la última revisión, ni las actas, ni envía avisos."
+        },
+        {
+            "titulo": "Cómo ajustar la fecha de la última revisión (administradores)",
+            "pasos": [
+                "En **Pendientes**, da clic en **Ajustar fecha** en la fila del contrato.",
+                "Elige la fecha en **Última revisión**. No puede ser una fecha futura.",
+                "Escribe el **Motivo del ajuste** (es obligatorio) y revisa la **Próxima revisión** que calcula el sistema: tres meses después.",
+                "Da clic en **Guardar ajuste** y confirma."
+            ],
+            "nota": "El ajuste solo corrige la programación y deja historial con el motivo. Las revisiones y actas ya emitidas conservan sus fechas, y no se envían avisos."
+        },
+        {
+            "titulo": "Cómo consultar una revisión realizada y sus actas",
+            "pasos": [
+                "Abre la pestaña **Revisiones realizadas**.",
+                "Filtra por contrato, inmueble SIMI, arrendatario, propietario o fechas y da clic en **Filtrar**.",
+                "Da clic en **Ver revisión** para abrirla dentro del panel, con sus resultados, valores y actas.",
+                "Para compartirla, da clic en **Copiar enlace** y pega el vínculo donde lo necesites."
+            ],
+            "nota": "El enlace copiado abre la revisión sin iniciar sesión y tiene una vigencia limitada (unos seis meses). La vista compartida no muestra el nombre del propietario."
+        },
+        {
+            "titulo": "Cómo hacer seguimiento a un servicio en estado crítico",
+            "pasos": [
+                "Abre la pestaña **Servicios públicos en estado crítico**.",
+                "Filtra por contrato, inmueble, arrendatario o **Estado del seguimiento**.",
+                "Revisa la fecha límite: si dice **Plazo vencido**, ya pasaron las 72 horas.",
+                "Da clic en **Ver caso · 72 horas** para abrir el caso y registrar allí respuestas, gestiones y evidencias.",
+                "Cierra el caso con el flujo normal de casos cuando la situación esté resuelta."
+            ],
+            "nota": "El plazo de 72 horas es calendario (cuenta fines de semana y festivos) y no se reinicia por responder o adjuntar archivos."
+        },
+        {
+            "titulo": "Cómo editar el texto de una acta",
+            "pasos": [
+                "Abre la pestaña **Plantillas de actas**.",
+                "Elige el **Tipo de acta** que quieres cambiar.",
+                "Edita el **Título del acta** y el **Contenido del acta**. Usa los botones de negrita, cursiva y subrayado sobre el texto seleccionado.",
+                "Para insertar datos que cambian en cada acta (fecha, destinatario, inmueble, servicio, valor), da clic en **Variables** y elige una.",
+                "Da clic en **Vista previa** para ver cómo queda.",
+                "Da clic en **Guardar plantilla**."
+            ],
+            "nota": "Los cambios se aplican solo a las próximas revisiones. Las actas ya emitidas conservan su contenido original. Si otra persona cambió la plantilla mientras la editabas, el sistema no te deja guardar encima."
+        }
+    ],
+    "consejos": [
+        "Usa **Sincronizar revisiones** si acabas de registrar una revisión y los indicadores no han cambiado.",
+        "La próxima revisión se calcula a tres meses de la fecha real de la última revisión, no de la fecha en que estaba programada.",
+        "Los contratos del grupo «Sin servicios configurados» no aparecen en el contador de pendientes: revísalos de vez en cuando para que ningún inmueble se quede sin control.",
+        "Los casos de servicios críticos también aparecen en los vencimientos del panel, en el grupo de servicios críticos de 72 horas.",
+        "Para registrar una revisión, da clic en **Agregar revisión / editar servicios** en la fila del contrato: el paso a paso está en el módulo del formulario de revisión de servicios públicos. Al guardar, el contrato sale de los pendientes hasta su próxima revisión.",
+        "**Exportar Excel** descarga un archivo que abre en Excel: en Pendientes incluye todos los contratos del resultado filtrado; en Revisiones realizadas, solo la página que estás viendo."
+    ],
+    "avisos": [
+        "Al registrar una revisión se envían correos, con las actas adjuntas y un enlace a la revisión, al propietario, al arrendatario y a los funcionarios configurados para el aviso de acta de servicios públicos en Configuración › Notificaciones internas.",
+        "Si un servicio queda en estado crítico se crea un caso con tema «Servicio publico critico», prioridad urgente y plazo de 72 horas, asignado a quien hizo la revisión. Reciben aviso por correo, y por WhatsApp si está activo, el arrendatario, quien hizo la revisión y los funcionarios configurados; estos últimos reciben además un recordatorio en el calendario del panel.",
+        "Marcar contrato recibido, ajustar la fecha y programar para otro mes no envían avisos, pero quedan en el historial con el funcionario y el motivo.",
+        "El número de correos que muestra el sistema corresponde a correos puestos en cola de envío, no a correos ya entregados.",
+        "El antiguo reporte de pago de servicios por enlace público fue retirado: los comprobantes anteriores se conservan solo como antecedentes de consulta y la gestión se hace en el caso."
+    ],
+    "relacionados": [
+        "formulario-revision-servicios-publicos",
+        "liquidador-servicios-publicos",
+        "metricas-servicios-publicos",
+        "due",
+        "detalle-caso",
+        "contratos-arrendamiento",
+        "historial-inmueble",
+        "hojas-cierre",
+        "configuracion"
+    ]
+}

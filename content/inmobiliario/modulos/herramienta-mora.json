@@ -1,0 +1,102 @@
+{
+  "titulo": "Calculadora de mora",
+  "icono": "gavel",
+  "ruta": "Menú › Herramientas › Calculadora de mora",
+  "url": "?tab=herramienta_mora",
+  "resumen": "Calcula cuánto se debe cobrar por el atraso en el pago de cánones o servicios públicos. Por cada cuota compara el interés de mora con la cláusula penal y recomienda cobrar el mayor de los dos. La tasa se toma de la resolución vigente de la Superintendencia Financiera y el resultado se puede descargar en PDF.",
+  "quien": "La usan cartera, jurídica y quien deba liquidar un cobro por mora. Necesitas que tu cargo tenga activa la opción **Calculadora de mora** en Permisos por cargo.",
+  "pantalla": [
+    {
+      "titulo": "Encabezado",
+      "texto": "Muestra el nombre de la herramienta y la etiqueta verde **Fuente oficial: Superfinanciera**, que recuerda de dónde sale la tasa."
+    },
+    {
+      "titulo": "Parámetros",
+      "texto": "**Tasa efectiva anual consumo y ordinario (%)**: se llena sola con la tasa oficial; puedes cambiarla a mano. **Cláusula penal global por cuota (%)**: porcentaje que se aplica a todas las cuotas que no tengan uno propio (viene en 4). **Fecha de pago global (opcional)** con el botón **Aplicar**: copia esa fecha de pago a todas las filas. **Nombre del cliente**, **Cédula** y **Descripción**: salen en el PDF. **Mora anual (%)** y **Mora mensual (%)**: son de solo lectura; la mora anual es una vez y media la tasa efectiva anual y la mensual es esa cifra dividida entre doce. El botón **Actualizar resolución SFC** vuelve a consultar la tasa oficial."
+    },
+    {
+      "titulo": "Resolución vigente",
+      "texto": "Muestra la **Resolución**, su **Vigencia** y la **Última actualización**. Los botones **Ver acto de resolución** y **Ver comunicado mensual** abren los documentos oficiales en otra pestaña (quedan apagados si no hay enlace). Debajo hay un recuadro de estado que cambia de color: gris informa, verde confirma, amarillo advierte y rojo indica error."
+    },
+    {
+      "titulo": "Cánones (tabla de cuotas)",
+      "texto": "Cada fila es una cuota. Columnas que llenas: **Concepto**, **Tipo** (Canon o Servicios públicos), **Valor canon**, **Valor pagado**, **Vencimiento**, **Pago** y **% penal** (si lo dejas vacío usa el global). Columnas que calcula la herramienta: **Días** de atraso, **Meses**, **Interés mora**, **Cláusula penal**, **Mayor** (lo que se recomienda cobrar) y **Método** (etiqueta azul si ganó el interés de mora, amarilla si ganó la cláusula penal). El ícono de papelera elimina la fila."
+    },
+    {
+      "titulo": "Botones de la tabla",
+      "texto": "**Importar Excel** carga las cuotas desde un archivo. **Agregar ítem** añade una fila vacía. **Calcular cobro** hace el cálculo. **PDF cliente** descarga el soporte para entregar al cliente. **PDF admin** descarga el soporte interno con el detalle de las dos opciones de cobro."
+    },
+    {
+      "titulo": "Resumen",
+      "texto": "Cuatro tarjetas: **Capital** (suma de las cuotas), **Interés mora**, **Cláusula penal** y **Total recomendado** (suma del mayor valor de cada cuota). Debajo: **Resumen visual valor a pagar** (canon, servicios públicos, intereses de mora, recargo aplicado, total discriminado, total pagado y saldo pendiente), **Discriminación de pago** (cómo se reparte lo pagado entre servicios, intereses y canon), **Descripción cuenta de cobro**, **Registro contable sugerido** y **Discriminación detallada por canon**, que son textos listos para copiar."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo calcular la mora de uno o varios cánones",
+      "pasos": [
+        "Entra por **Herramientas › Calculadora de mora** y espera a que el recuadro de estado diga que la resolución y la tasa se actualizaron.",
+        "Revisa la **Cláusula penal global por cuota (%)** y cámbiala si el contrato fija otro porcentaje.",
+        "En la primera fila escribe el **Concepto** (por ejemplo, Canon marzo), el **Valor canon** y la fecha de **Vencimiento**.",
+        "Escribe la fecha de **Pago**. Si la dejas vacía, se usa la fecha de pago global; si tampoco hay, se calcula hasta hoy.",
+        "Si el cliente ya abonó algo, escríbelo en **Valor pagado**.",
+        "Da clic en **Agregar ítem** por cada cuota adicional y llénala igual.",
+        "Da clic en **Calcular cobro**. Cuando aparezca «Cálculo completado.» revisa la columna **Mayor** de cada fila y la tarjeta **Total recomendado**."
+      ],
+      "nota": "Si la cuota no tiene días de atraso, el interés y la cláusula penal quedan en cero."
+    },
+    {
+      "titulo": "Cómo poner la misma fecha de pago a todas las cuotas",
+      "pasos": [
+        "En **Fecha de pago global (opcional)** elige la fecha en la que el cliente va a pagar.",
+        "Da clic en **Aplicar**. Aparece «Fecha global aplicada a todos los cánones.»",
+        "Da clic en **Calcular cobro** para actualizar los valores."
+      ]
+    },
+    {
+      "titulo": "Cómo cargar las cuotas desde un Excel",
+      "pasos": [
+        "Prepara un Excel con una fila de títulos y, como mínimo, una columna con el valor (por ejemplo Canon o Valor) y otra con la fecha de vencimiento.",
+        "Si quieres, agrega columnas de concepto, fecha de pago, porcentaje de cláusula penal, tipo y valor pagado.",
+        "Da clic en **Importar Excel** y elige el archivo .xlsx o .xls.",
+        "Revisa las filas cargadas y da clic en **Calcular cobro**."
+      ],
+      "nota": "Al importar se reemplazan las filas que hubiera en la tabla. También reconoce la plantilla de cálculo de intereses y cláusula penal que ya se usaba en la empresa."
+    },
+    {
+      "titulo": "Cómo descargar el soporte en PDF",
+      "pasos": [
+        "Calcula primero el cobro.",
+        "Llena **Nombre del cliente**, **Cédula** y **Descripción** si quieres que salgan en el documento.",
+        "Da clic en **PDF cliente** para el documento que se entrega al cliente, o en **PDF admin** para el soporte interno.",
+        "El archivo se descarga solo en tu computador."
+      ],
+      "nota": "Si no has calculado, aparece el aviso «Primero calcula el cobro para generar el PDF.»"
+    },
+    {
+      "titulo": "Cómo actualizar la tasa oficial",
+      "pasos": [
+        "Da clic en **Actualizar resolución SFC**.",
+        "Espera el mensaje «Resolución y tasa actualizadas correctamente.»",
+        "Verifica en **Resolución vigente** que la vigencia corresponda al mes en curso y vuelve a calcular."
+      ]
+    }
+  ],
+  "consejos": [
+    "Puedes escribir los valores en formato colombiano: 1.500.000, 1.500.000,50 o $ 80.000. Los porcentajes aceptan coma decimal, por ejemplo 19,06.",
+    "Si en **Concepto** escribes palabras como servicio, acueducto, energía, luz o gas, el **Tipo** cambia solo a Servicios públicos. Si eliges el tipo a mano, ya no se cambia.",
+    "Al cambiar el **Valor pagado** después de calcular, el resumen de pago se actualiza sin necesidad de volver a calcular.",
+    "El **% penal** de una fila tiene prioridad sobre el porcentaje global.",
+    "El interés de mora se calcula por días de atraso; la cláusula penal es un porcentaje fijo del valor de la cuota. Por eso en atrasos cortos suele ganar la cláusula penal y en atrasos largos el interés."
+  ],
+  "avisos": [
+    "La herramienta no guarda los cálculos ni envía nada al cliente: si necesitas conservarlo, descarga el PDF.",
+    "Aviso «Actualizado con observaciones: …»: la tasa se cargó, pero hay algo por revisar (lee el mensaje).",
+    "Error «La tasa efectiva anual debe ser mayor a cero.»: la tasa está vacía; actualiza la resolución o escríbela.",
+    "Error «La fecha de vencimiento es obligatoria en la fila N.»: falta la fecha en esa fila.",
+    "Error «Debes registrar al menos un canon.» o valores negativos: revisa la tabla.",
+    "Error «El Excel debe tener columnas de valor canon y fecha de vencimiento.» o «No se encontraron filas válidas para cargar.»: revisa los títulos y el contenido del Excel.",
+    "Aviso «No se pudo cargar el membrete para el PDF. Se generó sin membrete.»: el PDF sirve, pero sale sin el encabezado de la empresa."
+  ],
+  "relacionados": ["gestiones-cobro", "casos-juridicos", "herramienta-pse", "simulador-credito"]
+}

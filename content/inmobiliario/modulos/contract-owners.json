@@ -1,0 +1,100 @@
+{
+  "titulo": "Funcionario de contratos",
+  "icono": "manage_accounts",
+  "ruta": "Menú › Actividades contractuales › Funcionario de contratos",
+  "url": "?tab=contract_owners",
+  "resumen": "Sirve para corregir quién es el consultor responsable de cada contrato de arrendamiento y cuántos días de gracia tiene. El sistema sugiere ambos datos a partir de la hoja de cierre y del mandato, y te permite aplicarlos contrato por contrato o a varios a la vez.",
+  "quien": "La ve quien tenga marcada la pestaña Funcionario de contratos en Permisos por cargo. Cambiar el funcionario requiere un permiso adicional: sin él verás el aviso «Puedes consultar los contratos, pero tu cargo no tiene permiso para cambiar el funcionario».",
+  "pantalla": [
+    {
+      "titulo": "Encabezado",
+      "texto": "Título y explicación, con dos botones: **¿Cómo se sugiere?** (abre la explicación de las sugerencias) y **Actualizar** (vuelve a cargar los contratos)."
+    },
+    {
+      "titulo": "Tarjetas de situación",
+      "texto": "Cuentan cuántos contratos hay en cada situación: **Difieren de la sugerencia**, **Sin funcionario**, **Con consultor retirado**, **Días de gracia por completar** y **Sin cierre ni mandato**. Al dar clic en una tarjeta, la lista se filtra por esa situación."
+    },
+    {
+      "titulo": "Filtros",
+      "texto": "Un buscador, el filtro **Situación** (Difiere de la sugerencia, Sin funcionario, Consultor retirado, Días de gracia por completar, Coincide con la sugerencia, Sin hoja de cierre ni mandato), el filtro **Estado del contrato** y el filtro **Funcionario actual**."
+    },
+    {
+      "titulo": "Tabla de contratos",
+      "texto": "Columnas: casilla de selección, **Contrato** (número y estado), **Inmueble**, **Propietario / Arrendatario**, **Funcionario actual** (con marcas como «Retirado» o «No es consultor»), **Sugerencia** (el consultor sugerido y su **Confianza**: alta, media o baja; o «Sin sugerencia» / «Sin evidencia») y **Días de gracia** (los del contrato y los sugeridos). Cada fila tiene un botón de ayuda para ver el detalle y el botón **Aplicar**. Abajo, la paginación con **Anterior** y **Siguiente**."
+    },
+    {
+      "titulo": "Barra de selección",
+      "texto": "Cuando marcas contratos aparece una barra que dice cuántos hay seleccionados, con **Aplicar sugerencia**, el selector **Elige un consultor** para asignarlos todos a una misma persona y **Quitar selección**."
+    },
+    {
+      "titulo": "Ventana de detalle del contrato",
+      "texto": "Muestra la evidencia: la hoja de cierre (fecha, quién la registró y quién la aprobó), el mandato (fecha y quién lo creó), el funcionario identificado y los días de gracia de cada documento. Luego el veredicto con el **Funcionario sugerido** y su confianza, y un formulario con **Funcionario responsable** y **Días de gracia**."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo encontrar los contratos que hay que corregir",
+      "pasos": [
+        "Entra a **Actividades contractuales › Funcionario de contratos**.",
+        "Da clic en la tarjeta de la situación que quieres revisar, por ejemplo **Difieren de la sugerencia** o **Sin funcionario**.",
+        "Afina con el buscador y los filtros de **Estado del contrato** y **Funcionario actual**.",
+        "Si la lista queda vacía verás «Ningún contrato coincide con los filtros»: quita algún filtro."
+      ]
+    },
+    {
+      "titulo": "Cómo entender una sugerencia",
+      "pasos": [
+        "Da clic en **¿Cómo se sugiere?** para leer la regla general.",
+        "La hoja de cierre dice quién arrendó el inmueble y es la fuente principal. El mandato dice quién captó el inmueble.",
+        "Si los dos documentos señalan al mismo consultor, o solo hay hoja de cierre, la confianza es **Alta**.",
+        "Si difieren, o el mandato no identifica a un consultor, se sugiere el de la hoja de cierre con confianza **Media**.",
+        "Si solo el mandato identifica a un consultor, la confianza es **Baja**.",
+        "Si ninguno sirve, no hay sugerencia y debes elegir manualmente."
+      ],
+      "nota": "Solo se sugieren y se pueden asignar consultores (de arriendo o de venta, activos o retirados). Si el documento lo registró un administrativo o una gerencia, se muestra pero no se usa para sugerir."
+    },
+    {
+      "titulo": "Cómo corregir un solo contrato",
+      "pasos": [
+        "En la fila del contrato, da clic en el botón de ayuda para abrir el detalle.",
+        "Revisa la evidencia de la hoja de cierre y del mandato.",
+        "En **Funcionario responsable**, elige el consultor, o deja «No cambiar».",
+        "En **Días de gracia**, escribe un número entero entre 0 y 365, o déjalo vacío para no cambiarlo.",
+        "Da clic en **Guardar cambio**."
+      ],
+      "nota": "Si estás de acuerdo con lo sugerido, es más rápido usar el botón **Aplicar** de la fila. Si no hay nada distinto, el sistema avisa «El contrato ya tiene esos datos»."
+    },
+    {
+      "titulo": "Cómo aplicar las sugerencias a varios contratos",
+      "pasos": [
+        "Marca la casilla de cada contrato, o la del encabezado para seleccionar toda la página.",
+        "En la barra de selección, da clic en **Aplicar sugerencia**.",
+        "Lee el resumen **Vas a corregir**: cuántos contratos cambian de funcionario, a quién, y en cuántos se completan los días de gracia. Los que no tienen nada que aplicar se omiten y el resumen lo dice.",
+        "Da clic en **Confirmar cambio**."
+      ],
+      "nota": "Si aparece **Nada que cambiar**, los contratos seleccionados ya tienen esos datos o no tienen una sugerencia aplicable."
+    },
+    {
+      "titulo": "Cómo pasar la cartera de un consultor retirado a otro",
+      "pasos": [
+        "Filtra por la situación **Consultor retirado** o por el consultor en **Funcionario actual**.",
+        "Selecciona los contratos.",
+        "En la barra de selección, usa **Elige un consultor** y escoge el consultor activo que hereda esos contratos.",
+        "Revisa el resumen y da clic en **Confirmar cambio**."
+      ],
+      "nota": "No es obligatorio cambiarlos: puedes dejar al consultor retirado como histórico de quien arrendó el inmueble, o asignar al consultor activo que hoy atiende el contrato."
+    }
+  ],
+  "consejos": [
+    "Empieza por **Sin funcionario** y **Difieren de la sugerencia** con confianza Alta: son las correcciones más seguras.",
+    "Con confianza Media o Baja, abre el detalle y revisa la evidencia antes de aplicar.",
+    "Los días de gracia casi nunca se copiaron al contrato: la tarjeta **Días de gracia por completar** te ayuda a ponerlos al día.",
+    "Las revisiones, gestiones de cobro y demás acciones del panel ya no cambian el funcionario del contrato; este módulo corrige los contratos que antes quedaron cambiados."
+  ],
+  "avisos": [
+    "Esta pantalla no envía correos ni WhatsApp: solo corrige datos del contrato.",
+    "Al terminar verás cuántos contratos quedaron actualizados.",
+    "Errores comunes: «Elige el consultor al que quieres asignar los contratos», «Escribe un número entero entre 0 y 365», «No tienes permiso para cambiar el funcionario de los contratos»."
+  ],
+  "relacionados": ["contratos-arrendamiento", "hojas-cierre", "formulario-hoja-cierre", "contracts-ending"]
+}

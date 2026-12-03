@@ -1,0 +1,87 @@
+{
+  "titulo": "Hojas de Cierre",
+  "icono": "handshake",
+  "ruta": "Menú › Actividades Administrativas › Hojas de Cierre",
+  "url": "?tab=hojas_cierre",
+  "resumen": "Es la lista de todas las hojas de cierre de negocio, ordenadas por estado. Desde aquí consultas cada hoja, haces la revisión de servicios públicos antes de la ocupación y apruebas o no apruebas el negocio. También sirve para imprimir la hoja con sus firmas.",
+  "quien": "La ve quien tenga marcada la pestaña Hojas de Cierre en Permisos por cargo. El botón Revisar servicios aparece solo si tu cargo puede hacer la revisión de servicios públicos antes de la ocupación, y el botón Responder solo si tu cargo puede aprobar o no aprobar hojas de cierre (por defecto, los cargos administradores).",
+  "pantalla": [
+    {
+      "titulo": "Encabezado",
+      "texto": "Muestra el título **Hojas de cierre** y un recordatorio de lo que se hace aquí: revisión de servicios antes de la ocupación, aprobar o no aprobar, consulta e impresión."
+    },
+    {
+      "titulo": "Buscador",
+      "texto": "Escribe un número de hoja, el código o la dirección del inmueble, o el nombre del arrendatario o del propietario, y da clic en **Buscar**. La búsqueda se aplica al estado que tengas abierto."
+    },
+    {
+      "titulo": "Pestañas por estado",
+      "texto": "Hay una pestaña por cada estado, con la cantidad de hojas que tiene: **En verificacion de servicios** (recién creada, falta revisar los servicios), **Esperando respuesta** (ya se revisaron los servicios y falta aprobarla), **No aprobada**, **Aprobada**, **Realizada** (ya se creó el contrato) y **Desistida** (el negocio no se hizo). Al entrar, la pantalla abre sola en el primer estado que tenga hojas pendientes."
+    },
+    {
+      "titulo": "Tabla de hojas",
+      "texto": "Columnas: **Hoja** (número y fecha), **Inmueble** (dirección y código), **Arrendatario**, **Funcionarios** (quién la hizo, quién revisó los servicios y quién respondió) y **Estado**, con un color por estado: amarillo para En verificacion de servicios, azul para Esperando respuesta, rojo para No aprobada, verde para Aprobada, gris para Realizada y rosado para Desistida. Se muestran las 100 hojas más recientes de cada estado."
+    },
+    {
+      "titulo": "Botones de cada fila",
+      "texto": "**Ver** abre la hoja como documento. **Revisar servicios** abre el formulario de revisión de servicios públicos (aparece mientras la hoja no esté aprobada, realizada ni desistida). **Responder** abre la hoja para aprobarla o no aprobarla (aparece cuando está Esperando respuesta o No aprobada). Todo se abre en una ventana encima del panel, sin salir de la lista."
+    },
+    {
+      "titulo": "Ventana de la hoja",
+      "texto": "La ventana se cierra con la **X**, con la tecla Escape o dando clic fuera. Si guardaste algo dentro (una revisión, una respuesta o una edición), la lista se actualiza sola al cerrar."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo buscar una hoja de cierre",
+      "pasos": [
+        "Entra a **Actividades Administrativas › Hojas de Cierre**.",
+        "Da clic en la pestaña del estado donde crees que está la hoja. El número junto al nombre te dice cuántas hay.",
+        "Escribe en el buscador el número de la hoja, la dirección, el código del inmueble o el nombre del arrendatario o propietario.",
+        "Da clic en **Buscar**. Si no aparece, prueba en otra pestaña de estado."
+      ],
+      "nota": "Si la lista dice que no hay hojas «con esa búsqueda», borra el texto del buscador y vuelve a dar clic en Buscar para ver todas."
+    },
+    {
+      "titulo": "Cómo consultar o imprimir una hoja",
+      "pasos": [
+        "Ubica la hoja en la lista y da clic en **Ver**.",
+        "Revisa el resumen del negocio, los propietarios y su participación, la revisión de servicios, la lista de chequeo con sus documentos y, al final, quién elaboró, verificó y autorizó.",
+        "Para imprimirla, da clic en **Imprimir** dentro de la hoja. Sale en tamaño A4, sin botones.",
+        "Cierra la ventana con la **X** para volver a la lista."
+      ]
+    },
+    {
+      "titulo": "Cómo hacer la revisión de servicios desde la lista",
+      "pasos": [
+        "Abre la pestaña **En verificacion de servicios**.",
+        "En la fila de la hoja, da clic en **Revisar servicios**.",
+        "Llena los datos de cada servicio y guarda con **Registrar revisión** (el detalle está en el módulo del formulario de hoja de cierre).",
+        "Cierra la ventana. La hoja pasa a la pestaña **Esperando respuesta**."
+      ]
+    },
+    {
+      "titulo": "Cómo responder (aprobar o no aprobar) desde la lista",
+      "pasos": [
+        "Abre la pestaña **Esperando respuesta**.",
+        "En la fila de la hoja, da clic en **Responder**.",
+        "Lee la hoja completa. Si arriba aparece un bloque rojo con políticas incumplidas o archivos pendientes, revisa cada justificación.",
+        "Al final, escribe la observación si hace falta y da clic en **Aprobar** o en **No aprobar**.",
+        "Confirma el mensaje. Cierra la ventana: la hoja cambia de pestaña."
+      ],
+      "nota": "Una hoja No aprobada sigue mostrando el botón Responder: la respuesta se puede cambiar mientras no esté aprobada."
+    }
+  ],
+  "consejos": [
+    "Empieza el día por las pestañas **En verificacion de servicios** y **Esperando respuesta**: son las que tienen trabajo pendiente.",
+    "La columna **Funcionarios** te dice de un vistazo a quién preguntarle por una hoja: quién la hizo, quién revisó y quién respondió.",
+    "Si no ves los botones **Revisar servicios** o **Responder**, no es un error: tu cargo no tiene ese permiso o la hoja ya no está en un estado que lo permita."
+  ],
+  "avisos": [
+    "Una hoja pasa sola a **Desistida** cuando su contrato o su estudio de aseguradora quedaron desistidos por otro lado; se actualiza al abrir la lista o la hoja.",
+    "Una hoja pasa a **Realizada** cuando se crea el contrato desde un registro «No asignado» en Contratos de arrendamiento.",
+    "Si editan una hoja que ya estaba Aprobada o No aprobada, vuelve a **Esperando respuesta** y hay que responderla de nuevo.",
+    "Solo se listan las 100 hojas más recientes de cada estado. Para una más antigua, usa el buscador."
+  ],
+  "relacionados": ["formulario-hoja-cierre", "contratos-arrendamiento", "formulario-revision-servicios-publicos", "notificaciones"]
+}

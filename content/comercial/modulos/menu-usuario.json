@@ -1,0 +1,118 @@
+{
+  "titulo": "Menú del usuario (Mi gestión)",
+  "icono": "account_circle",
+  "ruta": "Encabezado › Tu nombre (arriba a la derecha)",
+  "url": "",
+  "resumen": "Al dar clic en tu nombre se abre tu menú personal. En **Mi gestión** consultas tu perfil y el de tu cargo, lees y confirmas las políticas de la empresa, revisas las funciones de tu cargo y ves tus metas y tu ejecución. También trae accesos rápidos a tus pantallas personales y el botón **Cerrar sesión**.",
+  "quien": "Todos los funcionarios. No se configura por cargo y cada persona ve únicamente su propia información. Los accesos rápidos sí dependen de las pantallas que tu cargo tenga habilitadas.",
+  "pantalla": [
+    {
+      "titulo": "El botón y el menú",
+      "texto": "El botón muestra tu nombre, tu cargo y un círculo con tus iniciales. Al dar clic se despliega el menú con tu nombre y cargo arriba, la sección **Mi gestión** (Mi perfil, Mis políticas, Mis funciones, Mis presupuestos), la sección **Accesos rápidos** y, al final, **Cerrar sesión**. Junto a **Mis políticas** aparece un número cuando tienes políticas por confirmar. Cada opción de Mi gestión se abre en una ventana encima de la pantalla donde estés, sin sacarte de ella."
+    },
+    {
+      "titulo": "Mi perfil",
+      "texto": "«Tus datos, tu cargo y su perfil». Muestra tus datos como funcionario (correo, celular, documento, sucursal), tu cargo y el área, y el perfil del cargo tal como está registrado en la organización (misión, indicadores, competencias y demás apartados). Si tienes personas a cargo, lista los **Cargos que tienes a cargo**. Si el cargo aún no tiene perfil verás «El cargo todavía no tiene su perfil registrado». Es solo de consulta."
+    },
+    {
+      "titulo": "Mis políticas",
+      "texto": "«Léelas y confirma «Leí y entiendo»». Lista las políticas vigentes de tu cargo, primero las que te faltan por confirmar. Arriba un resumen te dice cuántas tienes por confirmar; tiene los filtros **Por confirmar**, **Leídas** y **Todas**, y el buscador «Buscar política…». Cada política muestra su código, su título, su versión y si ya la leíste, con los botones **Leer** y **Leí y entiendo**. Cuando ya confirmaste todas, el resumen lo indica y recuerda que si alguna cambia de versión se te pedirá confirmarla de nuevo."
+    },
+    {
+      "titulo": "Mis funciones",
+      "texto": "«Lo que le corresponde a tu cargo». Muestra las funciones de tu cargo agrupadas por frecuencia (las que no la tienen salen en «Sin frecuencia definida»), con el total de funciones y el buscador «Buscar función…». Si tu cargo no tiene funciones verás «Tu cargo no tiene funciones registradas»."
+    },
+    {
+      "titulo": "Mis presupuestos",
+      "texto": "«Metas y ejecución comercial del mes y del año». Arriba eliges **Año** y **Mes** para consultar. Muestra tarjetas de resumen (actividades con meta, cuántas llevas cumplidas, cumplimiento promedio del mes) y, por cada actividad, el porcentaje de cumplimiento con **Ejecutado** y **Meta**, tanto del mes como del **Acumulado del año**. En cada actividad puedes desplegar **Ver mes a mes**. Las cifras son las mismas del reporte por funcionario de Reportes. Mientras carga dice «Consultando tus presupuestos» y puede tardar unos segundos."
+    },
+    {
+      "titulo": "Accesos rápidos",
+      "texto": "Enlaces directos a tus pantallas personales: **Mis tareas** (tus tareas comerciales asignadas), **Mi calendario** (tus citas y vencimientos) y **Mis reportes** (tus reportes y cuentas de cobro). Solo aparecen los que tu cargo puede abrir."
+    },
+    {
+      "titulo": "Cerrar sesión",
+      "texto": "El último botón del menú termina tu sesión y te devuelve a la pantalla de ingreso."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo ver tu perfil y el de tu cargo",
+      "pasos": [
+        "Da clic en tu nombre, arriba a la derecha.",
+        "Da clic en **Mi perfil**.",
+        "Revisa tus datos y el perfil de tu cargo.",
+        "Cierra la ventana con la X o con la tecla Esc."
+      ],
+      "nota": "Estos datos no se editan aquí. Si tu correo, celular o cargo están mal, pide la corrección a quien administra los funcionarios."
+    },
+    {
+      "titulo": "Cómo leer una política",
+      "pasos": [
+        "Abre tu menú y da clic en **Mis políticas**.",
+        "Deja el filtro en **Por confirmar** para ver las que te faltan (o usa el buscador).",
+        "Da clic en **Leer** en la política: verás «Abriendo la política…» y luego el texto completo con su versión.",
+        "Léela completa.",
+        "Usa **Volver a mis políticas** para regresar a la lista."
+      ]
+    },
+    {
+      "titulo": "Cómo confirmar «Leí y entiendo»",
+      "pasos": [
+        "En **Mis políticas**, da clic en **Leí y entiendo** en la política (también está al final del texto cuando la abres con **Leer**).",
+        "El sistema pide confirmar; da clic en **Sí, leí y entiendo** (o en **Cancelar** si todavía no la has leído).",
+        "Aparece «Lectura confirmada.» y la política pasa a **Leídas**.",
+        "El número junto a Mis políticas en el menú baja."
+      ],
+      "nota": "La confirmación queda registrada a tu nombre con la versión que leíste y vale también en el panel inmobiliario: no tienes que confirmarla dos veces. Si publican una versión nueva, vuelve a quedar por confirmar."
+    },
+    {
+      "titulo": "Cómo consultar las funciones de tu cargo",
+      "pasos": [
+        "Abre tu menú y da clic en **Mis funciones**.",
+        "Recorre los grupos por frecuencia.",
+        "Escribe una palabra en «Buscar función…» para encontrar una en particular."
+      ]
+    },
+    {
+      "titulo": "Cómo revisar tus metas y tu ejecución",
+      "pasos": [
+        "Abre tu menú y da clic en **Mis presupuestos**.",
+        "Espera a que termine de consultar.",
+        "Elige el **Año** y el **Mes** que quieres ver.",
+        "Compara **Ejecutado** contra **Meta** en cada actividad, del mes y del acumulado del año.",
+        "Despliega **Ver mes a mes** para ver cómo te ha ido en cada mes."
+      ],
+      "nota": "Si no tienes metas asignadas para ese periodo verás «No tienes presupuestos para…» y el mensaje «Cuando te asignen metas en Reportes aparecerán aquí con su ejecución»."
+    },
+    {
+      "titulo": "Cómo usar los accesos rápidos",
+      "pasos": [
+        "Da clic en tu nombre.",
+        "En **Accesos rápidos** da clic en **Mis tareas**, **Mi calendario** o **Mis reportes**.",
+        "El panel abre esa pantalla."
+      ]
+    },
+    {
+      "titulo": "Cómo cerrar sesión",
+      "pasos": [
+        "Guarda lo que estés haciendo.",
+        "Da clic en tu nombre y luego en **Cerrar sesión**.",
+        "Verifica que quedaste en la pantalla de ingreso, sobre todo en equipos compartidos."
+      ]
+    }
+  ],
+  "consejos": [
+    "Revisa de vez en cuando el número junto a **Mis políticas**: indica cuántas te faltan por confirmar.",
+    "Lee la política antes de confirmar: «Leí y entiendo» es una constancia a tu nombre.",
+    "Consulta **Mis presupuestos** cada semana para saber cuánto te falta para la meta del mes.",
+    "Las ventanas de Mi gestión se abren encima de lo que estés haciendo, así que puedes consultarlas sin perder tu lugar."
+  ],
+  "avisos": [
+    "El menú muestra junto a Mis políticas cuántas tienes por confirmar; cuando se publica una versión nueva de una política, vuelve a aparecer como pendiente.",
+    "«No tienes políticas asignadas a tu cargo» o «Tu cargo no tiene funciones registradas»: aparecerán cuando la organización se las asigne a tu cargo.",
+    "«No se pudo cargar la información» o «No se pudo completar la solicitud»: cierra la ventana e inténtalo de nuevo; si persiste, recarga la pestaña.",
+    "Nada de lo que hay en Mi gestión envía correos ni WhatsApp."
+  ],
+  "relacionados": ["primeros-pasos", "mis-tickets", "calendario-mine", "mis-reportes", "reportes-consolidado", "campana-avisos"]
+}

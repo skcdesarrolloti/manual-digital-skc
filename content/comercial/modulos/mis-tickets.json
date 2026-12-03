@@ -1,0 +1,131 @@
+{
+  "titulo": "Mis tareas",
+  "icono": "assignment_ind",
+  "ruta": "Actividades comerciales › Mi portafolio › Mis tareas",
+  "url": "?tab=mis_tickets",
+  "resumen": "Es la lista de las tareas comerciales que están asignadas a ti: solicitudes de arriendo, venta, captación, recaptación, retoque, ruta y demás temas. Aquí ves en qué estado va cada una, cuáles se te están venciendo y desde aquí abres la ventana de detalle para gestionarlas.",
+  "quien": "Todo funcionario comercial que tenga habilitada la vista Mis tareas. Siempre muestra solo lo tuyo, aunque tu cargo pueda ver las tareas de todo el equipo. Para abrir una tarea necesitas además el permiso para ver el detalle de la tarea; si no lo tienes, verás la lista pero no podrás abrirlas (pídelo a un administrador).",
+  "pantalla": [
+    {
+      "titulo": "Encabezado de la página",
+      "texto": "Muestra el título **Mis Tareas Asignadas**, la fecha de hoy y dos botones: **Exportar Vista** (descarga lo que ves en la tabla, solo si tu cargo tiene permiso para exportar tareas) y, cuando tienes tareas con el plazo vencido, el botón rojo **Ver mis atrasadas (n)**, que filtra la lista para dejar solo las atrasadas."
+    },
+    {
+      "titulo": "Pestañas Abiertas, Postergadas, Cerradas y Todas",
+      "texto": "Debajo del encabezado hay cuatro pestañas con su contador: **Abiertas** (las que estás gestionando; es la que se abre por defecto), **Postergadas** (las que pausaste hasta una fecha), **Cerradas** (las que ya terminaron) y **Todas** (todas tus tareas en cualquier estado). El embudo, los filtros y la tabla de abajo cambian según la pestaña que elijas."
+    },
+    {
+      "titulo": "Embudo de Tareas por Estado",
+      "texto": "Es una fila de botones con cada estado comercial y cuántas tareas tienes en él. **Todos** muestra la etapa completa. Solo aparecen los estados que tienen tareas. En Abiertas los estados son: Nuevo, Contactado, Prospectación, Prospectado, En busqueda, Mostrando, En estudio, En cierre, Aprobado, Por publicar, Pendiente colocar aviso, En actividad comercial, En ruta y Retocando. En Postergadas: Aplazado y Postergado. En Cerradas: Cerrado, Desistido, Rechazado, Trasladado, Finalizado, Duplicado, Entregado, Captado, Recaptado y Vendido. Da clic en un estado para ver solo esas tareas; el embudo respeta los filtros que tengas aplicados."
+    },
+    {
+      "titulo": "Filtros Operativos de Tareas",
+      "texto": "Sirven para encontrar tareas: **Búsqueda rápida** (título, cliente o dirección), **ID Tarea** (el número de la tarea), **Tema de ayuda** (Arriendo, Venta, Captación…), **Tipo Gestión** (el medio por el que llegó), **Zona / Barrio** y **Semáforo SLA** (Atrasados o Al día; aplica a las tareas abiertas). Al dar clic en **Opciones Avanzadas** se despliegan más filtros: **Solicitante**, **Correo**, **Celular**, **Fecha Desde** y **Fecha Hasta**. Presiona **Aplicar Filtros** para buscar y **Restablecer** para limpiarlos. Cuando hay filtros puestos aparece la etiqueta **Filtros Activos** con la cantidad. En Mis tareas no aparece el filtro de Responsable porque siempre son las tuyas."
+    },
+    {
+      "titulo": "Barra de la tabla: Ordenar, actualizar y exportar",
+      "texto": "Encima de la tabla ves cuántas tareas se muestran (**Mostrando X de Y**), el selector **Ordenar**, el botón de flechas circulares (**Actualizar vista**, recarga la página) y el botón de descarga (**Exportar CSV**). En Abiertas el orden por defecto es **Más urgentes primero** (primero las atrasadas y las que llevan más días sin atender); también puedes elegir **Actividad más reciente**, **Más tiempo sin actividad**, **Creadas: más recientes primero** o **Creadas: más antiguas primero**. En Postergadas se agrega **Próximas a retomar**. El orden se aplica apenas lo eliges."
+    },
+    {
+      "titulo": "Columnas de la tabla",
+      "texto": "**ID / Código**: el número de la tarea y, si la tiene, su prioridad (Prioridad Alta en rojo, Prioridad Media). **Tarea & Solicitante**: el asunto (da clic en él para abrir la tarea), el nombre del cliente y su celular. **Responsable**: el funcionario asignado y su cargo. **Inmueble / Zona**: el inmueble relacionado, el barrio y la dirección. **Estado comercial**: la etapa en la que va. **Semáforo de Tiempo**: cuántos días hábiles lleva frente al plazo. **Acciones**: el ícono de teléfono abre WhatsApp con el cliente (**Contactar por WhatsApp**), el ojo (**Ver ficha completa**) y los tres puntos (**Más opciones**) abren la ventana de detalle de la tarea."
+    },
+    {
+      "titulo": "Semáforo de Tiempo (SLA)",
+      "texto": "Muestra, por ejemplo, «3 / 7 días»: los días hábiles que lleva la tarea sin movimiento frente al plazo de su tema, con una barra que se va llenando. La etiqueta dice **OK** (va a tiempo), **Por Vencer** (ya consumió cerca del 80 % del plazo), **Vencido** (pasó el plazo; cuenta como atrasada) o **Cerrado**. En las postergadas no se cuentan días: dice hasta cuándo está en pausa (**Hasta dd/mm/aaaa**) y cuánto falta (**Faltan N días**, **Mañana** u **Hoy**), o **Sin fecha para retomar** si es una postergada antigua sin fecha. El plazo de cada tema lo define un administrador en Configuración › Actividades comerciales › Tiempos de atención; los temas de respuesta rápida, como Arriendo y Venta, tienen plazos cortos y Captación, Recaptación o Retoque tienen plazos más largos."
+    },
+    {
+      "titulo": "Paginación",
+      "texto": "Al final de la tabla dice **Página X de Y** y el total de registros. La lista trae 24 tareas por página; usa **Anterior**, **Siguiente** o los números para moverte. Los filtros y el orden se conservan al cambiar de página."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo ver tus tareas pendientes del día",
+      "pasos": [
+        "Entra por **Actividades comerciales › Mi portafolio › Mis tareas**. El número junto al nombre del menú es la cantidad de tareas que tienes.",
+        "Quédate en la pestaña **Abiertas**: ya vienen ordenadas con las más urgentes primero.",
+        "Revisa la columna **Semáforo de Tiempo**: empieza por las que dicen **Vencido** y sigue con las **Por Vencer**.",
+        "Da clic en el asunto de la tarea (o en el ícono del ojo) para abrir su ventana de detalle y gestionarla."
+      ],
+      "nota": "El plazo deja de contar en rojo cuando registras movimiento en la tarea (por ejemplo una respuesta al cliente o un seguimiento)."
+    },
+    {
+      "titulo": "Cómo ver solo tus tareas atrasadas",
+      "pasos": [
+        "Si tienes atrasadas, en el encabezado aparece el botón rojo **Ver mis atrasadas (n)**. Da clic en él.",
+        "También puedes elegir **Atrasados** en el filtro **Semáforo SLA** y dar clic en **Aplicar Filtros**.",
+        "Para volver a ver todo, da clic en **Restablecer**."
+      ]
+    },
+    {
+      "titulo": "Cómo buscar una tarea puntual",
+      "pasos": [
+        "Si sabes el número, escríbelo en **ID Tarea**. Si no, escribe el nombre del cliente, el título o la dirección en **Búsqueda rápida**.",
+        "Para buscar por correo, celular o por fechas, da clic en **Opciones Avanzadas** y llena esos campos.",
+        "Da clic en **Aplicar Filtros**.",
+        "Si no aparece, cambia de pestaña (**Postergadas**, **Cerradas** o **Todas**): puede que la tarea ya no esté abierta."
+      ],
+      "nota": "Si la tabla dice «Sin tareas en esta vista», prueba con otro estado del embudo o da clic en **Restablecer**."
+    },
+    {
+      "titulo": "Cómo filtrar por estado comercial",
+      "pasos": [
+        "Elige la pestaña (Abiertas, Postergadas, Cerradas o Todas).",
+        "En **Embudo de Tareas por Estado** da clic en el estado que quieres ver, por ejemplo **Mostrando**.",
+        "Para quitar el estado, da clic en **Todos**."
+      ]
+    },
+    {
+      "titulo": "Cómo cambiar el orden de la lista",
+      "pasos": [
+        "Ubica el selector **Ordenar** encima de la tabla.",
+        "Elige una opción, por ejemplo **Más tiempo sin actividad** para encontrar las tareas que tienes olvidadas.",
+        "La lista se recarga sola con ese orden."
+      ]
+    },
+    {
+      "titulo": "Cómo revisar tus tareas postergadas y cuándo vuelven",
+      "pasos": [
+        "Da clic en la pestaña **Postergadas**.",
+        "En **Ordenar** elige **Próximas a retomar**.",
+        "En el semáforo de cada fila lee **Hasta dd/mm/aaaa** y cuántos días faltan.",
+        "Si quieres retomarla antes, abre la tarea y usa el botón **Activar**."
+      ],
+      "nota": "El día programado, a las 7:00 a. m. (si cae domingo o festivo, el siguiente día hábil), la tarea vuelve sola al estado Nuevo y te llega un correo para retomarla."
+    },
+    {
+      "titulo": "Cómo exportar la lista a Excel (CSV)",
+      "pasos": [
+        "Aplica los filtros y el orden que necesites.",
+        "Da clic en **Exportar Vista** (en el encabezado) o en el ícono de descarga **Exportar CSV** (encima de la tabla).",
+        "Se descarga un archivo llamado «reporte_tareas_» con la fecha del día, que puedes abrir en Excel.",
+        "El sistema confirma con el mensaje «Reporte descargado correctamente en formato CSV.»"
+      ],
+      "nota": "El archivo contiene únicamente las filas que se ven en la página actual de la tabla. Si necesitas más, exporta página por página. Si no ves los botones, pide a un administrador el permiso para exportar tareas."
+    },
+    {
+      "titulo": "Cómo escribirle al cliente por WhatsApp desde la lista",
+      "pasos": [
+        "Ubica la tarea en la tabla.",
+        "En la columna **Acciones** da clic en el ícono de teléfono (**Contactar por WhatsApp**).",
+        "Se abre WhatsApp en otra pestaña con el número del cliente."
+      ],
+      "nota": "Lo que escribas por WhatsApp directo no queda en el historial de la tarea. Para que quede registrado, usa **Responder** dentro de la tarea."
+    }
+  ],
+  "consejos": [
+    "Empieza cada día por **Ver mis atrasadas**: son los clientes que más tiempo llevan esperando.",
+    "Usa la pestaña **Todas** cuando no recuerdes si una tarea está abierta, postergada o cerrada.",
+    "El número de la tarea (por ejemplo #31797) es el mismo que ve el cliente en sus mensajes: pídeselo para encontrarla rápido con el filtro **ID Tarea**.",
+    "Si recibes un WhatsApp o correo del panel con el botón **Ver tarea**, al tocarlo se abre directamente la ventana de esa tarea."
+  ],
+  "avisos": [
+    "Cuando te asignan una tarea nueva recibes un WhatsApp y un correo con el botón **Ver tarea**.",
+    "Cuando el cliente escribe desde su enlace, te llega un aviso y el mensaje aparece en el historial de la tarea.",
+    "Una tarea postergada vuelve sola a Nuevo el día programado a las 7:00 a. m. (día hábil) y te llega un correo.",
+    "Si ves la lista pero no puedes abrir las tareas, a tu cargo le falta el permiso para ver el detalle de la tarea.",
+    "Exportar solo incluye las filas visibles en la página actual, no todo el resultado de la búsqueda."
+  ],
+  "relacionados": ["detalle-tarea", "abiertos", "postergados", "cerrados", "calendario-due", "inicio", "llamadas"]
+}

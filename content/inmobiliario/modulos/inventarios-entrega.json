@@ -1,0 +1,94 @@
+{
+  "titulo": "Inventarios",
+  "icono": "inventory_2",
+  "ruta": "Menú › Actividades Administrativas › Inventarios",
+  "url": "?tab=inventarios_entrega",
+  "resumen": "Es el listado de todos los inventarios de inmuebles elaborados en los casos de entrega y de recibo. Desde aquí puedes buscar un inventario, ver el documento, copiar un vínculo para compartirlo o editarlo sin abrir el caso.",
+  "quien": "Funcionarios que tienen activa la pestaña **Inventarios** en los permisos de su cargo (grupo Proceso de Entrega). Para que aparezca el botón **Editar** necesitas además el permiso de gestionar inventarios; sin él solo puedes ver el documento y copiar el vínculo.",
+  "pantalla": [
+    {
+      "titulo": "Encabezado",
+      "texto": "Muestra el título **Inventarios**, bajo la etiqueta Proceso de entrega, con una explicación corta. A la derecha aparece el número de **Registros encontrados** según los filtros que tengas puestos."
+    },
+    {
+      "titulo": "Filtros",
+      "texto": "Campos disponibles: **Buscar** (texto libre: número del inventario, caso, contrato, inmueble, dirección, partes o funcionario), **Contrato**, **Inmueble SIMI**, **Caso**, **Propietario**, **Arrendatario**, **Elaborado por** (nombre del funcionario), **Tipo de inventario** (Todos, Nuevo o Anterior), **Categoría** (Todas, No amoblado o Amoblado), **Desde** y **Hasta** (fechas en que se registró) y **Registros por página** (25, 50 o 100). Contrato, inmueble y caso buscan el número exacto. Abajo están el botón **Filtrar** y el enlace **Limpiar filtros**."
+    },
+    {
+      "titulo": "Tabla de inventarios",
+      "texto": "Cada fila es un inventario, del más reciente al más antiguo. Columnas: **Inventario** (número, fecha y quién lo elaboró: \"Por …\"), **Caso** (número del caso o \"Sin caso\"), **Inmueble y contrato** (código SIMI en verde, dirección y número de contrato), **Partes** (propietario y arrendatario), **Detalle** y **Acciones**."
+    },
+    {
+      "titulo": "Etiquetas de la columna Detalle",
+      "texto": "Muestra el tipo de inventario: **Nuevo** (etiqueta azul) es el que se hace en la entrega; **Anterior** (etiqueta gris) es el que se registra en un recibo cuando el contrato no tenía inventario. También muestra la categoría: **Amoblado** (etiqueta morada) o **No amoblado** (etiqueta blanca). Debajo aparecen el tipo de inmueble y la cantidad de habitaciones y baños."
+    },
+    {
+      "titulo": "Botones de cada fila",
+      "texto": "**Ver** abre el documento del inventario en una ventana dentro del panel. **Copiar vínculo** copia un enlace para compartir, que abre el documento sin iniciar sesión. **Editar** abre el formulario del inventario; solo aparece si tienes el permiso de gestionar inventarios y el inventario está ligado a un caso."
+    },
+    {
+      "titulo": "Paginación y sin resultados",
+      "texto": "Debajo de la tabla ves \"Página X de Y · N registros\" y, si hay más de una página, los botones **Anterior** y **Siguiente**. Si nada coincide aparece \"No hay registros con esos filtros\"."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo buscar un inventario",
+      "pasos": [
+        "Entra por el menú a **Actividades Administrativas** y elige **Inventarios**.",
+        "Si conoces el número exacto, escríbelo en **Contrato**, **Inmueble SIMI** o **Caso**. Si solo tienes un dato parcial, escríbelo en **Buscar**.",
+        "Si quieres, acota con **Propietario**, **Arrendatario**, **Elaborado por**, **Tipo de inventario**, **Categoría** o las fechas **Desde** y **Hasta**.",
+        "Da clic en **Filtrar**."
+      ],
+      "nota": "Contrato, Inmueble SIMI y Caso solo encuentran el número completo y exacto."
+    },
+    {
+      "titulo": "Cómo ver el documento de un inventario",
+      "pasos": [
+        "Ubica el inventario en la tabla y da clic en **Ver**.",
+        "El documento se abre en una ventana dentro del panel con el título \"Inventario #número\".",
+        "Revisa la información general, los linderos, los elementos de cada espacio (con el estado en color: Bueno en verde, Regular en amarillo y Malo en rojo), los muebles y enseres, las observaciones, los servicios y las firmas.",
+        "Para imprimirlo o guardarlo como PDF, usa el botón **Imprimir** del documento."
+      ]
+    },
+    {
+      "titulo": "Cómo compartir un inventario",
+      "pasos": [
+        "Ubica el inventario en la tabla.",
+        "Da clic en **Copiar vínculo**.",
+        "Pega el enlace en el correo o chat donde lo necesites. Quien lo reciba puede abrir el documento sin iniciar sesión."
+      ]
+    },
+    {
+      "titulo": "Cómo editar un inventario desde el listado",
+      "pasos": [
+        "Ubica el inventario y da clic en **Editar**.",
+        "Se abre el formulario con todos los datos y elementos guardados.",
+        "Corrige lo necesario y, en el paso **Cierre**, da clic en **Guardar cambios**.",
+        "Al guardar, el listado se recarga solo."
+      ],
+      "nota": "Si no ves el botón Editar, tu cargo no tiene el permiso de gestionar inventarios o el inventario no está ligado a un caso."
+    },
+    {
+      "titulo": "Cómo ver solo los inventarios amoblados o de un periodo",
+      "pasos": [
+        "En **Categoría** elige **Amoblado**.",
+        "En **Desde** y **Hasta** escribe el rango de fechas.",
+        "Da clic en **Filtrar**. El contador **Registros encontrados** te dice cuántos hay.",
+        "Para volver a ver todo, da clic en **Limpiar filtros**."
+      ]
+    }
+  ],
+  "consejos": [
+    "Los inventarios nuevos no se crean desde este listado: se crean dentro del caso de entrega (o del caso de recibo, cuando el contrato no tenía inventario).",
+    "El número de inventario que ves en la primera columna es el que pide la herramienta Duplicar inventario.",
+    "Si a un inventario antiguo le faltan el contrato, el propietario o el arrendatario, el listado los toma del contrato asociado.",
+    "Para eliminar un inventario o para añadir el de otro inmueble del mismo contrato debes entrar al caso."
+  ],
+  "avisos": [
+    "Editar un inventario deja una anotación en el historial del caso. El listado no envía correos ni mensajes de WhatsApp.",
+    "Si no tienes permiso para la pestaña, verás \"No tienes permiso para ver este listado.\"",
+    "Si el listado no carga, aparece en rojo \"No se pudo cargar el listado.\" Vuelve a dar clic en **Filtrar** o recarga la página."
+  ],
+  "relacionados": ["formulario-inventario", "herramienta-duplicar-inventario", "revisiones-ocupacion", "formulario-revision-ocupacion", "detalle-caso", "reportes-administrativos-pendientes"]
+}

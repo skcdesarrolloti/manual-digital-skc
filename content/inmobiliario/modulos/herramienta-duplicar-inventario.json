@@ -1,0 +1,84 @@
+{
+    "titulo": "Duplicar inventario",
+    "icono": "content_copy",
+    "ruta": "Menú › Herramientas › Duplicar inventario",
+    "url": "?tab=herramienta_duplicar_inventario",
+    "resumen": "Copia los elementos de un inventario que ya existe hacia el contrato de otro caso de entrega. Sirve cuando un inmueble se vuelve a entregar y su inventario es casi igual al anterior: en lugar de escribirlo todo de nuevo, se copia y luego se ajusta. Antes de copiar siempre muestra una vista previa.",
+    "quien": "Funcionarios que tengan activada la herramienta **Duplicar inventario** en los permisos de su cargo. No viene activa por defecto: hay que habilitarla cargo por cargo.",
+    "pantalla": [
+        {
+            "titulo": "Encabezado",
+            "texto": "Muestra el título **Duplicar inventario**, bajo la etiqueta Herramientas, y la frase \"Copia los elementos de un inventario hacia el contrato de otro caso de entrega.\""
+        },
+        {
+            "titulo": "Formulario",
+            "texto": "Tiene dos campos numéricos obligatorios y un botón: **Inventario origen (número)**, que es el número del inventario que quieres copiar; **Caso destino (número interno)**, que es el número del caso que va a recibir la copia; y el botón **Previsualizar**."
+        },
+        {
+            "titulo": "Vista previa",
+            "texto": "Después de previsualizar aparecen dos bloques. **Origen: inventario #…** con contrato, inmueble, dirección, categoría y la cantidad de **Elementos que se copian**. **Destino: caso #…** con contrato, inmueble, dirección, arrendatario y propietario. Debajo hay una nota que explica cómo quedará la copia y el botón **Crear copia**."
+        },
+        {
+            "titulo": "Mensajes de estado",
+            "texto": "Debajo del formulario aparecen los mensajes \"Consultando…\", \"Copiando…\", el resultado final o, en rojo, el error si algo falla."
+        }
+    ],
+    "tareas": [
+        {
+            "titulo": "Cómo duplicar un inventario",
+            "pasos": [
+                "Entra por el menú a **Herramientas** y elige **Duplicar inventario**.",
+                "Escribe en **Inventario origen (número)** el número del inventario que quieres copiar. Lo encuentras en el listado de Inventarios.",
+                "Escribe en **Caso destino (número interno)** el número del caso de entrega que va a recibir la copia.",
+                "Da clic en **Previsualizar**.",
+                "Revisa con calma los bloques de **Origen** y **Destino**: confirma que el inmueble y el contrato de destino sean los correctos y cuántos elementos se van a copiar.",
+                "Lee la nota que indica si la copia quedará como inventario principal o como adicional.",
+                "Da clic en **Crear copia**. Al terminar aparece el mensaje \"Se creó el inventario #… como principal del contrato.\" o \"… como adicional del contrato.\""
+            ],
+            "nota": "Si cambias cualquiera de los dos números después de previsualizar, la vista previa se borra y debes previsualizar otra vez."
+        },
+        {
+            "titulo": "Cómo saber si la copia será principal o adicional",
+            "pasos": [
+                "Da clic en **Previsualizar** y lee la nota debajo de los bloques.",
+                "Si el contrato de destino no tiene inventario, la nota dice que la copia quedará como inventario principal del contrato y del caso.",
+                "Si el contrato ya tiene un inventario, la nota indica su número y avisa que la copia quedará como inventario adicional y también irá en los anexos."
+            ]
+        },
+        {
+            "titulo": "Cómo revisar y ajustar la copia",
+            "pasos": [
+                "Anota el número del inventario nuevo que aparece en el mensaje final.",
+                "Ve a **Actividades Administrativas › Inventarios** y búscalo por ese número o por el caso.",
+                "Da clic en **Ver** para revisar el documento, o en **Editar** para corregir estados, cantidades u observaciones que hayan cambiado."
+            ]
+        },
+        {
+            "titulo": "Qué hacer si aparece un error al previsualizar o copiar",
+            "pasos": [
+                "Lee el mensaje en rojo que aparece debajo del formulario.",
+                "Si dice \"No se encontró el inventario origen.\", verifica el número del inventario en el listado de Inventarios y corrígelo.",
+                "Si dice \"El caso destino no tiene contrato.\", revisa que el número corresponda al caso de entrega correcto y que ese caso tenga un contrato asociado.",
+                "Corrige el dato y da clic otra vez en **Previsualizar**."
+            ],
+            "nota": "Mientras no des clic en Crear copia no se guarda nada: puedes previsualizar las veces que necesites."
+        }
+    ],
+    "consejos": [
+        "Lo que se copia son los elementos, muebles y datos del inventario de origen. Las partes (propietario, arrendatario), los servicios y los linderos se toman del contrato de destino.",
+        "La copia siempre queda como inventario tipo Nuevo, a nombre del funcionario que la crea y con la fecha del día.",
+        "Revisa siempre la copia contra el estado real del inmueble: un inventario copiado puede traer observaciones que ya no aplican."
+    ],
+    "avisos": [
+        "La copia no genera reporte administrativo (no se cobra como un inventario nuevo).",
+        "Cuando la copia queda como principal, el caso de destino pasa a estado En proceso y queda marcado con inventario realizado; además se registra una anotación en el historial del caso indicando de qué inventario se copió.",
+        "Errores comunes: \"No se encontró el inventario origen.\", \"El caso destino no tiene contrato.\", \"No tienes permiso para duplicar inventarios.\" y \"No fue posible copiar el inventario.\"",
+        "Esta herramienta no envía correos ni mensajes de WhatsApp."
+    ],
+    "relacionados": [
+        "inventarios-entrega",
+        "formulario-inventario",
+        "revisiones-ocupacion",
+        "detalle-caso"
+    ]
+}

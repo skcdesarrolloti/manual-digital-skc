@@ -1,0 +1,185 @@
+{
+  "titulo": "Enviar notificaciones",
+  "icono": "send",
+  "ruta": "Menú › Notificaciones › Enviar notificaciones",
+  "url": "?tab=enviar_notificaciones",
+  "resumen": "Desde aquí le escribes por WhatsApp, correo o SMS a propietarios, arrendatarios, copropiedades y aliados del Club PPH, uno por uno o a varios a la vez. La misma pantalla te muestra la cola con el estado de cada mensaje y un informe de cuántos mensajes ha creado cada funcionario.",
+  "quien": "Quien tenga habilitada la pestaña Notificaciones comerciales. Para enviar necesitas además el permiso «Enviar notificaciones comerciales» y tener tu celular registrado (es parte de tu firma). Según tu alcance ves todos los destinatarios o solo los contactos vinculados a tus inmuebles, contratos y registros. Eliminar mensajes de la cola es exclusivo de los administradores, y el botón Editar datos solo aparece si tienes el permiso «Editar datos de actores y registros relacionados».",
+  "pantalla": [
+    {
+      "titulo": "Encabezado y las tres vistas",
+      "texto": "Arriba ves el título Notificaciones y una etiqueta que dice tu alcance: **Acceso a todos los destinatarios** o **Solo tus contactos vinculados**. Debajo hay tres pestañas: **Destinatarios** (buscar y elegir a quién escribir), **Cola de notificaciones** (estado de los mensajes) e **Informe por funcionario** (cantidades por persona)."
+    },
+    {
+      "titulo": "Categorías de contactos",
+      "texto": "Son seis tarjetas: propietarios activos, propietarios no activos, arrendatarios activos, arrendatarios no activos, Copropiedades y Club PPH. Cada tarjeta dice «Abrir para consultar»: los contactos se cargan solo cuando das clic en ella, y ahí aparece el total. **Activos** son los que tienen al menos un contrato Entregado. **No activos** son los que tienen un contrato Recibido y ningún contrato Entregado. No se incluyen proveedores."
+    },
+    {
+      "titulo": "Búsqueda y filtros",
+      "texto": "Con una categoría abierta puedes buscar por **nombre, documento, correo o celular**, y filtrar por **Inmueble SIMI** (código del inmueble) y por **Contrato** (número de contrato). Cuando aplica también aparece **Estado del contrato** (Todos, Activo, No activo). Da clic en **Buscar** para aplicar y en **Limpiar filtros** para empezar de nuevo. El botón de la flecha circular (**Actualizar destinatarios**) vuelve a consultar los datos; sin él, la misma búsqueda se recuerda durante un minuto para que la pantalla responda rápido."
+    },
+    {
+      "titulo": "Lista de destinatarios y selección",
+      "texto": "La lista muestra 20 contactos por página, con **Anterior** y **Siguiente**. Cada contacto tiene una casilla para seleccionarlo. Encima de la lista están **Seleccionar página** (marca los 20 visibles), **Seleccionar todos los resultados** (marca todos los que cumplen la búsqueda, también los de otras páginas; el máximo es 500, y si hay más el sistema te pide ajustar los filtros) y **Quitar selección**. El contador «N seleccionados» te dice cuántos llevas. Con «todos los resultados» puedes desmarcar algunos contactos y quedan excluidos."
+    },
+    {
+      "titulo": "Botones de envío masivo",
+      "texto": "Arriba de la lista están **WhatsApp**, **Correo**, **SMS** y **Todos los canales**. Abren el editor del mensaje para todos los contactos seleccionados. Se habilitan solo si hay selección y si al menos uno de los seleccionados tiene el dato que ese canal necesita (correo para Correo, celular para WhatsApp y SMS)."
+    },
+    {
+      "titulo": "Botones de cada contacto",
+      "texto": "Cada fila tiene los mismos cuatro botones (**WhatsApp**, **Correo**, **SMS**, **Todos los canales**) para escribirle solo a esa persona, sin tocar tu selección masiva. Si a ese contacto le falta el dato, el botón sale apagado y al pasar el cursor explica por qué: «Sin correo válido», «Sin celular válido» o «No tienes permiso para enviar». Si tienes el permiso, también verás **Editar datos**."
+    },
+    {
+      "titulo": "Editor del mensaje (Enviar notificación)",
+      "texto": "Se abre en una ventana con dos columnas. A la izquierda preparas el mensaje: **Canales de envío** (casillas WhatsApp, Email y SMS; solo se pueden marcar los que tienen datos válidos), **Plantilla de WhatsApp** (Texto, Imagen, Documento PDF o Video), **Asunto del correo** (solo si marcaste Email), **Archivo del encabezado** (solo si la plantilla lleva imagen, PDF o video), el **Mensaje** (máximo 700 caracteres, con contador) y el recuadro **Tu firma** con tu nombre, cargo y celular. A la derecha está la **Vista previa del mensaje**. El botón final es **Revisar y enviar**."
+    },
+    {
+      "titulo": "Encabezados: imagen, PDF o video",
+      "texto": "Si eliges una plantilla con encabezado debes adjuntar el archivo: **imagen** JPG o PNG de máximo 5 MB, **documento** PDF de máximo 100 MB o **video** MP4 de máximo 16 MB (el sistema puede tener un tope general menor; la ayuda bajo el campo te muestra el máximo real). En WhatsApp el archivo va como encabezado del mensaje; en el correo se incluye un enlace al archivo. Si el archivo pesa más de lo permitido verás «El archivo excede el tamaño permitido»."
+    },
+    {
+      "titulo": "Vista previa por canal",
+      "texto": "Con los botones **WhatsApp**, **Correo** y **SMS** de la vista previa cambias de canal para ver cómo le llegará a la persona. WhatsApp muestra el saludo con el nombre, tu mensaje y tu firma (nombre, cargo y celular). Correo muestra el diseño completo del correo, con el banner de la empresa. SMS muestra el texto corto con el prefijo de la empresa. Cada destinatario recibe su mensaje con su propio nombre."
+    },
+    {
+      "titulo": "SMS: máximo 160 caracteres",
+      "texto": "El SMS no lleva saludo ni firma: va el nombre de la empresa como prefijo y lo que escribiste. Entre el prefijo y tu mensaje no pueden pasar de **160 caracteres**. Debajo del mensaje ves el contador «N/160 caracteres con prefijo», el tipo de texto y cuántos segmentos ocuparía. Las tildes y algunos símbolos hacen que el mensaje ocupe más. Si te pasas, el botón de enviar se apaga y aparece «El SMS supera 160 caracteres con el prefijo. Acorta el mensaje o desmarca SMS»."
+    },
+    {
+      "titulo": "Confirmación y resultado",
+      "texto": "Al dar clic en **Revisar y enviar** aparece **Confirma el envío** con la cantidad de destinatarios y los canales. Puedes **Volver al mensaje** o **Confirmar y encolar**. Mientras se procesa verás «Encolando mensajes…». Al terminar, otra ventana te da el resultado con cuatro cantidades: **Encolados** (quedaron en la cola para salir), **Sin datos válidos** (les faltaba correo o celular), **Por preferencias** (la persona no acepta ese canal o ese tipo de mensaje) y **Con error**. Las cantidades son mensajes por canal. Desde ahí puedes **Cerrar** o **Ver cola**."
+    },
+    {
+      "titulo": "Cola de notificaciones",
+      "texto": "Muestra un resumen por estado y la tabla de mensajes con las columnas **Destinatario**, **Creada por** (nombre, cargo que tenía al crear el mensaje e identificación interna del funcionario; los mensajes antiguos sin ese dato dicen «Sin autor registrado»), **Canal**, **Estado**, **Fecha de creación**, **Detalle** y **Acciones**. Puedes filtrar por estado (Pendientes, Procesando, Enviados, Fallidos, Cancelados) y refrescar con **Actualizar**. Si no eres administrador solo ves tus propios envíos."
+    },
+    {
+      "titulo": "Ver mensaje",
+      "texto": "El botón **Ver mensaje** de cada fila abre el contenido tal como quedó guardado: destinatario, quién lo creó y su cargo, canal y estado, fecha de creación y de envío, el texto o el correo completo, el archivo adjunto si lo tenía y el último error si falló. «Enviado» es el resultado que reportó el servicio de envío; no significa que la persona lo haya leído."
+    },
+    {
+      "titulo": "Informe por funcionario",
+      "texto": "Una fila por funcionario con las columnas **Funcionario**, **Cargo**, **WhatsApp**, **Correo**, **SMS**, **Total**, **Pendientes**, **Procesando**, **Enviados**, **Fallidos**, **Cancelados**, **Eliminados** y **Última creación**. Filtras con **Desde**, **Hasta** e **ID del funcionario** y das clic en **Consultar informe**. **Descargar CSV** baja el mismo resultado para abrirlo en Excel. Los eliminados cuentan dentro del total. Los administradores ven a todos los autores; los demás, solo su propia fila."
+    },
+    {
+      "titulo": "Editar datos del destinatario",
+      "texto": "El botón **Editar datos** abre **Editar datos del actor** en dos pasos. En el paso 1 corriges **Documento / NIT**, **Nombre**, **Correo**, **Celular** y **País / indicativo**, y eliges en qué registros relacionados aplicar el cambio: están agrupados en Inmuebles, Contratos de mandato, Contratos de arrendamiento y Cierres, cada grupo cerrado al inicio, con su cantidad y con casillas para marcar todo el grupo o registro por registro. En el paso 2 ves la comparación y confirmas."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Enviar un mensaje a un solo contacto",
+      "pasos": [
+        "Entra a Notificaciones › Enviar notificaciones y da clic en la categoría del contacto (por ejemplo, propietarios activos).",
+        "Búscalo por nombre, documento, correo o celular y da clic en **Buscar**.",
+        "En su fila da clic en el canal: **WhatsApp**, **Correo**, **SMS** o **Todos los canales**.",
+        "Revisa los canales marcados, elige la plantilla de WhatsApp y escribe el mensaje. Si marcaste Email, revisa el asunto.",
+        "Mira la vista previa en cada canal.",
+        "Da clic en **Revisar y enviar** y luego en **Confirmar y encolar**.",
+        "Lee el resultado y, si quieres, da clic en **Ver cola** para seguir el envío."
+      ],
+      "nota": "No escribas el saludo ni tu firma: WhatsApp y correo los agregan solos."
+    },
+    {
+      "titulo": "Enviar a varios contactos que eliges uno por uno",
+      "pasos": [
+        "Abre la categoría y aplica los filtros que necesites.",
+        "Marca la casilla de cada contacto, o **Seleccionar página** para marcar los 20 visibles. Puedes pasar de página y seguir marcando.",
+        "Revisa el contador de seleccionados.",
+        "Da clic en uno de los botones de arriba: **WhatsApp**, **Correo**, **SMS** o **Todos los canales**.",
+        "Escribe el mensaje, revisa la vista previa y da clic en **Revisar y enviar**.",
+        "Confirma con **Confirmar y encolar**."
+      ]
+    },
+    {
+      "titulo": "Enviar a todos los resultados de una búsqueda",
+      "pasos": [
+        "Abre la categoría y filtra hasta que el resultado sea el grupo que quieres (máximo 500 contactos).",
+        "Da clic en **Seleccionar todos los resultados**. Quedan marcados también los de las otras páginas.",
+        "Si quieres dejar a alguien por fuera, desmarca su casilla.",
+        "Da clic en el botón del canal y prepara el mensaje.",
+        "Da clic en **Revisar y enviar** y luego en **Confirmar y encolar**."
+      ],
+      "nota": "En envíos masivos el sistema revisa cada contacto al momento de enviar: los que no tienen correo o celular válido, o no aceptan ese canal, se saltan y los demás continúan. El resultado te dice cuántos se omitieron."
+    },
+    {
+      "titulo": "Enviar con imagen, PDF o video",
+      "pasos": [
+        "Abre el editor del mensaje para uno o varios contactos.",
+        "En **Plantilla de WhatsApp** elige Imagen, Documento PDF o Video.",
+        "En **Archivo del encabezado** adjunta el archivo (JPG o PNG hasta 5 MB, PDF hasta 100 MB, MP4 hasta 16 MB).",
+        "Revisa en la vista previa cómo se ve el encabezado.",
+        "Escribe el mensaje y termina con **Revisar y enviar** y **Confirmar y encolar**."
+      ],
+      "nota": "Si además marcas Email, el correo lleva un enlace para abrir el archivo."
+    },
+    {
+      "titulo": "Enviar un SMS",
+      "pasos": [
+        "Abre el editor con el botón **SMS** (o marca la casilla SMS en Canales de envío).",
+        "Escribe un mensaje corto y mira el contador «/160 caracteres con prefijo».",
+        "Si el contador se pasa de 160, acorta el texto o quita tildes y símbolos.",
+        "Revisa la vista previa de SMS y da clic en **Revisar y enviar**."
+      ]
+    },
+    {
+      "titulo": "Revisar si un mensaje salió",
+      "pasos": [
+        "Da clic en la pestaña **Cola de notificaciones**.",
+        "Usa el filtro de estado: Pendientes (aún no sale), Procesando (está saliendo), Enviados, Fallidos o Cancelados.",
+        "Da clic en **Ver mensaje** para abrir el contenido, las fechas y, si falló, el último error.",
+        "Usa **Actualizar** para refrescar la lista."
+      ]
+    },
+    {
+      "titulo": "Eliminar un mensaje de la cola (solo administradores)",
+      "pasos": [
+        "En la Cola de notificaciones ubica el mensaje y da clic en **Eliminar**.",
+        "Lee el aviso: si está pendiente se cancela el envío; si ya se envió, no se puede retirar del destinatario.",
+        "Confirma con **Eliminar notificación**."
+      ],
+      "nota": "No se puede eliminar un mensaje mientras está en Procesando. El contenido, el autor y quién lo eliminó se conservan para auditoría, y el mensaje sigue contando en el informe en la columna Eliminados."
+    },
+    {
+      "titulo": "Sacar el informe por funcionario",
+      "pasos": [
+        "Da clic en la pestaña **Informe por funcionario**.",
+        "Elige las fechas **Desde** y **Hasta** (son fechas de creación del mensaje, en hora de Colombia).",
+        "Si eres administrador y quieres ver a una sola persona, escribe su ID en **ID del funcionario**.",
+        "Da clic en **Consultar informe**.",
+        "Da clic en **Descargar CSV** para llevarlo a Excel."
+      ]
+    },
+    {
+      "titulo": "Corregir el correo o el celular de un contacto",
+      "pasos": [
+        "En la lista de destinatarios da clic en **Editar datos** en la fila del contacto.",
+        "Corrige el dato. El celular va sin indicativo: el código del país se elige en **País / indicativo** (por ejemplo, Colombia (+57)).",
+        "Abre los grupos de registros relacionados y marca en cuáles quieres aplicar el cambio (inmuebles, mandatos, arrendamientos, cierres).",
+        "Da clic en **Ver cómo quedarán los datos**. Verás, registro por registro, el valor actual y cómo quedará, con los campos que cambian resaltados.",
+        "Si algo no está bien, da clic en **Volver a editar**.",
+        "Marca la casilla «He revisado los valores actuales y finales y confirmo actualizar los registros seleccionados».",
+        "Da clic en **Guardar cambios**."
+      ],
+      "nota": "El botón Guardar cambios solo aparece después de abrir la comparación. La revisión vale 15 minutos; si pasa ese tiempo o cambias la selección, debes volver a generar la comparación y confirmar de nuevo."
+    }
+  ],
+  "consejos": [
+    "Encolado significa «pendiente de envío», no «entregado». Para saber si salió, mira la cola.",
+    "Antes de un envío masivo, envíate primero el mensaje a un contacto de prueba para ver cómo llega.",
+    "Si un botón de canal está apagado, pasa el cursor por encima: te dice qué dato le falta al contacto.",
+    "Puedes abrir **Ver cómo quedarán los datos** sin haber cambiado nada, solo para comparar cómo está escrito el contacto en cada registro.",
+    "Si el resultado trae errores, el editor conserva tu mensaje para que no tengas que escribirlo de nuevo. Revisa la cola antes de reintentar, para no enviar dos veces."
+  ],
+  "avisos": [
+    "Los mensajes no salen al instante: quedan en una cola y un servicio automático los envía.",
+    "Se respetan las preferencias de cada persona: si bloqueó un canal o no autorizó mensajes de mercadeo por WhatsApp, su mensaje se omite y se cuenta en «Por preferencias».",
+    "Si en Tu firma dice «Falta registrar tu celular para enviar», no podrás enviar hasta que registren tu celular.",
+    "Si ves «Tu cargo puede consultar, pero no tiene permiso para enviar notificaciones», pide a un administrador el permiso para enviar notificaciones comerciales.",
+    "Editar datos no cambia documentos PDF ya emitidos, información financiera ni las preferencias de mensajería de la persona. Solo se guardan los registros seleccionados que realmente cambian, y queda registro de quién hizo el cambio.",
+    "Si los datos del contacto coinciden de forma dudosa con otra persona, el sistema lo advierte y no deja propagar el cambio a los registros relacionados; solo permite editar el registro principal.",
+    "Si entras a una sección sin permiso verás «No tienes permiso para entrar a esta página» con el botón Ir al inicio."
+  ],
+  "relacionados": ["campanas", "plantillas-correo", "configuracion", "club-pph-aliados", "banner-revista"]
+}

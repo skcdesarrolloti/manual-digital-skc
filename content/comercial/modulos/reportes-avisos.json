@@ -1,0 +1,97 @@
+{
+  "titulo": "Reportes de avisos",
+  "icono": "fact_check",
+  "ruta": "Menú › Reportes › Reportes de avisos",
+  "url": "?tab=reportes_avisos",
+  "resumen": "Reúne los reportes por retoques de aviso de todo el equipo. Desde aquí quien paga revisa los que los funcionarios ya exportaron, los marca como pagados escribiendo el nombre de quien autoriza y obtiene el Excel del pago. También permite eliminar, con motivo, reportes que no corresponden.",
+  "quien": "La usan coordinación, gerencia y quien paga los avisos. El menú Reportes no viene activo por defecto: un administrador debe darte acceso a Reportes y a la sección Reportes de avisos. Para pagar necesitas el permiso «Reportes de avisos: marcar como pagados los reportes exportados», y para eliminar, el permiso «Reportes de avisos: eliminar reportes no pagados (con motivo)». Sin ellos solo consultas.",
+  "pantalla": [
+    {
+      "titulo": "El ciclo de un reporte de aviso",
+      "texto": "1) El funcionario registra un retoque con el aviso pegado y el panel crea el reporte: aquí aparece en **Sin exportar**. 2) El funcionario lo exporta a Excel desde Mis reportes de avisos y pasa a **Pendientes de pago**. 3) Quien paga lo selecciona aquí, escribe quién autoriza y pulsa **Pagar y exportar**: pasa a **Pagados** y se descarga el Excel del pago."
+    },
+    {
+      "titulo": "Estados (botones de arriba)",
+      "texto": "Tres botones con su contador: **Sin exportar** (el funcionario aún no los ha cobrado), **Pendientes de pago** (ya exportados por el funcionario) y **Pagados**. La pantalla abre en **Pendientes de pago**, que es donde se trabaja."
+    },
+    {
+      "titulo": "Resumen y filtros",
+      "texto": "Dos tarjetas muestran la cantidad de **Reportes** y el **Total** del estado elegido. Los filtros son **Funcionario** (lista desplegable), **Inmueble**, **Desde** y **Hasta**; se aplican con **Filtrar** y se borran con el botón de la flecha circular (Limpiar filtros)."
+    },
+    {
+      "titulo": "Tabla de reportes",
+      "texto": "Columnas: Consecutivo, Fecha, Funcionario, Tarea, Inmueble, Valor, Observación y Aviso. El botón **Ver aviso** abre la evidencia: datos del aviso, fotos (clic para ampliar), **Abrir página pública**, **Copiar enlace** y **Ver ubicación en Google Maps** cuando existen. Si hay muchos reportes, abajo aparecen **Anterior** y **Siguiente** con el número de página."
+    },
+    {
+      "titulo": "Barra de selección y botones",
+      "texto": "Si tienes permisos, cada fila tiene una casilla y arriba hay una para marcarlas todas. La barra muestra cuántos reportes llevas seleccionados y cuánto suman. En **Pendientes de pago** aparece el botón **Exportar y marcar pagados** (con el permiso de pago). En **Sin exportar** y en **Pendientes de pago** aparece el botón rojo **Eliminar** (con el permiso de eliminar). En **Pagados** no hay acciones."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo pagar los reportes de avisos de un funcionario",
+      "pasos": [
+        "Entra por el menú Reportes › Reportes de avisos. Se abre en **Pendientes de pago**.",
+        "Elige al funcionario en **Funcionario** y, si quieres, un rango de fechas. Pulsa **Filtrar**.",
+        "Compara la lista con el Excel que te entregó el funcionario.",
+        "Marca la casilla de cada reporte que vas a pagar, o la de arriba para marcarlos todos.",
+        "Pulsa **Exportar y marcar pagados**.",
+        "En la ventana «Marcar como pagados» escribe el **Nombre de quien autoriza el pago**.",
+        "Pulsa **Pagar y exportar**.",
+        "Se descarga el Excel del pago y aparece «Reportes de avisos marcados como pagados.». Los reportes pasan a **Pagados**."
+      ],
+      "nota": "El nombre de quien autoriza es obligatorio y queda escrito en el Excel del pago. Guarda ese archivo como soporte."
+    },
+    {
+      "titulo": "Cómo verificar un aviso antes de pagarlo",
+      "pasos": [
+        "En la fila del reporte pulsa **Ver aviso**.",
+        "Revisa el inmueble, el barrio, la fecha y si se pegó el aviso.",
+        "Amplía las fotos con un clic para comprobar la evidencia.",
+        "Si tiene ubicación, ábrela con **Ver ubicación en Google Maps**.",
+        "Cierra la ventana con la X."
+      ]
+    },
+    {
+      "titulo": "Cómo eliminar un reporte que no corresponde",
+      "pasos": [
+        "Ve al estado donde está el reporte: **Sin exportar** o **Pendientes de pago**.",
+        "Marca la casilla del reporte (o de varios).",
+        "Pulsa el botón rojo **Eliminar**.",
+        "En la ventana «Eliminar reportes de avisos» escribe el **Motivo**.",
+        "Pulsa **Eliminar**.",
+        "El sistema confirma cuántos reportes eliminó."
+      ],
+      "nota": "No se puede deshacer. El motivo y quién lo eliminó quedan anotados en el historial de cada inmueble."
+    },
+    {
+      "titulo": "Cómo ver lo que el equipo aún no ha cobrado",
+      "pasos": [
+        "Pulsa el estado **Sin exportar**.",
+        "Filtra por funcionario si lo necesitas.",
+        "Mira el total en las tarjetas de arriba."
+      ]
+    },
+    {
+      "titulo": "Cómo consultar pagos anteriores",
+      "pasos": [
+        "Pulsa el estado **Pagados**.",
+        "Filtra por funcionario, inmueble o fechas.",
+        "Revisa la cantidad y el total pagado con esos filtros."
+      ]
+    }
+  ],
+  "consejos": [
+    "Paga funcionario por funcionario usando el filtro: así cada Excel de pago corresponde a una sola persona.",
+    "Revisa las fotos de los avisos antes de pagar; después de pagado un reporte ya no se puede eliminar.",
+    "Escribe siempre el nombre completo de quien autoriza para que el soporte sea claro."
+  ],
+  "avisos": [
+    "«Escribe el nombre de quien autoriza el pago.»: no dejes ese campo vacío.",
+    "«Escribe el motivo para eliminar los reportes.»: el motivo es obligatorio.",
+    "«Algunos reportes ya se pagaron o ya no existen. Recarga la lista.»: otra persona los modificó mientras trabajabas; vuelve a filtrar.",
+    "Los reportes de avisos no pasan por cuentas de cobro: se pagan directamente desde esta pantalla.",
+    "El panel no avisa por correo al funcionario: él ve el cambio en el estado **Pagados** de Mis reportes de avisos."
+  ],
+  "relacionados": ["mis-reportes-avisos", "reportes-consolidado", "cuentas-cobro", "avisos", "anadir-aviso"]
+}

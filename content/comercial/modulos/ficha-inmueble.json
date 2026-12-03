@@ -1,0 +1,125 @@
+{
+  "titulo": "Ficha del inmueble",
+  "icono": "visibility",
+  "ruta": "Se abre con el botón Ficha de la tarjeta del inmueble (Menú › Inmuebles) y desde las tareas, los avisos, el calendario, los estudios y las cotizaciones",
+  "url": "",
+  "resumen": "Es la ventana interna con toda la información de un inmueble: fotos, video, valores, ficha técnica, ubicación, contactos, llaves, destacados en portales, características y descripción. Es la ficha de trabajo del equipo; el enlace a la página pública solo está dentro de ella.",
+  "quien": "La abre quien tiene la vista Inmuebles. Sin esa vista también puedes abrirla desde una tarea que puedas ver y que sea de ese inmueble, o si el inmueble está a tu cargo; en ese caso no verás el bloque de destacados y portales. Solicitar, cancelar o liberar destacados necesita además el permiso para gestionar destacados.",
+  "pantalla": [
+    {
+      "titulo": "Encabezado",
+      "texto": "Muestra el código (#), el tipo de inmueble, el estado, el tipo de negocio y, debajo, el barrio, la ciudad y la copropiedad. A la derecha están tres botones: **Texto para WhatsApp** (el globo de chat, copia los datos del inmueble para responder al cliente), **Ver en la página web** (abre la publicación del inmueble en el sitio público, en otra pestaña) y la **X** para cerrar la ficha."
+    },
+    {
+      "titulo": "Galería de fotos",
+      "texto": "Arriba se ve la foto grande y debajo las miniaturas. Da clic en una miniatura para verla en grande. Si el inmueble solo tiene portada, se muestra esa foto."
+    },
+    {
+      "titulo": "Recorrido en Video",
+      "texto": "Aparece solo si el inmueble tiene video. Viene cerrado para no ocupar espacio: da clic en **Ver video** para abrirlo y en **Reproducir Video** para verlo ahí mismo. **Abrir original** lo abre en su página (por ejemplo YouTube) en otra pestaña."
+    },
+    {
+      "titulo": "Condiciones Comerciales",
+      "texto": "**Canon Arriendo**, **Valor Venta**, **Administración** y **Tipo Negocio**. Si el inmueble está en arriendo aparece resaltado el **Total arriendo**: lo que paga el arrendatario cada mes, es decir, canon más administración, salvo que la administración esté incluida (la ficha lo aclara entre paréntesis)."
+    },
+    {
+      "titulo": "Ficha Técnica",
+      "texto": "Habitaciones, baños, parqueaderos, área construida, área privada, estrato, edad, copropiedad, matrícula inmobiliaria, referencia catastral y uso del suelo (con el enlace **Ver PDF** cuando el documento está cargado). Lo que no se ha registrado aparece con un guion."
+    },
+    {
+      "titulo": "Ubicación",
+      "texto": "Ciudad, barrio, dirección y punto de referencia. Si el inmueble tiene ubicación guardada, el botón **Ver en Google Maps** abre el mapa en otra pestaña."
+    },
+    {
+      "titulo": "Contactos & Asignación",
+      "texto": "El **consultor/a asignado** con su celular y correo; el **propietario** con su documento, celular, correo y número de propietario; y el **arrendatario** si el inmueble lo tiene. Los celulares y correos son enlaces: al dar clic inician la llamada o el correo."
+    },
+    {
+      "titulo": "LLAVES",
+      "texto": "Recuadro amarillo que aparece cuando hay datos de llaves: **Ubicación**, **Contacto**, **Teléfono** (enlace para llamar) y **Lugar** donde se encuentran. Lo que falte dice «Sin dato»."
+    },
+    {
+      "titulo": "Gestión de Destacados & Portales",
+      "texto": "Solo se ve con la vista Inmuebles. Indica si es **Inmueble Premium**, lista los **Portales Activos** donde está destacado (cada uno con su botón **Liberar cupo**), trae el formulario **Solicitar Nuevo Destacado** (Portal, Razón, ¿Oportunidad?, ¿Negociable? y el botón **Solicitar**) y, al final, el **Historial de Destacados** con fecha, tipo, observación y funcionario. Si el inmueble no está en estado Público, en lugar del formulario dice que solo se pueden solicitar destacados para inmuebles públicos. Si no te quedan cupos, un aviso ámbar lo explica y el formulario queda bloqueado."
+    },
+    {
+      "titulo": "Amenidades y Características",
+      "texto": "Las características del inmueble agrupadas en **Interiores**, **Exteriores**, **Zonas Sociales** y **Alrededores**, cada grupo con su cantidad."
+    },
+    {
+      "titulo": "Descripción del Inmueble",
+      "texto": "El texto completo con el que se presenta el inmueble."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo abrir la ficha de un inmueble",
+      "pasos": [
+        "Desde Menú › Inmuebles, busca el inmueble y da clic en **Ficha** en su tarjeta.",
+        "Desde **Solicitudes por destacar**, da clic en **Ver ficha** en la solicitud.",
+        "Desde **Solicitudes del propietario**, da clic en el código del inmueble.",
+        "Desde el detalle de un aviso en el control de avisos, da clic en **Ficha del inmueble**.",
+        "También se abre desde el detalle de una tarea, el calendario, los estudios y el buscador de las cotizaciones, y al dar clic en un enlace de inmueble dentro de los mensajes de una tarea."
+      ],
+      "nota": "Para cerrarla usa la X de la esquina o la tecla Esc."
+    },
+    {
+      "titulo": "Cómo ver el inmueble como lo ve el cliente",
+      "pasos": [
+        "Abre la ficha.",
+        "Da clic en **Ver en la página web**.",
+        "Se abre la publicación en una pestaña nueva."
+      ],
+      "nota": "Si el inmueble no está en estado Público, la página web puede no mostrarlo."
+    },
+    {
+      "titulo": "Cómo copiar los datos para enviarlos por WhatsApp",
+      "pasos": [
+        "En el encabezado de la ficha da clic en el globo de chat, **Texto para WhatsApp**.",
+        "Si el inmueble está en arriendo y en venta, elige cuál texto quieres.",
+        "Pega el texto en el chat del cliente."
+      ],
+      "nota": "Si al inmueble le falta el precio, el botón se ve apagado y te dice qué falta."
+    },
+    {
+      "titulo": "Cómo solicitar un destacado desde la ficha",
+      "pasos": [
+        "Baja hasta **Gestión de Destacados & Portales**.",
+        "En **Portal** elige uno que diga cuántos cupos libres tienes. Los que dicen (Activo), (Pendiente) o (Sin cupo) no se pueden elegir.",
+        "Elige la **Razón**: Precio, Ubicación, Fotos, Oportunidad o Rotación.",
+        "Responde **¿Oportunidad?** y **¿Negociable?**.",
+        "Da clic en **Solicitar**. La ficha se recarga y el portal queda como pendiente."
+      ],
+      "nota": "Haz seguimiento en Menú › Inmuebles › Solicitudes por destacar."
+    },
+    {
+      "titulo": "Cómo liberar un cupo desde la ficha",
+      "pasos": [
+        "En **Portales Activos** ubica el portal.",
+        "Da clic en **Liberar cupo**.",
+        "Confirma con **Sí, liberar**. La ficha se recarga sin ese portal."
+      ]
+    },
+    {
+      "titulo": "Cómo llegar al inmueble o contactar a alguien",
+      "pasos": [
+        "En **Ubicación** da clic en **Ver en Google Maps** para abrir el mapa.",
+        "En **Contactos & Asignación** da clic en el celular del propietario o del consultor/a para llamar, o en el correo para escribirle.",
+        "En **LLAVES** revisa dónde están y a quién pedirlas antes de una visita."
+      ]
+    }
+  ],
+  "consejos": [
+    "Antes de una visita revisa el recuadro LLAVES y el punto de referencia.",
+    "Usa el **Total arriendo** para decirle al cliente cuánto paga al mes; ya tiene en cuenta la administración.",
+    "La ficha es interna: no compartas su pantalla con el cliente porque trae datos del propietario. Para el cliente usa **Ver en la página web** o el texto para WhatsApp.",
+    "Si un dato está mal, corrígelo con **Editar** o **Actualizar** desde la tarjeta del inmueble; la ficha es solo de consulta."
+  ],
+  "avisos": [
+    "La ficha no modifica el inmueble; lo único que se gestiona desde ella son los destacados en portales.",
+    "Si abres la ficha sin tener la vista Inmuebles (por ejemplo desde una tarea), no aparece el bloque de destacados y portales.",
+    "El video y la galería solo se muestran si el inmueble los tiene cargados.",
+    "Si recibes «No tienes permiso para consultar inmuebles», el inmueble no es tuyo ni pertenece a una tarea que puedas ver."
+  ],
+  "relacionados": ["inmuebles", "ingresar-inmueble", "detalle-tarea", "avisos", "cotizar-inmuebles"]
+}

@@ -1,0 +1,69 @@
+{
+  "titulo": "Ocupaciones vs Desocupaciones",
+  "icono": "compare_arrows",
+  "ruta": "Menú › Métricas › Contratos › Ocupaciones vs Desocupaciones",
+  "url": "?tab=ocupaciones_vs_desocupaciones",
+  "resumen": "Compara los inmuebles que se arriendan con los que se desocupan. Muestra el balance del periodo, el canon que entra y el que sale, y cuántos contratos quedan arrendados al cierre de cada año o mes.",
+  "quien": "Gerencia y directores. Necesitas la opción **Métricas › Ocupaciones vs Desocupaciones** en Permisos por cargo.",
+  "pantalla": [
+    {
+      "titulo": "Encabezado y botones",
+      "texto": "Arriba dice **Ocupaciones vs Desocupaciones**, con la explicación: balance entre inmuebles que se arriendan y los que se desocupan, con el inventario arrendado al cierre de cada periodo. A la derecha están la hora de los datos, **Exportar Excel** y **Actualizar**."
+    },
+    {
+      "titulo": "Tarjetas de indicadores",
+      "texto": "**Ocupaciones** y **Desocupaciones**: cantidad del periodo y el canon que suman. **Balance neto**: ocupaciones menos desocupaciones; en verde dice «Crece la cartera arrendada» y en rojo «Se reduce la cartera arrendada». **Índice de reposición**: ocupaciones por cada 100 desocupaciones. **Canon neto**: canon que entró menos canon que salió, al mes. **Inventario arrendado**: contratos arrendados hoy o al cierre del periodo elegido."
+    },
+    {
+      "titulo": "Filtros",
+      "texto": "**Año**, **Mes**, **Funcionario**, **Tipo de inmueble** y **Destinación**, más las búsquedas por **Arrendatario**, **Inmueble** y **Contrato**. **Limpiar filtros** los quita todos."
+    },
+    {
+      "titulo": "Resumen anual",
+      "texto": "Tabla con una fila por año (hasta los últimos 15), del más reciente al más antiguo. Columnas: **Año**, **Ocupaciones**, **Desocupaciones**, **Neto**, **Reposición**, **Canon ingresado**, **Canon retirado**, **Canon neto** e **Inventario al cierre**. Los valores netos positivos salen en verde y los negativos en rojo. El año es un enlace: al tocarlo se filtra la pantalla por ese año."
+    },
+    {
+      "titulo": "Resumen mensual",
+      "texto": "Aparece cuando eliges un año. Tiene las mismas columnas del resumen anual, con una fila por mes de ese año."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo ver el balance de un año y sus meses",
+      "pasos": [
+        "Entra por **Métricas › Ocupaciones vs Desocupaciones**. Sin filtros ves todo el histórico.",
+        "En **Resumen anual** toca el año que te interesa (o elígelo en el filtro **Año**).",
+        "Las tarjetas cambian a ese año y aparece **Resumen mensual**.",
+        "Para ver un solo mes, elige además el **Mes**."
+      ]
+    },
+    {
+      "titulo": "Cómo interpretar los indicadores",
+      "pasos": [
+        "**Balance neto** positivo: se arrendaron más inmuebles de los que se desocuparon.",
+        "**Índice de reposición** sobre 100 %: por cada inmueble que salió entró más de uno. Por debajo de 100 %, la cartera se reduce.",
+        "**Canon neto** negativo aunque el balance sea positivo: están saliendo inmuebles de canon alto y entrando de canon más bajo.",
+        "**Inventario al cierre**: cuántos contratos seguían arrendados al final de ese mes o año; sirve para ver la tendencia."
+      ]
+    },
+    {
+      "titulo": "Cómo exportar a Excel",
+      "pasos": [
+        "Elige el año si quieres el resumen por meses; déjalo vacío si quieres el resumen por años.",
+        "Da clic en **Exportar Excel**.",
+        "El archivo trae periodo, ocupaciones, desocupaciones, neto, reposición, canon ingresado, canon retirado, canon neto e inventario al cierre."
+      ]
+    }
+  ],
+  "consejos": [
+    "Filtra por **Destinación** para comparar vivienda y comercio por separado.",
+    "Si un mes se ve raro, entra a **Ocupaciones** o **Desocupaciones** con el mismo periodo para ver contrato por contrato.",
+    "Para el año en curso, el inventario se calcula a la fecha de hoy."
+  ],
+  "avisos": [
+    "«No hay movimientos con estos filtros»: quita filtros o cambia el periodo.",
+    "«No se pudieron cargar los contratos»: da clic en **Actualizar**.",
+    "Los contratos sin fechas no se cuentan; revísalos en las notas de Ocupaciones y Desocupaciones."
+  ],
+  "relacionados": ["ocupaciones", "desocupaciones", "metricas-crecimiento", "metricas-costo-entrega-recibo", "contratos-arrendamiento"]
+}

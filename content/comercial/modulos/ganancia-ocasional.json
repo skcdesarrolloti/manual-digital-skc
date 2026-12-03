@@ -1,0 +1,99 @@
+{
+  "titulo": "Ganancia ocasional",
+  "icono": "calculate",
+  "ruta": "Menú › Herramientas › Ganancia ocasional",
+  "url": "?tab=ganancia_ocasional",
+  "resumen": "Estima el impuesto que pagaría un vendedor por la venta de un inmueble en Colombia: ganancia ocasional si lo tuvo como activo fijo por 2 años o más, o renta ordinaria si no. Es una herramienta informativa para orientar al cliente; el cálculo definitivo debe validarlo el contador del vendedor.",
+  "quien": "La usan los consultores comerciales al asesorar a quien va a vender un inmueble. Necesitas que un administrador te active el menú Herramientas y, dentro de él, la Calculadora de ganancia ocasional. No guarda nada.",
+  "pantalla": [
+    {
+      "titulo": "Paso 1 · Vendedor y posesión",
+      "texto": "**Tipo de contribuyente** (Persona natural o Persona jurídica); **Valor UVT (año vigente)**, que viene con un valor por defecto y puedes cambiar; **Fecha de compra** y **Fecha de venta**, con las que se calcula si el inmueble se tuvo 2 años o más."
+    },
+    {
+      "titulo": "Paso 2 · Valores de la operación",
+      "texto": "**Precio de venta**, **Costo de adquisición** (valor de compra), **Mejoras / construcciones**, **Contribuciones por valorización** y **Gastos de venta** (notaría, registro, comisión y otros que se puedan comprobar). La utilidad es el precio de venta menos el costo de adquisición, las mejoras, las valorizaciones y los gastos de venta."
+    },
+    {
+      "titulo": "Paso 3 · Condiciones del inmueble",
+      "texto": "Tres interruptores: **Hace parte del giro ordinario o inventario** (constructoras o quienes compran y venden habitualmente), **Es la vivienda de habitación del vendedor** y **Cumple los requisitos de la exención del art. 311-1 E.T.**. La exención de vivienda exime hasta 5.000 UVT de la utilidad y exige posesión de 2 años o más, que el total de la venta se deposite en cuenta AFC/AVC o se abone a un crédito hipotecario, y destinación a vivienda. Cuando el caso resulta ser renta ordinaria aparece el campo **Tasa estimada de renta**."
+    },
+    {
+      "titulo": "Panel de resultado (a la derecha)",
+      "texto": "Muestra el **Impuesto estimado** y una etiqueta con la clasificación: **Ganancia ocasional** o **Renta ordinaria**. Debajo: Años de posesión, Utilidad (venta − costos), Exención vivienda, Ganancia ocasional gravable (o Base renta ordinaria) y Tarifa aplicada. Si falta un dato o hay algo que revisar, aparece una alerta. El botón **Limpiar** borra todo para empezar de nuevo."
+    },
+    {
+      "titulo": "Reglas que aplica",
+      "texto": "Si el inmueble se tuvo 2 años o más y es activo fijo (no hace parte del giro ordinario), la utilidad es ganancia ocasional con tarifa del 15 % (arts. 313 y 314 del Estatuto Tributario, Ley 2277 de 2022), tanto para persona natural como jurídica. Si se tuvo menos de 2 años o hace parte del giro ordinario, es renta ordinaria y el impuesto se calcula con la tasa que escribas."
+    },
+    {
+      "titulo": "Guía y definiciones",
+      "texto": "El botón **Ver definiciones y guía** abre una ventana que explica qué es la ganancia ocasional, sus requisitos, la fórmula con un ejemplo, la tarifa, cuándo es ganancia ocasional y cuándo renta, la exención de vivienda (con el tope en pesos según la UVT que tengas escrita) y el soporte normativo."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo estimar el impuesto de una venta",
+      "pasos": [
+        "Entra por el menú Herramientas › Ganancia ocasional.",
+        "Elige si el vendedor es persona natural o jurídica.",
+        "Verifica que el valor de la UVT sea el del año vigente; si no, corrígelo.",
+        "Escribe la fecha de compra y la fecha de venta.",
+        "Escribe el precio de venta y el costo de adquisición.",
+        "Agrega mejoras, contribuciones por valorización y gastos de venta si los hay.",
+        "Lee el resultado a la derecha: impuesto estimado, clasificación, utilidad y tarifa aplicada."
+      ],
+      "nota": "El resultado se actualiza solo mientras escribes; no hay botón de calcular."
+    },
+    {
+      "titulo": "Cómo aplicar la exención de vivienda",
+      "pasos": [
+        "Activa **Es la vivienda de habitación del vendedor**.",
+        "Confirma con el cliente que cumple los requisitos y activa **Cumple los requisitos de la exención del art. 311-1 E.T.**",
+        "Mira el renglón **Exención vivienda** y cómo baja la ganancia ocasional gravable."
+      ],
+      "nota": "La exención solo aplica a la vivienda de habitación del vendedor; si no marcas esa condición, la pantalla te lo advierte."
+    },
+    {
+      "titulo": "Cómo calcular cuando es renta ordinaria",
+      "pasos": [
+        "Si el inmueble se tuvo menos de 2 años, o activaste **Hace parte del giro ordinario o inventario**, la clasificación cambia a **Renta ordinaria**.",
+        "Aparece el campo **Tasa estimada de renta**.",
+        "Para persona natural, escribe la tasa efectiva estimada que indique su contador. Para persona jurídica la calculadora sugiere la tarifa corporativa general, que puedes cambiar.",
+        "Lee el impuesto estimado y la base de renta ordinaria."
+      ]
+    },
+    {
+      "titulo": "Cómo actualizar la UVT",
+      "pasos": [
+        "Consulta el valor de la UVT del año en la resolución de la DIAN.",
+        "Escríbelo en **Valor UVT (año vigente)**.",
+        "El tope de la exención de vivienda se recalcula con ese valor."
+      ],
+      "nota": "El cambio vale solo para el cálculo que estás haciendo; al recargar la página vuelve el valor por defecto."
+    },
+    {
+      "titulo": "Cómo consultar la guía",
+      "pasos": [
+        "Pulsa **Ver definiciones y guía** en el encabezado.",
+        "Lee las definiciones y el ejemplo.",
+        "Pulsa **Cerrar**."
+      ]
+    }
+  ],
+  "consejos": [
+    "Pide al vendedor la escritura de compra y los soportes de mejoras y gastos: sin soportes, su contador no podrá restarlos.",
+    "Usa la guía para explicarle al cliente, en palabras simples, por qué paga o no paga el impuesto.",
+    "Presenta siempre el resultado como un estimado y recomiéndale validarlo con su contador."
+  ],
+  "avisos": [
+    "«Escribe el precio de venta»: sin ese dato no hay cálculo.",
+    "«Escribe las fechas de compra y venta para evaluar la posesión de 2 años.»",
+    "«La fecha de venta es anterior a la de compra.»: revisa las fechas.",
+    "«No hay utilidad (o hay pérdida): no se causa impuesto.»",
+    "«Al ser giro ordinario, la utilidad es renta ordinaria aunque tenga 2 años o más.»",
+    "«Escribe la tasa estimada de renta para calcular el impuesto.»",
+    "Es un cálculo orientativo: no reemplaza la asesoría contable ni tributaria y no guarda ni envía nada."
+  ],
+  "relacionados": ["simulador-ingreso-neto", "calculadora-mercado", "cotizaciones", "cierres"]
+}

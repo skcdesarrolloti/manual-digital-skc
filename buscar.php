@@ -1,0 +1,24 @@
+<?php
+
+declare(strict_types=1);
+
+// Resultados del buscador en JSON para el menú desplegable del encabezado.
+require __DIR__ . '/src/helpers.php';
+require __DIR__ . '/src/Manual.php';
+require __DIR__ . '/src/Search.php';
+
+header('Content-Type: application/json; charset=UTF-8');
+header('X-Content-Type-Options: nosniff');
+header('Cache-Control: no-store');
+
+$q = mb_substr((string) ($_GET['q'] ?? ''), 0, 120);
+$results = (new Search(new Manual(__DIR__)))->run($q, 8);
+
+echo json_encode(array_map(fn ($r) => [
+    'url' => url(['app' => $r['app'], 'm' => $r['slug']]),
+    'titulo' => $r['titulo'],
+    'icono' => $r['icono'],
+    'app' => $r['appNombre'],
+    'ruta' => $r['ruta'],
+    'tarea' => $r['tareaCoincide'],
+], $results), JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);

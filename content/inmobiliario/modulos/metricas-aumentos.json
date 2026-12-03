@@ -1,0 +1,63 @@
+{
+  "titulo": "Aumentos",
+  "icono": "price_change",
+  "ruta": "Menú › Actividades de Cartera › Aumentos",
+  "url": "?tab=metricas_aumentos",
+  "resumen": "Lista los aumentos de canon y de administración de los contratos, tomados de las cartas de aumento, con el valor anterior y el valor nuevo. Sirve para que cartera sepa qué valor debe facturar desde cada fecha y cuánto ingreso adicional representan los aumentos del mes o del año.",
+  "quien": "El área de cartera y quien tenga el permiso de la vista **Aumentos**.",
+  "pantalla": [
+    {
+      "titulo": "Encabezado",
+      "texto": "Título **Aumentos**, la explicación de la vista, la hora de los datos y los botones **Exportar Excel** y **Actualizar**. Debajo están los botones para pasar a las otras vistas de contratos."
+    },
+    {
+      "titulo": "Tarjetas de resumen",
+      "texto": "**Contratos con aumento**, **Aumentos de canon** y **Aumentos de administración** (cada una con el nuevo total), **Canon adicional al mes** y **Administración adicional al mes** (la diferencia frente al valor anterior) e **Incremento promedio** (porcentaje promedio de los aumentos que tienen porcentaje)."
+    },
+    {
+      "titulo": "Filtros",
+      "texto": "**Año**, **Mes**, **Funcionario**, **Tipo de inmueble**, **Destinación**, **Arrendatario**, **Inmueble** y **Contrato**. La vista abre en el mes en curso. Encima de la tabla hay un filtro adicional de **Tipo**: todos, **Canon** o **Administración**."
+    },
+    {
+      "titulo": "Detalle",
+      "texto": "Tabla con **Fecha carta**, **Rige desde**, **Tipo** (Canon o Administración), **Contrato**, **Inmueble**, **Dirección**, **Arrendatario**, **Destinación**, **Funcionario**, **Valor anterior**, **Valor nuevo**, **Diferencia**, **%** y **Retroactivo**, con fila de totales y paginación. Si el valor anterior no estaba guardado y el sistema lo dedujo, aparece la palabra «calculado»; si no hay cómo saberlo, dice **Sin dato**."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo ver los aumentos de un mes para facturar",
+      "pasos": [
+        "Entra por **Menú › Actividades de Cartera › Aumentos**. Abre en el mes actual.",
+        "Cambia el **Año** y el **Mes** si necesitas otro periodo.",
+        "Si quieres ver solo un tipo, elige **Canon** o **Administración** en el filtro de tipo que está sobre la tabla.",
+        "En cada fila revisa **Rige desde** (la fecha desde la que aplica) y **Valor nuevo** (lo que se debe facturar).",
+        "Mira la columna **Retroactivo** por si hay un cobro retroactivo que tener en cuenta."
+      ]
+    },
+    {
+      "titulo": "Cómo buscar el aumento de un contrato",
+      "pasos": [
+        "Escribe el número en **Contrato**, o el nombre en **Arrendatario**, o el código o la dirección en **Inmueble**.",
+        "Si no aparece, quita el **Mes** (deja solo el año) o elige **Todos los años**.",
+        "Compara **Valor anterior**, **Valor nuevo**, **Diferencia** y **%**."
+      ]
+    },
+    {
+      "titulo": "Cómo exportar a Excel",
+      "pasos": [
+        "Deja puestos los filtros del periodo y el tipo.",
+        "Da clic en **Exportar Excel**. Se descarga el listado que estás viendo."
+      ]
+    }
+  ],
+  "consejos": [
+    "La información sale de las cartas de aumento: si un aumento no aparece, revisa que la carta esté generada en **Cartas de aumento**.",
+    "Usa **Canon adicional al mes** y **Administración adicional al mes** para estimar el ingreso nuevo del periodo.",
+    "Si un **Valor anterior** dice «calculado», confírmalo antes de usarlo en un cobro."
+  ],
+  "avisos": [
+    "Es una vista de consulta: no envía correos ni WhatsApp ni cambia los contratos.",
+    "Si no hay resultados verás «No hay aumentos en este periodo con estos filtros»."
+  ],
+  "relacionados": ["cartas-aumento", "cartera-ocupaciones", "cartera-desocupaciones", "metricas-por-terminar", "contratos-arrendamiento"]
+}

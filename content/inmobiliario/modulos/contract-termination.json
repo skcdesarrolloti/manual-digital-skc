@@ -1,0 +1,132 @@
+{
+  "titulo": "Solicitudes de terminación de contrato",
+  "icono": "assignment_late",
+  "ruta": "Menú › Actividades contractuales › Solicitudes de terminación de contrato",
+  "url": "?tab=contract_termination",
+  "resumen": "Reúne los avisos de terminación de contrato que envían los clientes. Aquí lees la carta, clasificas si la solicitud llegó dentro o fuera del término, decides si se crea un caso comercial de retención y respondes: el sistema genera el acta de respuesta, la envía y cierra el caso.",
+  "quien": "La ve quien tenga marcada la pestaña Solicitudes de terminación en Permisos por cargo. Eliminar una solicitud y volver a poner en proceso una ya contestada dependen de permisos adicionales: si no ves esos botones, tu cargo no los tiene.",
+  "pantalla": [
+    {
+      "titulo": "Encabezado",
+      "texto": "Título, una explicación corta y dos botones: **Ver contestadas** (cambia entre las solicitudes pendientes y las ya respondidas) y **Actualizar** (vuelve a cargar la lista)."
+    },
+    {
+      "titulo": "Tarjetas resumen",
+      "texto": "En pendientes muestran cuántas solicitudes esperan respuesta, cuántas están dentro y fuera de término, y la acción requerida: **Responder y cerrar**. En contestadas muestran las solicitudes respondidas y la acción **Poner en proceso**."
+    },
+    {
+      "titulo": "Listado de casos",
+      "texto": "Indica cuántos registros hay y tiene dos botones: **Filtrar** (abre los filtros) y **Exportar** (descarga la lista que estás viendo en un archivo para hoja de cálculo)."
+    },
+    {
+      "titulo": "Filtros",
+      "texto": "**Buscar caso** encuentra por número de caso, contrato, inmueble o solicitante. **Término** filtra por **Dentro de término**, **Fuera de término** o **Sin cálculo de término**. La lista cambia mientras escribes."
+    },
+    {
+      "titulo": "Tarjeta de cada solicitud",
+      "texto": "Muestra el contrato, el inmueble y su dirección, el solicitante, la fecha de creación, el estado del caso y una etiqueta de término con la fecha fin del contrato y la fecha **Límite**. La etiqueta sale en un color distinto si está dentro o fuera de término. Botones: **Ver caso**, el botón para responder y, según tus permisos, **Eliminar caso** o **Poner en proceso**."
+    },
+    {
+      "titulo": "Ventana Responder terminación",
+      "texto": "Se responde paso a paso, con una barra de cuatro pasos arriba: **1 Solicitud**, **2 Clasificación**, **3 Retención** y **4 Notificar**. **Siguiente** revisa el paso antes de avanzar; **Anterior** y la barra permiten volver sin perder lo escrito. No puedes saltar a un paso que aún no visitaste. **Responder y cerrar** aparece solo en el último paso."
+    },
+    {
+      "titulo": "Nota al pie",
+      "texto": "Recuerda que al responder se genera el acta y se cierra la solicitud, y que crear el caso comercial de retención es opcional."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo responder una solicitud paso a paso",
+      "pasos": [
+        "Ubica la solicitud en la lista de pendientes y ábrela para responder.",
+        "Paso **1 Solicitud**: lee **Solicitud recibida**, con la descripción del caso y la carta y demás adjuntos. Da clic en **Siguiente**.",
+        "Paso **2 Clasificación**: revisa el cálculo del término, elige la **Clasificación de la respuesta** (Dentro de término o Fuera de término), confirma la **Fecha fin del contrato** y escribe las observaciones si hacen falta. Da clic en **Siguiente**.",
+        "Paso **3 Retención**: decide si se crea el caso comercial de retención y a quién se asigna. Da clic en **Siguiente**.",
+        "Paso **4 Notificar**: revisa el **Resumen de la respuesta** y elige a quién se notifica y por qué canal.",
+        "Da clic en **Responder y cerrar**."
+      ],
+      "nota": "Al confirmar se genera el acta de respuesta, se envían los avisos elegidos y el caso queda cerrado. El sistema informa cuántos avisos quedaron en cola; eso no confirma que ya se entregaron."
+    },
+    {
+      "titulo": "Cómo leer la carta de solicitud",
+      "pasos": [
+        "En el paso **1 Solicitud**, lee la descripción del caso. Si el caso no tiene descripción, se muestra el motivo de la solicitud.",
+        "En los adjuntos, da clic en **Ver** para abrir un PDF o una imagen dentro de la misma ventana.",
+        "Los demás tipos de archivo se descargan."
+      ],
+      "nota": "Si aparece «Sin carta ni documentos adjuntos», el cliente no adjuntó nada. Puedes abrir **Ver caso** para revisar el caso completo; al cerrarlo vuelves al mismo paso con todo lo que habías llenado."
+    },
+    {
+      "titulo": "Cómo clasificar el término y corregir la fecha fin",
+      "pasos": [
+        "En el paso **2 Clasificación**, mira el cálculo: la fecha límite es tres meses calendario antes de la fecha fin del contrato, incluido ese día.",
+        "Si la **Fecha fin del contrato** está mal, corrígela ahí mismo. El cálculo se actualiza al editar.",
+        "Elige tú la clasificación: **Dentro de término** o **Fuera de término**. El cálculo es solo una guía y no cambia lo que elegiste."
+      ],
+      "nota": "La fecha corregida se guarda en el contrato al responder y queda en el historial con la fecha anterior, la nueva, el caso y tu nombre. Si cancelas la ventana, el contrato no cambia. Si otra persona cambió la fecha mientras tenías la ventana abierta, el sistema pide actualizar el listado antes de responder."
+    },
+    {
+      "titulo": "Cómo escribir observaciones en la respuesta",
+      "pasos": [
+        "En el paso **2 Clasificación**, escribe en **Observaciones de la respuesta** lo que quieras contestar sobre la carta o la descripción (máximo 4.000 caracteres).",
+        "Cada línea que escribas sale como un párrafo aparte."
+      ],
+      "nota": "Las observaciones se agregan al final del texto de respuesta bajo «Observaciones sobre su solicitud:». Por eso quedan en el acta, en el correo, en el historial del caso y en el historial del inmueble. Si las dejas vacías, la respuesta no cambia."
+    },
+    {
+      "titulo": "Cómo crear o conservar el caso de retención",
+      "pasos": [
+        "En el paso **3 Retención**, revisa si ya existe una retención para ese contrato. Si existe, verás su número, su estado y su responsable, con el botón **Ver caso #**.",
+        "Si hay una **Retención abierta**, no se puede crear otra: se conserva y puedes seguir respondiendo.",
+        "Si no hay ninguna o la anterior está cerrada, deja marcada **Crear caso y enviar segundo mensaje** para crearla.",
+        "Elige el responsable en **Asignar a consultor de arriendo**. Si hay un **Sugerido para asignar**, puedes usarlo.",
+        "Si no quieres retención, desmarca la casilla: solo se responde y se cierra la solicitud."
+      ],
+      "nota": "La retención es una tarea comercial para conservar al cliente y ofrecerle inmuebles similares. Al crearla, el acta queda guardada en los archivos de ese caso."
+    },
+    {
+      "titulo": "Cómo elegir a quién se notifica",
+      "pasos": [
+        "En el paso **4 Notificar**, mira la lista **Notificar a**: arrendatario, propietario y los funcionarios internos configurados.",
+        "Cada destinatario tiene sus casillas de **Correo** y **WhatsApp**. Vienen marcadas cuando hay un dato válido; un canal sin dato aparece apagado con «(sin dato)».",
+        "Desmarca los canales o los destinatarios que no quieras.",
+        "Si no quieres avisar la respuesta a nadie, marca **No notificar la respuesta**."
+      ],
+      "nota": "«No notificar la respuesta» apaga solo el aviso con el acta. Los avisos del caso de retención se envían por separado: para evitarlos también, desmarca la creación de la retención."
+    },
+    {
+      "titulo": "Cómo consultar las contestadas y volver a poner una en proceso",
+      "pasos": [
+        "Da clic en **Ver contestadas**.",
+        "Busca la solicitud y, si necesitas responderla otra vez, da clic en **Poner en proceso**.",
+        "Confirma la pregunta **¿Poner la solicitud en proceso?**"
+      ],
+      "nota": "La solicitud vuelve a pendientes con estado Nuevo. Se conservan las respuestas y actas anteriores."
+    },
+    {
+      "titulo": "Cómo eliminar una solicitud",
+      "pasos": [
+        "En la tarjeta de la solicitud, da clic en **Eliminar caso**.",
+        "Lee la advertencia **¿Eliminar caso y solicitud?**",
+        "Da clic en **Sí, eliminar caso y solicitud**."
+      ],
+      "nota": "Se eliminan de forma permanente el caso y su solicitud. No se puede deshacer; solo queda un registro de auditoría. Úsalo únicamente para solicitudes creadas por error."
+    }
+  ],
+  "consejos": [
+    "Lee la carta completa en el paso 1 antes de clasificar: te evita abrir el caso.",
+    "Revisa siempre la fecha fin del contrato; de ella depende si la solicitud está dentro o fuera de término.",
+    "Antes de responder, verifica el correo y el celular del arrendatario y del propietario: ahí llega el acta.",
+    "Usa **Exportar** para llevar a una hoja de cálculo la lista filtrada."
+  ],
+  "avisos": [
+    "Al responder: correo y WhatsApp con acceso al acta para cada destinatario y canal marcados. No se envían SMS.",
+    "Los funcionarios internos se eligen en Configuración › Notificaciones internas › Contratos › Solicitudes de terminación de contrato.",
+    "Si respondes **Dentro de término**, la probabilidad de renovación del contrato pasa sola a 0 % en Contratos por terminar. Fuera de término, la probabilidad no cambia.",
+    "Si creas la retención: correo al responsable, al solicitante y a los funcionarios configurados, y WhatsApp al solicitante y al consultor asignado cuando tienen celular.",
+    "La respuesta, la probabilidad y la retención se guardan juntas: si algo falla, no se guarda nada a medias.",
+    "Mensajes de validación: «Selecciona la clasificación de la respuesta», «Revisa la fecha fin del contrato», «Selecciona el responsable del caso comercial de retención», «Selecciona a quién notificar o marca No notificar», «Selecciona correo o WhatsApp para cada destinatario marcado»."
+  ],
+  "relacionados": ["contract-non-renewal", "contracts-ending", "contratos-arrendamiento", "detalle-caso", "notificaciones", "historial-inmueble"]
+}

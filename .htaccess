@@ -1,0 +1,15 @@
+Options -Indexes
+DirectoryIndex index.php
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  # Solo se publican index.php, buscar.php y assets/. El resto es contenido interno.
+  RewriteRule ^(src|views|content|tools|\.git)(/|$) - [F,L]
+  RewriteRule ^(README\.md|\.gitignore|\.editorconfig)$ - [F,L]
+</IfModule>
+
+<IfModule mod_headers.c>
+  <FilesMatch "\.(jpg|jpeg|png|webp|css|js)$">
+    Header set Cache-Control "public, max-age=604800"
+  </FilesMatch>
+</IfModule>

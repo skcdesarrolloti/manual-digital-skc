@@ -1,0 +1,116 @@
+{
+  "nombre": "Dashboard Administrativo",
+  "descripcion": "Panel de SKC SuCasa Inmobiliaria para gestionar los casos de propietarios y arrendatarios, el mantenimiento, las entregas y recibos de inmuebles, los contratos, la cartera y las notificaciones. Reúne en un solo lugar el calendario, las herramientas de cálculo y las métricas del área de servicios inmobiliarios.",
+  "url_base": "https://sucasainmobiliaria.com.co/control-servicios-inmobiliarios/public/index.php",
+  "grupos": [
+    {
+      "titulo": "Primeros pasos",
+      "icono": "flag",
+      "modulos": ["primeros-pasos", "nuevo-caso", "detalle-caso", "nota-contrato", "solicitud-credito"]
+    },
+    {
+      "titulo": "Inicio y calendario",
+      "icono": "home",
+      "modulos": ["ini", "mine", "team", "due"]
+    },
+    {
+      "titulo": "Gestión de Casos",
+      "icono": "confirmation_number",
+      "modulos": ["abiertos", "mis-tickets", "postergados", "cerrados"]
+    },
+    {
+      "titulo": "Actividades Administrativas",
+      "icono": "assignment",
+      "modulos": [
+        "cotizaciones-mantenimiento",
+        "ordenes-mantenimiento",
+        "actas-satisfaccion",
+        "preventivas-pendientes",
+        "formulario-revision-preventiva",
+        "revisiones-ocupacion",
+        "formulario-revision-ocupacion",
+        "inventarios-entrega",
+        "formulario-inventario",
+        "servicios-publicos-pendientes",
+        "formulario-revision-servicios-publicos",
+        "liquidador-servicios-publicos",
+        "reportes-administrativos-pendientes",
+        "cartas-aumento",
+        "hojas-cierre",
+        "formulario-hoja-cierre",
+        "historial-inmueble",
+        "credito-propietario"
+      ]
+    },
+    {
+      "titulo": "Actividades de Cartera",
+      "icono": "account_balance_wallet",
+      "modulos": [
+        "gestiones-cobro",
+        "auditoria-canon-aseguradoras",
+        "cartera-ocupaciones",
+        "cartera-desocupaciones",
+        "metricas-por-terminar",
+        "metricas-aumentos"
+      ]
+    },
+    {
+      "titulo": "Actividades contractuales",
+      "icono": "contract",
+      "modulos": [
+        "contratos-arrendamiento",
+        "contracts-ending",
+        "contract-termination",
+        "contract-non-renewal",
+        "contract-owners",
+        "casos-juridicos",
+        "gestor-organizacional"
+      ]
+    },
+    {
+      "titulo": "Notificaciones",
+      "icono": "notifications",
+      "modulos": ["notificaciones"]
+    },
+    {
+      "titulo": "Herramientas",
+      "icono": "construction",
+      "modulos": [
+        "herramienta-pse",
+        "herramienta-mora",
+        "herramienta-mercado",
+        "herramienta-aseo",
+        "herramienta-duplicar-inventario",
+        "simulador-ingreso-neto",
+        "simulador-credito"
+      ]
+    },
+    {
+      "titulo": "Métricas",
+      "icono": "monitoring",
+      "modulos": [
+        "dashboard",
+        "metricas-cotizaciones",
+        "metricas-preventivas",
+        "metricas-costo-beneficio",
+        "metricas-servicios-publicos",
+        "ocupaciones",
+        "desocupaciones",
+        "ocupaciones-vs-desocupaciones",
+        "metricas-crecimiento",
+        "metricas-costo-entrega-recibo",
+        "presupuestos-funcionarios"
+      ]
+    },
+    {
+      "titulo": "Mi cuenta",
+      "icono": "account_circle",
+      "modulos": ["menu-usuario", "mis-presupuestos"]
+    },
+    {
+      "titulo": "Configuración",
+      "icono": "settings",
+      "modulos": ["configuracion"]
+    }
+  ]
+}

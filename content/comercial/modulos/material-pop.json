@@ -1,0 +1,124 @@
+{
+  "titulo": "Material POP",
+  "icono": "inventory_2",
+  "ruta": "Menú › Promoción › Material POP",
+  "url": "?tab=material_pop",
+  "resumen": "Es el inventario de souvenirs, merchandising y premios del Club PPH. Aquí se ve cuántas unidades hay de cada producto, se registran las entregas con su evidencia en fotos y queda el historial de cada movimiento. Las entregas de premios del Club PPH se traen solas a este inventario.",
+  "quien": "Cualquiera con acceso a Promoción › Material POP puede consultar existencias, entregas y movimientos. Para hacer cambios hacen falta permisos adicionales que da un administrador: «Material POP: crear y editar productos, ajustar existencias y registrar entregas», «Material POP: anular entregas y archivar o reactivar productos» y «Material POP: ver y editar precios y el valor del inventario».",
+  "pantalla": [
+    {
+      "titulo": "Indicadores",
+      "texto": "**Unidades disponibles** (en productos activos), **Productos activos** (y cuántos hay registrados en total), **Stock bajo** (productos en su mínimo o por debajo) y **Agotados** (sin unidades). Quien tiene el permiso de precios ve además **Valor del inventario**."
+    },
+    {
+      "titulo": "Secciones y botones de arriba",
+      "texto": "Tres pestañas: **Existencias**, **Entregas** y **Movimientos**. A la derecha, solo con el permiso de gestionar, están **Sincronizar PPH** (trae productos y entregas del Club PPH), **Agregar producto** y **Nueva entrega** (se desactiva si no hay productos con existencias)."
+    },
+    {
+      "titulo": "Existencias",
+      "texto": "Filtros: **Buscar** (nombre, categoría o SKU) y **Estado** (Activos, Stock bajo, Agotados, Archivados, Todos); por defecto se muestran los activos. Cada producto es una tarjeta con su imagen, categoría, nombre y una etiqueta de estado: **Disponible**, **Stock bajo**, **Agotado** o **Archivado**. Muestra Existencias, Mínimo (o «Sin alerta»), SKU, Origen (Club PPH, PPH sin sincronizar o Solo inventario), Puntos PPH y, con permiso, Precio. Botones de la tarjeta: **Movimientos** (abre el historial de ese producto), **Editar**, **Ajustar** y **Archivar** o **Reactivar**, según tus permisos."
+    },
+    {
+      "titulo": "Entregas",
+      "texto": "Filtros: **Buscar** (persona, documento o producto), **Desde**, **Hasta**, **Producto**, **Origen** (Panel comercial, Panel de marketing, Club PPH, Integración) y **Estado** (Entregada, Anulada). La tabla muestra Fecha, Destinatario (con tipo y documento), Productos y cantidades, Origen, Evidencias (botones **Foto 1**, **Foto 2**… que abren la imagen) y Estado. Si la entrega está anulada se ve el motivo. Con el permiso de anular aparece el botón **Anular**. Se muestran las 150 más recientes con los filtros."
+    },
+    {
+      "titulo": "Movimientos",
+      "texto": "Es el historial completo: cada entrada o salida de unidades. Filtros: **Buscar** (producto, destinatario o motivo), fechas, **Producto**, **Origen** y **Movimiento**. Tipos de movimiento: Saldo inicial, Entrada, Salida por ajuste, Entrega, Anulación de entrega, Conciliación PPH, Archivado y Reactivado. Columnas: Fecha, Producto, Movimiento, Cambio (+ o −), Saldo (antes → después), Origen, Motivo y Evidencias. Se muestran los 200 más recientes con los filtros."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo agregar un producto",
+      "pasos": [
+        "En Material POP pulsa **Agregar producto**.",
+        "Escribe el **Nombre** y elige la **Categoría** (obligatorios).",
+        "Completa lo que aplique: SKU, Unidad, **Cantidad inicial**, **Stock mínimo (alerta)**, Puntos PPH, Imagen del producto y Descripción. Si tienes el permiso de precios verás también el campo Precio.",
+        "Si quieres, adjunta la **Evidencia del ingreso inicial** (hasta 5 fotos JPG, PNG o WebP).",
+        "Marca **Publicar y sincronizar con el Club PPH** si el producto también es un premio del Club: nombre, imagen, precio, puntos y existencias quedan iguales en los dos inventarios.",
+        "Pulsa **Guardar producto**."
+      ],
+      "nota": "Las categorías las administra un administrador en Configuración › Material POP."
+    },
+    {
+      "titulo": "Cómo editar un producto",
+      "pasos": [
+        "En **Existencias** busca el producto y pulsa **Editar** en su tarjeta.",
+        "Cambia los datos que necesites. Si no eliges otra imagen, se conserva la actual.",
+        "Pulsa **Guardar producto**."
+      ],
+      "nota": "Al editar no se cambia la cantidad: para eso usa **Ajustar**."
+    },
+    {
+      "titulo": "Cómo ajustar existencias (compras, correcciones, daños)",
+      "pasos": [
+        "En la tarjeta del producto pulsa **Ajustar**. La ventana te muestra cuántas unidades hay.",
+        "En **Cantidad** escribe un número positivo para una entrada (por ejemplo +10) o negativo para una salida (por ejemplo -2).",
+        "Escribe el **Motivo** (compra, corrección, daño…). Es obligatorio.",
+        "Adjunta evidencia si la tienes (hasta 5 fotos).",
+        "Pulsa **Guardar ajuste**. El cambio queda en Movimientos."
+      ]
+    },
+    {
+      "titulo": "Cómo registrar una entrega",
+      "pasos": [
+        "Pulsa **Nueva entrega**.",
+        "Revisa la **Fecha y hora** y elige el **Tipo de destinatario**: Funcionario, Cliente, Propietario, Arrendatario, Proveedor, Aliado, Club PPH u Otro.",
+        "En **Quién recibe** escribe el nombre. Si es un funcionario, elígelo de la lista que aparece al escribir.",
+        "Si aplica, escribe el **Documento o tarjeta**.",
+        "En **Productos** elige el producto y la cantidad. Con **Otro producto** agregas más líneas y con **Quitar** eliminas una.",
+        "Adjunta las **Fotos de la entrega** (opcional, hasta 5) y las **Observaciones**.",
+        "Pulsa **Registrar y descontar**. Las unidades se descuentan de las existencias."
+      ],
+      "nota": "Si un producto no alcanza, no se descuenta ninguno: corrige la cantidad y vuelve a intentar."
+    },
+    {
+      "titulo": "Cómo anular una entrega",
+      "pasos": [
+        "Ve a la pestaña **Entregas** y busca la entrega.",
+        "Pulsa **Anular** en su fila.",
+        "Escribe el **Motivo** y marca la casilla de confirmación.",
+        "Pulsa **Confirmar**. Los productos vuelven a las existencias y la entrega queda como **Anulada** con su motivo."
+      ],
+      "nota": "Necesitas el permiso «Material POP: anular entregas y archivar o reactivar productos». Las entregas que vienen del Club PPH no se anulan desde aquí."
+    },
+    {
+      "titulo": "Cómo archivar o reactivar un producto",
+      "pasos": [
+        "En la tarjeta del producto pulsa **Archivar** (o **Reactivar** si ya está archivado; fíltralo con Estado: Archivados).",
+        "Escribe el **Motivo** y marca la casilla de confirmación.",
+        "Pulsa **Confirmar**."
+      ],
+      "nota": "Un producto archivado deja de ofrecerse para entregas, pero conserva sus existencias y su historial."
+    },
+    {
+      "titulo": "Cómo ver el historial de un producto",
+      "pasos": [
+        "En la tarjeta del producto pulsa **Movimientos**.",
+        "Se abre la pestaña Movimientos filtrada por ese producto, con cada cambio y el saldo antes y después.",
+        "Pulsa **Foto 1**, **Foto 2**… para ver la evidencia de un movimiento."
+      ]
+    },
+    {
+      "titulo": "Cómo traer lo del Club PPH",
+      "pasos": [
+        "Pulsa **Sincronizar PPH**.",
+        "Espera el mensaje de confirmación; la pantalla se recarga con los productos y entregas actualizados."
+      ],
+      "nota": "La pantalla también se pone al día con el Club PPH cada vez que la abres y muestra una nota con lo que trajo."
+    }
+  ],
+  "consejos": [
+    "Pon un **Stock mínimo** a los productos importantes: así aparecen como «Stock bajo» y llega la alerta a tiempo.",
+    "Adjunta siempre foto de la entrega: es la evidencia de que el material se entregó.",
+    "Usa **Limpiar** para quitar los filtros de la sección en la que estás."
+  ],
+  "avisos": [
+    "Cuando una entrega o un ajuste deja un producto en su stock mínimo o lo agota, el sistema envía un correo de alerta a los funcionarios definidos en Configuración › Notificaciones internas (una alerta por producto al día).",
+    "«No hay suficientes unidades de…»: la cantidad pedida supera las existencias.",
+    "«Puedes adjuntar máximo 5 fotos.»: quita fotos de la evidencia.",
+    "Sin el permiso de precios no verás el Precio ni el Valor del inventario.",
+    "Si falla la sincronización con el Club PPH, la pantalla lo avisa y muestra los datos que ya estaban guardados."
+  ],
+  "relacionados": ["club-pph", "club-pph-aliados", "configuracion", "banco-piezas"]
+}

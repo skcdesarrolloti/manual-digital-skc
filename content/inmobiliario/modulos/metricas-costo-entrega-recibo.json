@@ -1,0 +1,77 @@
+{
+  "titulo": "Costo entrega y recibo",
+  "icono": "key",
+  "ruta": "Menú › Métricas › Contratos › Costo entrega y recibo",
+  "url": "?tab=metricas_costo_entrega_recibo",
+  "resumen": "Compara lo que se paga mes a mes a la auxiliar de entrega y recibo con lo que la inmobiliaria gana por los contratos entregados en el periodo (un mes de comisión más los derechos). Sirve para ver cuánto cuesta el proceso de entregas y recibos frente al ingreso que generan los contratos nuevos.",
+  "quien": "Gerencia y dirección. Necesitas la opción **Métricas › Costo entrega y recibo** en Permisos por cargo.",
+  "pantalla": [
+    {
+      "titulo": "Encabezado y botones",
+      "texto": "Título **Costo entrega y recibo**. A la derecha están la hora de los datos, **Exportar mes a mes** (aparece cuando el periodo tiene varios meses) y **Actualizar**."
+    },
+    {
+      "titulo": "Periodo y filtro",
+      "texto": "**Mes actual**, **Por mes**, **Anual** y **Acumulado** (con **Desde** y **Hasta**). Además hay un filtro **Tipo de gasto** para ver solo un tipo (por ejemplo solo entregas o solo recibos)."
+    },
+    {
+      "titulo": "Resultado",
+      "texto": "**Ingresos**: comisión más derechos de los contratos del periodo, con el número de contratos. **Gastos**: pagos a funcionarios y número de reportes (si filtras por tipo dice «Solo …»). **Beneficio neto**: ingresos menos gastos. **Relación beneficio/costo**: cuánto ingresa por cada $1 de gasto."
+    },
+    {
+      "titulo": "Composición del gasto",
+      "texto": "**Servicios**, **Transporte**, **Pagado**, **En cuenta de cobro** y **Sin cobrar**. Debajo, una nota indica de qué funcionario son los gastos, cuántos reportes no corresponden a esta vista, cuántos contratos no tienen % de administración ni de derechos (no suman ingreso) y qué registros no entran en ningún periodo por no tener fecha."
+    },
+    {
+      "titulo": "Mes a mes",
+      "texto": "En **Anual** y **Acumulado** aparece la gráfica **Ingresos y gastos mes a mes** y la tabla **Mes a mes** con **Contratos**, **Ingresos**, **Reportes**, **Gastos**, **Beneficio neto** y **Relación B/C**, con Total. Toca un mes para ver su detalle."
+    },
+    {
+      "titulo": "Gasto por funcionario y Gasto por tipo",
+      "texto": "**Gasto por funcionario**: reportes, servicios, transporte y total. **Gasto por tipo**: reportes, total y **% del gasto**."
+    },
+    {
+      "titulo": "Detalle",
+      "texto": "Pestañas **Ingresos** y **Gastos** con buscador. **Ingresos** lista los contratos con fecha de entrega en el periodo: **Contrato**, **Entrega**, **Inmueble**, **Canon**, **Comisión**, **Derechos** y **Total**; cada contrato suma un mes de comisión y sus derechos. **Gastos** lista cada reporte con fecha, caso, inmueble, funcionario, tipo, estado de pago, **Servicio**, **Transporte** y **Total**."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo ver cuánto costaron las entregas y recibos del mes",
+      "pasos": [
+        "Entra por **Métricas › Costo entrega y recibo**. Abre en **Mes actual**.",
+        "Mira la tarjeta **Gastos** y, en **Composición del gasto**, cuánto es servicio y cuánto transporte.",
+        "Usa **Tipo de gasto** para separar entregas de recibos.",
+        "Compara con **Ingresos** y revisa el **Beneficio neto**."
+      ]
+    },
+    {
+      "titulo": "Cómo comparar meses y exportar",
+      "pasos": [
+        "Da clic en **Anual** o en **Acumulado** y elige las fechas.",
+        "Revisa la gráfica y la tabla **Mes a mes**; toca un mes para abrir su detalle.",
+        "Da clic en **Exportar mes a mes** para descargar el resumen y abrirlo en Excel."
+      ]
+    },
+    {
+      "titulo": "Cómo interpretar el resultado",
+      "pasos": [
+        "El ingreso de cada contrato se cuenta una sola vez, en el mes de su fecha de entrega.",
+        "Un mes con muchos recibos y pocas entregas puede mostrar beneficio bajo o negativo: hay gasto pero pocos contratos nuevos.",
+        "Si la nota dice que hay contratos sin % de administración ni de derechos, complétalos en el contrato para que sumen ingreso.",
+        "En **Pagado**, **En cuenta de cobro** y **Sin cobrar** ves cuánto del gasto ya salió y cuánto falta por pagar."
+      ]
+    }
+  ],
+  "consejos": [
+    "Los gastos se cuentan en el mes de la fecha del reporte, esté o no pagado.",
+    "Mira periodos largos (**Anual**) para evitar conclusiones por un solo mes atípico.",
+    "Para ver los contratos uno por uno con más datos, entra a **Métricas › Ocupaciones**."
+  ],
+  "avisos": [
+    "«No se pudo cargar el costo-beneficio»: da clic en **Actualizar**.",
+    "«No hay gastos en este periodo»: no hay reportes con esos filtros.",
+    "«No entran en ningún periodo…»: hay contratos sin fecha de entrega o reportes sin fecha."
+  ],
+  "relacionados": ["metricas-costo-beneficio", "ocupaciones", "desocupaciones", "reportes-administrativos-pendientes", "inventarios-entrega", "revisiones-ocupacion"]
+}

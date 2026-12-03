@@ -1,0 +1,106 @@
+{
+  "titulo": "Club PPH",
+  "icono": "diversity_3",
+  "ruta": "Actividades comerciales › Registros › Club PPH (todo el equipo) · Actividades comerciales › Mi portafolio › Mis Club PPH (solo tus aliados)",
+  "url": "?tab=club_pph",
+  "resumen": "El Club PPH reúne a los aliados de la inmobiliaria: porteros, conserjes y demás personal de propiedad horizontal (y también familiares, amistades o funcionarios) que refieren inmuebles y clientes y acumulan puntos. Este módulo tiene cuatro secciones: **Aliados**, **Historial de puntos**, **Premios otorgados** y **Fondo PPH**. Aquí se explican la visión general y las tres secciones de consulta; el listado de aliados y el registro tienen su propio módulo.",
+  "quien": "Consultores y personal comercial cuyo cargo tenga la vista “Club PPH”. Cada sección (Aliados, Historial de puntos, Premios otorgados, Fondo PPH y el formulario de registro) se puede dar o quitar por separado a cada cargo. Con el alcance “Solo sus aliados” ves únicamente lo de los aliados a tu cargo; con “Aliados de todo el equipo” ves todo y aparece el filtro por consultor/a. Mis Club PPH muestra siempre solo lo tuyo.",
+  "pantalla": [
+    {
+      "titulo": "Cómo funciona el Club PPH",
+      "texto": "Cada aliado se registra con sus datos y recibe un número de **tarjeta de bienvenida** que lo identifica. Empieza con la membresía **Bronce** y, a medida que acumula puntos, puede subir a **Plata**, **Oro** y **Platino**. Gana puntos por cuatro motivos: **Cliente**, **Inmueble**, **Referido** (cuando refiere a otro aliado) y **Aviso**. Con sus puntos puede reclamar premios, y si pertenece al **Fondo PPH** puede hacer aportes al fondo. Cada aliado tiene un consultor/a a cargo."
+    },
+    {
+      "titulo": "Pestañas de sección",
+      "texto": "Arriba de la pantalla hay una pestaña por cada sección que tu cargo puede ver: **Aliados**, **Historial de puntos**, **Premios otorgados** y **Fondo PPH**. Al entrar por el menú se abre la primera que tengas disponible. Si entraste por Mis Club PPH, las pestañas siguen mostrando solo lo de tus aliados."
+    },
+    {
+      "titulo": "Aliados (?tab=club_pph&subtab=aliados)",
+      "texto": "El listado de aliados con sus filtros, estados, membresía, puntos y las acciones **Editar** y **Agregar al fondo**. Se explica en el módulo “Aliados del Club PPH”."
+    },
+    {
+      "titulo": "Historial de puntos (?tab=club_pph&subtab=historial)",
+      "texto": "Cada punto que ganaron los aliados. Arriba, las pestañas por tipo de punto con su cantidad: **Todos**, **Cliente**, **Inmueble**, **Referido** y **Aviso**. Filtros: **Buscar** (aliado o tarjeta), **¿Efectivo?** (Sí o No), **Inmueble** (código), **Tarea** (número), **Consultor/a** (si ves todo el equipo), **Desde** y **Hasta**. Contadores: cantidad de movimientos y total de puntos otorgados. Columnas: **Fecha**, **Aliado** (nombre y tarjeta), **Tipo** (con la etiqueta **Efectivo** o **No efectivo**), **Puntos**, **Inmueble** (abre la ficha del inmueble) y **Tarea** (abre la ventana de la tarea, si tu cargo puede abrir tareas)."
+    },
+    {
+      "titulo": "Premios otorgados (?tab=club_pph&subtab=premios)",
+      "texto": "Los premios que los aliados reclamaron con sus puntos. Filtros: **Buscar** (aliado, tarjeta o premio), **Consultor/a** (si ves todo el equipo), **Desde** y **Hasta**. Contadores: cantidad de premios y total de puntos reclamados. Columnas: **Fecha**, **Aliado**, **Premio**, **Cantidad** y **Puntos reclamados**."
+    },
+    {
+      "titulo": "Fondo PPH (?tab=club_pph&subtab=fondo)",
+      "texto": "Los aportes al fondo del Club PPH, de los aliados y del fundador. Arriba, las pestañas por protagonista: **Todos**, **Aliado** y **Fundador**. Filtros: **Buscar** (aliado o tarjeta), **Consultor/a** (si ves todo el equipo), **Desde** y **Hasta**. Contadores: cantidad de aportes, el total de esos aportes y, para quien ve todo el equipo, lo **acumulado en el fondo**. Columnas: **Fecha**, **Protagonista**, **Aliado**, **Cantidad al fondo** y **Cuenta de cobro** (botón **Descargar** en los aportes de aliados que la tienen; en los demás dice “No aplica”)."
+    },
+    {
+      "titulo": "Botones comunes y paginación",
+      "texto": "En todas las secciones, **Filtrar** aplica los filtros y **Limpiar** los quita. Cada sección muestra 25 registros por página, con **Anterior**, “Página X de Y” y **Siguiente**. Estas tres secciones son solo de consulta: no tienen botones para crear o cambiar registros."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo entrar al Club PPH",
+      "pasos": [
+        "Abre el menú **Actividades comerciales**.",
+        "Para ver solo lo tuyo, en Mi portafolio da clic en **Mis Club PPH**.",
+        "Para ver lo de todo el equipo (si tu cargo lo permite), en Registros da clic en **Club PPH**.",
+        "Cambia de sección con las pestañas de arriba: **Aliados**, **Historial de puntos**, **Premios otorgados** o **Fondo PPH**."
+      ],
+      "nota": "Para registrar un aliado nuevo se entra por Actividades comerciales › Registrar › Club PPH."
+    },
+    {
+      "titulo": "Cómo ver los puntos que ha ganado un aliado",
+      "pasos": [
+        "Abre la pestaña **Historial de puntos**.",
+        "Escribe en **Buscar** el nombre del aliado o su número de tarjeta.",
+        "Da clic en **Filtrar**.",
+        "Lee cada movimiento: fecha, tipo de punto, puntos y el inmueble o la tarea que lo originó. El contador de arriba suma los puntos otorgados."
+      ]
+    },
+    {
+      "titulo": "Cómo ver los puntos por tipo o por fechas",
+      "pasos": [
+        "En **Historial de puntos**, da clic en la pestaña del tipo: **Cliente**, **Inmueble**, **Referido** o **Aviso**.",
+        "Pon las fechas en **Desde** y **Hasta** y da clic en **Filtrar**.",
+        "Si quieres separar los que quedaron efectivos, elige Sí o No en **¿Efectivo?**."
+      ]
+    },
+    {
+      "titulo": "Cómo saber qué puntos generó un inmueble o una tarea",
+      "pasos": [
+        "En **Historial de puntos**, escribe el código en **Inmueble** o el número en **Tarea**.",
+        "Da clic en **Filtrar**.",
+        "Da clic en el código del inmueble para abrir su ficha, o en el número de la tarea para abrir su ventana."
+      ]
+    },
+    {
+      "titulo": "Cómo consultar los premios que reclamó un aliado",
+      "pasos": [
+        "Abre la pestaña **Premios otorgados**.",
+        "Escribe en **Buscar** el nombre del aliado, su tarjeta o el nombre del premio.",
+        "Da clic en **Filtrar** y revisa la fecha, el premio, la cantidad y los puntos reclamados."
+      ]
+    },
+    {
+      "titulo": "Cómo consultar los aportes al fondo y descargar la cuenta de cobro",
+      "pasos": [
+        "Abre la pestaña **Fondo PPH**.",
+        "Da clic en **Aliado** o **Fundador** para ver los aportes de cada protagonista, o deja **Todos**.",
+        "Busca por aliado o tarjeta y por fechas, y da clic en **Filtrar**.",
+        "En la columna **Cuenta de cobro**, da clic en **Descargar** para bajar el documento firmado del aporte."
+      ],
+      "nota": "“No aplica” en la columna Cuenta de cobro significa que ese aporte no tiene documento."
+    }
+  ],
+  "consejos": [
+    "El número de tarjeta es la forma más rápida y segura de buscar a un aliado en cualquier sección.",
+    "Usa **Mis Club PPH** para tu trabajo diario: ahí todas las secciones muestran solo lo de tus aliados.",
+    "Si no ves una de las pestañas, tu cargo no tiene esa sección: pídela a un administrador."
+  ],
+  "avisos": [
+    "Si no ves todo el equipo, en Historial de puntos, Premios otorgados y Fondo PPH solo aparecen los movimientos de los aliados a tu cargo.",
+    "El total **acumulado en el fondo** solo lo ve quien tiene el alcance de todo el equipo y no está en Mis Club PPH.",
+    "“No tienes permiso para ver esta sección del Club PPH.”: pide a un administrador que le active esa sección a tu cargo.",
+    "Cuántos puntos se otorgan por cada motivo y los rangos de cada membresía los define un administrador en Configuración › Actividades comerciales › Club PPH.",
+    "Desde este panel todavía no se transfieren puntos al fondo, no se reclama el fondo ni se registran premios: estas secciones solo muestran lo ya registrado."
+  ],
+  "relacionados": ["club-pph-aliados", "club-pph-registrar", "ficha-inmueble", "detalle-tarea", "anadir-aviso", "configuracion"]
+}

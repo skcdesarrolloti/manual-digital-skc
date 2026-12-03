@@ -1,0 +1,250 @@
+{
+  "titulo": "Configuración",
+  "icono": "settings",
+  "ruta": "Barra superior › Configuración",
+  "url": "",
+  "resumen": "Es el menú con engranaje de la barra superior. Desde ahí se ajustan las reglas con las que trabaja todo el panel: qué ve y qué puede hacer cada cargo, qué avisos salen, en cuántos días vence cada tarea, los temas de los casos, a quién se le copian los correos y los valores de las calculadoras. Cada opción abre una ventana propia encima de la pantalla.",
+  "quien": "Lo usan gerencia, directores y quienes administran el panel. Varias opciones solo aparecen si tu cargo tiene el permiso correspondiente: **Popups y avisos**, **Categorías del calendario**, **Créditos a propietarios**, **Casos jurídicos**, **Calculadora de aseo**, **Configuración hoja de cierre** y **Honorarios de cotización**. Las guías (**Tipos de Actas** y **Guías del Sistema**) son de consulta.",
+  "pantalla": [
+    {
+      "titulo": "Permisos del Panel",
+      "texto": "Abre **Permisos por cargo**. Eliges un cargo y defines tres cosas en tres pestañas: **Pestañas** (qué opciones del menú ve, en los mismos grupos del menú), **Acciones** (qué botones puede usar: casos, cotizaciones, órdenes, actas, actividades administrativas, cartera, notificaciones y contratos) y **Popups y avisos**. Tiene buscador, botones **Marcar todo** / **Quitar todo** y **Marcar grupo** / **Quitar grupo**, y un contador de cuántas están activas. La casilla **Funcionario operativo** hace que las personas de ese cargo aparezcan en filtros de funcionario, traslados, calendario, responsables y notificaciones internas; no cambia los accesos. Se guarda con **Guardar permisos**."
+    },
+    {
+      "titulo": "Popups y avisos",
+      "texto": "Abre la misma ventana de permisos directamente en la pestaña **Popups y avisos**. Por cada cargo se marca qué popups ve (vencimientos administrativos, popups por tema, créditos a propietarios, contratos por desocupar), los **Vencimientos que atiende** y los **Tipos que entran en el recordatorio diario**. En **Cómo salen los popups de este cargo** se elige qué lista muestran, **Cada cuánto salen**, cómo se cierran, **Solo en horario laboral** y qué **incluye el recordatorio diario**. Arriba está **Horarios para todos los cargos**: el **Horario laboral** y la **Hora de envío** y días del **Recordatorio diario por correo o WhatsApp**."
+    },
+    {
+      "titulo": "Configurar Vencimientos",
+      "texto": "Abre **Días de vencimiento**. Son los plazos, en días, de cada proceso, agrupados en **Cotizaciones**, **Revisión preventiva**, **Contratos**, **Actualización de casos**, **Órdenes de mantenimiento** y **Créditos a propietarios**. Cada plazo trae una explicación y botones **−** y **+**. Al superar un plazo, el caso pasa a **Por vencer** o **Vencido** en las bandejas, el calendario y los recordatorios al responsable."
+    },
+    {
+      "titulo": "Temas de Casos",
+      "texto": "Define qué temas alimentan cada pestaña operativa (Entrega, Preventiva, Recibo, Contractual y las demás). Un caso entra a la bandeja cuyo tema coincide con el suyo. Los temas marcados en ámbar están en más de una bandeja. **Editar como lista** permite pegar varios temas, uno por línea. Se guarda con **Guardar temas**."
+    },
+    {
+      "titulo": "Temas de ayuda",
+      "texto": "Es el catálogo de temas que se ofrecen al crear o editar un caso (en Crear nuevo caso, Editar datos del caso y al crear un caso desde contratos). También se puede **Editar como lista**, un tema por línea. Se guarda con **Guardar configuración**."
+    },
+    {
+      "titulo": "Categorías del calendario",
+      "texto": "Lista de categorías de los eventos del calendario. Cada una tiene **Nombre**, color, **Descripción (opcional)**, **Panel** (**Inmobiliario**, **Comercial** o **Ambos**, según dónde se usa) y **Notificar a** (funcionarios que reciben aviso). Tiene **Buscar categoría**, **Agregar categoría** y **Guardar categorías**. El nombre, el color y la descripción son compartidos con el panel comercial."
+    },
+    {
+      "titulo": "Notificaciones Internas",
+      "texto": "Abre **Notificaciones internas administrativas**. En **Acciones y destinatarios internos** aparece cada acción del panel (agrupadas por proceso) y, al frente, los funcionarios que reciben copia (CC) del correo de esa acción. Arriba hay dos filtros: **Acción** (Todas las acciones) y **Funcionario** (Todos los funcionarios). Se guarda con **Guardar notificaciones internas**."
+    },
+    {
+      "titulo": "Configuración de Guardian",
+      "texto": "Define quién atiende las solicitudes que llegan desde Guardian. En **Funcionarios que reciben notificaciones** eliges quiénes reciben WhatsApp y correo cada vez que se crea una solicitud. En **Corresponsables por tipo de solicitud** eliges responsables generales o específicos por propietario, arrendatario, copropiedad y cliente; el general aplica cuando no hay uno específico."
+    },
+    {
+      "titulo": "Créditos a propietarios",
+      "texto": "Condiciones del crédito: **Origen de la tasa** (**Automática** o **Manual**), **Tasa de usura**, **Tasa de referencia**, **Descuento máximo de tasa**, **Meses de ingreso neto a prestar**, **Meses mínimos de contrato restantes**, **Ingreso utilizable para la cuota**, **Cobertura mínima**, **Meses de margen antes del fin del contrato** y **Plazo máximo del crédito**. También activa o desactiva **Exigir pagaré firmado para enviar la respuesta** y los avisos por correo y WhatsApp al propietario y a los funcionarios."
+    },
+    {
+      "titulo": "Casos jurídicos",
+      "texto": "Tiene dos secciones: **Tipos de caso** (con **Nuevo tipo** y **Editar**) y **Plantillas de comunicación** (con **Nueva plantilla**), que son los textos base de las comunicaciones de los casos jurídicos."
+    },
+    {
+      "titulo": "Calculadora de aseo",
+      "texto": "Valores con los que la calculadora de aseo arma el precio: **Variables globales** (salario, márgenes y porcentajes), **Insumos** (nombre, unidad, costo y consumo por m²), **Tarifas de transporte** (rango en km y valor por trayecto) y **Tramos de m² y horas**. En las tablas puedes **Agregar fila** o borrar. Se guarda con **Guardar configuración**."
+    },
+    {
+      "titulo": "Configuración hoja de cierre",
+      "texto": "Tiene dos pestañas. **Políticas por ítem**: a cada ítem de la lista de chequeo se le asocian políticas (con **Agregar política**) y, si quieres, una regla escrita; cuando el ítem queda en un estado marcado, la hoja avisa con la política, pide una justificación y quien aprueba lo ve en rojo. **Archivos obligatorios**: marcas los documentos cuyo archivo es obligatorio cuando el ítem queda en «Cumple»."
+    },
+    {
+      "titulo": "Honorarios de cotización",
+      "texto": "Variables con las que el panel sugiere el porcentaje de administración al enviar una cotización de mantenimiento: **Tarifa proporcional (%)**, **Componente inicial (F)**, **Salario base (SMLMV)**, **Transición (T)**, **Forma elíptica (k)** y **Curva**. El botón **Vista previa** muestra una tabla con **Reparación**, **Honorario** y **% sugerido** antes de guardar."
+    },
+    {
+      "titulo": "Tipos de Actas",
+      "texto": "Guía de consulta sobre los tipos de actas y los enlaces que abren cada formulario (acta directa del caso, acta por cotización aprobada, revisiones, cotizaciones, órdenes y hoja de cierre). Está organizada en pestañas (**Actas**, **Puente funcionarios**, **Hoja de cierre**, **Vistas públicas**, **Autologin** y **Generar enlace**) y cada enlace tiene un botón para copiarlo."
+    },
+    {
+      "titulo": "Guías del Sistema",
+      "texto": "Abre la **Guía de Referencia**, con buscador y cuatro pestañas: **Estados** (definición y política de cada estado del caso, y tiempos estimados), **Correspondencias** (a quién le corresponde cada daño, con clasificación, responsable y fundamento legal), **Respuestas** (banco de respuestas por categoría y situación) y **Código Civil** (artículos de consulta)."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo dar o quitar permisos a un cargo",
+      "pasos": [
+        "Da clic en **Configuración** y luego en **Permisos del Panel**.",
+        "Elige el cargo en la lista (puedes buscarlo por nombre).",
+        "En **Pestañas** marca las opciones del menú que ese cargo debe ver. Usa **Marcar grupo** para marcar un grupo completo.",
+        "En **Acciones** marca los botones que puede usar. Usa el buscador para encontrar una acción puntual.",
+        "Marca **Funcionario operativo** si las personas de ese cargo deben aparecer en filtros, traslados y responsables.",
+        "Da clic en **Guardar permisos**."
+      ],
+      "nota": "Un cargo que nunca se ha configurado sigue viendo todas las pestañas y acciones. Los cambios se aplican al guardar; la persona los ve al recargar el panel."
+    },
+    {
+      "titulo": "Cómo configurar los popups y el recordatorio diario de un cargo",
+      "pasos": [
+        "Da clic en **Configuración** y luego en **Popups y avisos**.",
+        "Elige el cargo.",
+        "Marca los popups que debe ver y, en **Vencimientos que atiende**, los tipos de vencimiento de ese cargo.",
+        "En **Tipos que entran en el recordatorio diario** deja marcados solo los que deben llegar por correo o WhatsApp.",
+        "En **Cómo salen los popups de este cargo** elige qué muestran (lo asignado a la persona y lo del cargo sin responsable, o todo lo del cargo), **Cada cuánto salen** (al entrar a Inicio y cada hora, cada 2 horas, cada 4 horas, solo al entrar a Inicio, o una vez al día) y cómo se cierran (pedir confirmación, cerrar directo, o cerrar directo y permitir «No mostrar más hoy»).",
+        "Marca **Solo en horario laboral** si no quieres popups fuera del horario.",
+        "Con el botón **También en:** de cada popup elige otras pestañas donde debe salir además de Inicio.",
+        "Da clic en **Guardar permisos**."
+      ],
+      "nota": "Para que un tipo de vencimiento funcione, el cargo también debe ver la pestaña de ese tipo. Si el cargo tiene el popup general, los popups por tema no salen al mismo tiempo, para no repetir tareas."
+    },
+    {
+      "titulo": "Cómo cambiar el horario laboral y la hora del recordatorio diario",
+      "pasos": [
+        "Abre **Configuración › Popups y avisos**.",
+        "En **Horarios para todos los cargos** ajusta el **Horario laboral**: desde, hasta y los días.",
+        "En **Recordatorio diario por correo o WhatsApp** elige la **Hora de envío** y los días.",
+        "Da clic en **Guardar permisos**."
+      ],
+      "nota": "El recordatorio nunca sale en festivo. Es un solo mensaje al día por funcionario con las tareas vencidas o que vencen hoy, e incluye preventivas y servicios públicos pendientes. Quien no tiene tareas no recibe nada."
+    },
+    {
+      "titulo": "Cómo cambiar los días de vencimiento",
+      "pasos": [
+        "Da clic en **Configuración** y luego en **Configurar Vencimientos**.",
+        "Busca el proceso (por ejemplo **Cotizaciones sin enviar** o **Órdenes sin respuesta**) y lee la explicación debajo del nombre: dice desde cuándo se cuenta y si son días hábiles o calendario.",
+        "Cambia el número con **−** y **+** o escríbelo.",
+        "Da clic en **Guardar configuración**. Aparece «Configuración guardada»."
+      ],
+      "nota": "En **Cita sin realizar**, 0 significa que vence el mismo día de la cita. Los plazos de **Actualización de casos** definen qué casos cuentan como «al día» en las métricas de casos."
+    },
+    {
+      "titulo": "Cómo definir qué temas van a cada bandeja (Temas de Casos)",
+      "pasos": [
+        "Da clic en **Configuración** y luego en **Temas de Casos**.",
+        "Ubica la bandeja (Entrega, Preventiva, Recibo, Contractual, etc.).",
+        "Agrega o quita temas. Para pegar varios a la vez abre **Editar como lista** y escribe un tema por línea.",
+        "Revisa los temas en ámbar: están en más de una bandeja.",
+        "Da clic en **Guardar temas**."
+      ],
+      "nota": "Si dejas una bandeja vacía, vuelve a usar sus temas por defecto."
+    },
+    {
+      "titulo": "Cómo agregar o quitar un tema de ayuda",
+      "pasos": [
+        "Da clic en **Configuración** y luego en **Temas de ayuda**.",
+        "Agrega el tema nuevo o quita el que ya no se usa. También puedes usar **Editar como lista**, un tema por línea.",
+        "Da clic en **Guardar configuración**."
+      ],
+      "nota": "Si el tema nuevo debe caer en una bandeja operativa, agrégalo también en **Temas de Casos**."
+    },
+    {
+      "titulo": "Cómo crear o editar una categoría del calendario",
+      "pasos": [
+        "Da clic en **Configuración** y luego en **Categorías del calendario**.",
+        "Da clic en **Agregar categoría** o busca una existente con **Buscar categoría**.",
+        "Escribe el **Nombre**, elige el color y, si quieres, una descripción.",
+        "En **Panel** elige dónde se usa: **Inmobiliario**, **Comercial** o **Ambos**.",
+        "En **Notificar a** busca y marca los funcionarios que deben recibir aviso de los eventos de esa categoría.",
+        "Da clic en **Guardar categorías** y recarga el calendario para ver los cambios."
+      ],
+      "nota": "Al crear, trasladar o cerrar un evento se avisa por correo al responsable, a quien lo creó y a los funcionarios de **Notificar a**. Una categoría que ya tiene eventos no se puede eliminar."
+    },
+    {
+      "titulo": "Cómo elegir quién recibe copia de los correos de cada acción",
+      "pasos": [
+        "Da clic en **Configuración** y luego en **Notificaciones Internas**.",
+        "Usa el filtro **Acción** para ir a una acción puntual, o el filtro **Funcionario** para ver todas las acciones en las que está una persona.",
+        "En la acción, selecciona uno o varios funcionarios.",
+        "Para desactivar las copias de una acción, déjala sin funcionarios.",
+        "Da clic en **Guardar notificaciones internas**."
+      ],
+      "nota": "Los funcionarios elegidos reciben CC del correo principal. Si el aviso es solo interno, uno queda como destinatario y los demás en copia. Quien hace la acción no se agrega automáticamente. WhatsApp y calendario conservan sus destinatarios propios y los códigos de firma solo le llegan al firmante."
+    },
+    {
+      "titulo": "Cómo definir quién atiende las solicitudes de Guardian",
+      "pasos": [
+        "Da clic en **Configuración** y luego en **Configuración de Guardian**.",
+        "En **Funcionarios que reciben notificaciones** busca y selecciona a las personas. Para retirar a alguien da clic en la x de su nombre.",
+        "En **Corresponsables por tipo de solicitud** elige el responsable general y, si aplica, uno distinto para propietario, arrendatario, copropiedad o cliente.",
+        "Guarda la configuración."
+      ]
+    },
+    {
+      "titulo": "Cómo ajustar las condiciones de los créditos a propietarios",
+      "pasos": [
+        "Da clic en **Configuración** y luego en **Créditos a propietarios**.",
+        "Elige el **Origen de la tasa**: **Automática** (se actualiza sola desde la fuente oficial) o **Manual** (se usa la tasa que escribas).",
+        "Ajusta tasas, topes, plazos y cobertura. Cada campo trae una explicación de qué controla.",
+        "Marca o desmarca **Exigir pagaré firmado para enviar la respuesta**.",
+        "Marca qué avisos salen por correo y por WhatsApp al propietario y a los funcionarios.",
+        "Guarda. Aparece el mensaje «Guardado»."
+      ],
+      "nota": "Estos valores afectan la solicitud, la simulación y el liquidador de créditos. Cámbialos solo con autorización de gerencia."
+    },
+    {
+      "titulo": "Cómo administrar tipos y plantillas de casos jurídicos",
+      "pasos": [
+        "Da clic en **Configuración** y luego en **Casos jurídicos**.",
+        "En **Tipos de caso** da clic en **Nuevo tipo**, o en **Editar** sobre uno existente.",
+        "En **Plantillas de comunicación** da clic en **Nueva plantilla** para crear un texto base, o edita una existente.",
+        "Guarda cada cambio."
+      ]
+    },
+    {
+      "titulo": "Cómo actualizar los valores de la calculadora de aseo",
+      "pasos": [
+        "Da clic en **Configuración** y luego en **Calculadora de aseo**.",
+        "Actualiza las **Variables globales**.",
+        "En **Insumos**, **Tarifas de transporte** y **Tramos de m² y horas** corrige los valores, usa **Agregar fila** para añadir o el ícono de papelera para quitar.",
+        "Da clic en **Guardar configuración**."
+      ],
+      "nota": "El salario es un valor compartido: también lo usan las actas de cierre, los reportes administrativos, las revisiones y los honorarios de cotización."
+    },
+    {
+      "titulo": "Cómo configurar políticas y archivos obligatorios de la hoja de cierre",
+      "pasos": [
+        "Da clic en **Configuración** y luego en **Configuración hoja de cierre**.",
+        "En **Políticas por ítem** ubica el ítem de la lista de chequeo y da clic en **Agregar política**.",
+        "En **Agregar política al ítem** busca por número, código, título o texto. Usa los filtros **Todas**, **En este ítem**, **Empleados** y **Proveedores**. Elige una política para leerla completa.",
+        "Da clic en **Agregar a este ítem** (o **Quitar de este ítem**). Si no existe, créala con **Nueva política**. Termina con **Listo**.",
+        "Si quieres, escribe una regla en el campo de regla escrita del ítem.",
+        "En **Archivos obligatorios** marca los documentos que deben adjuntarse.",
+        "Da clic en **Guardar configuración**."
+      ],
+      "nota": "Un ítem sin políticas ni regla escrita no avisa. Si falta un archivo obligatorio, la hoja no bloquea el negocio: pide decir por qué no se adjunta y quien aprueba lo ve en rojo; al subir el archivo, la excepción desaparece."
+    },
+    {
+      "titulo": "Cómo ajustar el porcentaje de administración sugerido en cotizaciones",
+      "pasos": [
+        "Da clic en **Configuración** y luego en **Honorarios de cotización**.",
+        "Ajusta la **Tarifa proporcional (%)**, el **Componente inicial (F)**, el **Salario base (SMLMV)**, la **Transición (T)**, la **Forma elíptica (k)** y la **Curva**.",
+        "Da clic en **Vista previa** y revisa la tabla: para cada valor de reparación muestra el honorario y el % sugerido.",
+        "Si aparece la advertencia de que el honorario en pesos puede bajar cuando sube la reparación, corrige los valores como indica el mensaje.",
+        "Da clic en **Guardar configuración**."
+      ],
+      "nota": "El porcentaje es una sugerencia: el funcionario puede cambiarlo antes de enviar la cotización. Desde el valor de **Transición (T)** solo aplica la tarifa proporcional."
+    },
+    {
+      "titulo": "Cómo consultar las guías",
+      "pasos": [
+        "Da clic en **Configuración** y luego en **Guías del Sistema**.",
+        "Elige la pestaña: **Estados**, **Correspondencias**, **Respuestas** o **Código Civil**.",
+        "Escribe en el buscador para encontrar un estado, un daño o una respuesta.",
+        "Para la guía de actas y enlaces, entra por **Configuración › Tipos de Actas** y usa el botón de copiar junto a cada enlace."
+      ],
+      "nota": "En **Tipos de Actas**, la pestaña **Generar enlace** crea un enlace con ingreso automático para un funcionario; solo pueden usarla quienes administran los permisos."
+    }
+  ],
+  "consejos": [
+    "Antes de cambiar permisos de un cargo, revisa cuántas personas tienen ese cargo: el cambio aplica a todas.",
+    "Cuando agregues un tema de ayuda, piensa en qué bandeja debe caer y ajústalo también en **Temas de Casos**.",
+    "Cambia los días de vencimiento con cuidado: afectan las bandejas, el calendario, los popups, los recordatorios y las métricas de cumplimiento.",
+    "Usa el filtro **Funcionario** de **Notificaciones Internas** cuando alguien entra o sale de la empresa, para revisar en qué acciones aparece.",
+    "Si no ves una opción del menú **Configuración**, tu cargo no tiene ese permiso."
+  ],
+  "avisos": [
+    "Al guardar, cada ventana confirma con un mensaje («Configuración guardada», «Guardado»). Si algo falla, el mensaje de error aparece en la misma ventana y no se cierra.",
+    "«La configuración de vencimientos no está disponible»: recarga la página e intenta de nuevo.",
+    "Honorarios de cotización valida los datos: el salario y la transición deben ser mayores a cero, la tarifa menor al 100 % y la forma elíptica entre 0 y 1.",
+    "Una acción nueva de permisos sensibles nace apagada para los cargos ya configurados: hay que marcarla a mano.",
+    "Las copias internas de correo se definen solo en **Notificaciones Internas**; una acción sin funcionarios no envía copias."
+  ],
+  "relacionados": ["primeros-pasos", "menu-usuario", "due", "ini", "notificaciones", "abiertos", "nuevo-caso", "credito-propietario", "casos-juridicos", "herramienta-aseo", "hojas-cierre", "cotizaciones-mantenimiento", "gestor-organizacional", "actas-satisfaccion"]
+}

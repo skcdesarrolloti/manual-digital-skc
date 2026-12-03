@@ -1,0 +1,179 @@
+{
+  "titulo": "Notificaciones",
+  "icono": "notifications",
+  "ruta": "Menú › Notificaciones",
+  "url": "?tab=notificaciones",
+  "resumen": "Es el centro de comunicaciones del panel. Desde aquí buscas propietarios, arrendatarios, copropiedades, proveedores o funcionarios y les envías mensajes por Email, SMS o WhatsApp, a una persona o a muchas a la vez, sin crear campañas. También tiene la **Cola de notificaciones**, donde se ve el estado de cada mensaje enviado desde el panel.",
+  "quien": "La ve quien tenga marcada la opción Notificaciones en los permisos de su cargo. Para enviar se necesita además el permiso de enviar notificaciones; sin él puedes consultar pero al enviar verás «Tu cargo no tiene permiso para enviar notificaciones.». Eliminar registros fallidos de la cola requiere un permiso aparte.",
+  "pantalla": [
+    {
+      "titulo": "Encabezado y vistas",
+      "texto": "Arriba ves el título **Notificaciones** y el contador de **destinatarios en la pestaña activa**. Debajo hay dos vistas: **Destinatarios** (buscar, seleccionar y enviar) y **Cola de notificaciones** (estado de cada envío)."
+    },
+    {
+      "titulo": "Tipos de destinatario",
+      "texto": "Fila de botones para elegir a quién le vas a escribir: **Propietarios activos**, **Propietarios no activos**, **Arrendatarios activos**, **Arrendatarios no activos**, **Copropiedades activas**, **Copropiedades no activas**, **Proveedores** y **Funcionarios**. «Activos» significa que tienen contrato vigente. Al dar clic en uno se carga su lista y se muestra cuántos hay y cuántos tienen datos de contacto."
+    },
+    {
+      "titulo": "Cruce por Excel SIMI",
+      "texto": "Bloque **Importar y seleccionar destinatarios**. Permite subir un archivo .xls, .xlsx o .csv con columnas como contrato, inmueble SIMI, cédula y canon para que el sistema marque automáticamente a los destinatarios que coinciden, solo dentro del tipo activo. Tiene los enlaces **Ejemplo XLSX** y **Ejemplo CSV**, y los botones **Importar Excel**, **Descargar cruce** (reporte de qué se encontró y qué no) y **Quitar importación**."
+    },
+    {
+      "titulo": "Comprobantes copropiedades",
+      "texto": "Aparece cuando trabajas con copropiedades. Bloque **Importar soportes PDF por NIT**: subes los comprobantes de pago en PDF y el sistema los cruza con la copropiedad por el NIT que trae el nombre del archivo. El botón **¿Cómo nombrar el PDF?** explica el formato esperado y **Importar comprobantes** inicia el cruce."
+    },
+    {
+      "titulo": "Buscador de destinatarios",
+      "texto": "Campos **Nombre**, **Correo**, **Celular** y **Documento**; y, para los tipos que se cruzan por contrato, **Inmueble SIMI** y **Contrato**. **Buscar** aplica y **Limpiar** borra los filtros."
+    },
+    {
+      "titulo": "Lista de contactos",
+      "texto": "Cada fila muestra el nombre, el tipo, el documento o NIT, el contrato o «Sin contrato», y los datos **Email** y **Celular** (o «Sin correo» / «Sin número»). Si vienes de un Excel, también los datos importados (contrato, inmueble, canon, periodo). A la derecha de cada fila están los botones rápidos **Email**, **SMS**, **WhatsApp** y **Todos** para escribirle solo a esa persona; en copropiedades hay además **Editar**. La selección se conserva aunque busques o cambies de página."
+    },
+    {
+      "titulo": "Barra de selección y envío",
+      "texto": "Sobre la lista: el contador **seleccionados**, **Seleccionar visibles** (los de la página), **Seleccionar todos los filtrados** (todos los que cumplen la búsqueda), **Nueva copropiedad** (solo en copropiedades) y los botones de envío **Email**, **SMS**, **WhatsApp** y **Todos los canales**."
+    },
+    {
+      "titulo": "Ventana Enviar notificación",
+      "texto": "Se abre al elegir un canal. Muestra cuántos destinatarios hay seleccionados con el botón **Ver seleccionados**; las casillas de canal **Email** (HTML con banner y firma), **SMS** (texto corto con marca) y **WhatsApp** (plantilla oficial); **Modo prueba**; **Copia por correo (CC)**; **Tipo de mensaje**; **Asunto para Email**; el cuadro **Mensaje** con el contador de caracteres para SMS y los botones **Ocultar vista previa**, **Copiar** y **Limpiar**; la **Vista previa por canal**; y abajo **Cancelar** y **Encolar notificación**."
+    },
+    {
+      "titulo": "Cola de notificaciones",
+      "texto": "Historial de envíos. Filtros: **Desde**, **Hasta**, **Estado** (Pendiente, Procesando, Enviada, Fallida, Cancelada), **Canal** (Email, WhatsApp, SMS), **Pestaña** (tipo de destinatario), **Plantilla**, **Funcionario** (incluye «Automáticos / sin funcionario») y **Buscar** (nombre, destino, asunto, error o lote). Botones **Consultar cola**, **Limpiar**, **Actualizar cola** y **Exportar Excel**. Se puede ver por **Mensajes** (uno por uno) o por **Lotes** (envíos masivos agrupados). La tabla trae Fecha, Estado, Canal, Destinatario, Funcionario, Plantilla, Intentos, Detalle y Acción."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo enviar un mensaje a una sola persona",
+      "pasos": [
+        "Entra a **Notificaciones** y elige el tipo de destinatario (por ejemplo **Arrendatarios activos**).",
+        "Búscalo por **Nombre**, **Documento**, **Contrato** o **Inmueble SIMI** y da clic en **Buscar**.",
+        "En su fila da clic en **Email**, **SMS**, **WhatsApp** o **Todos**.",
+        "En la ventana elige el **Tipo de mensaje**.",
+        "Si es correo, revisa el **Asunto para Email**.",
+        "Escribe el **Mensaje** (si la plantilla lo pide).",
+        "Revisa la **Vista previa por canal**: es lo que verá la persona.",
+        "Da clic en **Encolar notificación**."
+      ],
+      "nota": "«Encolar» significa que el mensaje queda en fila de salida y el sistema lo despacha por turno. El resultado real (enviada o fallida) se consulta en la Cola de notificaciones."
+    },
+    {
+      "titulo": "Cómo enviar un mensaje masivo",
+      "pasos": [
+        "Elige el tipo de destinatario.",
+        "Filtra con el buscador si no es para todos.",
+        "Marca los contactos uno por uno, o usa **Seleccionar visibles** o **Seleccionar todos los filtrados**.",
+        "Verifica el contador de seleccionados.",
+        "Da clic en **Email**, **SMS**, **WhatsApp** o **Todos los canales**.",
+        "En la ventana, da clic en **Ver seleccionados** para revisar la lista; usa **Quitar** en quien no deba recibirlo o **Deseleccionar todos** para empezar de nuevo.",
+        "Elige el tipo de mensaje, escribe el contenido y revisa la vista previa.",
+        "Da clic en **Encolar notificación** y lee el resumen: cuántas se encolaron, cuántas no tenían contacto válido y cuántas fueron bloqueadas por preferencia del destinatario."
+      ],
+      "nota": "Hay un límite de destinatarios por envío. Si tu filtro lo supera verás un aviso indicando cuántos se seleccionaron del total; envía el resto en otra tanda."
+    },
+    {
+      "titulo": "Cómo elegir el tipo de mensaje y los canales",
+      "pasos": [
+        "En **Tipo de mensaje** elige la plantilla. Según el destinatario aparecen: **Notificación general**, **Arriendo consignado** (propietarios), **Soportes de pago** (copropiedades), **Aviso pago canon**, **Aviso siniestro**, **Gestión registrada**, **Notificación fecha de pago**, **Factura disponible** y **Mes generado para pago** (arrendatarios).",
+        "Marca o desmarca las casillas **Email**, **SMS** y **WhatsApp**.",
+        "Si la plantilla dice **Esta plantilla no necesita mensaje adicional**, no escribas nada: solo revisa la vista previa.",
+        "Si escribes para SMS, vigila el contador: un SMS admite máximo 160 caracteres.",
+        "Usa **Copiar** para llevarte el texto o **Limpiar** para borrarlo."
+      ],
+      "nota": "WhatsApp solo envía plantillas oficiales aprobadas; por eso el texto fijo no se puede cambiar y tú solo completas la parte variable. Los soportes de pago solo se envían por Email o WhatsApp."
+    },
+    {
+      "titulo": "Cómo hacer un envío de prueba y poner copias",
+      "pasos": [
+        "En la ventana de envío marca **Modo prueba**.",
+        "Escribe el **Correo de prueba** y el **Celular de prueba** (los tuyos).",
+        "Encola: todo llega a esos datos de prueba, sin tocar los datos reales del destinatario. El resultado empieza con «MODO PRUEBA».",
+        "Cuando estés conforme, desmarca **Modo prueba** y envía de verdad.",
+        "Si quieres copia del correo, marca **Enviar copia por correo (CC)**.",
+        "Busca y marca funcionarios en **Agregar funcionarios en copia**, o escribe direcciones en **Otros correos en copia** (hasta 20, separados por coma, punto y coma o salto de línea)."
+      ],
+      "nota": "Los destinatarios pueden ver las direcciones que pongas en copia. En modo prueba, el correo va a tu dirección de prueba y la copia a los correos que elijas."
+    },
+    {
+      "titulo": "Cómo seleccionar destinatarios con un Excel",
+      "pasos": [
+        "Elige primero el tipo de destinatario; el cruce se hace solo en ese tipo.",
+        "Descarga **Ejemplo XLSX** o **Ejemplo CSV** para ver las columnas esperadas.",
+        "En **Archivo de cruce** selecciona tu archivo y da clic en **Importar Excel**.",
+        "Espera el resultado: los destinatarios encontrados quedan marcados y muestran los datos del Excel (contrato, inmueble, canon, periodo).",
+        "Da clic en **Descargar cruce** para obtener el reporte con lo encontrado, lo no encontrado y los duplicados omitidos.",
+        "Envía la notificación como siempre.",
+        "Al terminar usa **Quitar importación** para limpiar."
+      ],
+      "nota": "Proveedores y funcionarios no se cruzan por contrato o inmueble. Si no has subido nada, **Descargar cruce** te pedirá importar primero."
+    },
+    {
+      "titulo": "Cómo enviar soportes de pago a copropiedades",
+      "pasos": [
+        "Elige **Copropiedades activas**.",
+        "Da clic en **¿Cómo nombrar el PDF?** y nombra tus archivos así: NIT al inicio, mes en letras, año y, si aplica, apartamento y torre (por ejemplo «NIT MES AÑO APTO 302 TORRE 10.pdf»).",
+        "En **Comprobantes PDF** selecciona uno o varios archivos y da clic en **Importar comprobantes**.",
+        "En la ventana **Revisar soportes antes de confirmar** corrige NIT, periodo o inmuebles y elige la copropiedad de cada PDF; **Ver PDF** lo muestra al lado.",
+        "Desmarca **Incluir** en los que no quieras enviar.",
+        "Da clic en **Confirmar soportes**.",
+        "Envía con el tipo de mensaje **Soportes de pago** por Email o WhatsApp."
+      ],
+      "nota": "Si varios PDF tienen el mismo NIT se envían juntos en un solo mensaje. Si varias copropiedades comparten NIT debes elegir la correcta. El sistema avisa cuando un PDF ya se había enviado antes. No uses punto y coma, &, $ ni comillas en el nombre del archivo."
+    },
+    {
+      "titulo": "Cómo crear o editar una copropiedad",
+      "pasos": [
+        "En copropiedades da clic en **Nueva copropiedad** (o **Editar** en la fila de una existente).",
+        "Llena **Datos de la copropiedad**: Copropiedad, NIT (solo números, sin dígito de verificación), Barrio y Dirección.",
+        "Llena **Contacto**: Administrador, Indicativo, Contacto (celular) y Correo.",
+        "Si aplica, llena **Cuenta bancaria**: Tipo de cuenta, Número de cuenta y Banco.",
+        "Si el barrio o el banco no está en la lista elige **Otro (agregar nuevo)…**, completa los datos y da clic en **Agregar barrio** o **Agregar banco**.",
+        "Da clic en **Crear copropiedad** (o guarda los cambios).",
+        "En **Inmuebles vinculados** escribe el número de contrato, da clic en **Buscar** y vincúlalo; **Desvincular** lo quita."
+      ],
+      "nota": "Al editar, los cambios también se copian al contrato de arrendamiento, al contrato de mandato y a la hoja de cierre vinculados; antes de guardar puedes abrir **Ver registros y cambios**. Si un contrato ya pertenece a otra copropiedad, el sistema pregunta **¿Reasignar el inmueble?**."
+    },
+    {
+      "titulo": "Cómo revisar si un mensaje llegó",
+      "pasos": [
+        "Abre la vista **Cola de notificaciones**.",
+        "Filtra por fecha, **Estado**, **Canal**, **Funcionario** o escribe en **Buscar** el nombre o el destino.",
+        "Da clic en **Consultar cola**.",
+        "Lee el resumen de totales y la columna **Estado** de cada fila: **Pendiente**, **Procesando**, **Enviada**, **Fallida** o **Cancelada**.",
+        "En las fallidas lee la columna **Detalle**: explica el motivo en lenguaje claro (por ejemplo, el número no tiene WhatsApp, el correo está mal escrito o el SMS supera 160 caracteres).",
+        "Abre el mensaje para verlo tal como lo recibe el destinatario.",
+        "Cambia a **Lotes** para ver los envíos masivos agrupados, con su resultado y el motivo principal de fallo; **Ver mensajes** abre el detalle del lote.",
+        "Usa **Exportar Excel** si necesitas el listado."
+      ],
+      "nota": "La cola guarda todo el historial por defecto. «Enviada» significa que el mensaje salió del sistema hacia el proveedor de correo, SMS o WhatsApp."
+    },
+    {
+      "titulo": "Cómo limpiar registros fallidos",
+      "pasos": [
+        "En la cola filtra por **Estado: Fallida**.",
+        "Corrige primero la causa (por ejemplo, el celular o el correo del destinatario) y vuelve a enviar el mensaje desde Destinatarios.",
+        "Marca los registros fallidos que ya no necesitas, o usa **Seleccionar fallidas visibles**.",
+        "Da clic en **Eliminar seleccionados** (o **Eliminar** en una fila) y confirma."
+      ],
+      "nota": "Solo se pueden eliminar registros fallidos y solo si tu cargo tiene ese permiso."
+    }
+  ],
+  "consejos": [
+    "Antes de un envío masivo, haz siempre una prueba con **Modo prueba** para ver cómo queda el mensaje.",
+    "Revisa la vista previa de cada canal: el correo lleva banner y firma, el SMS es texto corto y el WhatsApp usa la plantilla aprobada.",
+    "Fíjate en «Sin correo» o «Sin número» en la lista: a esos contactos no les llegará por ese canal.",
+    "Después de un envío importante, revisa la cola por **Lotes** para confirmar cuántos salieron y cuántos fallaron.",
+    "Si cierras la ventana con un mensaje a medio escribir, el sistema pregunta antes: elige **Seguir editando** para no perderlo."
+  ],
+  "avisos": [
+    "Al encolar, el sistema informa: «Se encolaron N notificaciones», más cuántas quedaron «sin contacto válido», «bloqueadas por preferencia» (el destinatario no acepta esa categoría de mensajes) o «fallaron».",
+    "Si no se pudo encolar nada verás «No se pudo encolar ninguna notificación. Revisa contactos y canales.».",
+    "El correo firma con el nombre, cargo y teléfono del funcionario que envía; cada registro de la cola guarda qué funcionario lo generó.",
+    "Errores frecuentes al enviar: «Selecciona destinatarios o usa Seleccionar todos los filtrados.», «Selecciona al menos un canal para ver el mensaje.» y «Soportes de pago solo se envían por Email o WhatsApp.».",
+    "Si un PDF es rechazado por seguridad, renómbralo solo con letras, números, guiones y comas, o vuelve a guardarlo como PDF e intenta de nuevo.",
+    "La cola también muestra mensajes automáticos del sistema; aparecen con funcionario «Automático».",
+    "Esta pantalla sirve para enviar mensajes hacia afuera; no recibe ni muestra las respuestas de los destinatarios. Las respuestas a solicitudes de terminación o no prórroga de contrato se gestionan en sus propios módulos."
+  ],
+  "relacionados": ["gestiones-cobro", "contratos-arrendamiento", "contract-termination", "contract-non-renewal", "configuracion", "cartas-aumento", "primeros-pasos"]
+}

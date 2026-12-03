@@ -1,0 +1,153 @@
+{
+  "titulo": "Cotizar inmuebles desde la tarea",
+  "icono": "request_quote",
+  "ruta": "Ventana de la tarea › Gestión operativa › Cotizar inmuebles",
+  "url": "",
+  "resumen": "Aquí armas y envías una cotización de inmuebles al cliente de una tarea. Revisas sus datos, buscas inmuebles con filtros y fotos, eliges hasta 20 y la envías: al cliente le llega por correo y WhatsApp, con un enlace para ver fotos y una comparación entre los inmuebles, y con el PDF. La tarea pasa sola al estado **Mostrando**.",
+  "quien": "Consultores comerciales con el permiso “Crear y enviar cotizaciones de inmuebles desde una tarea” y permiso para abrir tareas. El botón **Cotizar inmuebles** solo aparece en tareas de los temas Arriendo, Venta o Arriendo o venta.",
+  "pantalla": [
+    {
+      "titulo": "Encabezado de la cotización",
+      "texto": "Muestra el número y el asunto de la tarea, el título “Cotización de inmuebles” y un recordatorio de lo que vas a hacer. **Volver a la tarea** regresa al detalle de la tarea sin crear nada y la X cierra la ventana."
+    },
+    {
+      "titulo": "1 · Datos del cliente",
+      "texto": "Vienen llenos con los datos de la tarea y los puedes corregir. **Tipo de cotización** (Arriendo o Venta, obligatorio; se propone según el tema de la tarea), **Cliente** (obligatorio), **Correo**, **Celular (WhatsApp)** y **Observaciones para el cliente** (opcional: aparece en la cotización que ve el cliente). Necesitas al menos el correo o el celular para poder enviarla."
+    },
+    {
+      "titulo": "2 · Elige los inmuebles: buscador",
+      "texto": "Solo salen inmuebles públicos. Filtros principales: **Buscar** (código, barrio, conjunto o tipo), **Arriendo o venta** (si no eliges, busca según el tipo de cotización), **Tipo de inmueble**, **Barrio**, **Ciudad**, **Precio desde** y **Precio hasta**, **Habitaciones** y **Baños** (“1 o más” hasta “5 o más”) y **Ordenar** (Más recientes, Menor precio, Mayor precio o Mayor área). Al cambiar una lista desplegable la búsqueda se actualiza sola; para lo que escribes, da clic en **Buscar**. **Limpiar** quita los filtros."
+    },
+    {
+      "titulo": "Más filtros",
+      "texto": "El botón **Más filtros** despliega filtros adicionales y muestra un número con cuántos tienes puestos (se convierte en **Menos filtros** para plegarlos): **Área desde** y **Área hasta** (m²), **Parqueaderos**, **Estrato**, **Destinación**, **Antigüedad** (hasta 1, 5, 10, 20 o 30 años), **Amoblado**, **Depósito**, **Vigilancia**, **Negociable**, **Turístico (con RNT)**, **Administración incluida**, **Tipo de apartamento** (Loft, Dúplex o Penthouse) y **Piso desde** / **Piso hasta**. En cotizaciones de venta aparecen además **Acepta permuta** y **Qué recibe en permuta**."
+    },
+    {
+      "titulo": "Resultados",
+      "texto": "Arriba dice cuántos inmuebles hay y cuántos tienen la actualización vencida. Cada tarjeta muestra la foto, el código, el precio (o “Precio a consultar”), el tipo de inmueble con su barrio y ciudad, y sus datos: área, habitaciones, baños, parqueaderos y estrato. Tiene los botones **Agregar** (cambia a **Agregado** cuando ya está en la bandeja; otro clic lo quita) y **Ver ficha** (abre la ficha completa del inmueble en el panel). La etiqueta **Por vencer** avisa que al inmueble le falta poco para vencer su actualización, pero todavía se puede cotizar. Hay 24 inmuebles por página, con **Anterior** y **Siguiente**."
+    },
+    {
+      "titulo": "Inmuebles con la actualización vencida",
+      "texto": "Un inmueble con la actualización vencida aparece con el aviso **Actualización vencida**, los días que lleva sin actualizar y el texto “No se puede cotizar hasta actualizarlo”. No tiene botón Agregar. El enlace **Ir a actualizar** abre el formulario de actualización en otra pestaña, para que no pierdas la cotización que estás armando. Con la casilla **Ocultar los vencidos** dejas de verlos en los resultados."
+    },
+    {
+      "titulo": "Bandeja Seleccionados",
+      "texto": "A la derecha está la bandeja **Seleccionados** con el contador (por ejemplo 3/20). Lista los inmuebles elegidos en orden, con foto, código y precio; la X de cada uno lo quita. Debajo está el botón **Crear y enviar cotización**, que se activa cuando hay al menos un inmueble. Si la tarea ya tiene cotizaciones, al final aparece **Cotizaciones de esta tarea** con el número, la fecha y la cantidad de inmuebles de cada una y el botón **Ver**."
+    },
+    {
+      "titulo": "Confirmación: Cotización creada",
+      "texto": "Al terminar, la ventana muestra “Cotización #N creada”, un mensaje que dice por dónde se envió y dos indicadores: **Correo en camino** o **Correo sin enviar**, y **WhatsApp en camino** o **WhatsApp sin enviar**. Botones: **Ver cotización** (como la ve el cliente), **Copiar enlace**, **Descargar PDF** y **Volver a la tarea**."
+    },
+    {
+      "titulo": "Lo que ve el cliente (vista pública)",
+      "texto": "El cliente abre el enlace sin iniciar sesión. Ve un saludo, los datos de su consultor/a con los botones **Escribir por WhatsApp**, el correo y **Descargar en PDF**, y cada inmueble con su galería de fotos, precio (canon mensual o precio de venta), datos (área, habitaciones, baños, parqueaderos, estrato, antigüedad, precio por m²), descripción, características y los botones **Me interesa: agendar visita** (te escribe por WhatsApp con el código del inmueble), **Ver en la página web** y **Ver video** si lo tiene. Si hay varios inmuebles, cada uno muestra **Sus ventajas frente a las otras opciones**. Al final salen tus observaciones y las notas de la cotización. La vista no muestra la dirección exacta, el propietario ni las llaves."
+    },
+    {
+      "titulo": "Comparación de los inmuebles",
+      "texto": "Cuando la cotización tiene más de un inmueble, el cliente ve una tabla que los compara lado a lado: precio, administración, pago mensual, área, precio por m², habitaciones, baños, parqueaderos, estrato y antigüedad, con la etiqueta **Mejor** en la opción que gana en cada dato. Debajo, **Lo que tiene cada uno** marca qué características tiene cada inmueble."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo crear y enviar una cotización",
+      "pasos": [
+        "Abre la tarea del cliente y, en Gestión operativa, da clic en **Cotizar inmuebles**.",
+        "En **1 · Datos del cliente** revisa el **Tipo de cotización**, el nombre, el correo y el celular. Corrige lo que esté mal.",
+        "Si quieres, escribe un mensaje en **Observaciones para el cliente**.",
+        "En **2 · Elige los inmuebles** usa los filtros para encontrar opciones que se ajusten a lo que busca el cliente.",
+        "Da clic en **Agregar** en cada inmueble que quieras incluir (hasta 20). Van quedando en la bandeja **Seleccionados**.",
+        "Revisa la bandeja y quita con la X los que no vayan.",
+        "Da clic en **Crear y enviar cotización**.",
+        "Espera el mensaje “Creando la cotización”: el sistema arma la cotización, genera el PDF y la envía. Puede tardar unos segundos.",
+        "Lee la confirmación “Cotización #N creada” y revisa si el correo y el WhatsApp quedaron en camino."
+      ],
+      "nota": "El orden en que agregas los inmuebles es el orden en que aparecen en la bandeja (1, 2, 3…)."
+    },
+    {
+      "titulo": "Cómo buscar inmuebles con los filtros",
+      "pasos": [
+        "Escribe en **Buscar** un código, barrio, conjunto o tipo de inmueble, o elige **Tipo de inmueble**, **Barrio** y **Ciudad**.",
+        "Pon el rango de precio en **Precio desde** y **Precio hasta** (el sistema le da formato de pesos mientras escribes).",
+        "Elige el mínimo de **Habitaciones** y **Baños**.",
+        "Si necesitas afinar más, da clic en **Más filtros** y usa área, parqueaderos, estrato, antigüedad, amoblado, piso y los demás.",
+        "Da clic en **Buscar**. Usa **Ordenar** para ver primero los de menor precio, mayor precio o mayor área.",
+        "Pasa de página con **Anterior** y **Siguiente**: los inmuebles que ya agregaste se conservan."
+      ],
+      "nota": "Si no hay resultados verás “No hay inmuebles públicos con estos filtros.”: da clic en **Limpiar** o quita algunos filtros."
+    },
+    {
+      "titulo": "Cómo revisar un inmueble antes de agregarlo",
+      "pasos": [
+        "En la tarjeta del inmueble, da clic en **Ver ficha**.",
+        "Se abre la ficha completa del inmueble en el panel, con todos sus datos y fotos.",
+        "Vuelve a la cotización y da clic en **Agregar** si te sirve."
+      ]
+    },
+    {
+      "titulo": "Qué hacer si el inmueble tiene la actualización vencida",
+      "pasos": [
+        "En la tarjeta del inmueble, da clic en **Ir a actualizar**: se abre el formulario de actualización en otra pestaña.",
+        "Haz la actualización del inmueble y guárdala.",
+        "Vuelve a la pestaña de la cotización y da clic en **Buscar** para refrescar los resultados.",
+        "El inmueble ya aparece con el botón **Agregar**."
+      ],
+      "nota": "Los plazos para considerar vencida una actualización son los mismos del control de Actualizaciones y los define un administrador en Configuración."
+    },
+    {
+      "titulo": "Cómo quitar un inmueble de la bandeja",
+      "pasos": [
+        "En la bandeja **Seleccionados**, da clic en la X del inmueble.",
+        "O da clic otra vez en el botón **Agregado** de su tarjeta en los resultados."
+      ]
+    },
+    {
+      "titulo": "Cómo ver, copiar o descargar la cotización recién creada",
+      "pasos": [
+        "En la confirmación, da clic en **Ver cotización** para verla como la ve el cliente.",
+        "Da clic en **Copiar enlace** para pegarlo en una conversación: el sistema confirma “Enlace copiado.”",
+        "Da clic en **Descargar PDF** y espera el mensaje “Generando el PDF”.",
+        "Da clic en **Volver a la tarea** para seguir gestionando la tarea."
+      ]
+    },
+    {
+      "titulo": "Qué hacer si la cotización no se pudo enviar al cliente",
+      "pasos": [
+        "Si la confirmación dice “No se pudo enviar al cliente: revisa su correo y celular y comparte el enlace”, la cotización sí quedó creada.",
+        "Da clic en **Copiar enlace** y envíaselo tú mismo al cliente.",
+        "Corrige el correo o el celular del cliente en la tarea para los próximos envíos."
+      ],
+      "nota": "Si solo uno de los dos canales dice “sin enviar”, puede ser porque el cliente no tiene ese dato o porque tiene bloqueado ese canal en su ficha."
+    },
+    {
+      "titulo": "Cómo ver las cotizaciones anteriores de la misma tarea",
+      "pasos": [
+        "Abre **Cotizar inmuebles** en la tarea.",
+        "Baja en la bandeja de la derecha hasta **Cotizaciones de esta tarea**.",
+        "Da clic en **Ver** en la que quieras revisar."
+      ],
+      "nota": "Puedes enviar varias cotizaciones en la misma tarea; todas quedan también en Mis cotizaciones."
+    }
+  ],
+  "consejos": [
+    "Cotiza pocas opciones bien elegidas: el cliente recibe una comparación, y con tres a cinco inmuebles se lee mejor que con veinte.",
+    "En el PDF, cada inmueble lleva hasta tres fotos; con más de seis inmuebles solo va la foto de portada de cada uno. En el enlace siempre están todas las fotos.",
+    "Usa **Observaciones para el cliente** para explicar por qué elegiste esas opciones o proponer horarios de visita.",
+    "Si el cliente responde el correo de la cotización, la respuesta te llega a ti.",
+    "En las tareas de arriendo, después de enviar la cotización aparece en la tarea el botón **Estudio de aseguradora** para seguir con el negocio.",
+    "Deja marcada **Ocultar los vencidos** si no vas a actualizar inmuebles en ese momento: la lista queda más limpia."
+  ],
+  "avisos": [
+    "Al cliente le llega un correo con la lista de inmuebles, el botón **Ver cotización** y el PDF adjunto (si el PDF pesa demasiado, va solo el enlace), y un WhatsApp con el PDF como documento y el enlace. Se respetan los bloqueos de canal de la ficha del cliente.",
+    "A ti te llega un correo de confirmación, con copia a las personas configuradas en Notificaciones internas para “Cotización enviada a un cliente”.",
+    "En el historial de la tarea queda un mensaje con el enlace de la cotización, y en el historial de cada inmueble cotizado queda una anotación (sin datos del cliente, porque la puede ver el propietario).",
+    "La tarea pasa sola al estado comercial **Mostrando** y queda una nota del cambio, salvo que la tarea esté postergada o cerrada.",
+    "El enlace del cliente funciona durante un año. Si un inmueble deja de estar disponible, el cliente ve el aviso “Este inmueble ya no está disponible”.",
+    "“Puedes cotizar hasta 20 inmuebles a la vez.”: quita uno de la bandeja antes de agregar otro.",
+    "“Elige al menos un inmueble para cotizar.”, “Elige si la cotización es de arriendo o de venta.”, “Escribe el nombre del cliente.”: completa lo que falta.",
+    "“Escribe el correo o el celular del cliente para enviarle la cotización.”: se necesita al menos uno de los dos. “El correo del cliente no es válido.”: corrígelo.",
+    "“El inmueble … tiene la actualización vencida: actualízalo antes de cotizarlo.” o “El inmueble … no está público y no se puede cotizar.”: el inmueble cambió mientras armabas la cotización; quítalo o actualízalo.",
+    "“Cotizar inmuebles no aplica a las tareas de …”: la herramienta solo funciona en tareas de Arriendo, Venta o Arriendo o venta.",
+    "“No tienes permiso para crear cotizaciones de inmuebles.”: pide a un administrador el permiso para crear y enviar cotizaciones desde una tarea."
+  ],
+  "relacionados": ["cotizaciones", "detalle-tarea", "mis-tickets", "ficha-inmueble", "actualizaciones", "estudio-aseguradora", "inmuebles", "configuracion"]
+}

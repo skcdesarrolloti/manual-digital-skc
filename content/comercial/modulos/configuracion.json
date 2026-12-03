@@ -1,0 +1,366 @@
+{
+  "titulo": "Configuración",
+  "icono": "settings",
+  "ruta": "Encabezado (derecha) › Configuración",
+  "url": "",
+  "resumen": "El menú Configuración reúne en un solo lugar todo lo que la administración puede ajustar del Dashboard Comercial: qué ve y qué puede hacer cada cargo, quién recibe copia de cada aviso, los plazos y tiempos de atención, los textos que ven los clientes y los catálogos que usan las demás pantallas. Tiene seis entradas (Permisos del panel, Notificaciones internas, Actividades comerciales, Inmuebles, Herramientas y Promoción) y cada una abre una ventana con sus pestañas.",
+  "quien": "Solo lo ven los cargos administradores, es decir, los que tienen marcado **Acceso total administrativo**. Si no ves el botón **Configuración** en el encabezado, tu cargo no es administrador: pide el cambio a un administrador.",
+  "pantalla": [
+    {
+      "titulo": "El menú Configuración",
+      "texto": "Está en la parte derecha del encabezado, con un ícono de engranaje, entre **Ver guías** y la campana de avisos. Al dar clic se despliega la lista **Configuración comercial** con seis entradas, cada una con una descripción corta: **Permisos del panel** (vistas, acciones y cargos visibles), **Notificaciones internas** (quién recibe copia de cada aviso), **Actividades comerciales** (calendario y tiempos de atención, entre otras), **Inmuebles** (avisos, actualizaciones, destacados y ubicaciones), **Herramientas** (Calculadora de aseo, Generador UTM y Plan estratégico) y **Promoción** (medios, analítica web y Material POP)."
+    },
+    {
+      "titulo": "Cómo funcionan las ventanas de configuración",
+      "texto": "Salvo Permisos del panel, que tiene su propia ventana, cada entrada abre una ventana con una fila de pestañas arriba (una por tema) y dos botones abajo: **Cancelar** y **Guardar**. **Guardar** guarda solo la pestaña que estás viendo y NO cierra la ventana: aparece una franja con el mensaje de confirmación (por ejemplo «Tiempos de atención de tareas guardados.») y puedes seguir cambiando esa u otra pestaña. Si cambias de pestaña con cambios sin guardar, el sistema pregunta «Hay cambios sin guardar en esta pestaña. ¿Descartarlos?». Si algo está mal diligenciado, el error aparece dentro de la misma ventana y no se guarda nada. Algunas pestañas (Ubicaciones, Medios y Contratos de mandato) no tienen botón Guardar: cada cambio se guarda en el momento en que lo confirmas y el botón de abajo dice **Cerrar**."
+    },
+    {
+      "titulo": "Permisos del panel · Permisos por cargo",
+      "texto": "Abre la ventana **Visibilidad y Acciones por Cargo**. En **Cargo a configurar** eliges el cargo; la lista muestra cuántas personas lo tienen y, si aplica, la marca «Acceso total». Debajo aparece la tarjeta del cargo con un resumen de lo que tiene marcado y la casilla **Acceso total administrativo**: quien la tiene ve todo el panel, administra la configuración y opera todas las tareas, sin importar lo que se marque abajo (las casillas se muestran todas marcadas y bloqueadas; lo que el cargo tenía antes se conserva y vuelve a aplicar si le quitas el acceso total). La tarjeta tiene dos pestañas: **Acceso a pestañas** y **Acciones**. Abajo de la ventana están **Cancelar** y **Guardar Configuración**."
+    },
+    {
+      "titulo": "Permisos del panel · Acceso a pestañas (vistas, subvistas y alcance)",
+      "texto": "Lista las pestañas del panel en el mismo orden del menú, agrupadas en General (Inicio, Calendario comercial), Actividades comerciales (Llamadas, Precaptación, Cotizaciones de inmuebles, Estudios de aseguradora, Contratos de mandato, Hojas de cierre, Club PPH, Añadir aviso, Actualizaciones de inmuebles, Avisos en fachada, Tareas abiertas, Mis tareas, Tareas postergadas, Tareas cerradas, Reportes comerciales), Inventario (Inmuebles), Promoción y Comunicación y herramientas (Notificaciones comerciales, Herramientas). Marca la casilla de cada pestaña que el cargo debe ver. En las pestañas que lo permiten aparece debajo un selector de alcance con dos opciones: solo lo suyo (por ejemplo «Solo sus tareas») o todo el equipo («Tareas de todo el equipo»). Algunas pestañas tienen alcance fijo y lo dicen en un texto gris: por ejemplo Mis tareas muestra siempre las tareas de la persona, también a los administradores. Varias pestañas tienen subpestañas con su propia casilla (las de Inmuebles, Calendario, Herramientas, Precaptación, Club PPH, Reportes comerciales, Promoción y Notificaciones); solo se ven si su pestaña principal está habilitada. Los botones **Marcar todas** y **Desmarcar todas** cambian todas las casillas de la pestaña de una vez. Un cargo que nunca se ha configurado no recibe por defecto Promoción ni Reportes comerciales: hay que marcarlas."
+    },
+    {
+      "titulo": "Permisos del panel · Acciones",
+      "texto": "Lista lo que el cargo puede hacer, agrupado por módulo: Reportes comerciales (marcar pagados, corregir valores, pagar y eliminar reportes de avisos), Tareas (ver el detalle, responder al cliente, notas internas, seguimientos, postergar, activar, cerrar, cambiar el estado comercial, trasladar, editar datos, agendar citas, análisis con IA, exportar, respuestas guía y editar su historial), Notificaciones (enviar notificaciones, envíos masivos y plantillas de correo), Llamadas, Cotizaciones, Estudios de aseguradora, Contratos de mandato, Precaptación, Club PPH, Inmuebles y avisos (ingresar, fotos y video, cambiar estado, ver historial, transferir, editar, actualizar, publicar, despublicar, destacados, registrar avisos y editar actores), Herramientas (vista completa de la Calculadora de mercado, vista interna de la Calculadora de aseo y editar el Plan estratégico) y Promoción (ver IP, Material POP, Redes sociales, Banco de piezas, Fichas de funcionarios, Videos de inmuebles y Banner y revista). Cada casilla trae una frase que explica qué permite. «Eliminar notificaciones comerciales» aparece bloqueada: va con el acceso total administrativo y no se delega por separado. Al final está el bloque **Calendario**, con la casilla para que el cargo deba llenar el reporte comercial (transporte e inmueble) al cerrar citas, captaciones y demás eventos; sin marcar, el evento se cierra solo con la observación y no queda reporte. Esta casilla es una obligación del cargo, no un permiso: el acceso total no la marca, y se comparte con el panel inmobiliario."
+    },
+    {
+      "titulo": "Permisos del panel · Cargos en filtros y traslados",
+      "texto": "Segunda pestaña de la ventana de permisos. Marca los cargos cuyos funcionarios deben aparecer en los filtros por funcionario, en los traslados de tareas y en la búsqueda de responsables. Un cargo sin marcar no se ofrece en esas listas, aunque sus funcionarios sigan entrando al panel."
+    },
+    {
+      "titulo": "Notificaciones internas",
+      "texto": "Define qué funcionarios reciben COPIA de cada aviso automático y por qué canal. En **Aviso a configurar** eliges el aviso; la lista los agrupa por tema y muestra cuántos funcionarios hay marcados en cada uno: Llamadas y tareas (tarea creada desde una llamada, el cliente respondió, respuesta enviada al cliente, seguimiento registrado, tarea postergada, cerrada y reabierta), Precaptación (precaptación registrada y tarea creada desde una precaptación), Cotizaciones de inmuebles (cotización enviada a un cliente), Estudios de aseguradora (estudio enviado, respuesta de un estudio, estudio aprobado y negocio desistido), Contratos de mandato (enviado a revisión, observación del propietario y mandato aprobado), Inmuebles (inmueble ingresado, aviso en fachada registrado, inmueble actualizado, publicado, despublicado y solicitud de un propietario), Club PPH (aliado registrado) y Promoción (Material POP con stock bajo). La tarjeta de cada aviso explica qué informa y quién lo recibe siempre, sin necesidad de marcarlo (el responsable de la tarea, quien hizo el registro, el consultor/a del inmueble, etc.). En **Las copias llegan por** marcas **Correo**, **WhatsApp** o los dos; cada aviso ofrece solo los canales que tiene (varios son solo de correo). Debajo está el buscador **Buscar funcionario**, los botones **Marcar todos** y **Desmarcar todos** (actúan solo sobre los funcionarios que deja ver la búsqueda) y la lista de funcionarios activos con su correo. **Guardar** guarda todos los avisos de una vez."
+    },
+    {
+      "titulo": "Actividades comerciales · Calendario",
+      "texto": "Tiene tres partes. **Categorías del calendario**: una tabla con Panel (Comercial, Inmobiliario o Ambos: dónde se ofrece la categoría), Color, Nombre, **Notificar a** (los funcionarios que reciben correo cuando se crea un evento de esa categoría, además del responsable) y la cantidad de eventos; el botón **Agregar categoría** añade una fila y **Eliminar** solo aparece en las categorías sin eventos. Nombres, colores, panel y Notificar a se comparten con el panel administrativo. **Cita con cliente**: la categoría que se elige sola al agendar una cita. **Cargos de los funcionarios del calendario**: los funcionarios activos de los cargos marcados aparecen en Mi calendario, Calendario equipo y al agendar desde una tarea. Debe quedar al menos una categoría para el panel comercial y al menos un cargo."
+    },
+    {
+      "titulo": "Actividades comerciales · Tiempos de atención",
+      "texto": "Una tabla con una fila por tema de tarea y dos columnas: **Alerta (días)** y **Vencimiento (días)**. Son días hábiles (lunes a sábado, sin festivos) contados desde la última gestión de la tarea: desde Alerta la tarea aparece «por vencer» y después de Vencimiento queda «atrasada». Los informes de tareas usan estos mismos tiempos. La alerta no puede ser mayor que el vencimiento."
+    },
+    {
+      "titulo": "Actividades comerciales · Cotizaciones",
+      "texto": "Dos cuadros de texto con lo que el cliente lee al final de cada cotización, bajo «Notas a la presente cotización»: **Nota para cotizaciones de arriendo** (solo sale en las cotizaciones de arriendo, antes de las generales) y **Notas generales** (salen en todas). Si los dejas vacíos no se muestran. Lo que escribas entre dos asteriscos sale en negrita."
+    },
+    {
+      "titulo": "Actividades comerciales · Estudios",
+      "texto": "Un solo campo, **Responsable de las entregas**: la persona a la que se le asigna el caso de entrega «Revisión antes de la ocupación» que se crea al aprobar un estudio, y que recibe el aviso. Puedes dejarlo en **Automático** (quien atendió la última entrega) o elegir a un funcionario. Quién más recibe copia se define en Notificaciones internas, grupo Estudios de aseguradora."
+    },
+    {
+      "titulo": "Actividades comerciales · Contratos de mandato",
+      "texto": "No tiene campos para guardar. Explica que el texto legal de las plantillas del contrato de mandato se edita en un editor visual aparte (negrita, títulos, tablas y los campos que se llenan con los datos del mandato) y ofrece el enlace **Abrir el editor de plantillas**, que se abre en otra pestaña del navegador. Lo que se guarde allí aplica a los contratos nuevos. Debajo, **Últimos cambios** muestra qué plantilla se modificó, cuándo y quién lo hizo. Si la firma digital no está configurada, la pestaña lo avisa con un mensaje."
+    },
+    {
+      "titulo": "Actividades comerciales · Respuestas guía",
+      "texto": "El banco de respuestas sugeridas que aparecen en **Responder** dentro de una tarea (primero las del estado en que está la tarea). Cada respuesta tiene **Estado de la tarea** (vacío = cualquiera), **Situación** (cuándo usarla) y **Respuesta** (el texto). Arriba están el buscador **Buscar en las respuestas** y el botón **Agregar respuesta**. **Quitar** marca una respuesta para eliminarla (se ve atenuada y el botón cambia a **Deshacer**); para que se elimine debes marcar la casilla de confirmación que aparece y dar **Guardar**. Aquí solo se ven y editan las respuestas de la categoría Comercial."
+    },
+    {
+      "titulo": "Actividades comerciales · Club PPH",
+      "texto": "Los valores del sistema de puntos, en cinco bloques: **Factores constantes** (factor de seguridad, factor de rentabilidad, valor del punto, meses de contrato máximos, tasa de administración y derechos inmobiliarios máximos), **Puntos a otorgar** (por inmueble efectivo, inmueble no efectivo, cliente no efectivo, referido y aviso), **Aumento según categoría** (multiplicador para Plata, Oro y Platino), **Rangos entre membresías** (hasta cuántos puntos llega Bronce, Plata y Oro; por encima de Oro es Platino) y **Préstamos del fondo Club PPH** (días de actividad, porcentaje máximo de traslado, puntos mínimos, IPC, factor máximo multiplicador y tasa máxima del préstamo). Cada concepto trae una explicación. Estos valores se comparten con las demás aplicaciones de la inmobiliaria."
+    },
+    {
+      "titulo": "Inmuebles · Avisos en fachada",
+      "texto": "Una tabla de conceptos y valores: días para retocar el aviso de arriendo, de venta y de arriendo y venta, días para instalar un aviso nuevo, valor pagado por aviso instalado, valor de transporte por aviso y factor prestacional. Debajo, **Cobran por aviso**: un buscador y la lista de funcionarios; los marcados cobran cada retoque con aviso pegado al valor pagado por aviso, y los demás cobran la mitad del valor de transporte por aviso dividida por el factor prestacional. Estos valores se comparten con las demás aplicaciones de la inmobiliaria."
+    },
+    {
+      "titulo": "Inmuebles · Actualizaciones",
+      "texto": "Los plazos para actualizar los inmuebles publicados. Una fila por tipo de negocio (Arriendo, Venta, Arriendo y venta) con **Alerta (días)** y **Vencido (días)**: son días calendario desde la última actualización. Desde Alerta el inmueble se marca en alerta y desde Vencido como vencido. Estos mismos plazos impiden cotizar un inmueble con la actualización vencida."
+    },
+    {
+      "titulo": "Inmuebles · Cupos de destacados",
+      "texto": "Una fila por portal con el número de **Cupos**: el máximo de inmuebles que pueden estar destacados al mismo tiempo en cada portal."
+    },
+    {
+      "titulo": "Inmuebles · Ubicaciones",
+      "texto": "El catálogo de ubicaciones que usan los formularios de inmuebles, mandatos, avisos y precaptación. Tiene cinco listas, cada una con su contador: **Barrios**, **Rutas**, **Ciudades**, **Departamentos** y **Países**. Cada lista tiene un buscador, el botón para crear uno nuevo y, en cada fila, los íconos de **Editar** (lápiz) y **Eliminar** (caneca). En los barrios se puede indicar su ubicación, ruta, latitud y longitud; en las rutas se marcan los barrios que le pertenecen (marcar un barrio que está en otra ruta lo pasa a esta) y se puede quitar un barrio de la ruta. Aquí no hay botón Guardar general: cada cambio se guarda al dar **Guardar** en su formulario o al confirmar la eliminación. Cambiar el nombre de una ciudad, departamento o país lo cambia también en los barrios y ciudades que lo usan; si cambias el nombre de un barrio, los inmuebles que ya lo usan conservan el nombre anterior."
+    },
+    {
+      "titulo": "Herramientas · Calculadora de aseo",
+      "texto": "Las tarifas y márgenes de la Calculadora de aseo. **Variables globales**: salario base, auxilio de transporte, prestaciones sociales (%), factor prestacional, valor del pasaje, IVA de servicios (%), margen de la inmobiliaria (%) y margen del contratista (%); los porcentajes se escriben como número (19 = 19 %). Tres tablas editables con **Agregar fila** y **Quitar**: **Insumos** (nombre, unidad, costo y consumo por m²), **Tarifas de transporte** (rango en km y valor por trayecto; con funcionario se cobra ida y regreso) y **Tramos de m² y horas** (desde, hasta y horas; cada área usa el primer tramo que la cubre). Cada tabla debe tener al menos una fila. Algunos valores (salario, factor prestacional) se comparten con otras pantallas y aplicaciones."
+    },
+    {
+      "titulo": "Herramientas · Generador UTM",
+      "texto": "La lista de **Campañas** que el Generador UTM ofrece a todo el equipo. Cada fila tiene **Nombre visible** (lo que ven los funcionarios) y **Valor en la URL** (lo que queda en el enlace; si lo dejas vacío se toma del nombre). Los valores se guardan en minúsculas, sin tildes ni espacios, y los repetidos se descartan. Botones **Agregar fila** y **Quitar**. Los medios del generador no se configuran aquí: salen de la lista única de Promoción › Medios."
+    },
+    {
+      "titulo": "Herramientas · Plan estratégico",
+      "texto": "Los catálogos que usa Herramientas › Plan estratégico, cada uno en un bloque que se despliega al dar clic: **Gestiones** (perspectivas que agrupan los objetivos), **Unidades** (en qué se mide cada meta), **Tipos de campaña**, **Tipos de medio**, **Tipos de mercadeo**, **Frecuencias** y **Actores** (públicos de tareas y campañas). Cada fila tiene Nombre y sus campos (definición, alcance, símbolo o tipo, según el catálogo). Si cambias un nombre, los objetivos, metas y campañas que lo usan quedan con el nombre nuevo. Lo que está en uso muestra «En uso» y no se puede quitar. **Quitar** marca la fila para eliminar (se puede **Deshacer**) y al guardar hay que marcar la casilla de confirmación."
+    },
+    {
+      "titulo": "Promoción · Medios",
+      "texto": "La lista única de medios (cómo llegó el cliente o la visita) que usan las llamadas, tareas, cierres, contratos, estudios y solicitudes, el campo de medio de los formularios, el Generador UTM y la analítica web. Arriba, **Nuevo medio** y el botón **Agregar**. La tabla **Lista** muestra Medio, Valor UTM, Alias y Registros (cuántos registros lo usan), con los botones **Renombrar**, **Alias**, **Unir con…** y **Desactivar** / **Activar**. Un medio inactivo deja de ofrecerse en los formularios y en el Generador UTM, pero sus registros y visitas se siguen reconociendo. Abajo, **Valores sin reconocer** agrupa lo que no coincide con ningún medio: «En los registros», «Escritos distinto» y «En las visitas web»; en cada valor eliges el medio al que corresponde y lo agregas como alias (se reconoce sin cambiar los registros) o reescribes los registros con el nombre del medio. Cada acción se guarda al confirmarla y antes de los cambios grandes el sistema muestra cuántos registros cambiarán."
+    },
+    {
+      "titulo": "Promoción · Analítica web",
+      "texto": "Cómo se cuentan las visitas de Promoción › Analítica web. **IPs internas (oficina y equipo)**: una por línea; las visitas desde ellas no cuentan como visitas de clientes. **Dominios propios**: uno por línea; las visitas que llegan desde ellos cuentan como navegación interna y no como sitio de referencia. **Conservar visitas crudas (días)**: 0 significa no borrar nunca; con un número (mínimo 30) se borran periódicamente las visitas ya resumidas más antiguas. **Estado de los resúmenes** es solo informativo: última visita resumida, visitas pendientes por resumir, última actualización y última limpieza. **Unificar campañas** (aparece cuando hay campañas registradas) corrige nombres mal escritos: eliges la campaña con el nombre incorrecto, escribes el nombre correcto y las visitas pasan a la campaña de destino."
+    },
+    {
+      "titulo": "Promoción · Material POP",
+      "texto": "**Categorías de productos**: una por línea; son las que se ofrecen al crear o editar un producto en Promoción › Material POP. Debajo, una tabla muestra cuántos productos tiene cada categoría; las que quites de la lista siguen en sus productos («fuera de la lista»), pero no se ofrecen para productos nuevos. También está el bloque **API para formularios y sistemas externos**, que permite que un formulario externo registre entregas y consulte existencias: la casilla **Activar la API** y el botón **Generar token** (o **Generar otro token**). El token completo solo se muestra una vez, justo al generarlo. Este bloque es para el área de sistemas. Quién recibe la alerta de stock bajo se elige en Notificaciones internas."
+    },
+    {
+      "titulo": "Lo que no está en este menú",
+      "texto": "El banner de los correos y el link de la revista se cambian en Promoción › Banner y revista, y el diseño de los videos en Promoción › Videos de inmuebles (con el permiso correspondiente). Los textos de los correos y mensajes de WhatsApp automáticos, y los canales de los avisos al responsable, son fijos: no se configuran desde el panel."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo dar o quitar un permiso (acción) a un cargo",
+      "pasos": [
+        "En el encabezado da clic en **Configuración** y elige **Permisos del panel**.",
+        "En **Cargo a configurar** elige el cargo.",
+        "En la tarjeta del cargo da clic en la pestaña **Acciones**.",
+        "Busca el módulo (Tareas, Llamadas, Inmuebles y avisos, Promoción…) y marca o desmarca la casilla de la acción; cada una explica qué permite.",
+        "Si quieres configurar otro cargo, cámbialo en **Cargo a configurar** sin cerrar la ventana: todo se guarda junto.",
+        "Da clic en **Guardar Configuración** y espera el mensaje de confirmación."
+      ],
+      "nota": "Muchas acciones necesitan además que el cargo vea la pestaña donde se usan (por ejemplo, agendar citas desde una tarea también pide la pestaña Calendario). Revisa las dos pestañas de la tarjeta."
+    },
+    {
+      "titulo": "Cómo mostrar u ocultar una pestaña o subpestaña a un cargo",
+      "pasos": [
+        "Abre **Configuración › Permisos del panel** y elige el cargo.",
+        "Quédate en la pestaña **Acceso a pestañas**.",
+        "Marca la casilla de la pestaña que el cargo debe ver, o desmárcala para ocultarla del menú.",
+        "Si la pestaña tiene subpestañas (aparecen debajo, con sangría), marca solo las que debe ver.",
+        "Da clic en **Guardar Configuración**."
+      ],
+      "nota": "Las subpestañas solo se ven si su pestaña principal está marcada. El funcionario verá el cambio la próxima vez que cargue el panel."
+    },
+    {
+      "titulo": "Cómo cambiar el alcance: solo lo suyo o todo el equipo",
+      "pasos": [
+        "Abre **Configuración › Permisos del panel** y elige el cargo.",
+        "En **Acceso a pestañas** ubica la pestaña (por ejemplo Tareas abiertas, Llamadas o Cotizaciones de inmuebles).",
+        "Debajo del nombre elige una de las dos opciones: la de solo lo suyo o la de todo el equipo.",
+        "Repite en cada pestaña que quieras cambiar; el alcance se define pestaña por pestaña.",
+        "Da clic en **Guardar Configuración**."
+      ],
+      "nota": "Por defecto cada cargo ve solo lo suyo. Si un cargo ve las tareas de todo el equipo en Inicio o en alguna lista de tareas, puede abrir cualquier tarea comercial."
+    },
+    {
+      "titulo": "Cómo convertir un cargo en administrador (o quitarle el acceso total)",
+      "pasos": [
+        "Abre **Configuración › Permisos del panel** y elige el cargo.",
+        "Marca la casilla **Acceso total administrativo**. Verás todas las pestañas y acciones marcadas y bloqueadas.",
+        "Para quitarlo, desmarca la casilla: vuelve a aplicar lo que el cargo tenía marcado antes.",
+        "Da clic en **Guardar Configuración**."
+      ],
+      "nota": "El acceso total da entrada a este menú de Configuración y permite ver la información de todo el equipo. Dalo solo a los cargos que realmente administran el panel."
+    },
+    {
+      "titulo": "Cómo elegir qué cargos aparecen en filtros y traslados",
+      "pasos": [
+        "Abre **Configuración › Permisos del panel**.",
+        "Da clic en la pestaña **Cargos en filtros y traslados**.",
+        "Marca los cargos cuyos funcionarios deben aparecer en los filtros, los traslados y la búsqueda de responsables.",
+        "Da clic en **Guardar Configuración**."
+      ]
+    },
+    {
+      "titulo": "Cómo elegir quién recibe copia de un aviso y por qué canal",
+      "pasos": [
+        "Da clic en **Configuración › Notificaciones internas**.",
+        "En **Aviso a configurar** elige el aviso (por ejemplo «Tarea cerrada» o «Inmueble publicado»).",
+        "Lee la descripción: dice qué informa y quién lo recibe siempre sin necesidad de marcarlo.",
+        "En **Las copias llegan por** marca **Correo**, **WhatsApp** o ambos (solo aparecen los canales que ese aviso ofrece).",
+        "Usa **Buscar funcionario** y marca a quienes deben recibir copia. **Marcar todos** y **Desmarcar todos** actúan sobre los que deja ver la búsqueda.",
+        "Si quieres, elige otro aviso y repite: no necesitas guardar uno por uno.",
+        "Da clic en **Guardar**. Aparece «Notificaciones internas guardadas.»."
+      ],
+      "nota": "Esto solo decide las copias. Al responsable de la tarea, al consultor/a o a quien hizo el movimiento el aviso le sigue llegando siempre."
+    },
+    {
+      "titulo": "Cómo cambiar los tiempos de atención de las tareas",
+      "pasos": [
+        "Da clic en **Configuración › Actividades comerciales** y luego en la pestaña **Tiempos de atención**.",
+        "Ubica la fila del tema de la tarea.",
+        "Escribe en **Alerta (días)** desde cuántos días hábiles sin gestión la tarea aparece por vencer.",
+        "Escribe en **Vencimiento (días)** después de cuántos días hábiles queda atrasada.",
+        "Da clic en **Guardar**."
+      ],
+      "nota": "Si la alerta es mayor que el vencimiento el sistema no guarda y te dice en qué tema está el error."
+    },
+    {
+      "titulo": "Cómo crear o cambiar una categoría del calendario",
+      "pasos": [
+        "Abre **Configuración › Actividades comerciales**; la primera pestaña es **Calendario**.",
+        "Para crear, da clic en **Agregar categoría** y escribe el nombre en la fila nueva. Para cambiar, edita directamente la fila.",
+        "Elige el **Panel** donde se usa (Comercial, Inmobiliario o Ambos) y el **Color**.",
+        "Da clic en el botón de la columna **Notificar a** y marca a los funcionarios que deben recibir correo cuando se cree un evento de esa categoría.",
+        "Si aplica, elige en **Cita con cliente** la categoría que se pone sola al agendar una cita, y revisa los cargos marcados en **Cargos de los funcionarios del calendario**.",
+        "Da clic en **Guardar**."
+      ],
+      "nota": "Una categoría con eventos no se puede eliminar. Si eliminas una sin eventos, el sistema pide confirmación y el cambio se aplica al guardar."
+    },
+    {
+      "titulo": "Cómo cambiar las notas que salen en las cotizaciones",
+      "pasos": [
+        "Abre **Configuración › Actividades comerciales › Cotizaciones**.",
+        "Escribe o corrige la **Nota para cotizaciones de arriendo** y las **Notas generales**.",
+        "Para resaltar algo, escríbelo entre dos asteriscos a cada lado: saldrá en negrita.",
+        "Da clic en **Guardar**."
+      ],
+      "nota": "Los textos nuevos los ve el cliente al final de la cotización. Deja un cuadro vacío si no quieres mostrar esa nota."
+    },
+    {
+      "titulo": "Cómo agregar, editar o eliminar una respuesta guía",
+      "pasos": [
+        "Abre **Configuración › Actividades comerciales › Respuestas guía**.",
+        "Para agregar, da clic en **Agregar respuesta**: aparece una tarjeta vacía al comienzo de la lista.",
+        "Llena **Estado de la tarea** (déjalo vacío si sirve para cualquier estado), **Situación** y **Respuesta**.",
+        "Para editar una existente, búscala con **Buscar en las respuestas** y cambia sus campos.",
+        "Para eliminar, da clic en **Quitar**; si te arrepientes, da clic en **Deshacer**.",
+        "Si quitaste alguna, marca la casilla «Confirmo que se eliminarán…» que aparece abajo.",
+        "Da clic en **Guardar**."
+      ]
+    },
+    {
+      "titulo": "Cómo cambiar los plazos de actualización de inmuebles",
+      "pasos": [
+        "Da clic en **Configuración › Inmuebles** y luego en la pestaña **Actualizaciones**.",
+        "En la fila del tipo de negocio (Arriendo, Venta o Arriendo y venta) escribe los días de **Alerta** y de **Vencido**.",
+        "Da clic en **Guardar**. Aparece «Plazos de actualización de inmuebles guardados.»."
+      ],
+      "nota": "Son días calendario desde la última actualización. Al bajar los plazos, más inmuebles pasarán a alerta o vencido de inmediato, y un inmueble vencido no se puede cotizar hasta actualizarlo."
+    },
+    {
+      "titulo": "Cómo cambiar los cupos de destacados por portal",
+      "pasos": [
+        "Abre **Configuración › Inmuebles › Cupos de destacados**.",
+        "En la fila de cada portal escribe el máximo de inmuebles destacados al mismo tiempo.",
+        "Da clic en **Guardar**."
+      ]
+    },
+    {
+      "titulo": "Cómo cambiar los plazos y valores de los avisos en fachada",
+      "pasos": [
+        "Abre **Configuración › Inmuebles**; la primera pestaña es **Avisos en fachada**.",
+        "Cambia los días para retocar según el tipo de negocio, los días para instalar un aviso nuevo y los valores de pago y transporte.",
+        "En **Cobran por aviso** busca y marca a los funcionarios que cobran cada retoque al valor pagado por aviso.",
+        "Da clic en **Guardar**."
+      ],
+      "nota": "Estos valores se comparten con otras aplicaciones de la inmobiliaria: un cambio aquí también aplica allá."
+    },
+    {
+      "titulo": "Cómo crear o corregir un barrio y asignarlo a una ruta",
+      "pasos": [
+        "Abre **Configuración › Inmuebles › Ubicaciones**.",
+        "Deja seleccionada la lista **Barrios** y usa el buscador para confirmar que el barrio no exista ya.",
+        "Da clic en el botón para crear un barrio nuevo, o en el lápiz de un barrio existente para editarlo.",
+        "Llena el nombre, la ubicación y, si los tienes, la ruta, la latitud y la longitud.",
+        "Da clic en **Guardar** dentro del formulario: el cambio queda guardado en ese momento.",
+        "Para organizar una ruta completa, pasa a la lista **Rutas**, edita la ruta y marca los barrios que le pertenecen."
+      ],
+      "nota": "Para eliminar usa el ícono de la caneca y confirma con **Eliminar**. Lo que todavía se usa en otros registros no se puede eliminar hasta cambiarlos; al eliminar una ruta, sus barrios quedan sin ruta."
+    },
+    {
+      "titulo": "Cómo agregar, renombrar, unir o desactivar un medio",
+      "pasos": [
+        "Abre **Configuración › Promoción**; la primera pestaña es **Medios**.",
+        "Para agregar, escribe el nombre en **Nuevo medio** y da clic en **Agregar**.",
+        "Para corregir un nombre, da clic en **Renombrar**, escribe el nombre nuevo y confirma: los registros con el nombre anterior pasan al nuevo y el anterior queda como alias.",
+        "Para juntar dos medios repetidos, da clic en **Unir con…** en el que sobra, elige el medio que se conserva y confirma.",
+        "Para registrar otras formas de escribir un medio, da clic en **Alias**, escribe una por línea y da clic en **Guardar alias**.",
+        "Para que deje de ofrecerse, da clic en **Desactivar** y confirma; con **Activar** vuelve a ofrecerse.",
+        "Revisa **Valores sin reconocer**: elige el medio que corresponde a cada valor y agrégalo como alias o reescribe los registros."
+      ],
+      "nota": "Aquí no hay botón Guardar: cada acción se aplica al confirmarla. Antes de renombrar, unir o reescribir, el sistema muestra cuántos registros cambiarán."
+    },
+    {
+      "titulo": "Cómo actualizar las tarifas de la Calculadora de aseo",
+      "pasos": [
+        "Abre **Configuración › Herramientas**; la primera pestaña es **Calculadora de aseo**.",
+        "Corrige las **Variables globales** que hayan cambiado (los porcentajes van como número: 19 = 19 %).",
+        "En **Insumos**, **Tarifas de transporte** y **Tramos de m² y horas** edita las filas, o usa **Agregar fila** y **Quitar**.",
+        "Da clic en **Guardar**."
+      ],
+      "nota": "Cada tabla debe quedar con al menos una fila. El salario y el factor prestacional también los usan otras pantallas."
+    },
+    {
+      "titulo": "Cómo agregar una campaña al Generador UTM",
+      "pasos": [
+        "Abre **Configuración › Herramientas › Generador UTM**.",
+        "Da clic en **Agregar fila**.",
+        "Escribe el **Nombre visible**; el **Valor en la URL** puedes dejarlo vacío para que se tome del nombre.",
+        "Da clic en **Guardar**. La campaña queda disponible para todo el equipo en Herramientas › Generador UTM."
+      ]
+    },
+    {
+      "titulo": "Cómo indicar las IPs de la oficina para que no cuenten como visitas",
+      "pasos": [
+        "Abre **Configuración › Promoción › Analítica web**.",
+        "En **IPs internas (oficina y equipo)** escribe una dirección por línea.",
+        "Si hace falta, agrega en **Dominios propios** los sitios de la inmobiliaria, uno por línea.",
+        "Da clic en **Guardar**."
+      ],
+      "nota": "Los cambios aplican a las visitas nuevas. Para recalcular meses anteriores hay que pedírselo al área de sistemas."
+    },
+    {
+      "titulo": "Cómo cambiar el responsable de las entregas de los estudios aprobados",
+      "pasos": [
+        "Abre **Configuración › Actividades comerciales › Estudios**.",
+        "En **Responsable de las entregas** elige al funcionario, o deja **Automático** para que sea quien atendió la última entrega.",
+        "Da clic en **Guardar**. Aparece «Responsable de las entregas guardado.»."
+      ]
+    },
+    {
+      "titulo": "Cómo editar la plantilla del contrato de mandato",
+      "pasos": [
+        "Abre **Configuración › Actividades comerciales › Contratos de mandato**.",
+        "Da clic en **Abrir el editor de plantillas**: se abre en otra pestaña del navegador.",
+        "Haz los cambios en el editor visual y guárdalos allí.",
+        "Vuelve a esta pestaña cuando quieras revisar en **Últimos cambios** qué se modificó, cuándo y quién lo hizo."
+      ],
+      "nota": "Es el texto legal del contrato: lo que guardes aplica a los contratos nuevos. Hazlo solo con la aprobación del área responsable."
+    }
+  ],
+  "consejos": [
+    "Guarda antes de cambiar de pestaña: cada pestaña se guarda por separado y la ventana no se cierra al guardar.",
+    "Después de cambiar permisos, pide al funcionario que recargue el panel y confirme que ve lo que debe ver.",
+    "Si un cargo ve listas de tareas pero no puede abrirlas, le falta la acción «Ver detalle de la tarea»; la misma ventana de permisos muestra una advertencia amarilla cuando pasa.",
+    "Antes de marcar muchas copias en Notificaciones internas, lee la descripción del aviso: quien ya lo recibe siempre no necesita estar marcado.",
+    "Usa el alcance «todo el equipo» solo en los cargos de coordinación; para el resto, «solo lo suyo» mantiene las listas más cortas y claras.",
+    "En Medios, prefiere agregar un alias antes que reescribir registros: el alias reconoce el valor sin cambiar nada del historial.",
+    "En Respuestas guía y Plan estratégico, **Quitar** no borra de inmediato: puedes **Deshacer** mientras no hayas guardado."
+  ],
+  "avisos": [
+    "Al guardar permisos aparece el aviso «Permisos y cargos visibles actualizados.».",
+    "Un cargo que nunca se ha configurado no tiene por defecto las pestañas Promoción y Reportes comerciales ni varias acciones delicadas (publicar, despublicar o transferir inmuebles, pagar reportes, envíos masivos, editar plantillas, gestionar Material POP, entre otras): hay que marcarlas expresamente.",
+    "«Eliminar notificaciones comerciales» solo la tienen los administradores; no se puede dar por separado.",
+    "En algunos avisos (precaptación registrada, inmueble ingresado, aviso en fachada registrado), mientras no marques a nadie el aviso sigue llegando a los correos que lo recibían antes.",
+    "Nadie recibe aviso de lo que hace él mismo: el responsable recibe el aviso de una respuesta, seguimiento, postergación o cierre solo cuando lo hace otra persona.",
+    "Los valores de Avisos en fachada, Club PPH, categorías del calendario y parte de la Calculadora de aseo se comparten con otras aplicaciones de la inmobiliaria: un cambio aquí se refleja allá.",
+    "Los tiempos de atención cuentan días hábiles (lunes a sábado, sin festivos); los plazos de actualización de inmuebles cuentan días calendario.",
+    "En Club PPH los rangos de membresía deben subir: Bronce menor que Plata y Plata menor que Oro; si no, no se guarda.",
+    "En Analítica web, reducir los días de «Conservar visitas crudas» programa un borrado que no se puede deshacer: el sistema pide marcar una casilla de confirmación antes de guardar. El valor debe ser 0 o al menos 30.",
+    "Unificar campañas no se puede deshacer desde el panel; por eso pide un segundo clic en **Sí, unificar**.",
+    "En Material POP, generar otro token deja sin funcionar los formularios que usan el anterior hasta ponerles el nuevo; el sistema pide un segundo clic para confirmar. No se puede activar la API sin haber generado un token.",
+    "Renombrar o unir un medio cambia los registros que tienen ese nombre exacto; la analítica web aplica los cambios de la lista unos minutos después.",
+    "El banner de los correos y el link de la revista no están en este menú: se cambian en Promoción › Banner y revista."
+  ],
+  "relacionados": [
+    "menu-usuario",
+    "primeros-pasos",
+    "calendario-team",
+    "abiertos",
+    "detalle-tarea",
+    "cotizar-inmuebles",
+    "estudio-aseguradora",
+    "mandato",
+    "club-pph",
+    "actualizaciones",
+    "avisos",
+    "inmuebles",
+    "calculadora-aseo",
+    "generador-utm",
+    "plan-estrategico",
+    "analitica-web",
+    "material-pop",
+    "banner-revista"
+  ]
+}

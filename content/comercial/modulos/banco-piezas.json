@@ -1,0 +1,96 @@
+{
+  "titulo": "Banco de piezas",
+  "icono": "palette",
+  "ruta": "Menú › Promoción › Banco de piezas",
+  "url": "?tab=banco_piezas",
+  "resumen": "Es la biblioteca de piezas de marca de SKC SuCasa Inmobiliaria: artes para redes, impresos, videos, PDF y archivos de diseño. Cada pieza se clasifica, se le sigue el estado (desde diseñada hasta implementada) y se mide su resultado. Cualquiera con acceso puede ver y descargar los artes aprobados.",
+  "quien": "Con acceso a Promoción › Banco de piezas puedes consultar, ver detalles y descargar. Para subir y editar piezas y vincular publicaciones se necesita el permiso «Banco de piezas: subir y editar piezas y vincular publicaciones». Para archivar o restaurar, el permiso «Banco de piezas: archivar y restaurar piezas».",
+  "pantalla": [
+    {
+      "titulo": "Indicadores",
+      "texto": "**Total cargadas** (piezas activas), **Aprobadas** (artes listos para uso), **Implementadas** (con su porcentaje del total), **Pendientes** (en diseño, revisión o ajuste) y **Coherencia visual** (promedio de cumplimiento del manual de marca)."
+    },
+    {
+      "titulo": "Botón Subir pieza",
+      "texto": "Aparece solo con el permiso de gestionar. Abre el formulario para cargar un arte nuevo."
+    },
+    {
+      "titulo": "Resúmenes",
+      "texto": "Tres tarjetas: **Piezas por canal** (una pieza puede estar en varios canales), **Piezas por categoría** (solo activas) y **Mejor resultado** (las piezas más efectivas según alcance, clics, contactos y captaciones)."
+    },
+    {
+      "titulo": "Filtros",
+      "texto": "**Buscar** (nombre, código, campaña o diseñador), **Categoría** (Redes sociales, Branding, Comercial, Institucional, Web y digital, Pieza física, Campaña), **Estado** (Diseñada, En revisión, Aprobada, Publicada, Implementada, Por ajustar), **Canal** (Instagram, Facebook, WhatsApp, Sitio web, Correo, Impreso, Comunicación interna), **Desde**, **Hasta** y **Visibilidad** (Activas, Archivadas, Todas). Se aplican con **Aplicar** y se borran con **Limpiar**. Se muestran las 250 más recientes."
+    },
+    {
+      "titulo": "Piezas registradas",
+      "texto": "Cada pieza es una tarjeta con su vista previa, la etiqueta de estado, la categoría, el nombre, la descripción, los canales y sus cifras (Alcance, Vistas, Interacciones y Clics si tiene publicaciones vinculadas; Alcance, Clics y Leads si los indicadores se registraron a mano). Botones: **Ver detalles**, **Descargar**, **Editar**, **Vincular publicaciones** (o **Administrar vínculos**) y **Archivar** o **Restaurar**, según tus permisos."
+    },
+    {
+      "titulo": "Ventana de detalle",
+      "texto": "Muestra el arte en grande (imagen, video o PDF), el nombre y peso del archivo, y los botones **Abrir aparte** y **Descargar archivo**. Al lado: Datos de la pieza (estado, categoría, código interno, campaña, coherencia con la marca, canales), Fechas (creación, aprobación, publicación, implementación), Responsables (Diseñó, Aprobó, Implementó), Indicadores registrados, Publicaciones vinculadas con su enlace **Ver publicación**, y Observaciones."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo buscar y descargar una pieza",
+      "pasos": [
+        "Entra por Promoción › Banco de piezas.",
+        "Escribe en **Buscar** o elige Categoría, Estado o Canal y pulsa **Aplicar**.",
+        "En la tarjeta pulsa **Descargar**, o **Ver detalles** para revisarla antes y luego **Descargar archivo**."
+      ],
+      "nota": "Usa de preferencia piezas en estado Aprobada, Publicada o Implementada."
+    },
+    {
+      "titulo": "Cómo subir una pieza",
+      "pasos": [
+        "Pulsa **Subir pieza**.",
+        "En Identificación escribe el **Nombre de la pieza**, elige la **Categoría** y, si aplica, el Código interno, la Campaña o iniciativa y la Descripción.",
+        "En **Arte final** elige el archivo: imagen, PDF, video o archivo de diseño. La ventana indica el peso máximo permitido.",
+        "En Flujo y responsables elige el **Estado** y la **Fecha de creación**; completa quién diseñó, aprobó e implementó y las demás fechas si las tienes.",
+        "Marca al menos un **Canal de uso**.",
+        "En Impacto y coherencia registra, si los conoces, visualizaciones, alcance, clics, leads, referidos y captaciones, y mueve la barra **Cumplimiento del manual de marca**.",
+        "Agrega Observaciones y pulsa **Guardar pieza**."
+      ]
+    },
+    {
+      "titulo": "Cómo editar una pieza o cambiar su estado",
+      "pasos": [
+        "En la tarjeta pulsa **Editar**.",
+        "Cambia el estado, las fechas, los responsables o los indicadores. Si quieres cambiar el archivo, elígelo en **Reemplazar arte final**; si no, se conserva el actual.",
+        "Pulsa **Guardar pieza**."
+      ]
+    },
+    {
+      "titulo": "Cómo vincular publicaciones de Instagram o Facebook",
+      "pasos": [
+        "En la tarjeta pulsa **Vincular publicaciones** (o **Administrar vínculos**).",
+        "Busca por texto, fecha o tipo, o filtra por **Red social**.",
+        "Marca las publicaciones que usaron esa pieza; el contador muestra cuántas llevas seleccionadas.",
+        "Pulsa **Guardar vínculos**."
+      ],
+      "nota": "Los indicadores de esas publicaciones se suman a la pieza y se actualizan con cada sincronización de Redes sociales. Para quitar un vínculo, desmárcalo y guarda."
+    },
+    {
+      "titulo": "Cómo archivar o restaurar una pieza",
+      "pasos": [
+        "En la tarjeta pulsa **Archivar**.",
+        "Marca la casilla de confirmación y pulsa **Confirmar**.",
+        "Para recuperarla, filtra con Visibilidad: **Archivadas**, pulsa **Restaurar** y confirma."
+      ],
+      "nota": "La pieza archivada sale del banco activo, pero conserva su archivo y sus vínculos."
+    }
+  ],
+  "consejos": [
+    "Ponle código interno y campaña a cada pieza: después es mucho más fácil encontrarla.",
+    "Vincula las publicaciones en lugar de escribir los indicadores a mano: así se actualizan solos.",
+    "Mantén el estado al día para que los indicadores de Aprobadas, Implementadas y Pendientes sean reales."
+  ],
+  "avisos": [
+    "«Selecciona al menos un canal de uso.»: falta marcar un canal en el formulario.",
+    "«El archivo pesa más de lo permitido.»: reduce el archivo o súbelo en otro formato.",
+    "Si una tarjeta dice «Archivo sin copiar», la pieza existe pero su archivo aún no está disponible en este panel; avisa a sistemas.",
+    "Los formatos de diseño que el navegador no puede mostrar no tienen vista previa, pero sí se pueden descargar."
+  ],
+  "relacionados": ["redes-sociales", "material-pop", "banner-revista", "videos-inmuebles"]
+}

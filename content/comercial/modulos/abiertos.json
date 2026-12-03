@@ -1,0 +1,122 @@
+{
+  "titulo": "Tareas abiertas",
+  "icono": "inbox",
+  "ruta": "Actividades comerciales › Gestión de tareas › Tareas Abiertas",
+  "url": "?tab=abiertos",
+  "resumen": "Reúne todas las tareas comerciales que están en gestión activa y requieren seguimiento. Sirve para controlar el trabajo del equipo: ver en qué estado va cada solicitud, quién la tiene, cuáles están atrasadas y entrar a gestionarlas.",
+  "quien": "Funcionarios con la vista Tareas abiertas habilitada. Si tu cargo ve todo el equipo (coordinación, administración), aquí aparecen las tareas de todos y puedes filtrar por responsable. Si tu cargo solo ve lo suyo, la lista muestra únicamente las tareas asignadas a ti. Para abrir una tarea necesitas el permiso para ver el detalle de la tarea.",
+  "pantalla": [
+    {
+      "titulo": "Menú Gestión de tareas",
+      "texto": "En el menú **Actividades comerciales**, la columna **Gestión de tareas** tiene los accesos **Tareas Abiertas**, **Tareas Postergadas** y **Tareas Cerradas**, cada uno con su contador, y **Calendario de vencimientos**. Debajo está **Por Tema de Ayuda**: la lista de temas (Arriendo, Venta, Captación, Recaptación, Retoque, Ruta…) con la cantidad de tareas abiertas de cada uno. Da clic en un tema para ver sus tareas abiertas; la flecha a la derecha del tema despliega sus **estados comerciales** con el número de tareas en cada estado, y **Ver todas las tareas** abre el tema completo."
+    },
+    {
+      "titulo": "Encabezado de la página",
+      "texto": "Muestra el título **Tareas Comerciales Abiertas**, la fecha y los botones **Exportar Vista** (si tienes permiso para exportar tareas) y, cuando hay tareas con el plazo vencido, el botón rojo **Auditar Atrasados (n)**."
+    },
+    {
+      "titulo": "Embudo de Tareas por Estado",
+      "texto": "Fila de botones con cada estado activo y su cantidad de tareas: Nuevo, Contactado, Prospectación, Prospectado, En busqueda, Mostrando, En estudio, En cierre, Aprobado, Por publicar, Pendiente colocar aviso, En actividad comercial, En ruta y Retocando. Solo aparecen los estados que tienen tareas. **Todos** muestra el total de la etapa con los filtros activos. Da clic en un estado para ver solo sus tareas."
+    },
+    {
+      "titulo": "Qué significa cada estado abierto",
+      "texto": "**Nuevo**: solicitud recién creada, pendiente de primera gestión. **Contactado**: ya se hizo el primer contacto con el cliente o propietario. **Prospectación**: la oportunidad se está prospectando. **Prospectado**: fue validada como prospecto. **En busqueda**: se buscan inmuebles u opciones para su necesidad. **Mostrando**: etapa de visitas (a este estado pasa sola la tarea cuando envías una cotización). **En estudio**: la documentación o viabilidad se está evaluando. **En cierre**: la negociación está en su fase final. **Aprobado**: la operación o documentación fue aprobada. **Por publicar**: el inmueble está listo y pendiente de publicación (queda así al ingresar el inmueble desde la tarea). **Pendiente colocar aviso**: falta instalar el aviso físico. **En actividad comercial**: gestión activa dentro del proceso. **En ruta**: la visita o gestión de campo está en desplazamiento. **Retocando**: retoque en proceso (queda así al registrar un retoque de aviso)."
+    },
+    {
+      "titulo": "Filtros Operativos de Tareas",
+      "texto": "**Búsqueda rápida** (título, cliente o dirección), **ID Tarea**, **Responsable** (lista de consultores; solo la ve quien tiene alcance de todo el equipo), **Tema de ayuda**, **Tipo Gestión** (medio por el que llegó), **Zona / Barrio** y **Semáforo SLA** (Atrasados o Al día). Con **Opciones Avanzadas** se despliegan **Solicitante**, **Correo**, **Celular**, **Fecha Desde** y **Fecha Hasta**. **Aplicar Filtros** ejecuta la búsqueda y **Restablecer** limpia los filtros (conserva el responsable elegido). La etiqueta **Filtros Activos** indica cuántos tienes puestos."
+    },
+    {
+      "titulo": "Tabla de tareas",
+      "texto": "Encima de la tabla: **Mostrando X de Y**, el selector **Ordenar**, **Actualizar vista** y **Exportar CSV**. Columnas: **ID / Código** (número y prioridad), **Tarea & Solicitante** (asunto, cliente y celular), **Responsable** (funcionario y cargo), **Inmueble / Zona**, **Estado comercial**, **Semáforo de Tiempo** y **Acciones** (WhatsApp al cliente, **Ver ficha completa** y **Más opciones**, que abren el detalle). Al final, la paginación: 24 tareas por página con **Anterior**, **Siguiente** y los números de página."
+    },
+    {
+      "titulo": "Orden de la lista",
+      "texto": "Por defecto las abiertas salen **Más urgentes primero**: arriba las atrasadas y, entre ellas, las que llevan más días sin atender. En **Ordenar** también puedes elegir **Actividad más reciente**, **Más tiempo sin actividad**, **Creadas: más recientes primero** y **Creadas: más antiguas primero**."
+    },
+    {
+      "titulo": "Semáforo de Tiempo (SLA)",
+      "texto": "Indica los días hábiles (sin domingos ni festivos de Colombia) que lleva la tarea sin movimiento frente al plazo de su tema, por ejemplo «2 / 2 días». Etiquetas: **OK** (a tiempo), **Por Vencer** (ya va en cerca del 80 % del plazo) y **Vencido** (superó el plazo y cuenta como atrasada). Los plazos por tema se configuran en Configuración › Actividades comerciales › Tiempos de atención; si un tema no tiene plazo propio se usan 5 días hábiles."
+    },
+    {
+      "titulo": "Panel Auditoría: Tareas Atrasadas",
+      "texto": "Se abre con el botón **Auditar Atrasados (n)**. Es un panel lateral que compara el cumplimiento actual con la **Meta de Cumplimiento: 85%**, y muestra la **Distribución por consultor comercial**: cada consultor con cuántas tareas atrasadas tiene y el botón **Ver cartera**, que filtra la lista con las atrasadas de esa persona. **Gestionar Todo** deja la lista con todas las atrasadas y **Cerrar** oculta el panel."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo ver las tareas abiertas de un tema y un estado desde el menú",
+      "pasos": [
+        "Pasa el cursor sobre **Actividades comerciales** y ubica la columna **Gestión de tareas**.",
+        "En **Por Tema de Ayuda** pasa el cursor (o da clic en la flecha) sobre el tema, por ejemplo **Arriendo**.",
+        "En el recuadro que se abre a la derecha, da clic en el estado que quieres ver, por ejemplo **Nuevo**; o en **Ver todas las tareas** para ver el tema completo.",
+        "La lista se abre ya filtrada por ese tema y ese estado."
+      ]
+    },
+    {
+      "titulo": "Cómo revisar las tareas de un consultor",
+      "pasos": [
+        "Entra a **Tareas Abiertas**.",
+        "En el filtro **Responsable** elige al consultor.",
+        "Da clic en **Aplicar Filtros**.",
+        "Usa el embudo para ver cómo tiene repartidas sus tareas por estado."
+      ],
+      "nota": "El filtro Responsable solo aparece si tu cargo tiene alcance para ver las tareas de todo el equipo."
+    },
+    {
+      "titulo": "Cómo auditar las tareas atrasadas del equipo",
+      "pasos": [
+        "En el encabezado da clic en **Auditar Atrasados (n)**.",
+        "Revisa el porcentaje de cumplimiento actual frente a la meta del 85 %.",
+        "En **Distribución por consultor comercial** da clic en **Ver cartera** del consultor que quieres revisar, o en **Gestionar Todo** para ver todas las atrasadas.",
+        "Abre cada tarea y deja un **Seguimiento** preguntando en qué va: al consultor asignado le llega el aviso por correo y WhatsApp."
+      ]
+    },
+    {
+      "titulo": "Cómo filtrar por tiempo de atención",
+      "pasos": [
+        "En **Semáforo SLA** elige **Atrasados** o **Al día**.",
+        "Da clic en **Aplicar Filtros**.",
+        "Combínalo con **Tema de ayuda** o **Responsable** si quieres afinar la búsqueda."
+      ]
+    },
+    {
+      "titulo": "Cómo buscar por datos del cliente o por fechas",
+      "pasos": [
+        "Da clic en **Opciones Avanzadas** (en la barra de filtros).",
+        "Escribe el **Solicitante**, el **Correo** o el **Celular**; o elige **Fecha Desde** y **Fecha Hasta**.",
+        "Da clic en **Aplicar Filtros**."
+      ]
+    },
+    {
+      "titulo": "Cómo abrir y gestionar una tarea",
+      "pasos": [
+        "Da clic en el asunto de la tarea o en el ícono del ojo (**Ver ficha completa**).",
+        "Se abre la ventana de detalle con los datos del cliente, el inmueble, el historial y los botones de **Gestión Operativa**.",
+        "Cuando guardas una acción dentro de la tarea, la lista se actualiza."
+      ],
+      "nota": "Si tu cargo solo ve lo suyo e intentas abrir una tarea ajena, el sistema responde «Esta tarea no está asignada a tu usuario.»"
+    },
+    {
+      "titulo": "Cómo exportar la lista",
+      "pasos": [
+        "Aplica los filtros que necesites.",
+        "Da clic en **Exportar Vista** o en el ícono **Exportar CSV**.",
+        "Abre en Excel el archivo descargado («reporte_tareas_» y la fecha)."
+      ],
+      "nota": "Se exportan solo las filas visibles de la página actual. Requiere el permiso para exportar tareas."
+    }
+  ],
+  "consejos": [
+    "El contador junto a **Tareas Abiertas** en el menú te dice de un vistazo cuánto trabajo activo hay.",
+    "Para repartir carga, ordena por **Más tiempo sin actividad** y revisa quién tiene tareas quietas.",
+    "Una tarea no se pasa a postergada ni a cerrada cambiando el estado al responder: usa los botones **Postergar** y **Cerrar Tarea** dentro de la tarea."
+  ],
+  "avisos": [
+    "Las tareas salen de esta lista cuando se postergan o se cierran, y regresan cuando se activan o cuando una postergada llega a su fecha para retomar.",
+    "Los días del semáforo son días hábiles de Colombia: no cuentan domingos ni festivos.",
+    "El filtro **Semáforo SLA** y el panel de auditoría aplican a las tareas abiertas; las postergadas y cerradas no cuentan plazo.",
+    "Si no ves la columna **Gestión de tareas** en el menú, tu cargo no tiene habilitadas estas vistas: tus tareas están en **Mi portafolio › Mis tareas**."
+  ],
+  "relacionados": ["detalle-tarea", "mis-tickets", "postergados", "cerrados", "calendario-due", "inicio", "configuracion"]
+}

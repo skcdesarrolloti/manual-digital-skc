@@ -1,0 +1,133 @@
+{
+  "titulo": "Aliados del Club PPH",
+  "icono": "diversity_3",
+  "ruta": "Actividades comerciales › Registros › Club PPH › pestaña Aliados (todo el equipo) · Actividades comerciales › Mi portafolio › Mis Club PPH (solo tus aliados)",
+  "url": "?tab=club_pph&subtab=aliados",
+  "resumen": "Es el listado de los aliados del Club PPH: porteros, conserjes y demás personal de propiedad horizontal que refieren inmuebles y clientes y acumulan puntos. Aquí buscas a un aliado, ves su tarjeta, membresía y puntos, le escribes por WhatsApp, editas sus datos, lo activas o desactivas y lo agregas al fondo PPH.",
+  "quien": "Consultores y personal comercial cuyo cargo tenga la sección “Aliados” del Club PPH. Con el alcance “Solo sus aliados” ves únicamente los que tienes a cargo; con “Aliados de todo el equipo” ves todos y aparece el filtro por consultor/a. Para **Editar** y **Agregar al fondo** se necesita el permiso “Club PPH: editar aliados, activarlos o desactivarlos y agregarlos al fondo”: aplica a tus aliados, o a todos si ves el equipo.",
+  "pantalla": [
+    {
+      "titulo": "Encabezado y pestañas de sección",
+      "texto": "Muestra “Club PPH” (los aliados de todo el equipo) o “Mis Club PPH” (los que tienes a cargo). Debajo están las pestañas de las secciones del club que tu cargo puede ver: **Aliados**, **Historial de puntos**, **Premios otorgados** y **Fondo PPH**. Esta pantalla no tiene botón para registrar: los aliados nuevos se registran desde el menú Registrar › Club PPH."
+    },
+    {
+      "titulo": "Filtros",
+      "texto": "**Buscar** acepta nombre, número de tarjeta, teléfono, documento o nombre de la propiedad horizontal. **Cargo** filtra por el oficio del aliado (Portero, Conserje, Familiar, etc.). **Cumpleaños en** muestra los que cumplen años en el mes elegido. **Consultor/a** (solo si ves todo el equipo y no estás en Mis Club PPH) muestra los de una persona. **Registrado desde** y **Hasta** acotan por fecha de registro. **Filtrar** aplica y **Limpiar** quita los filtros."
+    },
+    {
+      "titulo": "Pestañas por estado del aliado",
+      "texto": "Cada una muestra su cantidad: **Todos**, **Activos**, **Inactivos**, **Sin tarjeta** (aún no tienen la tarjeta física), **Interesados en el fondo** (dijeron que quieren pertenecer pero aún no están), **En el fondo** (ya pertenecen al fondo PPH) e **Información incompleta**."
+    },
+    {
+      "titulo": "Totales",
+      "texto": "Sobre la tabla hay dos contadores: cuántos aliados cumplen los filtros y cuántos **puntos acumulados** suman entre todos."
+    },
+    {
+      "titulo": "Columnas de la tabla",
+      "texto": "**Tarjeta**: número de la tarjeta de bienvenida y fecha de registro. **Aliado**: nombre, cargo y día de cumpleaños, con etiquetas cuando aplica: **Inactivo**, **En el fondo** o **Interesado en el fondo**, y **Sin tarjeta**. **Contacto**: el teléfono, que abre una conversación de WhatsApp con el aliado. **Propiedad horizontal**: dónde trabaja y su barrio (“No aplica” para familiares, amistades y funcionarios). **Consultor/a**: quien lo tiene a cargo. **Membresía y puntos**: la membresía (Bronce, Plata, Oro o Platino), sus puntos, los puntos que tiene en el fondo y cuántos referidos ha traído."
+    },
+    {
+      "titulo": "Acciones de cada fila",
+      "texto": "**Editar** abre la ventana con los datos del aliado. **Agregar al fondo** aparece solo si el aliado todavía no pertenece al fondo. Si no puedes modificar a ese aliado, en lugar de los botones dice “Solo consulta”."
+    },
+    {
+      "titulo": "Ventana Editar aliado",
+      "texto": "Se titula “Editar aliado · tarjeta #N” y tiene las mismas tres partes del registro: **1 · Datos personales**, **2 · Contacto y propiedad horizontal** y **3 · Vinculación**. En Vinculación, al editar, están: **Consultor/a** (si ves todo el equipo puedes cambiarlo; “Sin cambiar” lo deja igual), **¿Activo?**, **¿Tiene la tarjeta física?**, **¿Interesado en el fondo?** y **Observaciones**. Abajo, **Cancelar** y **Guardar cambios**. Se cierra con la X, con Esc o dando clic fuera."
+    },
+    {
+      "titulo": "Paginación",
+      "texto": "25 aliados por página, con **Anterior**, “Página X de Y” y **Siguiente**."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo encontrar un aliado",
+      "pasos": [
+        "Entra a Actividades comerciales › Mi portafolio › Mis Club PPH (o Registros › Club PPH si ves todo el equipo) y quédate en la pestaña **Aliados**.",
+        "Escribe en **Buscar** el nombre, el número de tarjeta, el teléfono, el documento o la propiedad horizontal.",
+        "Da clic en **Filtrar**.",
+        "Si quieres acotar, da clic en una pestaña de estado (por ejemplo **Activos**)."
+      ],
+      "nota": "Si no aparece nada verás “No hay aliados con estos filtros.”: da clic en **Limpiar**."
+    },
+    {
+      "titulo": "Cómo escribirle a un aliado por WhatsApp",
+      "pasos": [
+        "Ubica al aliado en el listado.",
+        "En la columna **Contacto**, da clic en su número de teléfono.",
+        "Se abre WhatsApp en otra pestaña con la conversación lista para escribir."
+      ]
+    },
+    {
+      "titulo": "Cómo editar los datos de un aliado",
+      "pasos": [
+        "En la fila del aliado, da clic en **Editar**.",
+        "Corrige lo necesario: nombre, cargo, teléfono, correo, propiedad horizontal, etc.",
+        "Da clic en **Guardar cambios** y espera el mensaje “Guardando el aliado”.",
+        "El sistema confirma “Datos del aliado #… guardados.” y el listado se actualiza."
+      ],
+      "nota": "Si cambias el teléfono por uno que ya tiene otro aliado, verás “Este número ya está registrado en el Club PPH.” y no se guardará."
+    },
+    {
+      "titulo": "Cómo desactivar o volver a activar un aliado",
+      "pasos": [
+        "Da clic en **Editar** en la fila del aliado.",
+        "En **3 · Vinculación**, en **¿Activo?** elige **No** para desactivarlo o **Sí** para activarlo.",
+        "Si quieres, escribe el motivo en **Observaciones**.",
+        "Da clic en **Guardar cambios**."
+      ],
+      "nota": "Un aliado desactivado queda con la etiqueta **Inactivo** y aparece en la pestaña **Inactivos**. Su tarjeta no se puede usar como referido al registrar aliados nuevos."
+    },
+    {
+      "titulo": "Cómo marcar que el aliado ya recibió su tarjeta física",
+      "pasos": [
+        "Da clic en la pestaña **Sin tarjeta** para ver los pendientes.",
+        "Da clic en **Editar** en el aliado al que le entregaste la tarjeta.",
+        "En **¿Tiene la tarjeta física?** elige **Sí**.",
+        "Da clic en **Guardar cambios**."
+      ]
+    },
+    {
+      "titulo": "Cómo agregar un aliado al fondo PPH",
+      "pasos": [
+        "Ubica al aliado (la pestaña **Interesados en el fondo** te muestra los candidatos).",
+        "Da clic en **Agregar al fondo**.",
+        "En la ventana “Agregar al fondo”, lee la pregunta “¿Agregar a … al fondo PPH?” y da clic en **Sí, agregar** (o en **Cancelar**).",
+        "El sistema confirma “… ahora pertenece al fondo PPH.” y el aliado queda con la etiqueta **En el fondo**."
+      ],
+      "nota": "Desde el listado no hay un botón para sacar a un aliado del fondo. El botón desaparece cuando el aliado ya pertenece."
+    },
+    {
+      "titulo": "Cómo cambiar el consultor/a de un aliado",
+      "pasos": [
+        "Da clic en **Editar** (necesitas ver los aliados de todo el equipo).",
+        "En **3 · Vinculación**, elige el nuevo **Consultor/a**.",
+        "Da clic en **Guardar cambios**."
+      ],
+      "nota": "Solo se puede elegir un consultor/a activo."
+    },
+    {
+      "titulo": "Cómo ver quién cumple años este mes",
+      "pasos": [
+        "En **Cumpleaños en**, elige el mes.",
+        "Da clic en **Filtrar**.",
+        "En la columna **Aliado** verás el día de cumpleaños de cada uno; usa el teléfono para felicitarlo por WhatsApp."
+      ]
+    }
+  ],
+  "consejos": [
+    "Revisa cada mes el filtro **Cumpleaños en**: felicitar a los aliados fortalece la relación.",
+    "Usa la pestaña **Información incompleta** para saber a qué aliados les faltan datos.",
+    "Para ver en qué ganó puntos un aliado, copia su número de tarjeta y búscalo en la pestaña **Historial de puntos**.",
+    "Anota en **Observaciones** cualquier dato útil del aliado (turno, mejor hora para llamar)."
+  ],
+  "avisos": [
+    "Editar un aliado o agregarlo al fondo no le envía ningún mensaje al aliado.",
+    "“Solo consulta” en la columna de acciones: el aliado no está a tu cargo o tu cargo no tiene el permiso para editar aliados.",
+    "“No tienes permiso para editar este aliado.” o “No tienes permiso para cambiar este aliado.”: pide a un administrador el permiso “Club PPH: editar aliados, activarlos o desactivarlos y agregarlos al fondo”.",
+    "“El aliado ya pertenece al fondo.”: otra persona lo agregó antes; actualiza el listado.",
+    "“El aliado ya no existe.”: el registro fue eliminado; actualiza el listado.",
+    "Los puntos y la membresía no se editan desde esta pantalla."
+  ],
+  "relacionados": ["club-pph", "club-pph-registrar", "anadir-aviso", "detalle-tarea", "configuracion"]
+}

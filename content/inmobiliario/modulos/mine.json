@@ -1,0 +1,175 @@
+{
+  "titulo": "Mi calendario",
+  "icono": "calendar_today",
+  "ruta": "Menú › Inicio › Mi calendario",
+  "url": "?tab=mine",
+  "resumen": "Es tu agenda personal dentro del panel («Mi calendario operativo»). Aquí ves, creas y gestionas tus eventos (visitas, inspecciones, reuniones) y tus recordatorios, por mes, semana o día. También te avisa cuando dejaste eventos pasados sin cerrar.",
+  "quien": "La ve quien tenga marcada la opción Mi calendario en los permisos de su cargo. Cada persona gestiona lo suyo: lo que tiene asignado o lo que creó. Para agendar o modificar la agenda de otros funcionarios se necesita la opción Calendario equipo (o un cargo administrador). Las categorías y sus colores las define quien administra Configuración › Categorías del calendario.",
+  "pantalla": [
+    {
+      "titulo": "Encabezado y botones principales",
+      "texto": "Muestra el título **Mi calendario operativo**, el total de elementos programados y cuatro botones: **Eventos pendientes** (con un número rojo cuando tienes eventos vencidos sin cerrar), **Recordatorio** (crea un aviso para ti), **Evento múltiple** (un mismo evento para varios funcionarios) y **Crear evento**."
+    },
+    {
+      "titulo": "Filtros",
+      "texto": "**Categoría del evento** deja ver una sola categoría o **Todas las categorías**. Debajo hay cuatro casillas: **Eventos** y **Recordatorios** (qué tipo de elemento se muestra) y **Pendientes** y **Realizados** (según si ya se marcaron como hechos). Al entrar solo viene marcada **Pendientes**; marca **Realizados** para ver también lo ya cerrado. **Filtrar** aplica los filtros y **Limpiar** los devuelve a su estado inicial."
+    },
+    {
+      "titulo": "Vista del calendario",
+      "texto": "Con las flechas **‹** y **›** cambias de mes (o de semana/día) y **Hoy** te devuelve a la fecha actual. El selector **Mes / Semana / Día** cambia la vista. En **Mes** cada día muestra hasta tres elementos y un «+N más»; los festivos de Colombia aparecen marcados como **Festivo** y el día de hoy resaltado. En **Semana** y **Día** ves una rejilla por horas donde cada evento ocupa su franja."
+    },
+    {
+      "titulo": "Colores",
+      "texto": "Cada evento se pinta con el color de su categoría (por ejemplo, una categoría de revisión preventiva puede ser de un color y una reunión de otro). Los colores y nombres de las categorías se configuran en Configuración › Categorías del calendario."
+    },
+    {
+      "titulo": "Agenda del día",
+      "texto": "A la derecha, al dar clic en un día, aparece la lista de lo agendado ese día. Cada tarjeta muestra título, estado (**Pendiente** o **Realizado**; en recordatorios **Pendiente**, **Programado**, **Enviado**, **Finalizado** o **Cancelado**), descripción, horario, funcionario, tipo (Evento o Recordatorio), categoría y, si aplica, **Caso #**. Trae los botones de acción: **Ver evento**, **Ver caso**, **Editar**, **Marcar realizado** y **Trasladar evento**; en recordatorios **Ver recordatorio**, **Editar** y **Cancelar**. El botón **Actualizar** recarga la lista y **Crear evento para este día** abre el formulario con esa fecha."
+    },
+    {
+      "titulo": "Próximos en el mes",
+      "texto": "Debajo de la agenda del día hay una lista corta con lo que viene en el mes: fecha, título, horario, tipo y categoría. Al dar clic en uno, el calendario salta a ese día. **Ver todos** muestra la lista completa."
+    },
+    {
+      "titulo": "Formulario Crear evento",
+      "texto": "Ventana con dos zonas. A la izquierda los datos: **Título del evento**, **Categoría**, **Ubicación** (Oficina Corredor, Oficina Manga u Otra dirección) con **Dirección de la visita**, **Funcionario responsable**, **Fecha**, **Hora inicio**, **Hora fin**, **Descripción del evento** y la sección **Evento recurrente / múltiples fechas**. A la derecha **Disponibilidad en vivo**: la agenda que ya tiene el funcionario ese día y un aviso verde **Franja horaria disponible** o rojo **Cruce de horario detectado**. El botón **Ver calendario completo del funcionario** abre su mes completo."
+    },
+    {
+      "titulo": "Detalle del evento",
+      "texto": "Al dar clic en **Ver evento** se abre **Detalle del evento** con Inicio, Fin, Categoría, Funcionario, Ubicación, Caso asociado (con **Ver caso**), la descripción y el progreso. Desde ahí puedes **Editar evento**, **Marcar como realizado**, **Trasladar evento** o **Cerrar**."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo crear un evento",
+      "pasos": [
+        "Da clic en **Crear evento** (o selecciona un día y usa **Crear evento para este día**).",
+        "Escribe el **Título del evento** y elige la **Categoría**.",
+        "En **Ubicación** elige **Oficina Corredor**, **Oficina Manga** u **Otra dirección**; si eliges la última, escribe la dirección o punto de encuentro en **Dirección de la visita**.",
+        "Elige el **Funcionario responsable** (tú mismo, salvo que tengas permiso de Calendario equipo).",
+        "Pon la **Fecha**, la **Hora inicio** y la **Hora fin**.",
+        "Mira el panel **Disponibilidad en vivo**: si dice **Cruce de horario detectado**, revisa la agenda antes de continuar.",
+        "Escribe una **Descripción del evento** si quieres dejar notas para el equipo.",
+        "Da clic en **+ Crear evento**. Verás el mensaje de confirmación con el número del evento y aparecerá en el calendario."
+      ],
+      "nota": "Título, ubicación y categoría son obligatorios. No se puede agendar en una fecha u hora que ya pasó, y el evento debe empezar y terminar el mismo día entre las 8:00 a. m. y las 9:00 p. m."
+    },
+    {
+      "titulo": "Cómo crear un evento rápido desde la vista Semana o Día",
+      "pasos": [
+        "Cambia la vista a **Semana** o **Día**.",
+        "Da clic sobre la hora que quieres, o arrastra hacia abajo para marcar la franja completa.",
+        "En la ventanita que aparece escribe el título en **Añade un título**.",
+        "Elige arriba si es **Evento** o **Recordatorio**.",
+        "Si es evento, escribe la ubicación o usa un botón rápido como **Oficina Manga**.",
+        "Elige la categoría y da clic en **Guardar**."
+      ],
+      "nota": "Si necesitas más campos (recurrencia, descripción, otro funcionario) da clic en **Más opciones**: se abre el formulario completo con la fecha y las horas ya puestas."
+    },
+    {
+      "titulo": "Cómo crear un evento que se repite",
+      "pasos": [
+        "Abre **Crear evento** y llena los datos normales.",
+        "Marca **Evento recurrente / múltiples fechas**; la etiqueta cambia de Inactivo a activo y aparecen más campos.",
+        "En **Frecuencia** elige **Diario** (todos los días), **Semanal** (marca los **Días de la semana** que quieras) o **Personalizado**.",
+        "Para Diario o Semanal pon la **Fecha límite de recurrencia**.",
+        "Para Personalizado usa **Agregar fecha personalizada** y pon fecha y horas en cada fila; **Quitar** elimina una fila.",
+        "Lee el texto de vista previa: te dice cuántos eventos se crearán y entre qué fechas.",
+        "Da clic en **+ Crear evento**."
+      ],
+      "nota": "En Diario y Semanal el sistema salta automáticamente los domingos y los festivos de Colombia. Hay un máximo de eventos por envío; si te pasas verás «Son demasiadas fechas a la vez»."
+    },
+    {
+      "titulo": "Cómo crear un evento para varios funcionarios",
+      "pasos": [
+        "Da clic en **Evento múltiple**.",
+        "Llena título, categoría, ubicación, fecha y horas.",
+        "En **Funcionarios responsables** busca y agrega a cada persona; aparecen como etiquetas que puedes quitar con la ×.",
+        "Revisa a la derecha la disponibilidad de cada uno (se muestra un bloque por funcionario).",
+        "Da clic en **+ Crear evento**: se crea un evento igual para cada persona."
+      ],
+      "nota": "Agendar a otras personas requiere el permiso de Calendario equipo. Sin él verás «No tienes permiso para agendar en el calendario de otro funcionario.»."
+    },
+    {
+      "titulo": "Cómo crear y gestionar un recordatorio",
+      "pasos": [
+        "Da clic en **Recordatorio**.",
+        "Escribe el **Nombre del recordatorio** y elige el **Tipo de recordatorio**.",
+        "Pon la **Fecha** y la **Hora del recordatorio** (es una sola hora, no un rango).",
+        "En **Aviso por WhatsApp** elige cuándo quieres el aviso: **A la hora del recordatorio**, **5 minutos antes**, **15 minutos antes**, **30 minutos antes** o **1 hora antes**.",
+        "Escribe el **Detalle del recordatorio** si quieres y da clic en **+ Crear recordatorio**.",
+        "Para cambiarlo después, ábrelo en la agenda del día y usa **Editar** (solo mientras esté pendiente).",
+        "Para anularlo usa **Cancelar** y confirma con **Cancelar recordatorio**."
+      ],
+      "nota": "Si el recordatorio se guarda pero el aviso no pudo programarse verás «El recordatorio se guardó, pero no se pudo programar el aviso por WhatsApp.»."
+    },
+    {
+      "titulo": "Cómo editar un evento",
+      "pasos": [
+        "Ubica el evento en la agenda del día y da clic en **Editar** (o **Editar evento** dentro del detalle).",
+        "Cambia el **Título**, la **Ubicación**, la **Categoría** o la descripción.",
+        "Da clic en **Guardar cambios**."
+      ],
+      "nota": "Editar no cambia la fecha ni la hora. Para moverlo usa **Trasladar evento**."
+    },
+    {
+      "titulo": "Cómo trasladar (reprogramar) un evento",
+      "pasos": [
+        "Da clic en **Trasladar evento** en la tarjeta o en el detalle. En vista Semana o Día también puedes arrastrar el evento a la nueva franja.",
+        "Revisa la **Ventana original** y pon la **Nueva fecha**, **Hora inicio** y **Hora fin**.",
+        "En **¿Es cita presencial?** elige **Sí, requiere presencia en el inmueble** o **No, coordinación remota / tarea interna**.",
+        "Escribe el **Motivo del traslado**; es obligatorio y queda guardado para auditoría.",
+        "Si el evento está ligado a un caso y es cita, revisa el **Mensaje para el caso / cliente**; **Plantilla por defecto** te pone un texto estándar con la nueva fecha y el motivo.",
+        "Da clic en **Guardar traslado**."
+      ],
+      "nota": "Un evento ya marcado como realizado no se puede trasladar; crea uno nuevo. Las mismas reglas de horario aplican a la nueva fecha."
+    },
+    {
+      "titulo": "Cómo marcar un evento como realizado",
+      "pasos": [
+        "Da clic en **Marcar realizado** en la tarjeta del evento.",
+        "En **Observación de cierre** deja el texto «Realizado» que viene por defecto o amplíalo con lo que pasó; es obligatoria.",
+        "Da clic en **Marcar realizado**.",
+        "El evento pasa a estado **Realizado**. Para verlo de nuevo marca la casilla **Realizados** en los filtros."
+      ],
+      "nota": "Si el evento exige un reporte comercial verás un mensaje indicando que debe cerrarse desde el panel comercial."
+    },
+    {
+      "titulo": "Cómo ponerte al día con los eventos pendientes",
+      "pasos": [
+        "Da clic en **Eventos pendientes** (el número indica cuántos eventos tuyos terminaron hace más de 2 días sin marcarse como realizados).",
+        "Revisa la lista **Detalle de compromisos**: cada uno muestra categoría, funcionario y caso.",
+        "Usa **Ver evento** para consultarlo, **Gestionar evento** para marcarlo como realizado o **Reprogramar** para trasladarlo.",
+        "Repite hasta que la ventana diga **Sin compromisos vencidos**."
+      ],
+      "nota": "Mientras tengas eventos vencidos, al crear uno nuevo aparece el aviso **Eventos vencidos sin realizar** con la lista. Lo ideal es cerrarlos o trasladarlos; si de verdad necesitas crear el evento, da clic en **Crear de todas formas** y quedará registrado el bloqueo."
+    },
+    {
+      "titulo": "Cómo abrir el caso de un evento",
+      "pasos": [
+        "En la tarjeta de un evento que tenga **Caso #**, da clic en **Ver caso**.",
+        "Se abre el caso completo en una ventana, donde puedes revisarlo y gestionarlo como siempre.",
+        "Desde esa ventana, **Ver evento relacionado** te devuelve al detalle del evento."
+      ],
+      "nota": "Las citas de un caso se agendan desde el propio caso, no desde este formulario. Al agendarla, el caso queda en proceso, su estado administrativo pasa a «Por inspeccionar», se deja registro en el historial del caso y se avisa al solicitante. Un caso cerrado no recibe citas."
+    }
+  ],
+  "consejos": [
+    "Antes de guardar, mira siempre el panel **Disponibilidad en vivo** para no cruzar dos compromisos.",
+    "Marca tus eventos como realizados el mismo día: así evitas el aviso de eventos vencidos al crear nuevos.",
+    "Usa la vista **Semana** para planear: puedes crear arrastrando sobre las horas y mover eventos arrastrándolos.",
+    "Si no ves un evento que sabes que existe, revisa que esté marcada la casilla **Realizados** y que el filtro de categoría esté en **Todas las categorías**.",
+    "Usa recordatorios para llamadas y seguimientos cortos, y eventos para lo que ocupa una franja de tiempo."
+  ],
+  "avisos": [
+    "Al crear un evento se envía un solo correo: el funcionario responsable es el destinatario y van en copia quien lo creó y las personas configuradas en **Notificar a** de la categoría.",
+    "Cuando se crean varias fechas de una vez, cada funcionario recibe un correo con la lista de fechas en lugar de un correo por evento.",
+    "Al trasladar un evento se envía un correo de «Evento trasladado» a las mismas personas, y al marcarlo como realizado uno de «Evento finalizado».",
+    "Si el evento es una cita ligada a un caso, al agendarla o reprogramarla también se avisa al solicitante del caso por correo y WhatsApp, con acceso para consultar el caso; y al funcionario se le avisa de la cita por WhatsApp.",
+    "Los recordatorios avisan al responsable por WhatsApp con la anticipación elegida.",
+    "Errores frecuentes: «No puedes seleccionar una fecha pasada.», «La hora de inicio debe estar entre las 8:00 a. m. y las 9:00 p. m.», «La hora de finalización no puede ser menor que la hora de inicio.», «Selecciona una ubicación.», «Selecciona al menos un funcionario.», «Debes seleccionar una fecha fin para la recurrencia.» y «Selecciona al menos un día de la semana.».",
+    "Bloqueo por vencidos: si el funcionario asignado tiene eventos que terminaron hace más de 2 días sin marcarse como realizados, el sistema lo advierte antes de crear y registra el intento.",
+    "No hay sincronización con Google Calendar: lo que agendes aquí solo se ve en el panel."
+  ],
+  "relacionados": ["ini", "team", "due", "detalle-caso", "configuracion", "abiertos"]
+}

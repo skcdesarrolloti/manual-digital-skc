@@ -1,0 +1,93 @@
+{
+  "titulo": "Simulador de ingreso neto",
+  "icono": "savings",
+  "ruta": "Menú › Herramientas › Simulador de ingreso neto",
+  "url": "?tab=simulador_ingreso_neto",
+  "resumen": "Calcula cuánto le queda al propietario cada mes después de descontar la comisión, la garantía y los seguros, con las tarifas vigentes de SuCasa. Con ese ingreso muestra hasta cuánto tendría de **crédito preaprobado** para ponerse al día con servicios públicos, administración, reparaciones u otros gastos. Genera un PDF y un mensaje de WhatsApp para el propietario.",
+  "quien": "Funcionarios con permiso para la herramienta **Simulador de ingreso neto** (por ejemplo, el área comercial o quien atiende propietarios).",
+  "pantalla": [
+    {
+      "titulo": "1. Propietario",
+      "texto": "Dos botones: **Registrado en SuCasa** y **Aún no registrado**. Con el primero aparece el campo **Cédula o NIT del propietario** y el botón **Buscar**, que carga sus inmuebles. Con el segundo aparecen los campos obligatorios **Nombre completo**, **Cédula o NIT**, **Celular** y **Correo**, para simular a alguien que todavía no es cliente."
+    },
+    {
+      "titulo": "2. Ingreso neto por inmueble",
+      "texto": "Una tarjeta por cada inmueble. Cada tarjeta tiene **Canon mensual**, **Duración del contrato**, **Administración**, **Tasa de comisión** (% + IVA), **Tipo de garantía** (con aseguradora, póliza Berkley o póliza Seguros Mundial), **Aseguradora**, los interruptores **Aplicar garantía inmobiliaria**, **Incluir seguro de servicios públicos** y **El canon lleva IVA**, la **Forma de pago del seguro** (1 pago de contado o hasta 12 cuotas) y **Otros descuentos**. Debajo se ve el desglose de cada descuento, el desplegable **Lo que recibe mes a mes** y el **Ingreso neto mensual** de ese inmueble. El botón **Agregar inmueble** suma otra tarjeta y la X de cada tarjeta la quita."
+    },
+    {
+      "titulo": "3. Lo que puede resolver con su crédito preaprobado",
+      "texto": "Pregunta si el propietario necesita ponerse al día con algo. Con **Sí, necesita** aparecen cuatro casillas para escribir cuánto necesita: **Servicios públicos**, **Cuotas de administración**, **Reparaciones y mantenimiento** y **Libre inversión**. El simulador dice si el crédito preaprobado lo cubre todo o solo una parte. Con **No por ahora** se ocultan. También está el campo **Observaciones para el propietario**, que sale en el PDF."
+    },
+    {
+      "titulo": "Resumen (panel lateral)",
+      "texto": "Muestra en grande el **Ingreso neto mensual del propietario** (canon menos descuentos) y el **Crédito preaprobado hasta**. Debajo: **Inmuebles**, **Canon mensual**, **Descuentos promedio / mes** y **Plazo máximo estimado**. Tiene los botones **Ver PDF para el propietario** y **Copiar mensaje para WhatsApp**, y el aviso de que son valores de referencia."
+    },
+    {
+      "titulo": "Vista previa del PDF",
+      "texto": "Ventana que muestra el documento antes de descargarlo, con los botones **Cerrar** y **Descargar PDF**."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo simular a un propietario que ya tiene contratos",
+      "pasos": [
+        "Entra por **Menú › Herramientas › Simulador de ingreso neto**.",
+        "Deja seleccionado **Registrado en SuCasa**.",
+        "Escribe la **Cédula o NIT del propietario** (mínimo 4 caracteres) y da clic en **Buscar**.",
+        "Espera a que carguen sus inmuebles. Los contratos entregados llegan con su canon, la comisión de su mandato y sus coberturas.",
+        "Revisa cada tarjeta. Si un contrato está **por entregar**, escribe su canon y su administración para simularlo.",
+        "Si aparece un inmueble registrado sin contrato y no está en arriendo, quítalo con la X.",
+        "Mira el resultado en el panel de resumen."
+      ],
+      "nota": "Si el propietario ya tiene créditos aprobados vigentes, el simulador lo avisa: el crédito disponible real será menor, porque el analista descuenta su saldo."
+    },
+    {
+      "titulo": "Cómo simular a un propietario que aún no es cliente",
+      "pasos": [
+        "Da clic en **Aún no registrado**.",
+        "Escribe **Nombre completo**, **Cédula o NIT**, **Celular** y **Correo**. Son obligatorios y aparecen en el PDF.",
+        "Da clic en **Agregar inmueble**.",
+        "Escribe el **Canon mensual**, elige la **Duración del contrato** y, si aplica, la **Administración**.",
+        "Ajusta la **Tasa de comisión** y elige el **Tipo de garantía** y la **Aseguradora**.",
+        "Activa o desactiva **Aplicar garantía inmobiliaria**, **Incluir seguro de servicios públicos** y **El canon lleva IVA** según el caso.",
+        "Si la póliza se paga en varias cuotas, elígelo en **Forma de pago del seguro**.",
+        "Repite con **Agregar inmueble** por cada inmueble adicional."
+      ],
+      "nota": "La póliza se descuenta solo en los meses de sus cuotas, por eso el ingreso neto mensual es el promedio de 12 meses. Abre **Lo que recibe mes a mes** para ver cuánto recibe en cada mes."
+    },
+    {
+      "titulo": "Cómo mostrar lo que el crédito preaprobado le resuelve",
+      "pasos": [
+        "En el paso 3 pregúntale al propietario si tiene algo pendiente con su inmueble.",
+        "Si dice que sí, da clic en **Sí, necesita**.",
+        "Escribe cuánto necesita en cada casilla (servicios públicos, administración, reparaciones o libre inversión).",
+        "Lee el mensaje que aparece: indica si el crédito preaprobado cubre todo y cuánto le queda, o qué parte cubre.",
+        "Si quieres dejarle una aclaración, escríbela en **Observaciones para el propietario**."
+      ]
+    },
+    {
+      "titulo": "Cómo entregar la simulación (PDF o WhatsApp)",
+      "pasos": [
+        "Verifica que haya al menos un inmueble con su canon.",
+        "Da clic en **Ver PDF para el propietario**. Se abre la **Vista previa del PDF**.",
+        "Si está bien, da clic en **Descargar PDF**; si no, da clic en **Cerrar** y corrige.",
+        "Para enviarlo por chat, da clic en **Copiar mensaje para WhatsApp** y pégalo en la conversación con el propietario. El botón cambia a «Mensaje copiado»."
+      ],
+      "nota": "El simulador no envía nada por sí solo ni registra una solicitud. Para pedir el crédito usa el botón **Solicitud de crédito** de la barra superior."
+    }
+  ],
+  "consejos": [
+    "Recuérdale al propietario que el crédito preaprobado es un valor de referencia: queda sujeto a estudio, verificación y aprobación.",
+    "El **Plazo máximo estimado** depende de la duración del contrato: revisa que esté bien en cada inmueble.",
+    "Si un inmueble no tiene póliza de servicios públicos, el simulador avisa que ese contrato no cumple las condiciones para la aprobación del crédito.",
+    "Los contratos descuentan como mínimo un porcentaje del canon; si los descuentos calculados son menores, verás la línea **Ajuste al descuento mínimo**."
+  ],
+  "avisos": [
+    "«Escribe la cédula o el NIT (mínimo 4 caracteres)» si buscas con muy pocos números.",
+    "«No encontramos a este propietario…» cuando no tiene contratos Entregado o Por entregar ni está registrado: usa **Aún no registrado** o agrega un inmueble para simularlo.",
+    "«Agrega al menos un inmueble con su canon», «Escribe el canon del inmueble…» o «El ingreso neto es $0: revisa el canon y los descuentos» al intentar generar el PDF sin datos completos.",
+    "«El correo del propietario no es válido» o el aviso de dato obligatorio si faltan los datos de un propietario no registrado.",
+    "«No se pudo generar el PDF» si falla el documento; inténtalo de nuevo."
+  ],
+  "relacionados": ["simulador-credito", "solicitud-credito", "credito-propietario"]
+}

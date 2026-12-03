@@ -1,0 +1,180 @@
+{
+  "titulo": "Estudio de aseguradora (desde la tarea)",
+  "icono": "verified_user",
+  "ruta": "Ventana de la tarea › Gestión operativa › Estudio de aseguradora",
+  "url": "",
+  "resumen": "Es la ventana donde registras el estudio que se envió a la aseguradora para un cliente que quiere arrendar, anotas la respuesta (aplazado, aprobado, rechazado o desistido) y, si el negocio se cae después de aprobado, lo desistes. Al aprobar, el sistema crea solo el caso de entrega del inmueble y el contrato por entregar. El cliente recibe cada novedad por correo y WhatsApp.",
+  "quien": "Consultores comerciales. Para registrar y editar necesitas el permiso “Estudios de aseguradora: crear y editar desde una tarea”; para responder, “Estudios de aseguradora: registrar la respuesta”; y para desistir, “Estudios de aseguradora: desistir el negocio de un estudio aprobado”. Si te falta alguno, pídelo a un administrador.",
+  "pantalla": [
+    {
+      "titulo": "Dónde está en el flujo del negocio",
+      "texto": "El negocio de arriendo avanza en este orden: 1) **Tarea** del cliente (llega por una llamada o una precaptación). 2) **Cotización** de inmuebles desde la tarea. 3) **Estudio de aseguradora** (esta ventana). 4) **Contrato de mandato** con el propietario. 5) **Hoja de cierre** del negocio, que debe quedar aprobada. 6) Envío del mandato a **firma digital**. Cada paso habilita el botón del siguiente dentro de la tarea."
+    },
+    {
+      "titulo": "Cuándo aparece el botón",
+      "texto": "El botón **Estudio de aseguradora** sale en Gestión operativa de las tareas de tema Arriendo o Arriendo o venta que ya tienen al menos una cotización, y en cualquier tarea que ya tenga estudios. Cuando la tarea tiene estudios, el botón muestra la cantidad en un círculo amarillo."
+    },
+    {
+      "titulo": "Encabezado de la ventana",
+      "texto": "Muestra el número y asunto de la tarea y el título “Estudios de aseguradora”. **Volver a la tarea** regresa al detalle de la tarea y la X cierra la ventana. Después de cada acción aparece arriba, en verde, un mensaje que resume lo que pasó y por qué medio se le avisó al cliente."
+    },
+    {
+      "titulo": "Tarjeta de cada estudio",
+      "texto": "Cada estudio de la tarea aparece como una tarjeta con su número, aseguradora y estado. Debajo: **Solicitud**, **Valor**, **Registrado** (fecha y quién), **Cliente**, **Caso de entrega** (cuando ya existe) e **Inmueble** (el código abre la ficha interna). Si el estudio tiene documentos, se listan y cada uno se abre en una ventana dentro del panel. Si está aplazado, se lee en un recuadro lo que **Falta**."
+    },
+    {
+      "titulo": "Botones de la tarjeta",
+      "texto": "**Ver estudio**: abre la vista completa del estudio. **Copiar enlace del cliente**: copia el enlace de seguimiento. **Registrar respuesta**: solo mientras está en “Esperando respuesta” o “Aplazado”. **Editar**: en todos los estados salvo los desistidos. **Desistir negocio**: solo en un estudio aprobado con caso de entrega y sin entregar. Cada botón despliega su formulario dentro de la misma tarjeta; **Cancelar** lo oculta."
+    },
+    {
+      "titulo": "Formulario Nuevo estudio",
+      "texto": "Está al lado derecho. Campos: **Aseguradora** (lista), **Número de solicitud**, **Valor del canon**, **Cliente**, **Correo del cliente** y **Celular (WhatsApp)**. Los datos del cliente vienen de la tarea y los puedes corregir. Son obligatorios la aseguradora, la solicitud, el valor, el nombre y al menos el correo o el celular. El botón es **Registrar estudio**."
+    },
+    {
+      "titulo": "Formulario de respuesta",
+      "texto": "En **Respuesta de la aseguradora** eliges **Aplazado**, **Aprobado**, **Rechazado** o **Desistido** (si el estudio está aplazado también sale “Esperando respuesta (se completaron los documentos)”). Según lo que elijas aparecen campos distintos: lo que falta, el motivo, la observación para el cliente, la pregunta **¿Cerrar la tarea?** o los cuatro pasos de la aprobación. El botón final es **Guardar respuesta y avisar al cliente**."
+    },
+    {
+      "titulo": "Pasos de la aprobación",
+      "texto": "Al elegir Aprobado aparecen cuatro pasos numerados: **1. Inmueble** (cuál se entrega), **2. Llaves y servicios** (dónde están las llaves y qué servicios tiene), **3. Documentos** (asegurable, recibos y documento del arrendatario) y **4. Confirmar** (resumen con enlaces **Cambiar** para volver a cualquier paso). Avanzas con **Siguiente** y retrocedes con **Anterior**; el botón de guardar solo aparece en el último paso."
+    },
+    {
+      "titulo": "Página que ve el cliente",
+      "texto": "El enlace del cliente abre una página sin iniciar sesión: saludo con su nombre, el estado explicado en palabras sencillas, lo que se necesita si está aplazado, el motivo si no continuó, el avance (enviado a la aseguradora, respuesta, entrega del inmueble), los datos del estudio, el inmueble con enlace a su ficha y la tarjeta de su consultor/a con botón **Escribir por WhatsApp**. El cliente solo consulta: no puede subir documentos en esa página; los envía a su consultor/a. No muestra llaves, propietario ni datos internos. El enlace vence al año."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo registrar un estudio nuevo",
+      "pasos": [
+        "Abre la tarea del cliente (debe ser de Arriendo o Arriendo o venta y tener una cotización).",
+        "En Gestión operativa, da clic en **Estudio de aseguradora**.",
+        "En **Nuevo estudio**, elige la **Aseguradora**.",
+        "Escribe el **Número de solicitud** que te dio la aseguradora y el **Valor del canon**.",
+        "Revisa el nombre, el correo y el celular del cliente.",
+        "Da clic en **Registrar estudio**.",
+        "El sistema confirma “Estudio #… creado” y te dice si se le avisó al cliente por correo, por WhatsApp o por ambos."
+      ],
+      "nota": "La tarea pasa a estado “En estudio”. No se puede registrar dos veces la misma solicitud de la misma aseguradora en una tarea: el sistema te avisa cuál estudio ya la tiene."
+    },
+    {
+      "titulo": "Cómo registrar que la aseguradora aplazó el estudio",
+      "pasos": [
+        "En la tarjeta del estudio, da clic en **Registrar respuesta**.",
+        "Elige **Aplazado**.",
+        "En **Información o documentación faltante** escribe todo lo que pide la aseguradora (es obligatorio).",
+        "Da clic en **Guardar respuesta y avisar al cliente**."
+      ],
+      "nota": "Al cliente le llega exactamente lo que escribiste en lo que falta. La tarea sigue abierta en “En estudio”; no se posterga."
+    },
+    {
+      "titulo": "Cómo reactivar un estudio aplazado cuando el cliente completó los documentos",
+      "pasos": [
+        "En la tarjeta del estudio aplazado, da clic en **Registrar respuesta**.",
+        "Elige **Esperando respuesta (se completaron los documentos)**.",
+        "Da clic en **Guardar respuesta y avisar al cliente**."
+      ],
+      "nota": "El cliente recibe el aviso de que la aseguradora continúa el estudio. Si lo que cambió fue el texto de lo que falta, usa **Editar**."
+    },
+    {
+      "titulo": "Cómo aprobar un estudio (crea el caso de entrega y el contrato por entregar)",
+      "pasos": [
+        "Da clic en **Registrar respuesta** y elige **Aprobado**.",
+        "Paso 1 · Inmueble: elige el inmueble que se entrega. De entrada salen los cotizados en la tarea; cambia **Mostrar** a “Todos los públicos o en borrador” o escribe en **Buscar** (código, dirección, barrio, conjunto o propietario) para elegir otro. Da clic sobre el inmueble y luego en **Siguiente**.",
+        "Paso 2 · Llaves y servicios: escribe **Dónde están las llaves**, **Quién las tiene**, su teléfono y la **Fecha posible de entrega**. Completa los cuatro datos: aunque la pantalla los presenta como opcionales, al guardar el sistema los exige (el teléfono debe tener al menos 7 dígitos). Los servicios públicos se marcan solos con los del inmueble; corrígelos si hace falta. **Siguiente**.",
+        "Paso 3 · Documentos: sube el **Asegurable** (un PDF), los **Recibos de servicios públicos** (PDF, JPG o PNG, hasta 6) y el **Documento del arrendatario** (PDF, JPG o PNG, hasta 4). Los tres son obligatorios. Puedes elegir archivos en varias veces y quitar uno con el ícono de la papelera. **Siguiente**.",
+        "Paso 4 · Confirmar: revisa el resumen. Usa **Cambiar** para corregir cualquier dato.",
+        "Da clic en **Guardar respuesta y avisar al cliente** y espera mientras se suben los documentos.",
+        "El sistema confirma el número del caso de entrega, a quién se le asignó y el número del contrato por entregar."
+      ],
+      "nota": "Solo se pueden entregar inmuebles en estado Público o En borrador y que tengan propietario registrado. Si falta el responsable de las entregas, un administrador debe elegirlo en Configuración › Actividades comerciales › Estudios."
+    },
+    {
+      "titulo": "Cómo registrar un estudio rechazado",
+      "pasos": [
+        "Da clic en **Registrar respuesta** y elige **Rechazado**.",
+        "Si quieres, escribe una **Observación para el cliente** (si la dejas vacía, se le dice que su consultor/a le indicará las alternativas).",
+        "En **¿Cerrar la tarea?** elige **No, dejarla abierta** (la tarea queda en “Mostrando” para registrar otro estudio) o **Sí, cerrar la tarea**.",
+        "Da clic en **Guardar respuesta y avisar al cliente**."
+      ],
+      "nota": "La pregunta de cerrar la tarea es obligatoria y no viene marcada: el cliente puede hacer otro estudio con la misma u otra aseguradora."
+    },
+    {
+      "titulo": "Cómo desistir un estudio que aún no tiene respuesta",
+      "pasos": [
+        "Da clic en **Registrar respuesta** y elige **Desistido**.",
+        "Elige la **Razón de desistir** (obligatoria) y, si quieres, una **Observación para el cliente**.",
+        "Responde **¿Cerrar la tarea?**",
+        "Da clic en **Guardar respuesta y avisar al cliente**."
+      ],
+      "nota": "Un estudio desistido ya no se puede editar ni volver a responder."
+    },
+    {
+      "titulo": "Cómo editar un estudio",
+      "pasos": [
+        "En la tarjeta del estudio, da clic en **Editar**.",
+        "Corrige la aseguradora, el número de solicitud, el valor del canon o los datos del cliente.",
+        "Si está aplazado, puedes actualizar el texto de lo que falta.",
+        "Da clic en **Guardar cambios**."
+      ],
+      "nota": "Si el estudio ya tiene caso de entrega y contrato, también se les corrige la aseguradora y la solicitud. El mensaje de confirmación enumera lo que cambió."
+    },
+    {
+      "titulo": "Cómo agregar o quitar documentos de un estudio aprobado",
+      "pasos": [
+        "En la tarjeta del estudio aprobado, da clic en **Editar**.",
+        "En **Documentos actuales**, marca **Quitar** en los que sobran.",
+        "En **Agregar documentos**, elige los archivos nuevos en el tipo que corresponda.",
+        "Da clic en **Guardar cambios**."
+      ],
+      "nota": "Se respeta el máximo de cada tipo (1 asegurable, 6 recibos, 4 documentos del arrendatario): para reemplazar el asegurable, quita primero el anterior. Los documentos solo se suben cuando el estudio está aprobado."
+    },
+    {
+      "titulo": "Cómo ver los documentos del estudio",
+      "pasos": [
+        "En la tarjeta del estudio, busca la lista **Documentos**.",
+        "Da clic en el documento: se abre en una ventana dentro del panel, sin salir de la tarea.",
+        "Cierra con la X o con Esc."
+      ],
+      "nota": "El equipo de entregas ve los mismos documentos desde el caso de entrega, con el botón de ver documentos del panel inmobiliario."
+    },
+    {
+      "titulo": "Cómo desistir el negocio de un estudio aprobado",
+      "pasos": [
+        "En la tarjeta del estudio aprobado, da clic en **Desistir negocio**.",
+        "Lee la advertencia de lo que va a pasar.",
+        "Elige el **Motivo** y, si quieres, escribe una **Observación**.",
+        "Marca “Entiendo que esta acción no se puede deshacer desde el panel.”",
+        "Da clic en **Desistir negocio**."
+      ],
+      "nota": "Resultado: el contrato sin número queda desistido, el inmueble vuelve a “En borrador”, el caso de entrega se cierra como desistido y la tarea queda desistida. Si eliges el motivo **Cambio de inmueble**, el estudio vuelve a “Esperando respuesta” y la tarea a “En estudio” para aprobarlo con otro inmueble."
+    },
+    {
+      "titulo": "Cómo continuar con el contrato de mandato",
+      "pasos": [
+        "Cuando el estudio quede aprobado, da clic en **Volver a la tarea**.",
+        "En Gestión operativa aparece el botón **Contrato de mandato**: da clic para crear el mandato con el propietario.",
+        "Cuando la tarea tenga mandato, aparecerá también el botón **Hoja de cierre**."
+      ]
+    }
+  ],
+  "consejos": [
+    "Cotiza primero: sin una cotización en la tarea, el botón del estudio no aparece.",
+    "Antes de aprobar, verifica que el inmueble tenga propietario registrado y esté Público o En borrador; así no pierdes los documentos que ya elegiste.",
+    "En “Lo que falta” escribe como le hablarías al cliente: ese texto le llega tal cual por correo y WhatsApp y lo ve en su página de seguimiento.",
+    "Deja la tarea abierta al rechazar o desistir si el cliente va a intentar con otra aseguradora u otro inmueble: al registrar el nuevo estudio vuelve a “En estudio”.",
+    "La tecla Enter en un paso intermedio de la aprobación avanza al siguiente paso; no guarda."
+  ],
+  "avisos": [
+    "Al registrar el estudio: el cliente recibe correo y WhatsApp con el enlace para seguir su estudio; quien lo registró y las personas configuradas en Notificaciones internas para “estudio enviado” reciben correo.",
+    "En cada respuesta (aplazado, de nuevo en estudio, aprobado, rechazado o desistido): el cliente recibe correo y WhatsApp con el estado y el detalle; quien hizo el estudio y las personas configuradas en Notificaciones internas reciben correo y WhatsApp con enlace a la tarea. Quien registra la respuesta no recibe el WhatsApp de su propia acción.",
+    "Al aprobar, además: el responsable de las entregas recibe por correo y WhatsApp su caso nuevo “Revisión antes de la ocupación” (prioridad urgente), y el propietario recibe un correo avisándole que el futuro arrendatario fue aprobado (salvo que tenga bloqueado el correo en su ficha). El inmueble queda “En proceso de cierre” y la tarea en “Aprobado”.",
+    "Al desistir el negocio: reciben aviso quien hizo el estudio, el responsable de la entrega, el consultor/a del inmueble y las personas configuradas en Notificaciones internas. La hoja de cierre, si existe, pasa sola a Desistida.",
+    "“No se le pudo avisar al cliente: revisa su correo y su celular.”: el estudio sí se guardó, pero ningún canal funcionó; corrige los datos con **Editar** y comparte el enlace con **Copiar enlace del cliente**.",
+    "“Escribe dónde están las llaves.”, “Escribe quién tiene las llaves.”, “Escribe el teléfono de quien tiene las llaves.” o “Elige la fecha posible de entrega.”: al aprobar faltó un dato del paso 2; vuelve a ese paso, complétalo y guarda de nuevo.",
+    "“El estudio #… ya fue respondido”: un estudio aprobado, rechazado o desistido no se vuelve a responder; así se evita crear otro caso de entrega y otro contrato.",
+    "“El contrato #… ya se creó: desístelo desde Contratos de arrendamiento del panel inmobiliario”: si el contrato ya tiene número, el negocio no se desiste aquí sino en el panel inmobiliario.",
+    "“Estudio de aseguradora no aplica a las tareas de …”: la herramienta solo funciona en tareas de Arriendo o Arriendo o venta."
+  ],
+  "relacionados": ["estudios", "detalle-tarea", "cotizar-inmuebles", "cotizaciones", "mandato", "mandatos", "hoja-cierre", "ficha-inmueble", "configuracion"]
+}

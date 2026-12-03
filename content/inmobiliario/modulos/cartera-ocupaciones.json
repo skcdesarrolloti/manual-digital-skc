@@ -1,0 +1,69 @@
+{
+  "titulo": "Ocupaciones",
+  "icono": "login",
+  "ruta": "Menú › Actividades de Cartera › Ocupaciones",
+  "url": "?tab=cartera_ocupaciones",
+  "resumen": "Lista los contratos nuevos: los inmuebles que se entregaron al arrendatario en el periodo que elijas. Se cuentan por la fecha de entrega (o por el inicio del contrato si no tiene fecha de entrega). A cartera le sirve para saber qué contratos empiezan a facturar y para verificar que sus datos coincidan con SIMI.",
+  "quien": "El área de cartera y quien tenga el permiso de la vista **Ocupaciones** de Actividades de Cartera.",
+  "pantalla": [
+    {
+      "titulo": "Encabezado",
+      "texto": "Título **Ocupaciones**, la explicación de qué se cuenta, la hora de los datos y los botones **Exportar Excel** y **Actualizar** (vuelve a consultar los contratos). Debajo están los botones para pasar a las otras vistas de contratos a las que tengas permiso."
+    },
+    {
+      "titulo": "Tarjetas de resumen",
+      "texto": "**Total ocupaciones** del periodo, **Canon promedio**, **Vivienda** (cantidad y porcentaje del total), **Canon promedio vivienda**, **Comercio** y **Canon promedio comercio**."
+    },
+    {
+      "titulo": "Filtros",
+      "texto": "**Año**, **Mes** (se activa cuando eliges un año), **Funcionario**, **Tipo de inmueble**, **Destinación**, **Estado actual** (Entregado, Por recibir o Recibido, es decir, si el arrendatario sigue o ya salió), **Arrendatario**, **Inmueble** (código o dirección) y **Contrato**. Los filtros se aplican solos al cambiar. Los que están activos aparecen como etiquetas que puedes quitar con la X; **Limpiar filtros** los borra todos."
+    },
+    {
+      "titulo": "Detalle de ocupaciones",
+      "texto": "Tabla con **Fecha entrega**, **Contrato**, **Inmueble**, **Dirección**, **Arrendatario**, **Tipo**, **Destinación**, **Funcionario**, **Duración**, **Días de gracia**, **% Derechos**, **% Admin.**, **Canon**, **Administración**, **Total**, **Estado actual**, **Estado SIMI** y **Observaciones SIMI**. Al final hay una fila de totales y la paginación. Encima de la tabla están el filtro **Auditoría SIMI** (todas, Correcto, Incorrecto, Sin auditar) y el botón **Informe SIMI**."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo consultar las ocupaciones de un mes",
+      "pasos": [
+        "Entra por **Menú › Actividades de Cartera › Ocupaciones**.",
+        "En **Año** elige el año y en **Mes** el mes que necesitas.",
+        "Si quieres, acota por **Funcionario**, **Tipo de inmueble**, **Destinación** o **Estado actual**, o escribe el arrendatario, el inmueble o el contrato.",
+        "Lee las tarjetas de resumen y baja a **Detalle de ocupaciones** para ver contrato por contrato.",
+        "Usa **Anterior** y **Siguiente** para pasar de página."
+      ],
+      "nota": "Si un contrato no tiene fecha de entrega ni de inicio, no se cuenta; la pantalla muestra un aviso con los contratos en esa situación."
+    },
+    {
+      "titulo": "Cómo auditar un contrato contra SIMI",
+      "pasos": [
+        "En la columna **Estado SIMI** de la fila, da clic en el botón (dice **Sin auditar**, **Correcto** o **Incorrecto**).",
+        "En la ventana **Auditoría SIMI** elige **Correcto** o **Incorrecto**.",
+        "Si algún dato del contrato no coincide con SIMI o con el contrato firmado, corrígelo en **Condiciones del contrato** (canon, administración, duración, % derechos, % administración, días de gracia).",
+        "Escribe en **Observaciones** qué revisaste o qué se debe corregir en SIMI.",
+        "Da clic en **Guardar auditoría**."
+      ],
+      "nota": "Queda registrado en el historial del inmueble y del contrato, con el valor anterior de lo que hayas corregido."
+    },
+    {
+      "titulo": "Cómo exportar a Excel",
+      "pasos": [
+        "Deja puestos los filtros del periodo que quieres descargar.",
+        "Da clic en **Exportar Excel** para bajar el listado que estás viendo.",
+        "Para un archivo solo con contrato, inmueble, estado SIMI y observaciones, da clic en **Informe SIMI**: las filas salen en verde o rojo según la auditoría."
+      ]
+    }
+  ],
+  "consejos": [
+    "Usa el filtro **Auditoría SIMI › Sin auditar** para ver lo que te falta revisar del mes.",
+    "Sin año elegido se muestra el histórico completo y el filtro de mes queda apagado.",
+    "Si los datos se ven desactualizados, da clic en **Actualizar**."
+  ],
+  "avisos": [
+    "No envía correos ni WhatsApp. La auditoría SIMI deja registro en el historial del inmueble y del contrato.",
+    "Si no eliges estado al auditar verás «Selecciona Correcto o Incorrecto».",
+    "Si falla la consulta verás «No se pudieron cargar los contratos»; intenta con **Actualizar**."
+  ],
+  "relacionados": ["cartera-desocupaciones", "metricas-por-terminar", "metricas-aumentos", "ocupaciones", "ocupaciones-vs-desocupaciones", "contratos-arrendamiento", "historial-inmueble"]
+}

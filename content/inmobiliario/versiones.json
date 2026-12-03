@@ -1,0 +1,290 @@
+[
+  {
+    "fecha": "2026-12-02",
+    "cambios": [
+      {"tipo": "nuevo", "modulo": "detalle-caso", "titulo": "Cotización adicional o reemplazo", "texto": "Al añadir una cotización a un caso que ya tiene una activa, ahora eliges entre agregarla como adicional (la anterior queda intacta) o reemplazar la anterior. Antes la anterior siempre se desaprobaba."},
+      {"tipo": "mejora", "modulo": "preventivas-pendientes", "titulo": "Crear caso preventivo sin salir del panel", "texto": "El botón para crear el caso desde las preventivas pendientes usa el formulario interno del panel; ya no te lleva a otra página."}
+    ]
+  },
+  {
+    "fecha": "2026-12-01",
+    "cambios": [
+      {"tipo": "mejora", "modulo": "contratos-arrendamiento", "titulo": "Errores claros al enviar anexos", "texto": "Si el formulario de envío de anexos no pasa la validación, ahora dice exactamente qué campo falla y por qué."},
+      {"tipo": "nuevo", "modulo": "configuracion", "titulo": "Categorías del calendario por panel", "texto": "Cada categoría del calendario indica si es del panel inmobiliario, del comercial o de ambos. En este panel solo se usan las de inmobiliario y las de ambos."},
+      {"tipo": "correccion", "modulo": "mine", "titulo": "Avisos de citas solo del panel inmobiliario", "texto": "Las citas de tareas del panel comercial ya no generan el aviso «Cita agendada · Caso» de este panel."}
+    ]
+  },
+  {
+    "fecha": "2026-11-28",
+    "cambios": [
+      {"tipo": "correccion", "modulo": "contratos-arrendamiento", "titulo": "Acta de entrega con inventarios adicionales", "texto": "El sistema ya no marca como faltante el acta de entrega cuando el contrato tiene inventarios adicionales."}
+    ]
+  },
+  {
+    "fecha": "2026-11-27",
+    "cambios": [
+      {"tipo": "nuevo", "modulo": "cotizaciones-mantenimiento", "titulo": "Respuesta del destinatario a la vista", "texto": "La vista de la cotización muestra lo que respondió el destinatario: estado, fecha, motivo, financiación y observación."},
+      {"tipo": "mejora", "modulo": "mine", "titulo": "Un solo correo por aviso del calendario", "texto": "Cada aviso del calendario sale como un único correo, con los demás funcionarios en copia."}
+    ]
+  },
+  {
+    "fecha": "2026-11-26",
+    "cambios": [
+      {"tipo": "nuevo", "modulo": "configuracion", "titulo": "Categorías del calendario configurables", "texto": "Desde Configuración puedes crear y editar las categorías del calendario y definir a quién se avisa cuando se agenda en cada una."},
+      {"tipo": "mejora", "modulo": "preventivas-pendientes", "titulo": "Caso preventivo más limpio", "texto": "Al abrir un caso desde Revisión Preventiva se oculta la lista de casos y quedan a la mano los botones de las acciones del caso."},
+      {"tipo": "mejora", "modulo": "detalle-caso", "titulo": "Correos en copia que se recuerdan", "texto": "Los correos adicionales que pones en copia al responder quedan guardados en el caso y se te ofrecen de nuevo en la siguiente respuesta."}
+    ]
+  },
+  {
+    "fecha": "2026-11-25",
+    "cambios": [
+      {"tipo": "correccion", "modulo": "herramienta-pse", "titulo": "Herramientas sin permiso de métricas", "texto": "Las herramientas ya se abren aunque tu cargo no tenga permisos de métricas."},
+      {"tipo": "mejora", "modulo": "contratos-arrendamiento", "titulo": "Copia al funcionario en los avisos", "texto": "El funcionario recibe copia del correo de aviso al arrendatario y de la carta a la copropiedad."}
+    ]
+  },
+  {
+    "fecha": "2026-11-24",
+    "cambios": [
+      {"tipo": "nuevo", "modulo": "formulario-inventario", "titulo": "Sugerencias aprendidas en el inventario", "texto": "El inventario sugiere observaciones, valores y mobiliario ya usados antes para cada elemento y espacio, en una lista que se abre al tocar el campo."},
+      {"tipo": "nuevo", "modulo": "formulario-inventario", "titulo": "Mobiliario por espacio y «Todo en Bueno»", "texto": "En inventarios amoblados el mobiliario aparece dentro de la pestaña de cada espacio, y el bloque de mobiliario también tiene el botón «Todo en Bueno»."},
+      {"tipo": "mejora", "modulo": "formulario-inventario", "titulo": "Dictado por voz directo a la tabla", "texto": "Puedes llenar la tabla del inventario dictando; una animación indica que el sistema está escuchando."},
+      {"tipo": "mejora", "modulo": "formulario-inventario", "titulo": "Formulario adaptado a celular y tableta", "texto": "Los formularios de inventario y de revisión antes de la ocupación se rediseñaron para verse bien en computador, tableta y celular."},
+      {"tipo": "nuevo", "modulo": "inventarios-entrega", "titulo": "Botón «Copiar vínculo»", "texto": "Los inventarios y las revisiones antes de la ocupación tienen un botón para copiar su vínculo y compartirlo."},
+      {"tipo": "mejora", "modulo": "formulario-inventario", "titulo": "Registro fotográfico en pestaña nueva", "texto": "El registro fotográfico se abre en una pestaña nueva desde el inventario y desde la revisión antes de la ocupación."},
+      {"tipo": "mejora", "modulo": "formulario-inventario", "titulo": "Firmas de los funcionarios", "texto": "El documento del inventario se firma con el funcionario que lo hizo y muestra las dos firmas de funcionarios."},
+      {"tipo": "nuevo", "modulo": "cotizaciones-mantenimiento", "titulo": "Filtro «Todos / Mi portafolio»", "texto": "Las listas de mantenimiento tienen un filtro para ver todos los registros o solo los de tu portafolio, según el permiso de tu cargo."},
+      {"tipo": "mejora", "modulo": "detalle-caso", "titulo": "«Ver asegurable» abre los documentos del estudio", "texto": "El botón «Ver asegurable» lleva directamente a la página de documentos del estudio comercial."}
+    ]
+  },
+  {
+    "fecha": "2026-11-23",
+    "cambios": [
+      {"tipo": "mejora", "modulo": "cotizaciones-mantenimiento", "titulo": "Responsable de la cotización", "texto": "La cotización muestra como responsable al coordinador que la envía."},
+      {"tipo": "mejora", "modulo": "revisiones-ocupacion", "titulo": "Listas del proceso de entrega rediseñadas", "texto": "Las listas de revisiones e inventarios tienen nuevo diseño y permiten editar las revisiones antes de la ocupación desde allí."},
+      {"tipo": "correccion", "modulo": "revisiones-ocupacion", "titulo": "Ventana «Editar» sin altura", "texto": "Se corrigió la ventana de Editar de las listas de entrega, que se abría sin contenido visible."},
+      {"tipo": "mejora", "modulo": "cotizaciones-mantenimiento", "titulo": "Saldos fuera de la vista del cliente", "texto": "Los saldos de la cotización ya no se muestran al destinatario; solo los ve el personal."},
+      {"tipo": "nuevo", "modulo": "cotizaciones-mantenimiento", "titulo": "Financiación hasta 12 meses con cuotas estimadas", "texto": "El propietario puede pedir financiar la cotización hasta en 12 meses y ve las cuotas estimadas antes de decidir. El personal ve la evaluación del propietario en los formularios de financiación."},
+      {"tipo": "nuevo", "modulo": "simulador-credito", "titulo": "Nueva herramienta: Simulador de crédito", "texto": "En Herramientas hay un simulador de crédito, y todos los formularios que piden meses muestran la simulación de la financiación."},
+      {"tipo": "mejora", "modulo": "actas-satisfaccion", "titulo": "Tablero de actas rediseñado", "texto": "El tablero de Actas de Satisfacción ahora se ve y funciona igual que el de Órdenes de Mantenimiento."},
+      {"tipo": "mejora", "modulo": "ordenes-mantenimiento", "titulo": "Cada quien ve lo suyo", "texto": "Las listas de mantenimiento muestran solo tus registros, salvo que tu cargo tenga permiso para ver los de todos."},
+      {"tipo": "mejora", "modulo": "contratos-arrendamiento", "titulo": "Acciones del contrato simplificadas", "texto": "Cada contrato muestra el siguiente paso recomendado y dos menús, «Ver» y «Más», en lugar de muchos botones."},
+      {"tipo": "nuevo", "modulo": "abiertos", "titulo": "Pestaña propia para servicios públicos", "texto": "Los casos de servicios públicos tienen su propia pestaña en el tablero de casos, con filtro entre solicitudes normales y casos críticos de 72 horas."}
+    ]
+  },
+  {
+    "fecha": "2026-11-22",
+    "cambios": [
+      {"tipo": "mejora", "modulo": "detalle-caso", "titulo": "«Ejecutado por» solo donde aplica", "texto": "El campo «Ejecutado por» aparece únicamente en casos de mantenimiento y en preventivas con cotización."},
+      {"tipo": "nuevo", "modulo": "configuracion", "titulo": "Configuración › Popups y avisos", "texto": "Nueva opción para definir qué popups ve cada cargo, cuándo aparecen y el recordatorio diario. También se corrigieron los popups de vencimientos."},
+      {"tipo": "mejora", "modulo": "mine", "titulo": "Filtros de estado del calendario más claros", "texto": "Se quitaron las etiquetas de alcance del calendario y ahora se explica qué hace cada filtro de estado."},
+      {"tipo": "mejora", "modulo": "mine", "titulo": "Eventos recurrentes sin domingos ni festivos", "texto": "Los eventos que se repiten siempre saltan domingos y festivos."}
+    ]
+  },
+  {
+    "fecha": "2026-11-21",
+    "cambios": [
+      {"tipo": "nuevo", "modulo": "ini", "titulo": "Nueva página de Inicio", "texto": "El panel tiene una página de Inicio con el resumen general, y la pantalla de ingreso estrena diseño."},
+      {"tipo": "mejora", "modulo": "mine", "titulo": "Calendario renovado", "texto": "Mejoraron las vistas del calendario, la creación rápida de eventos, la repetición y el agendamiento de citas de casos."},
+      {"tipo": "mejora", "modulo": "mine", "titulo": "Reglas de horario y permisos del calendario", "texto": "El calendario valida los permisos y las reglas de horario al guardar, y te dice cuáles eventos vencidos te impiden crear uno nuevo."},
+      {"tipo": "mejora", "modulo": "mine", "titulo": "Calendario propio, sin Google Calendar", "texto": "El calendario funciona completamente dentro del panel; se retiró la conexión con Google Calendar."},
+      {"tipo": "mejora", "modulo": "historial-inmueble", "titulo": "Historial inmueble cambió de menú", "texto": "Historial inmueble ahora está en Actividades Administrativas, y se corrigió el selector de funcionario."}
+    ]
+  },
+  {
+    "fecha": "2026-11-20",
+    "cambios": [
+      {"tipo": "mejora", "modulo": "simulador-ingreso-neto", "titulo": "Simulador de ingreso neto más detallado", "texto": "El simulador desglosa los descuentos mensuales, encuentra propietarios registrados aunque no tengan contratos y muestra un indicador mientras se genera el PDF."},
+      {"tipo": "nuevo", "modulo": "contract-termination", "titulo": "Respuesta paso a paso a terminación y no prórroga", "texto": "Las solicitudes de terminación y de no prórroga se responden paso a paso, viendo la carta de solicitud y pudiendo escribir observaciones."},
+      {"tipo": "mejora", "modulo": "contract-termination", "titulo": "Retención del cliente", "texto": "El cliente en retención recibe su propio correo con resumen, y los enlaces de retención llevan a la tarea del panel comercial."},
+      {"tipo": "mejora", "modulo": "detalle-caso", "titulo": "Enlaces de casos unificados", "texto": "Todos los enlaces de casos de correos y WhatsApp abren la vista nueva del caso en lugar de la página antigua."}
+    ]
+  },
+  {
+    "fecha": "2026-11-19",
+    "cambios": [
+      {"tipo": "nuevo", "modulo": "nuevo-caso", "titulo": "Casos para copropiedades", "texto": "Ya puedes crear casos para copropiedades, tengan o no un contrato asociado."},
+      {"tipo": "mejora", "modulo": "nuevo-caso", "titulo": "Textos de búsqueda más claros", "texto": "El paso de búsqueda del formulario cambia su texto según el tipo de búsqueda que elijas."},
+      {"tipo": "mejora", "modulo": "detalle-caso", "titulo": "Adjuntar archivos al responder", "texto": "El formulario de respuesta del caso tiene un selector de archivos más cómodo."}
+    ]
+  },
+  {
+    "fecha": "2026-11-18",
+    "cambios": [
+      {"tipo": "mejora", "modulo": "formulario-hoja-cierre", "titulo": "Políticas visibles en la lista de chequeo", "texto": "Cada ítem de la lista de chequeo de la hoja de cierre muestra sus políticas y su regla."},
+      {"tipo": "nuevo", "modulo": "detalle-caso", "titulo": "El cliente responde desde la vista pública", "texto": "Quien recibe un caso puede ver su historial y responder desde la vista pública; cada respuesta avisa a la otra parte."},
+      {"tipo": "mejora", "modulo": "primeros-pasos", "titulo": "Ingreso desde el enlace del caso", "texto": "Los enlaces individuales de casos que recibe el funcionario lo dejan dentro del panel sin volver a iniciar sesión."},
+      {"tipo": "mejora", "modulo": "mis-tickets", "titulo": "Mis casos solo con categorías útiles", "texto": "En Mis Casos solo aparecen las categorías en las que tienes casos."}
+    ]
+  },
+  {
+    "fecha": "2026-11-17",
+    "cambios": [
+      {"tipo": "nuevo", "modulo": "gestor-organizacional", "titulo": "Gestor organizacional en el panel", "texto": "El Gestor organizacional (políticas, funciones y demás) ahora vive en Actividades contractuales."},
+      {"tipo": "nuevo", "modulo": "menu-usuario", "titulo": "Mis políticas, funciones, actividades y presupuestos", "texto": "El menú del usuario tiene accesos a tus políticas, funciones, actividades y presupuestos; cada uno se abre en su propia ventana."},
+      {"tipo": "nuevo", "modulo": "configuracion", "titulo": "Configuración de la hoja de cierre", "texto": "Se pueden definir las políticas de cada ítem y los archivos obligatorios de la lista de chequeo; las políticas se eligen en una ventana que también permite crearlas y editarlas."},
+      {"tipo": "mejora", "modulo": "formulario-hoja-cierre", "titulo": "Sugerencias y alertas en la lista de chequeo", "texto": "La hoja sugiere el estado de cada ítem según el mandato, avisa cuando se incumple una política y marca de inmediato los documentos en «Cumple» que no tienen archivo."},
+      {"tipo": "nuevo", "modulo": "hojas-cierre", "titulo": "Estado «Desistido»", "texto": "Las hojas de cierre tienen el estado desistido y el negocio se puede desistir desde el panel."},
+      {"tipo": "mejora", "modulo": "formulario-hoja-cierre", "titulo": "Editar una hoja aprobada pide nueva aprobación", "texto": "Si editas una hoja de cierre ya aprobada, vuelve a quedar pendiente de aprobación."}
+    ]
+  },
+  {
+    "fecha": "2026-11-11",
+    "cambios": [
+      {"tipo": "mejora", "modulo": "formulario-inventario", "titulo": "Inventario anterior desde casos de recibo", "texto": "En casos de recibo puedes registrar un inventario anterior cuando el contrato no tiene ninguno."}
+    ]
+  },
+  {
+    "fecha": "2026-11-10",
+    "cambios": [
+      {"tipo": "nuevo", "modulo": "formulario-inventario", "titulo": "Inventarios nativos desde el caso", "texto": "Los inventarios de entrega se crean y gestionan desde el caso, organizados por tipo de inmueble, piso y tipo de espacio, y se ven en una página propia con firma."},
+      {"tipo": "nuevo", "modulo": "herramienta-duplicar-inventario", "titulo": "Dictado por voz y Duplicar inventario", "texto": "Los inventarios aceptan dictado por voz y hay una herramienta nueva para duplicar un inventario existente."},
+      {"tipo": "nuevo", "modulo": "inventarios-entrega", "titulo": "Listas del proceso de entrega", "texto": "Nuevas listas de revisiones e inventarios en Actividades Administrativas. Todos los inventarios del contrato se envían con los anexos."},
+      {"tipo": "mejora", "modulo": "due", "titulo": "Popups de alerta por pestaña", "texto": "Los popups de alerta se pueden mostrar en las pestañas que se elijan, y el resumen de tareas ya no sale cortado."},
+      {"tipo": "mejora", "modulo": "metricas-costo-entrega-recibo", "titulo": "Costo entrega y recibo en Contratos", "texto": "La métrica de costo de entrega y recibo pasó al grupo Contratos del menú Métricas."}
+    ]
+  },
+  {
+    "fecha": "2026-11-09",
+    "cambios": [
+      {"tipo": "nuevo", "modulo": "presupuestos-funcionarios", "titulo": "Presupuesto y ejecución por funcionario", "texto": "Nueva vista para consultar el presupuesto y la ejecución de cada funcionario."},
+      {"tipo": "nuevo", "modulo": "metricas-costo-beneficio", "titulo": "Métrica de costo-beneficio de mantenimiento", "texto": "Nueva métrica que compara costos e ingresos del mantenimiento, con pestañas separadas para correctivo y preventivo."},
+      {"tipo": "mejora", "modulo": "metricas-costo-entrega-recibo", "titulo": "Ingresos de entrega por fecha de entrega", "texto": "Los ingresos de entrega se cuentan según la fecha de entrega de cada contrato y el detalle indica el periodo."},
+      {"tipo": "nuevo", "modulo": "due", "titulo": "Vencimientos y recordatorios por cargo", "texto": "Se puede elegir qué tipos de vencimiento y de recordatorio ve cada cargo, con popups por tema y opciones de alerta agrupadas."},
+      {"tipo": "mejora", "modulo": "due", "titulo": "Contador de Vencimientos coherente", "texto": "El número de la pestaña Vencimientos coincide con lo que la pestaña lista, y el popup muestra solo los casos asignados."},
+      {"tipo": "nuevo", "modulo": "metricas-por-terminar", "titulo": "Contratos por terminar y Aumentos para cartera", "texto": "Nuevas vistas de contratos por terminar y de aumentos, además de un popup de desocupaciones por tema. Las vistas de contratos para facturación pasaron al menú Actividades de Cartera."},
+      {"tipo": "mejora", "modulo": "cartera-desocupaciones", "titulo": "Desocupaciones según casos de recibo", "texto": "Las desocupaciones se toman de los casos de recibo y solo se muestran los recibos pendientes."},
+      {"tipo": "nuevo", "modulo": "casos-juridicos", "titulo": "Nuevo módulo de Casos jurídicos", "texto": "Casos jurídicos con sus partes, notas, respuestas manuales, documentos, evidencias en PDF, comunicaciones a terceros y recordatorios de vencimiento."},
+      {"tipo": "mejora", "modulo": "nuevo-caso", "titulo": "Casos de recibo identificados", "texto": "El correo interno de creación indica cuando el caso es de recibo de inmueble."}
+    ]
+  },
+  {
+    "fecha": "2026-11-06",
+    "cambios": [
+      {"tipo": "nuevo", "modulo": "credito-propietario", "titulo": "Marcar créditos como ingresados en contabilidad", "texto": "Desde la lista puedes marcar un crédito como ingresado en contabilidad, filtrar por estado contable y ver el saldo pagado."},
+      {"tipo": "mejora", "modulo": "credito-propietario", "titulo": "Control de otros créditos del propietario", "texto": "Para aprobar se exige que no haya otro crédito vigente y se muestra cómo van los demás créditos del propietario."},
+      {"tipo": "mejora", "modulo": "credito-propietario", "titulo": "Créditos aprobados en su propia ventana", "texto": "Los créditos aprobados se abren en una ventana con sus documentos y su estado contable; las alertas y el calendario abren el crédito directamente."},
+      {"tipo": "nuevo", "modulo": "ini", "titulo": "Alertas por cargo y resumen diario", "texto": "Hay alertas según el cargo en Inicio y en el calendario, recordatorios que se repiten cada hora y un resumen diario de tareas por cargo."},
+      {"tipo": "nuevo", "modulo": "actas-satisfaccion", "titulo": "Acta a otro correo o WhatsApp", "texto": "El acta de satisfacción se puede enviar a un correo o WhatsApp distinto al registrado."},
+      {"tipo": "mejora", "modulo": "configuracion", "titulo": "Tasa del crédito con verificación", "texto": "La configuración de créditos indica si la tasa es correcta y la guarda sin necesidad de un botón."},
+      {"tipo": "mejora", "modulo": "dashboard", "titulo": "Métricas más fáciles de leer", "texto": "Las métricas de casos y de revisiones se reorganizaron para que gerencia las lea con facilidad."}
+    ]
+  },
+  {
+    "fecha": "2026-11-05",
+    "cambios": [
+      {"tipo": "mejora", "modulo": "primeros-pasos", "titulo": "Panel adaptado a todas las pantallas", "texto": "El encabezado, los menús y los calendarios de inicio se ajustan a cualquier ancho, incluido el celular."},
+      {"tipo": "mejora", "modulo": "credito-propietario", "titulo": "Documentos del crédito en un solo WhatsApp", "texto": "Los documentos del crédito llegan en un solo mensaje con un PDF unificado, y el enlace para firmar el pagaré va en un botón."},
+      {"tipo": "nuevo", "modulo": "mis-presupuestos", "titulo": "Mis presupuestos y ejecuciones", "texto": "Nueva vista con tus presupuestos, tu ejecución y tarjetas de cumplimiento; se habilita por permiso."},
+      {"tipo": "nuevo", "modulo": "abiertos", "titulo": "Días hábiles y estado «al día»", "texto": "Las tarjetas de los casos muestran días hábiles y si el caso está al día; el filtro por demora de creación se cambió por uno de estado al día."},
+      {"tipo": "nuevo", "modulo": "configuracion", "titulo": "Límites de actualización de casos", "texto": "En Configurar Vencimientos se definen los plazos máximos sin actualizar para casos de mantenimiento y de preventiva."}
+    ]
+  },
+  {
+    "fecha": "2026-11-04",
+    "cambios": [
+      {"tipo": "correccion", "modulo": "credito-propietario", "titulo": "Aprobaciones y pagaré", "texto": "Se corrigieron aprobaciones que guardaban la decisión pero no enviaban el pagaré. Quien firma puede pedir otro código si el anterior no llegó, y hay un botón para actualizar las firmas."},
+      {"tipo": "mejora", "modulo": "credito-propietario", "titulo": "Carta de aprobación sin fecha de desembolso", "texto": "La carta de aprobación y el plan de pagos ya no incluyen la fecha de desembolso."},
+      {"tipo": "nuevo", "modulo": "gestiones-cobro", "titulo": "Seleccionar contratos desde Excel", "texto": "En cartera puedes seleccionar contratos subiendo una lista en Excel."},
+      {"tipo": "mejora", "modulo": "solicitud-credito", "titulo": "Ayudas en la nueva solicitud de crédito", "texto": "El formulario explica qué ingresos cuentan y quién firma según el destino del crédito."},
+      {"tipo": "correccion", "modulo": "", "titulo": "PDF que antes se rechazaban", "texto": "El panel acepta archivos PDF válidos que antes rechazaba por la forma en que comenzaba el archivo."}
+    ]
+  },
+  {
+    "fecha": "2026-11-03",
+    "cambios": [
+      {"tipo": "nuevo", "modulo": "formulario-revision-ocupacion", "titulo": "Revisión antes de la ocupación nativa", "texto": "Los casos de entrega tienen un formulario propio de revisión antes de la ocupación, organizado por pisos, con habitaciones y baños separados por piso."},
+      {"tipo": "mejora", "modulo": "credito-propietario", "titulo": "Liquidador de crédito por etapas", "texto": "Cada etapa del crédito es una pestaña; las etapas no alcanzadas quedan bloqueadas, los detalles del estudio se abren en ventanas y las condiciones siempre están a la vista."},
+      {"tipo": "mejora", "modulo": "credito-propietario", "titulo": "Tasa de usura y descuento por póliza", "texto": "No se pueden aprobar créditos si la tasa de usura guardada no está vigente. Se agregaron el descuento de tasa por póliza y las fechas de la tasa."},
+      {"tipo": "nuevo", "modulo": "simulador-ingreso-neto", "titulo": "Nueva herramienta: Simulador de ingreso neto", "texto": "En Herramientas puedes simular el ingreso neto de un propietario."},
+      {"tipo": "nuevo", "modulo": "contratos-arrendamiento", "titulo": "Copropietarios en contratos, casos y cotizaciones", "texto": "Los copropietarios y su participación se muestran al crear el contrato y en su documentación, se encuentran en el filtro de contratos, aparecen en casos y revisiones, y reciben los avisos y cotizaciones que les corresponden."},
+      {"tipo": "mejora", "modulo": "credito-propietario", "titulo": "Créditos con copropietarios", "texto": "El crédito se evalúa con la participación de cada copropietario; en créditos de reparación todos firman y reciben los avisos."},
+      {"tipo": "correccion", "modulo": "cotizaciones-mantenimiento", "titulo": "Cotización solo a su destinatario", "texto": "La cotización de mantenimiento vuelve a enviarse únicamente a su destinatario."}
+    ]
+  },
+  {
+    "fecha": "2026-10-31",
+    "cambios": [
+      {"tipo": "mejora", "modulo": "formulario-hoja-cierre", "titulo": "Hoja de cierre más ordenada", "texto": "Comodidades y servicios se ven como etiquetas con ícono, los documentos se agrupan por persona y el formulario de respuesta queda después de la hoja."},
+      {"tipo": "nuevo", "modulo": "formulario-hoja-cierre", "titulo": "Documentos en la hoja de cierre", "texto": "Los documentos se suben en la misma hoja y quedan en una carpeta por contrato; la hoja se guarda sola cuando terminan de subir."},
+      {"tipo": "mejora", "modulo": "formulario-hoja-cierre", "titulo": "Opción «Otro» y horario de mudanza", "texto": "Las listas de mascotas, vehículos y personas permiten escribir «Otro», y las hojas nuevas traen el horario habitual de mudanza."}
+    ]
+  },
+  {
+    "fecha": "2026-10-30",
+    "cambios": [
+      {"tipo": "nuevo", "modulo": "formulario-hoja-cierre", "titulo": "Hoja de cierre nativa", "texto": "La hoja de cierre se diligencia, se revisa y se aprueba dentro del panel, con borrador automático en el navegador y vista imprimible con firmas."},
+      {"tipo": "nuevo", "modulo": "hojas-cierre", "titulo": "Lista de Hojas de Cierre", "texto": "Nueva pestaña Hojas de Cierre en Actividades Administrativas."},
+      {"tipo": "mejora", "modulo": "formulario-hoja-cierre", "titulo": "Arrendatario, codeudores y copropietarios", "texto": "Puedes elegir o crear el arrendatario dentro de la hoja; cada codeudor y propietario tiene su bloque, y se pueden editar todos los copropietarios."},
+      {"tipo": "mejora", "modulo": "formulario-hoja-cierre", "titulo": "Condiciones del negocio editables", "texto": "Las condiciones del negocio se editan en la hoja y se reflejan en el mandato. La destinación se limita a Vivienda o Comercio, y la ciudad del arrendatario se puede escribir."},
+      {"tipo": "mejora", "modulo": "hojas-cierre", "titulo": "Avisos de la hoja de cierre siempre", "texto": "Los correos y mensajes de WhatsApp de la hoja de cierre se envían siempre."}
+    ]
+  },
+  {
+    "fecha": "2026-10-29",
+    "cambios": [
+      {"tipo": "mejora", "modulo": "credito-propietario", "titulo": "Firma del pagaré y documentos firmados", "texto": "El pagaré se firma después de que el analista aprueba; al firmarse se envía la respuesta y el propietario recibe los documentos firmados y el plan de pagos."},
+      {"tipo": "mejora", "modulo": "credito-propietario", "titulo": "Plazo máximo configurable", "texto": "El plazo del crédito tiene un máximo que se define en la configuración."},
+      {"tipo": "mejora", "modulo": "primeros-pasos", "titulo": "Descripciones en los menús", "texto": "Cada opción del menú principal y del menú Configuración muestra debajo una descripción corta."},
+      {"tipo": "mejora", "modulo": "contratos-arrendamiento", "titulo": "Resumen interno de anexos en un correo", "texto": "El resumen interno del envío de anexos llega en un solo correo, con el equipo en copia."}
+    ]
+  },
+  {
+    "fecha": "2026-10-28",
+    "cambios": [
+      {"tipo": "nuevo", "modulo": "cotizaciones-mantenimiento", "titulo": "Popup «Ver cambios» del % de administración", "texto": "Las cotizaciones cuyo porcentaje de administración se cambió frente al sugerido muestran «Ver cambios», con el desglose explicado en lenguaje sencillo."},
+      {"tipo": "mejora", "modulo": "cotizaciones-mantenimiento", "titulo": "Financiación después del envío", "texto": "La financiación solo aparece cuando la cotización ya fue enviada, y al financiar se pregunta en cuántos meses."},
+      {"tipo": "mejora", "modulo": "cotizaciones-mantenimiento", "titulo": "«Desaprobar / anular»", "texto": "La acción de eliminar una cotización pasó a llamarse «Desaprobar / anular»."},
+      {"tipo": "mejora", "modulo": "solicitud-credito", "titulo": "Registro directo de solicitudes", "texto": "Las solicitudes se registran con el monto preaprobado y el plazo máximo, y los destinos se limitan a cuatro necesidades. El personal recibe un WhatsApp corto por cada solicitud y cada decisión."},
+      {"tipo": "mejora", "modulo": "gestiones-cobro", "titulo": "Auxiliares contables más grandes", "texto": "La carga del auxiliar contable admite archivos de hasta 50.000 filas."}
+    ]
+  },
+  {
+    "fecha": "2026-10-27",
+    "cambios": [
+      {"tipo": "nuevo", "modulo": "configuracion", "titulo": "Filtro en Notificaciones Internas", "texto": "Las notificaciones internas se pueden filtrar por acción o por funcionario."},
+      {"tipo": "nuevo", "modulo": "credito-propietario", "titulo": "Pagaré y carta de instrucciones", "texto": "El crédito incluye pagaré y carta de instrucciones, que cada persona firma una sola vez; el pagaré firmado se abre desde la lista."},
+      {"tipo": "nuevo", "modulo": "credito-propietario", "titulo": "Abonos extraordinarios y anulación", "texto": "Se pueden simular abonos extraordinarios en créditos aprobados y anular una solicitud pendiente desde la lista."},
+      {"tipo": "mejora", "modulo": "credito-propietario", "titulo": "Nota solo cuando hace falta", "texto": "La nota de decisión se pide únicamente al rechazar o al aprobar por fuera de política."},
+      {"tipo": "mejora", "modulo": "solicitud-credito", "titulo": "Búsqueda por nombre y confirmación al propietario", "texto": "Puedes buscar al propietario por nombre, y este recibe confirmación de que su solicitud quedó registrada."}
+    ]
+  },
+  {
+    "fecha": "2026-10-26",
+    "cambios": [
+      {"tipo": "mejora", "modulo": "credito-propietario", "titulo": "Crédito por persona, con todos sus contratos", "texto": "El crédito pertenece al propietario y se evalúa con todos sus contratos; la cuota se reparte entre ellos y se muestra el cupo preaprobado total."},
+      {"tipo": "mejora", "modulo": "solicitud-credito", "titulo": "Nuevos destinos y búsqueda por documento", "texto": "Se agregaron los destinos Pago Administración y Pago de Servicios Públicos; el solicitante se busca por documento y solo se ofrecen contratos entregados o por entregar."},
+      {"tipo": "mejora", "modulo": "credito-propietario", "titulo": "Topes de tasa y plazo", "texto": "La tasa nunca supera la usura y el plazo tiene tope; el límite se ve mientras escribes."},
+      {"tipo": "mejora", "modulo": "ocupaciones", "titulo": "Exportación a Excel", "texto": "Las métricas de ocupación se exportan a Excel en lugar de CSV."},
+      {"tipo": "mejora", "modulo": "actas-satisfaccion", "titulo": "Actas en casos preventivos", "texto": "Se pueden crear actas en casos preventivos sin revisión correctiva; los daños del acta se copian a la revisión preventiva y guardar es más rápido."},
+      {"tipo": "nuevo", "modulo": "cotizaciones-mantenimiento", "titulo": "% de administración sugerido", "texto": "Al enviar una cotización de mantenimiento, el sistema sugiere el porcentaje de administración."}
+    ]
+  },
+  {
+    "fecha": "2026-10-24",
+    "cambios": [
+      {"tipo": "nuevo", "modulo": "herramienta-pse", "titulo": "Nuevo menú Herramientas", "texto": "Se creó el menú Herramientas con Generar PSE (con historial) y Calculadora de mora."},
+      {"tipo": "nuevo", "modulo": "herramienta-mercado", "titulo": "Calculadora de mercado", "texto": "Nueva calculadora de mercado en el menú Herramientas."},
+      {"tipo": "nuevo", "modulo": "herramienta-aseo", "titulo": "Calculadora de aseo", "texto": "Nueva calculadora de aseo en el menú Herramientas."},
+      {"tipo": "mejora", "modulo": "liquidador-servicios-publicos", "titulo": "Números en formato colombiano", "texto": "El liquidador de servicios acepta valores escritos con puntos y comas al estilo colombiano."},
+      {"tipo": "mejora", "modulo": "due", "titulo": "Más tipos de vencimiento", "texto": "Los vencimientos incluyen órdenes de mantenimiento y contratos sin enviar; el total cuenta solo lo vencido, y en servicios públicos se cuentan todas las revisiones pendientes."}
+    ]
+  },
+  {
+    "fecha": "2026-10-23",
+    "cambios": [
+      {"tipo": "mejora", "modulo": "detalle-caso", "titulo": "Cerrar un caso con acta pendiente", "texto": "Puedes cerrar un caso o cambiar su estado administrativo aunque tenga un acta pendiente, después de confirmarlo."},
+      {"tipo": "mejora", "modulo": "detalle-caso", "titulo": "Cotización de mantenimiento paso a paso", "texto": "El formulario de cotización es ahora un asistente por pasos, con un paso de materiales más simple que pregunta si agregas otro proveedor o terminas."},
+      {"tipo": "mejora", "modulo": "cotizaciones-mantenimiento", "titulo": "Indicativo de país del destinatario", "texto": "El indicativo del país del destinatario de la cotización se elige de una lista."},
+      {"tipo": "nuevo", "modulo": "reportes-administrativos-pendientes", "titulo": "Reportes Administrativos en el panel", "texto": "Los reportes administrativos se gestionan dentro del panel, con pestañas según el permiso, y los nuevos se crean desde una ventana que empieza por el caso."},
+      {"tipo": "mejora", "modulo": "contratos-arrendamiento", "titulo": "Copia al equipo en cada anexo", "texto": "Cada correo de anexos del contrato lleva copia al equipo interno."},
+      {"tipo": "mejora", "modulo": "solicitud-credito", "titulo": "¿Para quién es el crédito?", "texto": "La solicitud y el liquidador preguntan para quién es el crédito; el botón de la cotización se llama «Solicitar crédito»."}
+    ]
+  },
+  {
+    "fecha": "2026-10-22",
+    "cambios": [
+      {"tipo": "mejora", "modulo": "solicitud-credito", "titulo": "Guías y formato de pesos", "texto": "Los formularios de crédito traen guías de ayuda y los valores se muestran en pesos colombianos mientras escribes."},
+      {"tipo": "mejora", "modulo": "credito-propietario", "titulo": "Aviso «Generando PDF»", "texto": "Mientras se arma el PDF del crédito, el panel muestra el aviso «Generando PDF»."}
+    ]
+  }
+]

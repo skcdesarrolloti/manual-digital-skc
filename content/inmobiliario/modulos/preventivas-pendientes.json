@@ -1,0 +1,156 @@
+{
+  "titulo": "Revisión Preventiva",
+  "icono": "assignment_turned_in",
+  "ruta": "Menú › Actividades Administrativas › Mantenimiento › Revisión Preventiva",
+  "url": "?tab=preventivas_pendientes",
+  "resumen": "Centro de control de la revisión preventiva anual de los inmuebles arrendados. Muestra los contratos entregados que todavía no tienen revisión este año y permite crear el caso preventivo, seguir las citas, consultar las revisiones ya hechas y enviar el informe al propietario y al arrendatario.",
+  "quien": "Los funcionarios cuyo cargo tiene activo el permiso de la pestaña Revisión Preventiva (normalmente mantenimiento y coordinación contractual). Para diligenciar la revisión dentro del caso se necesita además el permiso de gestionar revisión preventiva, y para enviarla al cliente el permiso de enviar revisión preventiva, que se asigna aparte.",
+  "pantalla": [
+    {
+      "titulo": "Encabezado",
+      "texto": "Título **Revisión Preventiva** con el texto \"Contratos entregados sin revisión en\" el año actual, y a la derecha el número de **Contratos pendientes**."
+    },
+    {
+      "titulo": "Pestañas internas",
+      "texto": "Cinco vistas: **Pendientes** (con su contador), **Revisiones realizadas**, **Casos sin cita**, **Con cita sin realizar** y **Revisiones sin enviar**. Las tres últimas son colas de control con plazo: muestran lo que está por vencer o ya vencido."
+    },
+    {
+      "titulo": "Indicadores de Pendientes",
+      "texto": "Cuatro tarjetas: **Contratos pendientes** (sin revisión este año), **Sin caso preventivo** (a los que falta crearles caso, e indica cuántos ya tienen caso activo), **Corte operativo** (año de la revisión) y **Vencen este mes** (con el número de las que ya están vencidas)."
+    },
+    {
+      "titulo": "Filtros de Pendientes",
+      "texto": "**Mes de vencimiento** (Todos o un mes), **Inmueble**, **Propietario**, **Arrendatario**, **Contrato** y **Caso**. Según tu cargo puede aparecer además el selector **Ver**. Botones **Filtrar contratos** y **Limpiar filtros**. A la derecha se indica cuántos contratos se encontraron."
+    },
+    {
+      "titulo": "Listado de contratos pendientes",
+      "texto": "Ordenado por la fecha de la última revisión; la siguiente vence un año después. Columnas: **Contrato**, **Estado** (Entregado en verde, Recibido en gris, otros en amarillo), **Inmueble**, **Dirección del inmueble**, **Propietario**, **Arrendatario**, **Inicio**, **Fin**, **Entrega**, **Últ. revisión**, **Sig. revisión** y **Acciones**."
+    },
+    {
+      "titulo": "Acciones de cada contrato",
+      "texto": "**Crear caso** (si el contrato aún no tiene caso preventivo activo) o **Ver caso** (si ya lo tiene); **Ver casos (n)** abre la lista de todos los casos preventivos del contrato con su estado, estado administrativo, fecha y asunto; **Contrato recibido** marca el contrato como recibido y lo saca de la lista; **Pasar a próximo año** registra una fecha de última preventiva para que el contrato vuelva a aparecer el año siguiente."
+    },
+    {
+      "titulo": "Revisiones realizadas",
+      "texto": "Indicadores: **Revisiones realizadas** (y cuántas este mes), **Enviadas**, **Sin enviar** y **Con daños**, con su porcentaje. Filtros: Contrato, Inmueble SIMI, Caso, Arrendatario, Propietario, Desde, Hasta y **Envío** (Todas, Enviadas, Sin enviar). Tabla con Revisión (y número de caso), Fecha (con la marca **Con daños**), Contrato / Inmueble, Dirección / Arrendatario, Realizado por, Envío (**Enviada** con fecha o **Sin enviar**) y Acciones: **Ver informe**, **Enviar**, **Ver caso** y **Copiar enlace**. Se puede ordenar por más recientes o más antiguas y **Exportar Excel**."
+    },
+    {
+      "titulo": "Colas de control (Casos sin cita, Con cita sin realizar, Revisiones sin enviar)",
+      "texto": "Cada cola muestra tres tarjetas: **En control**, **Vencidos** y **Vencen hoy**. Tiene un campo **Buscar** (caso, contrato, inmueble, dirección, arrendatario o responsable), el filtro **Estado** (Todos, Vencidos, Pendientes) y **Exportar Excel**. La tabla trae Vencimiento (con la etiqueta **Pendiente** o **Vencido** y los días), Caso, Contrato / Inmueble, Dirección, Responsable, la fecha base (Caso creado, Cita o Revisión creada) y Acciones (**Ver caso**; en Revisiones sin enviar también **Ver informe** y **Enviar**). Los plazos se configuran en Vencimientos administrativos."
+    },
+    {
+      "titulo": "Paginación",
+      "texto": "Las vistas internas muestran 30 registros por página, con los botones **Anterior** y **Siguiente** y el texto \"Mostrando … a … de …\"."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo ver qué contratos tienen la preventiva pendiente",
+      "pasos": [
+        "Entra a **Menú › Actividades Administrativas › Revisión Preventiva**. Se abre la vista **Pendientes**.",
+        "Para priorizar, elige el **Mes de vencimiento** actual y da clic en **Filtrar contratos**.",
+        "Revisa las columnas **Últ. revisión** y **Sig. revisión** para saber cuáles están más atrasados.",
+        "Para buscar uno en particular, escribe el **Contrato**, el **Inmueble** o un nombre y vuelve a filtrar.",
+        "Para quitar los filtros da clic en **Limpiar filtros**."
+      ]
+    },
+    {
+      "titulo": "Cómo crear el caso preventivo de un contrato",
+      "pasos": [
+        "En la vista **Pendientes** ubica el contrato y da clic en **Crear caso**.",
+        "Se abre la ventana **Crear caso preventivo** con el contrato, el inmueble y la dirección.",
+        "Revisa el bloque **Datos fijos de la preventiva**: prioridad, departamento, tema de ayuda (Revisión preventiva), solicitante (Arrendatario) y los datos de propietario y arrendatario. Estos datos los pone el sistema y no se pueden cambiar aquí.",
+        "En **Responsable** elige el **Funcionario responsable** que hará la revisión.",
+        "Revisa las casillas de a quién notificar la creación del caso.",
+        "Da clic en **Crear caso**. La fila del contrato cambia y ahora muestra **Ver caso**."
+      ],
+      "nota": "El asunto y la descripción del caso se llenan solos: el caso se crea para coordinar y documentar la revisión preventiva anual del inmueble."
+    },
+    {
+      "titulo": "Cómo programar la cita y hacerle seguimiento",
+      "pasos": [
+        "Abre la pestaña **Casos sin cita**: ahí están los casos preventivos abiertos que aún no tienen cita en el calendario.",
+        "Da clic en **Ver caso** para abrir el caso.",
+        "Dentro del caso agenda la cita preventiva con el arrendatario y registra los seguimientos con las acciones del caso.",
+        "Cuando el caso ya tenga cita, saldrá de esta cola. Si la fecha de la cita pasa y no se marca como realizada, aparecerá en **Con cita sin realizar**.",
+        "Revisa esa cola cada día: las filas **Vencido** indican cuántos días llevan de atraso."
+      ],
+      "nota": "El detalle de cómo agendar citas y registrar seguimientos está en el módulo del detalle del caso."
+    },
+    {
+      "titulo": "Cómo diligenciar la revisión preventiva",
+      "pasos": [
+        "Desde cualquier vista da clic en **Ver caso** para abrir el caso preventivo.",
+        "En las acciones del caso entra a **Complementarias** y elige **Crear / Gestionar revisión preventiva**.",
+        "Completa el asistente por pasos y guarda con **Crear revisión preventiva**.",
+        "La revisión queda registrada en **Revisiones realizadas** y, mientras no se envíe, en **Revisiones sin enviar**."
+      ],
+      "nota": "El paso a paso completo del formulario está en el módulo del formulario de revisión preventiva."
+    },
+    {
+      "titulo": "Cómo enviar la revisión al propietario y al arrendatario",
+      "pasos": [
+        "Abre la pestaña **Revisiones sin enviar** (o **Revisiones realizadas** con el filtro **Envío: Sin enviar**).",
+        "Da clic en **Ver informe** para revisar cómo quedó.",
+        "Da clic en **Enviar**. Se abre el caso y, encima, el formulario **Enviar revisión preventiva**.",
+        "Responde las preguntas de **Pagos, uso y renovación del contrato** y escribe las **Recomendaciones y/o sugerencias**.",
+        "En **¿Cerrar el caso?** elige **Sí, cerrar el caso** si no hubo daños, o **No, dejarlo activo** si hay que gestionar una cotización.",
+        "En **Notificar** deja marcadas las casillas de **Correo** y **WhatsApp** del propietario y del arrendatario que deban recibirlo.",
+        "Da clic en **Enviar revisión preventiva**."
+      ],
+      "nota": "El botón **Enviar** solo aparece si tu cargo tiene el permiso de enviar revisión preventiva y la revisión no ha sido enviada."
+    },
+    {
+      "titulo": "Cómo consultar o compartir una revisión ya hecha",
+      "pasos": [
+        "Abre la pestaña **Revisiones realizadas**.",
+        "Filtra por **Contrato**, **Inmueble SIMI**, **Caso**, nombres o rango de fechas y da clic en **Filtrar**.",
+        "Da clic en **Ver informe** para abrirlo dentro del panel.",
+        "Para compartirlo, da clic en **Copiar enlace** y pega el enlace donde lo necesites.",
+        "Para llevar la lista a una hoja de cálculo, da clic en **Exportar Excel** (exporta la página que estás viendo)."
+      ]
+    },
+    {
+      "titulo": "Cómo sacar de la lista un contrato que ya se recibió",
+      "pasos": [
+        "En la vista **Pendientes** da clic en **Contrato recibido** en la fila del contrato.",
+        "En la ventana elige la **Fecha de recibo** (viene con la de hoy).",
+        "Da clic en **Marcar recibido**."
+      ],
+      "nota": "El contrato queda como Recibido / Ex y sale de los pendientes. La fecha y el funcionario quedan en el historial."
+    },
+    {
+      "titulo": "Cómo pasar una preventiva al próximo año",
+      "pasos": [
+        "En la vista **Pendientes** da clic en **Pasar a próximo año** en la fila del contrato.",
+        "En la ventana **Pasar preventiva a próximo año** elige la **Fecha para última preventiva**.",
+        "Da clic en **Guardar fecha**."
+      ],
+      "nota": "Úsalo solo cuando realmente no corresponde hacer la revisión este año: la siguiente revisión se contará un año después de la fecha que guardes."
+    }
+  ],
+  "consejos": [
+    "Empieza el día por las colas **Con cita sin realizar** y **Revisiones sin enviar**: son las que generan vencimientos.",
+    "Antes de crear un caso mira si la fila ya tiene **Ver caso** o **Ver casos (n)**, para no duplicar.",
+    "Si la revisión encontró daños, no cierres el caso al enviarla: se necesita abierto para la cotización de mantenimiento.",
+    "Dentro de un caso con cotización enviada y sin respuesta existe la acción de seguimiento de reparaciones, que genera una comunicación formal para el cliente; requiere su propio permiso."
+  ],
+  "avisos": [
+    "Al crear el caso preventivo se notifica a quienes dejes marcados en el formulario de creación.",
+    "Al guardar la revisión se envía un correo al creador y a los funcionarios configurados en las notificaciones internas de revisión preventiva creada.",
+    "Al enviar la revisión, el propietario y el arrendatario elegidos reciben un correo con el informe en PDF y un enlace para verlo; si marcaste WhatsApp, también un mensaje con el PDF y el botón **Ver informe**. Se avisa además al creador y a los funcionarios de las notificaciones internas de revisión preventiva enviada.",
+    "Los casos sin cita, las citas sin realizar y las revisiones sin enviar aparecen como vencimientos en el calendario administrativo según los plazos configurados.",
+    "Si el PDF no se puede generar, el WhatsApp no se envía y el panel lo avisa; los correos sí salen.",
+    "\"La revisión preventiva #… ya fue enviada.\": no se puede enviar dos veces la misma revisión.",
+    "\"No tienes permiso para enviar revisiones preventivas.\" o \"No tienes permiso para gestionar revisiones preventivas.\": falta el permiso correspondiente en tu cargo."
+  ],
+  "relacionados": [
+    "formulario-revision-preventiva",
+    "detalle-caso",
+    "metricas-preventivas",
+    "cotizaciones-mantenimiento",
+    "reportes-administrativos-pendientes",
+    "historial-inmueble",
+    "dashboard"
+  ]
+}

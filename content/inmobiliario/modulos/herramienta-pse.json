@@ -1,0 +1,77 @@
+{
+  "titulo": "Generar PSE",
+  "icono": "payments",
+  "ruta": "Menú › Herramientas › Generar PSE",
+  "url": "?tab=herramienta_pse",
+  "resumen": "Convierte el Excel de facturación del mes en los dos archivos planos de recaudo PSE: uno para el primer periodo del mes y otro para el segundo. Cada archivo queda guardado en un archivador dentro de la misma pantalla, para volver a descargarlo cuando haga falta.",
+  "quien": "Lo usa el personal que prepara el recaudo (normalmente cartera o contabilidad). Necesitas que tu cargo tenga activa la opción **Generar PSE** en Permisos por cargo; si no la tienes, la opción no aparece en el menú Herramientas.",
+  "pantalla": [
+    {
+      "titulo": "Encabezado",
+      "texto": "Muestra el nombre de la herramienta y recuerda que genera los archivos planos del primer y del segundo periodo del mes."
+    },
+    {
+      "titulo": "Fechas y recargos",
+      "texto": "Hay dos recuadros: **Primer periodo del mes** y **Segundo periodo del mes**. En cada uno escribes dos fechas de pago (en el primero, **Primer pago del mes** y **Segundo pago del mes**; en el segundo, **Tercer pago del mes** y **Cuarto pago del mes**), el **% recargo** que se aplica en cada fecha y la **Fecha de publicación**. Las fechas y porcentajes ya vienen sugeridos: son los días y porcentajes de la última vez que se generaron archivos, llevados al mes actual. Debajo de cada recuadro se indica el nombre que tendrá el archivo: la fecha de publicación seguida de **_1Periodo.txt** o **_2Periodo.txt**."
+    },
+    {
+      "titulo": "Excel de facturación (.xls o .xlsx)",
+      "texto": "Aquí eliges el archivo de Excel. La herramienta lee solo la primera hoja y espera los encabezados en la fila 1. Usa estas columnas: **A** Anulada (solo toma las facturas que dicen False), **B** No. factura, **E** Valor, **F** IVA, **G** Retención, **H** ReteIVA, **I** ReteICA y **J** Admin PH."
+    },
+    {
+      "titulo": "Botón Generar archivos y resultado",
+      "texto": "Al dar clic en **Generar archivos** aparece el mensaje «Leyendo el Excel y generando los archivos…». Cuando termina se muestra un recuadro verde con cuántas facturas quedaron incluidas en cada archivo, cuántas se omitieron (anuladas o sin valor a pagar) y, por cada archivo, el periodo, el total del primer pago y el total del segundo pago, con su botón **Descargar**."
+    },
+    {
+      "titulo": "Archivador (historial)",
+      "texto": "A la derecha está la lista de todos los archivos generados. Cada fila muestra el nombre del archivo, la fecha y hora, cuántas facturas tiene, su tamaño y quién lo generó (si se generó varias veces dice cuántas versiones tiene). Los archivos antiguos aparecen como **Archivo histórico**. Tiene un buscador («Buscar por fecha, p. ej. 202510»), el botón **Actualizar** para recargar la lista y un botón **Descargar** en cada fila."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo generar los archivos PSE del mes",
+      "pasos": [
+        "Entra por **Herramientas › Generar PSE**.",
+        "Revisa en **Primer periodo del mes** las dos fechas de pago, el **% recargo** de cada una y la **Fecha de publicación**. Corrige lo que no coincida con el calendario de este mes.",
+        "Haz lo mismo en **Segundo periodo del mes**.",
+        "En **Excel de facturación** da clic para elegir el archivo .xls o .xlsx exportado de facturación.",
+        "Da clic en **Generar archivos** y espera el recuadro verde.",
+        "Revisa el número de facturas incluidas y las omitidas, y compara los totales del 1.er y 2.º pago con lo que esperabas.",
+        "Da clic en **Descargar** en cada uno de los dos archivos."
+      ],
+      "nota": "Todos los campos son obligatorios. Si falta alguno aparece el aviso «Completa las fechas, los porcentajes y el Excel antes de generar.»"
+    },
+    {
+      "titulo": "Cómo volver a descargar un archivo ya generado",
+      "pasos": [
+        "En el **Archivador** escribe en el buscador parte de la fecha de publicación, por ejemplo el año y el mes juntos (202510).",
+        "Ubica el archivo del periodo que necesitas (termina en _1Periodo o _2Periodo).",
+        "Da clic en **Descargar**."
+      ],
+      "nota": "Si acabas de generar archivos y no los ves, da clic en **Actualizar**."
+    },
+    {
+      "titulo": "Cómo corregir un archivo que salió mal",
+      "pasos": [
+        "Corrige el Excel de facturación o las fechas y porcentajes en el formulario.",
+        "Da clic otra vez en **Generar archivos** usando la misma fecha de publicación.",
+        "Descarga el archivo nuevo. En el archivador la fila indicará que ese archivo tiene más de una versión."
+      ]
+    }
+  ],
+  "consejos": [
+    "El recargo se aplica solo sobre el valor de la factura; el IVA, la administración de PH y las retenciones se suman o restan aparte, sin recargo.",
+    "Si una fecha del mes pasado era el último día del mes, la sugerencia de este mes también será el último día.",
+    "Los valores del Excel pueden venir como número o como texto con signo pesos, puntos de miles y coma decimal; la herramienta los entiende y trabaja en pesos sin centavos.",
+    "Antes de subir el archivo al banco, revisa que el número de facturas incluidas coincida con las facturas vigentes del mes."
+  ],
+  "avisos": [
+    "Al terminar aparece una notificación en pantalla con los nombres de los dos archivos generados. No se envía correo ni WhatsApp a nadie.",
+    "En el archivador queda registrado el nombre del funcionario que generó cada archivo.",
+    "Error «Selecciona el Excel de facturación (.xls o .xlsx).»: no elegiste archivo o no se pudo subir.",
+    "Error «El Excel no tiene facturas sin anular con valor a pagar…»: revisa que la columna A diga False y que la columna E tenga el valor.",
+    "Error «El archivo … ya no está en el archivador.»: el archivo fue retirado; genera de nuevo el periodo.",
+    "Las facturas anuladas y las que no tienen valor a pagar no entran en los archivos; el resultado te dice cuántas se omitieron."
+  ],
+  "relacionados": ["herramienta-mora", "gestiones-cobro", "auditoria-canon-aseguradoras"]
+}

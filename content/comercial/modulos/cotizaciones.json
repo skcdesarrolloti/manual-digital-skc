@@ -1,0 +1,101 @@
+{
+  "titulo": "Cotizaciones de inmuebles",
+  "icono": "request_quote",
+  "ruta": "Actividades comerciales › Registros › Cotizaciones (todo el equipo) · Actividades comerciales › Mi portafolio › Mis cotizaciones (solo las tuyas)",
+  "url": "?tab=cotizaciones",
+  "resumen": "Es el listado de las cotizaciones de inmuebles que se han enviado a los clientes. Aquí buscas una cotización, la abres tal como la ve el cliente, copias su enlace o descargas su PDF. Las cotizaciones no se crean aquí: se crean desde la ventana de cada tarea con el botón **Cotizar inmuebles**.",
+  "quien": "Consultores y personal comercial cuyo cargo tenga la vista “Cotizaciones de inmuebles”. Con el alcance “Solo sus cotizaciones” ves únicamente las que tú enviaste (Mis cotizaciones); con “Cotizaciones de todo el equipo” ves también Registros › Cotizaciones, con el filtro por consultor/a. Mis cotizaciones muestra siempre solo las tuyas, aunque puedas ver las del equipo.",
+  "pantalla": [
+    {
+      "titulo": "Encabezado",
+      "texto": "Muestra “Cotizaciones de inmuebles” (las que el equipo ha enviado a los clientes) o “Mis cotizaciones” (las que tú has enviado). Recuerda que se crean desde la ventana de cada tarea con el botón **Cotizar inmuebles**; por eso en esta pantalla no hay botón para crear."
+    },
+    {
+      "titulo": "Filtros",
+      "texto": "**Buscar** acepta el nombre del cliente, su celular, su correo, el número de la cotización, el número de la tarea o el código de un inmueble. **Tipo** separa las de Arriendo y las de Venta. **Consultor/a** (solo si ves todo el equipo y no estás en Mis cotizaciones) muestra las de una persona. **Desde** y **Hasta** acotan por fecha. **Filtrar** aplica y **Limpiar** quita todos los filtros."
+    },
+    {
+      "titulo": "Totales",
+      "texto": "Sobre la tabla hay dos contadores: cuántas cotizaciones cumplen los filtros y cuántas se han hecho **este mes**."
+    },
+    {
+      "titulo": "Columnas de la tabla",
+      "texto": "**Cotización**: número, fecha y tipo (Arriendo o Venta). **Cliente**: nombre, celular y correo. **Inmuebles**: cuántos se cotizaron y los códigos de los primeros cuatro (si hay más, dice “y N más”). **Tarea**: el número de la tarea desde la que se creó; si tu cargo puede abrir tareas, es un enlace que abre la ventana de la tarea. **Consultor/a**: quien la envió. Al final de cada fila está el botón **Ver**."
+    },
+    {
+      "titulo": "Ventana de la cotización (botón Ver)",
+      "texto": "Abre la cotización tal como la ve el cliente, dentro del panel. Arriba tiene: **Copiar enlace** (copia el enlace del cliente para pegarlo en un chat o correo), **PDF** (descarga la cotización en PDF), **Abrir** (la muestra en otra pestaña del navegador) y la X para cerrar. También se cierra con la tecla Esc o dando clic fuera de la ventana."
+    },
+    {
+      "titulo": "Paginación",
+      "texto": "25 cotizaciones por página, con **Anterior**, “Página X de Y” y **Siguiente**."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo encontrar una cotización",
+      "pasos": [
+        "Entra a Actividades comerciales › Mi portafolio › Mis cotizaciones (o Registros › Cotizaciones si ves las del equipo).",
+        "Escribe en **Buscar** el nombre, celular o correo del cliente, el número de la cotización, el número de la tarea o el código de un inmueble.",
+        "Si lo necesitas, elige el **Tipo**, el **Consultor/a** o un rango de fechas en **Desde** y **Hasta**.",
+        "Da clic en **Filtrar**."
+      ],
+      "nota": "Si no aparece nada verás “No hay cotizaciones con estos filtros.”: da clic en **Limpiar** y vuelve a intentar con menos filtros."
+    },
+    {
+      "titulo": "Cómo ver una cotización como la ve el cliente",
+      "pasos": [
+        "Ubica la cotización en el listado.",
+        "Da clic en **Ver**.",
+        "Revisa la cotización en la ventana: fotos, datos de cada inmueble y la comparación.",
+        "Cierra con la X o con Esc."
+      ]
+    },
+    {
+      "titulo": "Cómo descargar el PDF de una cotización",
+      "pasos": [
+        "Da clic en **Ver** en la fila de la cotización.",
+        "En la parte de arriba de la ventana, da clic en **PDF**.",
+        "Espera el mensaje “Generando el PDF”: el sistema prepara la cotización con las fotos de cada inmueble y puede tardar unos segundos.",
+        "El archivo se descarga en tu equipo."
+      ],
+      "nota": "El PDF siempre coincide con la vista en línea: si un inmueble cambió después de enviar la cotización, el PDF se vuelve a generar al pedirlo."
+    },
+    {
+      "titulo": "Cómo volver a compartirle la cotización al cliente",
+      "pasos": [
+        "Da clic en **Ver** en la fila de la cotización.",
+        "Da clic en **Copiar enlace**: el sistema confirma “Enlace copiado.”",
+        "Pega el enlace en tu conversación con el cliente (WhatsApp, correo, etc.)."
+      ],
+      "nota": "El enlace es el mismo que recibió el cliente por correo y WhatsApp; no necesita iniciar sesión para abrirlo."
+    },
+    {
+      "titulo": "Cómo abrir la tarea de una cotización",
+      "pasos": [
+        "En la columna **Tarea**, da clic en el número (por ejemplo #1234).",
+        "Se abre la ventana de la tarea con su historial, donde quedó el mensaje de la cotización enviada."
+      ],
+      "nota": "Si el número no es un enlace, tu cargo no tiene permiso para abrir tareas."
+    },
+    {
+      "titulo": "Cómo crear una cotización nueva",
+      "pasos": [
+        "Abre la tarea del cliente (por ejemplo desde Mis tareas).",
+        "En la ventana de la tarea, da clic en **Cotizar inmuebles**.",
+        "Sigue los pasos del módulo “Cotizar inmuebles desde la tarea”."
+      ]
+    }
+  ],
+  "consejos": [
+    "Usa el contador **este mes** para saber cuántas cotizaciones llevas en el mes.",
+    "Para saber si un inmueble ya se le cotizó a alguien, escribe su código en **Buscar**.",
+    "Antes de llamar al cliente, abre la cotización con **Ver** para tener a la vista lo mismo que él está viendo."
+  ],
+  "avisos": [
+    "Desde este listado no se envía nada al cliente: los avisos por correo y WhatsApp salen solo al crear la cotización desde la tarea.",
+    "“No tienes permiso para ver las cotizaciones.” o “No tienes permiso para ver esta cotización.”: pide a un administrador la vista “Cotizaciones de inmuebles” o el alcance de todo el equipo.",
+    "Si tu usuario no está vinculado a un funcionario, el listado sale vacío: avisa a un administrador."
+  ],
+  "relacionados": ["cotizar-inmuebles", "detalle-tarea", "mis-tickets", "estudios", "ficha-inmueble", "actualizaciones"]
+}

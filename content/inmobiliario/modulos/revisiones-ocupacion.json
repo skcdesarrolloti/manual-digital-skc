@@ -1,0 +1,94 @@
+{
+  "titulo": "Revisiones antes de la Ocupación",
+  "icono": "key",
+  "ruta": "Menú › Actividades Administrativas › Revisiones antes de la Ocupación",
+  "url": "?tab=revisiones_ocupacion",
+  "resumen": "Es el listado de todas las revisiones del inmueble que se hacen antes de entregarlo al arrendatario, en los casos de entrega. Desde aquí puedes buscar una revisión, ver su informe, copiar un vínculo para compartirla o editarla sin tener que abrir el caso.",
+  "quien": "Funcionarios que tienen activa la pestaña **Revisiones antes de la Ocupación** en los permisos de su cargo (grupo Proceso de Entrega). Para que aparezca el botón **Editar** necesitas además el permiso **Gestionar revisión antes de la ocupación (casos de entrega)**; sin él solo puedes ver el informe y copiar el vínculo.",
+  "pantalla": [
+    {
+      "titulo": "Encabezado",
+      "texto": "Muestra el título **Revisiones antes de la ocupación**, bajo la etiqueta Proceso de entrega, con una explicación corta. A la derecha aparece el número de **Registros encontrados** según los filtros que tengas puestos."
+    },
+    {
+      "titulo": "Filtros",
+      "texto": "Un cuadro con estos campos: **Buscar** (texto libre: número de la revisión, caso, contrato, inmueble, dirección, partes o funcionario), **Contrato**, **Inmueble SIMI**, **Caso**, **Propietario**, **Arrendatario**, **Realizada por** (nombre del funcionario), **Desde** y **Hasta** (fechas en que se registró la revisión) y **Registros por página** (25, 50 o 100). Contrato, inmueble y caso buscan el número exacto. Abajo están el botón **Filtrar** y el enlace **Limpiar filtros**."
+    },
+    {
+      "titulo": "Tabla de revisiones",
+      "texto": "Cada fila es una revisión, de la más reciente a la más antigua. Columnas: **Revisión** (número, fecha y quién la hizo: \"Por …\"), **Caso** (número del caso de entrega o \"Sin caso\"), **Inmueble y contrato** (código SIMI en verde, dirección y número de contrato), **Partes** (propietario y arrendatario), **Inmueble revisado** (tipo de inmueble, habitaciones y baños) y **Acciones**."
+    },
+    {
+      "titulo": "Botones de cada fila",
+      "texto": "**Ver** abre el informe de la revisión en una ventana dentro del panel. **Copiar vínculo** copia un enlace para compartir, que abre el informe sin iniciar sesión. **Editar** abre el formulario de la revisión para corregirla; solo aparece si tienes el permiso de gestionar revisiones y la revisión está ligada a un caso."
+    },
+    {
+      "titulo": "Paginación",
+      "texto": "Debajo de la tabla ves \"Página X de Y · N registros\". Si hay más de una página aparecen los botones **Anterior** y **Siguiente**."
+    },
+    {
+      "titulo": "Sin resultados",
+      "texto": "Si ningún registro coincide, aparece el mensaje \"No hay registros con esos filtros\" con la sugerencia de ajustar o limpiar los filtros."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo buscar una revisión",
+      "pasos": [
+        "Entra por el menú a **Actividades Administrativas** y elige **Revisiones antes de la Ocupación**.",
+        "Si conoces el número exacto, escríbelo en **Contrato**, **Inmueble SIMI** o **Caso**. Si solo tienes un dato parcial (una dirección, un nombre), escríbelo en **Buscar**.",
+        "Si quieres, acota con **Propietario**, **Arrendatario**, **Realizada por** o con las fechas **Desde** y **Hasta**.",
+        "Da clic en **Filtrar**. La tabla y el contador de **Registros encontrados** se actualizan."
+      ],
+      "nota": "Contrato, Inmueble SIMI y Caso solo encuentran el número completo y exacto. Para búsquedas aproximadas usa el campo Buscar."
+    },
+    {
+      "titulo": "Cómo ver el informe de una revisión",
+      "pasos": [
+        "Ubica la revisión en la tabla.",
+        "Da clic en **Ver**. El informe se abre en una ventana dentro del panel, con el título \"Revisión antes de la ocupación #número\".",
+        "Revisa los datos de la revisión, el inmueble, los linderos, el registro fotográfico por espacio y los servicios públicos.",
+        "Si necesitas una copia en papel o PDF, usa el botón **Imprimir** del informe.",
+        "Cierra la ventana para volver al listado."
+      ]
+    },
+    {
+      "titulo": "Cómo compartir una revisión con alguien que no usa el panel",
+      "pasos": [
+        "Ubica la revisión en la tabla.",
+        "Da clic en **Copiar vínculo**. El enlace queda copiado en tu equipo.",
+        "Pégalo en el correo o chat donde lo necesites. La persona podrá abrir el informe sin iniciar sesión."
+      ],
+      "nota": "El vínculo para compartir tiene vigencia limitada (unos seis meses). Si ya venció, copia uno nuevo desde el listado."
+    },
+    {
+      "titulo": "Cómo editar una revisión desde el listado",
+      "pasos": [
+        "Ubica la revisión y da clic en **Editar**.",
+        "Se abre el formulario por pasos con los datos que ya tenía la revisión.",
+        "Corrige lo necesario avanzando con **Siguiente** y, en el último paso, da clic en **Actualizar revisión**.",
+        "Al guardar, el listado se recarga solo con los datos nuevos."
+      ],
+      "nota": "Si no ves el botón Editar, tu cargo no tiene el permiso de gestionar revisiones o la revisión no está ligada a un caso."
+    },
+    {
+      "titulo": "Cómo quitar los filtros y cambiar de página",
+      "pasos": [
+        "Da clic en **Limpiar filtros** para borrar todos los campos y volver a ver todas las revisiones.",
+        "Elige en **Registros por página** cuántas filas quieres ver (25, 50 o 100) y da clic en **Filtrar**.",
+        "Usa **Anterior** y **Siguiente**, debajo de la tabla, para pasar de página."
+      ]
+    }
+  ],
+  "consejos": [
+    "Las revisiones nuevas no se crean desde este listado: se crean dentro del caso de entrega, en las acciones complementarias del caso. Aquí solo se consultan y se editan.",
+    "Si a una revisión antigua le faltan el contrato, el propietario o el arrendatario, el listado los toma del contrato asociado.",
+    "Para eliminar una revisión debes entrar al caso de entrega; el listado no tiene botón de eliminar."
+  ],
+  "avisos": [
+    "Al editar una revisión se envía un correo a los funcionarios configurados para el aviso \"Revisión antes de la ocupación editada\" (Configuración › Notificaciones internas › Entregas de inmuebles), y el cambio queda en el historial del caso y del inmueble.",
+    "Si no tienes permiso para la pestaña, verás el mensaje \"No tienes permiso para ver este listado.\"",
+    "Si el listado no carga, aparece en rojo \"No se pudo cargar el listado.\" Vuelve a dar clic en **Filtrar** o recarga la página."
+  ],
+  "relacionados": ["formulario-revision-ocupacion", "inventarios-entrega", "formulario-inventario", "detalle-caso", "historial-inmueble", "configuracion"]
+}

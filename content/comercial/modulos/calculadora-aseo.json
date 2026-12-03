@@ -1,0 +1,97 @@
+{
+  "titulo": "Calculadora de aseo",
+  "icono": "cleaning_services",
+  "ruta": "Menú › Herramientas › Calculadora de aseo",
+  "url": "?tab=calculadora_aseo",
+  "resumen": "Cotiza el servicio de aseo de un inmueble según sus metros cuadrados, la jornada, la distancia y el grado de dificultad. Entrega el valor que paga el cliente con su IVA y genera el PDF de la cotización.",
+  "quien": "La usan los consultores y quienes ofrecen el servicio de aseo. Necesitas que un administrador te active el menú Herramientas y, dentro de él, la Calculadora de aseo. Con el permiso adicional «Calculadora de aseo: costos, márgenes, utilidades y PDF internos» ves además los costos y utilidades y dos PDF internos; en ese caso el encabezado muestra la etiqueta **Vista interna: costos y utilidades**. Las tarifas las ajusta un administrador en Configuración › Calculadora de aseo.",
+  "pantalla": [
+    {
+      "titulo": "Datos del servicio",
+      "texto": "**Metros cuadrados** del inmueble; **Jornada** (Jornada Diurna, Jornada Nocturna, Dominical/Festivo Diurno o Dominical/Festivo Nocturno); **Distancia** (rango en kilómetros hasta el inmueble); **Grado de dificultad** (de 0 a 6); **Tipo de trabajador** (Contratista o Funcionario de planta); **Cliente (opcional)** e **Inmueble / dirección (opcional)**. El cliente y la dirección solo aparecen en el PDF."
+    },
+    {
+      "titulo": "Grados de dificultad",
+      "texto": "La sección desplegable **Guía de grados de dificultad** explica cada grado: 0 Muy bajo (limpieza de mantenimiento, superficies lisas); 1 Bajo (polvo y uso normal); 2 Medio (suciedad moderada, niños, grasa de cocina); 3 Medio alto (acumulación visible en cocina y baños); 4 Alto (suciedad fuerte o post-obra); 5 Muy alto (abandono prolongado); 6 Extremo (riesgo biológico). A mayor grado, mayor valor del servicio."
+    },
+    {
+      "titulo": "Protocolo de seguridad",
+      "texto": "Al elegir los grados 4, 5 o 6 aparece una alerta: esos grados requieren visita técnica previa o registro fotográfico detallado antes de confirmar el servicio."
+    },
+    {
+      "titulo": "Resultado",
+      "texto": "Después de pulsar **Calcular costo** verás tres cifras: **Subtotal (sin IVA)**, **IVA** y **Total cliente**. Debajo, el bloque **Lo que ve el cliente**: Servicio de limpieza, Transporte, Insumos profesionales, Subtotal, IVA y Total a pagar."
+    },
+    {
+      "titulo": "Vista interna",
+      "texto": "Con el permiso de vista interna aparecen dos bloques más: **Costos y márgenes** (mano de obra con sus horas, transporte, insumos, costo directo, precio contratista y utilidad de la inmobiliaria) y los costos reales según el tipo de trabajador, con la utilidad real del servicio. Esta información es interna: no se le muestra al cliente."
+    },
+    {
+      "titulo": "Botones de PDF",
+      "texto": "**PDF cliente** descarga la cotización para el cliente. Con la vista interna hay además **PDF inmobiliaria** y **PDF funcionario**, de uso interno. Los botones se activan después de calcular."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo cotizar un servicio de aseo",
+      "pasos": [
+        "Entra por el menú Herramientas › Calculadora de aseo.",
+        "Escribe los metros cuadrados del inmueble.",
+        "Elige la jornada en la que se hará el servicio.",
+        "Elige el rango de distancia.",
+        "Elige el grado de dificultad; si dudas, abre la **Guía de grados de dificultad**.",
+        "Elige el tipo de trabajador.",
+        "Pulsa **Calcular costo**.",
+        "Lee el **Total cliente** y el desglose de **Lo que ve el cliente**."
+      ]
+    },
+    {
+      "titulo": "Cómo entregar la cotización en PDF",
+      "pasos": [
+        "Escribe el nombre del cliente y la dirección del inmueble (opcionales, pero salen en el PDF).",
+        "Pulsa **Calcular costo**.",
+        "Pulsa **PDF cliente** y espera el aviso «Generando el PDF».",
+        "El archivo se descarga solo; envíalo al cliente."
+      ]
+    },
+    {
+      "titulo": "Cómo cambiar un dato después de calcular",
+      "pasos": [
+        "Cambia el dato que necesites (metros, jornada, dificultad…).",
+        "Verás el mensaje «Cambiaste los datos: calcula de nuevo para generar los PDF.» y los botones de PDF se desactivan.",
+        "Pulsa otra vez **Calcular costo**.",
+        "Genera el PDF con los valores actualizados."
+      ]
+    },
+    {
+      "titulo": "Cómo cotizar un inmueble en mal estado (grados 4 a 6)",
+      "pasos": [
+        "Elige el grado 4, 5 o 6 según la guía.",
+        "Lee la alerta de **Protocolo de seguridad**.",
+        "Antes de confirmar el servicio con el cliente, coordina la visita técnica o pide el registro fotográfico detallado.",
+        "Calcula y comparte el valor como preliminar hasta tener la visita o las fotos."
+      ]
+    },
+    {
+      "titulo": "Cómo revisar costos y utilidad (vista interna)",
+      "pasos": [
+        "Calcula el servicio como de costumbre.",
+        "Baja a **Costos y márgenes** y al bloque de costos reales.",
+        "Si necesitas el soporte, descarga **PDF inmobiliaria** o **PDF funcionario**."
+      ],
+      "nota": "No compartas con el cliente los PDF internos ni los datos de costos y utilidades."
+    }
+  ],
+  "consejos": [
+    "Mide o confirma el área real: los metros cuadrados son el dato que más pesa en el valor.",
+    "Sé honesto con el grado de dificultad; subestimarlo genera reclamos el día del servicio.",
+    "Si una tarifa te parece desactualizada, avisa a un administrador para que la revise en Configuración."
+  ],
+  "avisos": [
+    "Los PDF solo se generan después de calcular, y siempre con los datos del último cálculo.",
+    "Sin el permiso de vista interna solo ves el valor al cliente y el **PDF cliente**.",
+    "La calculadora no guarda la cotización ni la envía: descarga el PDF si necesitas conservarla.",
+    "Si aparece «No se pudo generar el PDF.», intenta de nuevo; si persiste, avisa a un administrador."
+  ],
+  "relacionados": ["calculadora-mercado", "simulador-ingreso-neto", "configuracion"]
+}

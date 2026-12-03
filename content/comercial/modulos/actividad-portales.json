@@ -1,0 +1,68 @@
+{
+  "titulo": "Actividad de portales",
+  "icono": "login",
+  "ruta": "Menú › Promoción › Actividad de portales",
+  "url": "?tab=actividad_portales",
+  "resumen": "Muestra cómo usan los clientes y aliados los portales de SKC SuCasa Inmobiliaria: cuántos ingresan, qué menús abren más y cuáles fueron los últimos accesos. Sirve para saber si los portales se están usando y quiénes los usan. Es solo de consulta.",
+  "quien": "La usa el equipo de Promoción y coordinación. Un administrador debe darte acceso al menú Promoción y a la sección Actividad de portales. Para ver la IP y el navegador de cada acceso se necesita el permiso «Promoción: ver IP y navegador en logs y actividad de portales».",
+  "pantalla": [
+    {
+      "titulo": "Filtros",
+      "texto": "**Desde** y **Hasta** (hasta 12 meses), **Tipo de actor** (Club PPH, Cliente, Cliente para arriendo, Cliente para venta, Cliente para arriendo y venta, Cliente para avalúo, Cliente para captación, Propietario, Arrendatario, Otros, Sin clasificar), **Portal**, **Menú** y **Usuario o nombre** (escribe el documento exacto o el inicio del nombre). Nada cambia hasta que pulsas **Aplicar**. **Últimos 30 días** limpia todo y vuelve al rango inicial."
+    },
+    {
+      "titulo": "Indicadores",
+      "texto": "**Accesos a menús** (con la fecha del último acceso), **Usuarios únicos** (con al menos un acceso), **Usuarios con ingreso** (su último ingreso cae dentro del rango) y **Sesiones acumuladas** (total histórico de esos usuarios)."
+    },
+    {
+      "titulo": "Gráfico «Accesos por día»",
+      "texto": "Barras con los accesos a menús de cada día del rango."
+    },
+    {
+      "titulo": "Tablas de resumen",
+      "texto": "**Por portal y menú** (los 20 más usados, con accesos y usuarios), **Por tipo de actor** (accesos, usuarios y sesiones), **Usuarios con más accesos** (los 12 primeros, con su último acceso) y **Usuarios con más sesiones** (con su último ingreso)."
+    },
+    {
+      "titulo": "Últimos accesos",
+      "texto": "Lista de 25 por página, del más reciente al más antiguo, con Fecha, Portal, Tipo de actor, Usuario y Menú / ruta. Con el permiso correspondiente también salen IP y Navegador. Abajo están **Anteriores**, «Página X de Y» y **Siguientes**."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo ver qué menús del portal se usan más",
+      "pasos": [
+        "Entra por Promoción › Actividad de portales.",
+        "Elige el rango en **Desde** y **Hasta** y, si quieres, un **Portal**.",
+        "Pulsa **Aplicar**.",
+        "Mira la tabla «Por portal y menú»: está ordenada de más a menos accesos."
+      ]
+    },
+    {
+      "titulo": "Cómo revisar la actividad de una persona",
+      "pasos": [
+        "En **Usuario o nombre** escribe el documento exacto o el inicio del nombre.",
+        "Pulsa **Aplicar**.",
+        "Baja a «Últimos accesos» para ver cuándo entró y qué menús abrió.",
+        "Usa **Siguientes** para ver accesos más antiguos."
+      ]
+    },
+    {
+      "titulo": "Cómo comparar tipos de usuario",
+      "pasos": [
+        "Aplica el rango que te interesa sin elegir tipo de actor.",
+        "Revisa la tabla «Por tipo de actor» para comparar propietarios, arrendatarios, clientes y Club PPH.",
+        "Si quieres el detalle de uno solo, elígelo en **Tipo de actor** y pulsa **Aplicar**."
+      ]
+    }
+  ],
+  "consejos": [
+    "«Accesos» cuenta cada menú abierto; «Sesiones» cuenta ingresos al portal. Una persona puede tener una sesión y muchos accesos.",
+    "Si un propietario dice que no puede ver algo en su portal, búscalo aquí para confirmar si ha ingresado y a qué menú."
+  ],
+  "avisos": [
+    "Las sesiones no se filtran por portal ni por menú: los portales las guardan por usuario. La pantalla te lo recuerda cuando usas esos filtros.",
+    "El rango máximo es de 12 meses; si eliges más, se recorta y aparece un aviso.",
+    "Sin el permiso de IP y navegador esas dos columnas no aparecen."
+  ],
+  "relacionados": ["analitica-web", "club-pph", "configuracion"]
+}

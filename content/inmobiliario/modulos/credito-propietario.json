@@ -1,0 +1,199 @@
+{
+  "titulo": "Créditos a propietarios",
+  "icono": "real_estate_agent",
+  "ruta": "Menú › Actividades Administrativas › Créditos › Propietarios",
+  "url": "?tab=credito_propietario",
+  "resumen": "Aquí se ven todas las solicitudes de crédito de los propietarios y se estudian en el **liquidador de créditos**: una ventana con cuatro etapas (Solicitud, Estudio, Firma de documentos y Respuesta). Sirve para aprobar o rechazar, enviar el pagaré para firma, mandar la carta de aprobación con el plan de pagos y llevar el control de los créditos vigentes y de su ingreso a contabilidad.",
+  "quien": "Lo ve quien tenga el permiso de la pestaña de créditos a propietarios. Además hay permisos separados para cada acción: **aprobar o rechazar créditos (liquidador)**; **crear créditos manuales, marcarlos como pagados o anularlos**; **configurar variables y avisos de créditos**; y **marcar créditos como ingresados a contabilidad**. Si no tienes uno de ellos, el botón correspondiente no aparece o los campos se ven en gris (solo lectura).",
+  "pantalla": [
+    {
+      "titulo": "Encabezado",
+      "texto": "Muestra el título **Créditos a propietarios** y, a la derecha, el número de **Créditos filtrados** (cuántos créditos cumplen los filtros que tienes puestos). El botón **Solicitud de crédito** y la configuración de créditos no están aquí: están en la barra superior del panel."
+    },
+    {
+      "titulo": "Filtros · Créditos",
+      "texto": "**Estado** (Todos, Pendiente, Aprobado, Rechazado, Pagado, Anulado), **Contabilidad** (Todos, Pendiente de contabilidad, Ingresado a contabilidad), **Solicitado desde** y **Solicitado hasta** (fechas de la solicitud) y **Buscar** (contrato, propietario, inmueble o cotización). Da clic en **Filtrar** para aplicar y en **Limpiar filtros** para volver a ver todo."
+    },
+    {
+      "titulo": "Tarjetas de resumen",
+      "texto": "Seis tarjetas que cambian según los filtros: **Solicitudes** (total y cuántas están pendientes de evaluar), **Aprobados** (y cuántos rechazados), **Tasa de aprobación** (sobre los créditos ya decididos), **Monto aprobado** (con el total de intereses), **Saldo vigente** (lo que falta por pagar y cuántos créditos siguen por pagar) y **Saldo pagado** (calculado según las cuotas que ya vencieron)."
+    },
+    {
+      "titulo": "Tabla «Créditos registrados»",
+      "texto": "Una fila por crédito con las columnas **#**, **Contrato / propietario** (con el inmueble), **Origen** (la cotización y el caso del que viene, o **Manual** si se registró desde la barra superior), **Solicitado** (valor y meses), **Aprobado** (valor, plazo y tasa), **Cuota**, **Saldo**, **Estado**, **Fecha** (de solicitud y de decisión) y **Acciones**. Debajo del estado pueden aparecer avisos pequeños: **Fuera de política**, **Firma de documentos**, **Respuesta por enviar**, **Respuesta enviada** con su fecha, **Pendiente de contabilidad** o **Ingresado a contabilidad** con su fecha."
+    },
+    {
+      "titulo": "Botones de cada fila",
+      "texto": "**Ver solicitud** abre el liquidador de una solicitud que aún no está aprobada. **Ver crédito** abre el resumen de un crédito aprobado o pagado. **Documentos** abre ese mismo resumen directamente en los documentos. **Pagaré** muestra el pagaré firmado cuando ya existe. **Marcar en contabilidad** aparece cuando la respuesta ya se envió y falta registrar el crédito en contabilidad. **Anular** aparece solo en solicitudes pendientes."
+    },
+    {
+      "titulo": "Resumen de un crédito aprobado («Ver crédito»)",
+      "texto": "Ventana con tres bloques. **Condiciones del crédito**: valor aprobado, cuota mensual, plazo, tasa, propietario, contrato, inmueble, destinación, total de intereses, total a pagar, primera y última cuota, quién aprobó y cuándo, y cuándo se envió la respuesta. **Documentos enviados**: **Ver carta** (carta de aprobación), **Ver pagaré** (por cada persona que firmó) y **Ver plan de pagos**. **Contabilidad**: muestra si está **Pendiente** o **Ingresado** y el botón para marcarlo. Abajo, **Abrir liquidador** lleva al estudio completo."
+    },
+    {
+      "titulo": "Liquidador: encabezado y etapas",
+      "texto": "Arriba ves el estado, el **Contrato principal**, a quién es el crédito, el inmueble, el origen (cotización o manual) y el botón **Ver documento del crédito** (PDF interno para funcionarios). Debajo hay cuatro pestañas de etapa: **Solicitud**, **Estudio**, **Firma de documentos** y **Respuesta**. Cada una dice en qué va (por ejemplo «En estudio», «Aprobado el…», «Falta: nombre», «Lista para enviar», «Enviada el…»). Las etapas a las que el crédito aún no llega aparecen bloqueadas."
+    },
+    {
+      "titulo": "Liquidador: etapa 1 «Solicitud»",
+      "texto": "**Contrato de arriendo vigente**: inicio y fin del contrato, años arrendados, estado, aseguradora y si está siniestrado. **Información de la solicitud**: fecha, **Valor solicitado**, **Plazo solicitado (meses)**, **Destinación del crédito** (Servicios públicos, Cuotas de administración, Reparaciones y mantenimiento o Libre inversión), **Probabilidad de que desocupen** (Baja, Media o Alta), **¿Tiene créditos vigentes?** y **Otras obligaciones mensuales**."
+    },
+    {
+      "titulo": "Liquidador: etapa 2 «Estudio»",
+      "texto": "A la izquierda: **Ingreso del propietario** (canon y descuentos: comisión de administración con IVA, garantía inmobiliaria, póliza de servicios públicos y otros) y **Condiciones según el analista** (valor a colocar, plazo, fecha de desembolso, tasa base, descuento según política y tasa final). A la derecha, y se actualiza solo mientras escribes: **Condiciones del crédito** (cuota, intereses y total a pagar), **Cupo preaprobado del propietario**, **Detalle del cálculo** (botones **Ver** para Condición sugerida, Cobertura de pago, Plan de descuento por contrato y Cambios frente al sistema) y **Política de créditos**. Debajo: la lista de **Políticas** (en verde las que cumple, en rojo las que no), la **Tabla de amortización** y los botones **Rechazar** y **Aprobar crédito**."
+    },
+    {
+      "titulo": "Liquidador: parte final",
+      "texto": "Al final de la ventana están **Otros créditos del propietario** (con su estado, saldo y cuotas vencidas), el **Historial del crédito** (quién hizo cada cosa y cuándo: solicitud registrada, aprobado, rechazado, pagaré enviado para firmar, respuesta enviada, fecha fin corregida, etc.) y, en los créditos aprobados, **Simular abono extraordinario**. En casi todos los bloques hay un desplegable **Guía: ¿qué significa cada dato?** que explica cada campo."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo buscar un crédito y leer la lista",
+      "pasos": [
+        "Entra por **Menú › Actividades Administrativas › Créditos › Propietarios**.",
+        "En **Filtros · Créditos** elige el **Estado** que quieres ver (por ejemplo **Pendiente** para las solicitudes sin decidir).",
+        "Si quieres ver lo que falta registrar en contabilidad, en **Contabilidad** elige **Pendiente de contabilidad**.",
+        "Si lo necesitas, acota por fechas con **Solicitado desde** y **Solicitado hasta**, o escribe en **Buscar** el contrato, el nombre del propietario, el inmueble o el número de la cotización.",
+        "Da clic en **Filtrar**. Las tarjetas de arriba y la tabla cambian con el resultado.",
+        "Revisa en la tabla el estado de cada crédito y los avisos pequeños que tiene debajo (por ejemplo **Firma de documentos** o **Respuesta por enviar**).",
+        "Para quitar los filtros da clic en **Limpiar filtros**."
+      ],
+      "nota": "El **Saldo** y el **Saldo pagado** se calculan con las cuotas que ya vencieron según el plan de pagos; no dependen de un pago registrado a mano."
+    },
+    {
+      "titulo": "Cómo revisar la solicitud (etapa 1)",
+      "pasos": [
+        "En la fila de una solicitud pendiente da clic en **Ver solicitud**. Se abre el liquidador.",
+        "Da clic en la pestaña **Solicitud**.",
+        "Revisa **Contrato de arriendo vigente**. Si el contrato fue renovado y la fecha está desactualizada, corrige **Fin del contrato**: de esa fecha depende cuántos meses se pueden prestar. El cambio se guarda en el contrato cuando apruebes o rechaces.",
+        "En **¿Siniestrado?** confirma con Cartera y elige **Sí** o **No**. El sistema te dice si Cartera marcó alguno de los contratos.",
+        "Verifica **Valor solicitado**, **Plazo solicitado (meses)** y **Destinación del crédito**.",
+        "Revisa **Probabilidad de que desocupen**. El sistema sugiere una (Baja, Media o Alta) según el seguimiento de renovación del contrato y te explica por qué; puedes cambiarla según tu criterio.",
+        "En **¿Tiene créditos vigentes?** deja **Sí** si el propietario ya tiene créditos aprobados: su saldo se resta del cupo y sus cuotas del ingreso disponible.",
+        "Si el propietario tiene otros compromisos mensuales que no están en el contrato, escríbelos en **Otras obligaciones mensuales**."
+      ],
+      "nota": "Si el propietario tiene varios contratos puedes cambiar el **Contrato principal** en el encabezado. Si el contrato tiene varios propietarios, puedes elegir a cuál de ellos se le hace el crédito."
+    },
+    {
+      "titulo": "Cómo hacer el estudio y definir las condiciones (etapa 2)",
+      "pasos": [
+        "Da clic en la pestaña **Estudio**.",
+        "En **Ingreso del propietario** revisa el **Ingreso bruto (canon)** y los descuentos. Si el canon ya tuvo aumento, ajústalo: solo cambia este crédito, no el contrato. Al cambiar el canon, la comisión y la garantía se recalculan en la misma proporción.",
+        "En **Condiciones según el analista** escribe el **Valor a colocar**, el **Plazo (meses)** y la **Fecha de desembolso**. Si quieres partir de lo que propone el sistema, da clic en **Usar condición sugerida**.",
+        "Revisa la **Tasa base N.M.V (%)** y, si aplica, elige un **Descuento según política** (de 0 % a 5 %, de a 0,5 %). La **Tasa final N.M.V** se calcula sola.",
+        "Mira a la derecha **Condiciones del crédito**: cuota mensual, total de intereses, total a pagar y las fechas de desembolso, primera y última cuota.",
+        "En **Detalle del cálculo** da clic en **Ver** en **Cobertura de pago** para confirmar que el ingreso alcanza en todas las cuotas, y en **Plan de descuento por contrato** para ver de qué contrato se descuenta cada cuota.",
+        "Revisa la lista de **Políticas**. Si dice **Cumple todas**, puedes aprobar sin justificación. Si dice **Incumple políticas**, mira cuáles están en rojo.",
+        "Baja hasta la **Tabla de amortización** para ver el plan mes a mes (saldo, cuota, intereses y abono a capital)."
+      ],
+      "nota": "Fecha de desembolso: si es hasta el día 15, la primera cuota vence el 30 de ese mes; si es del 16 en adelante, el 30 del mes siguiente (en febrero, el último día)."
+    },
+    {
+      "titulo": "Cómo entender la tasa, el tope de usura y el plazo máximo",
+      "pasos": [
+        "Debajo de **Condiciones según el analista** lee la línea de tasas: muestra la **tasa de referencia**, la **usura** vigente (anual y su equivalente mensual) y cuándo se consultó.",
+        "Si aparece el botón **Actualizar usura**, da clic para volver a consultar la tasa de usura vigente antes de aprobar.",
+        "Ten presente que la tasa final no puede superar la usura: por encima de ella el crédito no se puede aprobar, ni siquiera con justificación. El mensaje será «La tasa supera la usura… Bájala para poder aprobar».",
+        "Si eliges un descuento que deja la tasa por debajo de la **Tasa mínima (descuento máximo)**, el crédito queda fuera de política y te pedirá justificación.",
+        "En **Política de créditos** revisa el **Valor máximo a prestar** (ingreso neto de todos los contratos del propietario por los meses de política), el **Plazo máximo por vigencia** (meses que le quedan al contrato más largo menos el margen configurado) y el **Mayor plazo con cobertura**.",
+        "Mira **Meses que excede** y **Valor que excede**: salen en rojo cuando lo pedido supera la política."
+      ],
+      "nota": "Si tienes permiso de configurar créditos verás aquí mismo el campo **Tasa de referencia (%)**; al cambiarlo se guarda solo. Si no lo tienes y aparece un aviso de que la tasa de referencia supera la usura, pídele el ajuste a quien configura créditos."
+    },
+    {
+      "titulo": "Cómo aprobar o rechazar",
+      "pasos": [
+        "En la etapa **Estudio**, baja hasta los botones de decisión.",
+        "Para aprobar, da clic en **Aprobar crédito**. Si la solicitud cumple todas las políticas no te pide nota.",
+        "Si incumple alguna política, aparece el campo **Observación / justificación**: explica el motivo (mínimo 10 caracteres) y vuelve a dar clic en **Aprobar crédito**. El crédito quedará marcado como **Fuera de política** y la razón queda en el historial.",
+        "Para rechazar, da clic en **Rechazar**, escribe el motivo (mínimo 10 caracteres) y vuelve a dar clic en **Rechazar**.",
+        "Aparece una barra de confirmación con el resumen de lo que va a pasar. Da clic en **Sí, continuar** (o en **Cancelar** para devolverte)."
+      ],
+      "nota": "Al aprobar, si el propietario no tiene pagaré firmado se le envía el enlace para firmar. Al rechazar, se avisa al propietario con el motivo. Si ninguna combinación de plazo cubre las cuotas con ese valor, no se puede aprobar ni con justificación: hay que bajar el valor."
+    },
+    {
+      "titulo": "Cómo gestionar el pagaré y la carta de instrucciones (etapa 3)",
+      "pasos": [
+        "Después de aprobar, da clic en la pestaña **Firma de documentos**.",
+        "Revisa la lista de personas que firman. Lo define la destinación: en **Libre inversión** firma solo el beneficiario del crédito; en servicios públicos, cuotas de administración y reparaciones y mantenimiento firman **todos los copropietarios** del inmueble.",
+        "Mira el estado de cada persona: **Sin enviar**, **Pendiente de firma**, **Enlace vencido** o **Firmado el…** con el número del pagaré.",
+        "Si hay que enviar o repetir el envío, marca por dónde (**Correo** y/o **WhatsApp**) y da clic en **Enviar para firmar** o en **Reenviar enlace para firmar**.",
+        "El propietario abre su enlace personal y firma con su nombre, su número de documento y un código de verificación.",
+        "Para saber si ya firmó sin cerrar la ventana, da clic en **Actualizar estado**.",
+        "Cuando ya esté firmado, da clic en **Ver pagaré firmado** para ver el PDF."
+      ],
+      "nota": "Cada persona firma el pagaré una sola vez y sirve para todos sus créditos: si ya lo tenía firmado no se le vuelve a pedir. Si falta el documento o el contacto de un copropietario, el sistema avisa a quién le falta y no envía el pagaré hasta que se complete en el mandato o en la hoja de cierre. El botón **Anular** de un pagaré pide el motivo y obliga a esa persona a firmar uno nuevo."
+    },
+    {
+      "titulo": "Cómo enviar la respuesta al propietario (etapa 4)",
+      "pasos": [
+        "Da clic en la pestaña **Respuesta**.",
+        "Revisa los documentos antes de enviarlos: **Ver carta** (carta de aprobación), **Ver pagaré** y **Ver plan de pagos** (condiciones y tabla de amortización).",
+        "Normalmente la respuesta sale sola cuando todos firman el pagaré (o al aprobar, si ya estaba firmado). Si dice **Sin enviar** y **Lista para enviar**, da clic en **Enviar respuesta** y confirma con **Sí, continuar**.",
+        "Si necesitas mandarla otra vez, da clic en **Reenviar respuesta**.",
+        "Verifica el texto «Enviada el…»: indica quién la envió y cuántos correos y WhatsApp salieron al propietario y a los funcionarios."
+      ],
+      "nota": "Mientras falte la firma del pagaré verás «Se envía automáticamente cuando firme el pagaré» con el nombre de quien falta. En los créditos rechazados la respuesta se envió al momento de decidir, con el motivo."
+    },
+    {
+      "titulo": "Cómo marcar un crédito como «ingresado en contabilidad»",
+      "pasos": [
+        "Registra primero el crédito en el sistema contable, como se hace normalmente. El panel no contabiliza: la marca solo avisa que ya se hizo.",
+        "En la lista, filtra **Contabilidad › Pendiente de contabilidad**.",
+        "Da clic en **Marcar en contabilidad** en la fila, o abre **Ver crédito** y en el bloque **Contabilidad** da clic en **Marcar como ingresado**.",
+        "Confirma. Queda registrado con tu nombre, la fecha y la hora.",
+        "Si te equivocaste, abre **Ver crédito** y da clic en **Quitar marca**: el crédito vuelve a quedar pendiente."
+      ],
+      "nota": "Solo se puede marcar después de que se envió la respuesta al propietario."
+    },
+    {
+      "titulo": "Cómo simular un abono extraordinario",
+      "pasos": [
+        "Abre un crédito **Aprobado** en el liquidador (**Ver crédito › Abrir liquidador**).",
+        "Baja hasta **Simular abono extraordinario**.",
+        "Escribe la **Fecha del abono** y el **Valor del abono** y da clic en **Simular abono**.",
+        "Lee la liquidación: saldo de capital, intereses causados a la fecha, abono a capital y nuevo saldo.",
+        "Compara las dos alternativas: **Reducir plazo** (conserva la cuota y termina antes) y **Reducir cuota** (conserva las fechas y baja la cuota). Cada una muestra pagos pendientes, cuota regular, fecha final, intereses futuros y **Ahorro de intereses**.",
+        "Da clic en **Ver cuotas** para ver el detalle de cada alternativa."
+      ],
+      "nota": "Es solo una simulación: no registra el pago ni cambia el crédito. Si el abono cae entre dos vencimientos, el interés se calcula con una prorrata por días que debe validar contabilidad. Si el abono supera el saldo, la diferencia queda como excedente por conciliar."
+    },
+    {
+      "titulo": "Cómo anular una solicitud o cerrar un crédito",
+      "pasos": [
+        "Para anular una solicitud pendiente desde la lista, da clic en **Anular** en su fila y confirma. Deja de aparecer en el listado y en los totales.",
+        "Para anular desde el liquidador (solicitud pendiente o crédito aprobado), baja hasta los botones, da clic en **Anular**, escribe la **Observación** (mínimo 10 caracteres) y vuelve a dar clic en **Anular**. Confirma con **Sí, continuar**.",
+        "Para cerrar un crédito ya pagado antes de tiempo, abre el liquidador, da clic en **Marcar como pagado**, escribe la observación y confirma. El crédito deja de contar como vigente."
+      ],
+      "nota": "Los créditos quedan pagados automáticamente cuando vence la última cuota. Toda anulación o cierre queda en el **Historial del crédito** con tu nombre."
+    },
+    {
+      "titulo": "Cómo ver y descargar los PDF",
+      "pasos": [
+        "En el liquidador da clic en **Ver documento del crédito** para ver el documento interno para funcionarios.",
+        "En la etapa **Respuesta** o en **Ver crédito › Documentos enviados** abre la carta de aprobación, el pagaré firmado o el plan de pagos.",
+        "Espera unos segundos mientras dice «Generando PDF…». El documento se muestra dentro de la misma ventana.",
+        "Usa el botón de volver (**Volver al crédito** o **Volver al liquidador**) para regresar."
+      ]
+    }
+  ],
+  "consejos": [
+    "Abre siempre el desplegable **Guía: ¿qué significa cada dato?** cuando tengas dudas: explica cada campo del bloque en palabras sencillas.",
+    "Antes de aprobar revisa **Cambios frente al sistema** en **Detalle del cálculo**: ahí queda la lista de lo que modificaste frente a lo que proponía el sistema, y se guarda con tu nombre.",
+    "Si la cobertura sale **Sin cobertura**, prueba con un valor menor o usa el **Mayor plazo con cobertura** que te indica el sistema.",
+    "Si el **Plazo máximo** sale muy corto, revisa primero la fecha **Fin del contrato**: puede estar desactualizada por una renovación.",
+    "Los créditos también se pueden pedir desde una cotización de mantenimiento con financiación (botón **Solicitar crédito**) y con el botón **Solicitud de crédito** de la barra superior."
+  ],
+  "avisos": [
+    "Al registrar la solicitud, el propietario puede recibir correo y WhatsApp de confirmación (según la configuración de créditos) y los funcionarios configurados reciben el aviso interno.",
+    "Al aprobar, el propietario recibe por correo y/o WhatsApp el enlace para firmar el pagaré y la carta de instrucciones, si no los tenía firmados.",
+    "Cuando todos firman, sale la respuesta: un correo con la carta de aprobación, el pagaré firmado y el plan de pagos adjuntos, y los mensajes de WhatsApp con los documentos. Los funcionarios elegidos en Notificaciones internas › Créditos a propietarios reciben lo mismo.",
+    "Al rechazar, el propietario recibe la respuesta de no aprobación con el motivo.",
+    "En el calendario de pendientes aparecen los tipos **Solicitudes de crédito** (sin decidir) y **Créditos sin contabilidad** (respuesta enviada y sin marcar).",
+    "No se puede aprobar si la tasa supera la usura, si la usura consultada es de otro periodo (usa **Actualizar usura**) o si el plazo no cabe en la vigencia del contrato.",
+    "Si falta la observación, verás «Escribe la observación (mínimo 10 caracteres) y vuelve a pulsar…».",
+    "Un crédito ya decidido no se puede volver a decidir: el sistema avisa «Este crédito ya fue aprobado» (o rechazado)."
+  ],
+  "relacionados": ["solicitud-credito", "simulador-credito", "simulador-ingreso-neto", "cotizaciones-mantenimiento", "notificaciones", "configuracion", "due"]
+}

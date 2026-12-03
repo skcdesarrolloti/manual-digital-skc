@@ -1,0 +1,64 @@
+{
+  "titulo": "Contratos por terminar",
+  "icono": "event_busy",
+  "ruta": "Menú › Actividades de Cartera › Contratos por terminar",
+  "url": "?tab=metricas_por_terminar",
+  "resumen": "Lista los contratos que están por recibirse y tienen un caso de recibo abierto, ordenados por la fecha de terminación que registró el área contractual. Sirve para saber qué canon y qué administración van a dejar de facturarse y para detectar los que ya pasaron su fecha y siguen sin recibirse.",
+  "quien": "El área de cartera y quien tenga el permiso de la vista **Contratos por terminar**.",
+  "pantalla": [
+    {
+      "titulo": "Encabezado",
+      "texto": "Título **Contratos por terminar**, la explicación de la vista, la hora de los datos y los botones **Exportar Excel** y **Actualizar**. Debajo están los botones para pasar a las otras vistas de contratos."
+    },
+    {
+      "titulo": "Tarjetas de resumen",
+      "texto": "**Contratos por terminar** en el periodo, **Fecha vencida sin recibir** (la fecha ya pasó y el caso sigue abierto), **Canon que termina** y **Administración que termina** (valor mensual), **Vivienda** y **Comercio**."
+    },
+    {
+      "titulo": "Filtros",
+      "texto": "**Año**, **Mes**, **Funcionario**, **Tipo de inmueble**, **Destinación**, **Arrendatario**, **Inmueble** y **Contrato**. La vista abre en el mes en curso. Los filtros activos aparecen como etiquetas que puedes quitar; **Limpiar filtros** los borra."
+    },
+    {
+      "titulo": "Detalle",
+      "texto": "Tabla con **Fecha terminación** (marca **Fecha vencida** si ya pasó), **Caso**, **Contrato**, **Inmueble**, **Dirección**, **Arrendatario**, **Tipo**, **Destinación**, **Funcionario**, **Canon**, **Administración** y **Total**, con fila de totales y paginación."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo ver qué contratos terminan en un mes",
+      "pasos": [
+        "Entra por **Menú › Actividades de Cartera › Contratos por terminar**. Abre en el mes actual.",
+        "Cambia el **Año** y el **Mes** si quieres ver otro periodo.",
+        "Filtra por **Funcionario**, **Tipo de inmueble** o **Destinación**, o busca un arrendatario, inmueble o contrato.",
+        "Lee las tarjetas: cuántos terminan y cuánto canon y administración representan.",
+        "Revisa en la tabla la **Fecha terminación** y el número del **Caso** de recibo de cada contrato."
+      ],
+      "nota": "Solo aparecen contratos con caso de recibo abierto que todavía no se han recibido. Cuando el inmueble se recibe, el contrato pasa a Desocupaciones."
+    },
+    {
+      "titulo": "Cómo detectar los vencidos sin recibir",
+      "pasos": [
+        "Mira la tarjeta **Fecha vencida sin recibir**.",
+        "En la tabla, ubica las filas con la marca **Fecha vencida**.",
+        "Anota el número del **Caso** y haz seguimiento con el funcionario responsable."
+      ]
+    },
+    {
+      "titulo": "Cómo exportar a Excel",
+      "pasos": [
+        "Deja puestos los filtros del periodo.",
+        "Da clic en **Exportar Excel**. Se descarga el listado que estás viendo."
+      ]
+    }
+  ],
+  "consejos": [
+    "Revísala a comienzo de mes para saber qué contratos no deben facturarse el mes siguiente.",
+    "Quita el mes (dejando solo el año) para ver todo lo que termina en el año."
+  ],
+  "avisos": [
+    "Es una vista de consulta: no envía correos ni WhatsApp ni cambia los contratos.",
+    "Si no hay resultados verás «Ningún contrato termina en este periodo con estos filtros».",
+    "El panel también muestra, a quien corresponde, un aviso emergente con los contratos por desocupar del mes en curso."
+  ],
+  "relacionados": ["cartera-desocupaciones", "cartera-ocupaciones", "metricas-aumentos", "contracts-ending", "contract-termination", "detalle-caso"]
+}

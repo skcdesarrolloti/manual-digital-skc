@@ -1,0 +1,51 @@
+{
+  "titulo": "Banner y revista",
+  "icono": "newspaper",
+  "ruta": "Menú › Promoción › Banner y revista",
+  "url": "?tab=banner_revista",
+  "resumen": "Aquí se cambian dos cosas que acompañan los correos que envía la inmobiliaria: la imagen superior (el banner) y el enlace de la revista que se comparte en ellos. Normalmente se actualizan cada mes.",
+  "quien": "Con acceso a Promoción › Banner y revista puedes ver el banner y el enlace actuales. Para cambiarlos se necesita el permiso «Banner y revista: cambiar el banner de los correos y el link de la revista».",
+  "pantalla": [
+    {
+      "titulo": "Imagen del banner",
+      "texto": "Muestra el banner actual. Con permiso verás **Subir imagen nueva** (JPG, PNG o WebP) y el campo **Dirección de la imagen**, que se llena solo al subir una imagen y también acepta una dirección que empiece por https://. Al subir una imagen, el sistema la reduce para que el correo no pese."
+    },
+    {
+      "titulo": "Link de la revista",
+      "texto": "El campo **Enlace** guarda la dirección de la edición de la revista que se enlaza desde los correos."
+    },
+    {
+      "titulo": "Guardar",
+      "texto": "Abajo está el botón **Guardar**. La imagen se sube al elegirla, pero el banner y el enlace solo quedan en uso al pulsar **Guardar**. Sin el permiso aparece la nota «Solo puedes ver este diseño»."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo cambiar el banner de los correos",
+      "pasos": [
+        "Entra por Promoción › Banner y revista.",
+        "En **Subir imagen nueva** elige el archivo.",
+        "Espera el texto «Imagen subida. Pulsa Guardar para usarla.» y revisa la vista previa.",
+        "Pulsa **Guardar**."
+      ]
+    },
+    {
+      "titulo": "Cómo actualizar el enlace de la revista",
+      "pasos": [
+        "En **Link de la revista**, borra el enlace anterior y pega el de la nueva edición (completo, empezando por https://).",
+        "Pulsa **Guardar**.",
+        "Abre el enlace en otra pestaña para confirmar que lleva a la edición correcta."
+      ]
+    }
+  ],
+  "consejos": [
+    "Revisa la vista previa antes de guardar: el banner es lo primero que ve el cliente al abrir el correo.",
+    "Cambia el banner y el enlace de la revista el mismo día para que los correos salgan coherentes."
+  ],
+  "avisos": [
+    "El banner también lo reciben por WhatsApp los clientes de los funcionarios que no tienen ficha propia.",
+    "Si sales sin pulsar **Guardar**, sigue en uso el banner anterior.",
+    "Si no tienes el permiso, los campos aparecen bloqueados y no hay botón Guardar."
+  ],
+  "relacionados": ["fichas-funcionarios", "plantillas-correo", "campanas", "videos-inmuebles"]
+}

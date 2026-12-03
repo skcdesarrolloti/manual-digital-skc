@@ -1,0 +1,87 @@
+{
+  "titulo": "Revisiones de servicios públicos",
+  "icono": "receipt_long",
+  "ruta": "Menú › Métricas › Servicios públicos › Revisiones de servicios públicos",
+  "url": "?tab=metricas_servicios_publicos",
+  "resumen": "Muestra si se está cumpliendo la meta de revisar los servicios públicos de los inmuebles arrendados, qué hay que atender hoy, qué encontraron las revisiones (al día, en mora o críticas) y cuánta deuda se reportó.",
+  "quien": "Lo usan quienes coordinan las revisiones de servicios públicos, cartera y gerencia. Necesitas la opción **Métricas › Revisiones de servicios públicos** en Permisos por cargo.",
+  "pantalla": [
+    {
+      "titulo": "Encabezado y botones",
+      "texto": "**Exportar Excel** descarga las tablas de la pantalla en un archivo para Excel. **Actualizar** vuelve a calcular."
+    },
+    {
+      "titulo": "Periodo",
+      "texto": "Botones **Mes actual**, **Por mes**, **Anual** y **Acumulado** (con **Desde**, **Hasta** y **Aplicar**). El cumplimiento se lee del mes en que termina el periodo. El periodo aplica a las revisiones, resultados y casos creados; la situación actual no cambia con el periodo."
+    },
+    {
+      "titulo": "Lectura rápida",
+      "texto": "Frases con ícono verde, amarillo o rojo: el cumplimiento acumulado frente al mínimo, cuántos contratos tienen la revisión vencida y cuántos vencen este mes, cuántos casos críticos siguen abiertos y cuántos están fuera de las 72 horas, cuántas revisiones del periodo encontraron mora y en qué servicio está la mayor deuda, y cuántos contratos no tienen servicios configurados."
+    },
+    {
+      "titulo": "Cumplimiento",
+      "texto": "Dos tarjetas con las mismas cifras de Mis presupuestos y ejecuciones: **acumulado del año** y **mes**. Muestran el porcentaje, la etiqueta **✓ Cumple**, **◷ Mes en curso** o **✕ No cumple**, la barra con el **Mínimo 95%**, cuántas revisiones faltan y el recuadro **Cómo se calcula**. La regla: cada contrato con servicios configurados se revisa cada 3 meses y solo cuentan las revisiones hechas durante la ocupación."
+    },
+    {
+      "titulo": "Situación actual · qué hay que atender hoy",
+      "texto": "**Revisiones vencidas** (con su porcentaje de la cartera; separa las de este año de las de años anteriores, que no cuentan en el cumplimiento). **Vencen este mes**. **Críticos abiertos**: casos de 72 horas sin cerrar, con cuántos están vencidos. **Sin servicios configurados**: contratos que no se pueden revisar hasta configurarlos."
+    },
+    {
+      "titulo": "Antigüedad de las vencidas y contratos más atrasados",
+      "texto": "Solo aparecen si hay vencidas. La barra **Antigüedad de las vencidas** las reparte en Hasta 30 días, 31 a 60, 61 a 90 y Más de 90 días. La tabla **Los 10 contratos más atrasados** muestra Contrato, Dirección, Arrendatario, cuándo vencía y los días de atraso: es por dónde empezar."
+    },
+    {
+      "titulo": "Cumplimiento mes a mes",
+      "texto": "Tabla por mes con Total a realizar, A tiempo, Tarde, Pendientes y Cumplimiento."
+    },
+    {
+      "titulo": "Tarjetas del periodo",
+      "texto": "**Revisiones realizadas** (cuántas durante la ocupación y cuántas antes). **Al día**: todos los servicios sin saldo vencido. **En mora 30–60 días**. **Críticas**, con los casos creados, cerrados y abiertos. **Deuda reportada**: el último saldo en mora o crítico de cada contrato revisado."
+    },
+    {
+      "titulo": "Resultados",
+      "texto": "Barra **Resultado de las revisiones** (Al día, 30 días, 60 días, Crítico; cada revisión cuenta por su peor servicio). Tabla **Resultado por servicio**: por cada servicio, cuántos se revisaron, cuántos al día, en 30 días, en 60 días, críticos y la deuda reportada. Tablas **Revisiones por mes** y **Por funcionario** con Revisiones, En mora y Críticas."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo saber qué atender hoy",
+      "pasos": [
+        "Entra por **Métricas › Servicios públicos › Revisiones de servicios públicos**.",
+        "Ve a **Situación actual · qué hay que atender hoy**.",
+        "Si **Críticos abiertos** muestra vencidos, atiéndelos primero.",
+        "Revisa **Los 10 contratos más atrasados** y programa esas revisiones desde Servicios públicos pendientes.",
+        "Si **Sin servicios configurados** es mayor que cero, pide que se configuren los servicios de esos contratos."
+      ]
+    },
+    {
+      "titulo": "Cómo revisar el cumplimiento de la meta",
+      "pasos": [
+        "Mira la tarjeta de cumplimiento **Acumulado**: debe estar en 95 % o más.",
+        "Lee cuántas revisiones faltan para llegar al mínimo.",
+        "Consulta **Cumplimiento mes a mes** para ver la tendencia."
+      ]
+    },
+    {
+      "titulo": "Cómo ver qué encontraron las revisiones de un periodo",
+      "pasos": [
+        "Elige el periodo (por ejemplo **Por mes** y el mes).",
+        "Mira las tarjetas **Al día**, **En mora 30–60 días**, **Críticas** y **Deuda reportada**.",
+        "Abre la tabla **Resultado por servicio** para saber en cuál servicio hay más deuda.",
+        "Usa **Exportar Excel** si necesitas compartir las tablas."
+      ]
+    }
+  ],
+  "consejos": [
+    "Las revisiones vencidas de años anteriores no cuentan en el cumplimiento, pero siguen siendo pendientes reales.",
+    "Una revisión hecha tarde no suma en el cumplimiento del mes, pero sí en el acumulado.",
+    "La deuda reportada es lo que informaron las revisiones, no un valor de cartera: sirve para priorizar gestiones."
+  ],
+  "avisos": [
+    "Es una pantalla de consulta: no crea casos ni envía avisos.",
+    "Si aparece «Reportes no entregó este cumplimiento.», las tarjetas de cumplimiento no se muestran, pero lo demás está actualizado.",
+    "Aviso «Carga las métricas antes de exportar.»: espera a que termine de cargar.",
+    "Error «No se pudieron cargar las métricas.»: da clic en **Actualizar**."
+  ],
+  "relacionados": ["servicios-publicos-pendientes", "formulario-revision-servicios-publicos", "liquidador-servicios-publicos", "mis-presupuestos", "due"]
+}

@@ -1,0 +1,387 @@
+{
+  "titulo": "Detalle del caso",
+  "icono": "assignment",
+  "ruta": "Gestión de Casos › clic en un caso",
+  "url": "",
+  "resumen": "Es la ventana que se abre cuando das clic en un caso desde cualquier lista (Casos Abiertos, Mis casos, Postergados, Cerrados, calendario de vencimientos, cotizaciones, etc.). Reúne en un solo lugar los datos del caso, su historial y todas las acciones: responder al cliente, dejar seguimientos y notas, postergar, trasladar, agendar citas, cotizar, crear órdenes y actas, y cerrar. Casi todo lo que haces sobre un caso se hace desde aquí.",
+  "quien": "Cualquier funcionario que pueda ver la lista donde está el caso puede abrirlo. Cada botón depende de los permisos de tu cargo (responder, seguimiento, nota, postergar, activar, trasladar, agendar cita, editar datos, editar magnitud, editar quién ejecuta, cotizaciones, órdenes, actas, revisiones e inventario). Si no ves un botón que aparece en este manual, tu cargo no tiene ese permiso o el caso no cumple la condición (por ejemplo, ya está cerrado). Pide el ajuste a quien administra los permisos por cargo.",
+  "pantalla": [
+    {
+      "titulo": "Encabezado del caso",
+      "texto": "Arriba ves **Caso #** con el número y el asunto. Debajo aparecen la fecha de creación, el barrio y la dirección, **Contrato #**, **Inmueble simi: #** y, cuando aplica, dos contadores: **En ejecución** (cuánto lleva abierto) y **Sin actualizar** (cuánto lleva sin movimiento). Luego vienen las etiquetas de colores: el número del caso, el **estado** (por ejemplo En proceso o Cerrado), la **Prioridad**, **Administrativo:** con el estado administrativo (se rotula así para no confundirlo con el estado) y **Tiempo:** con el tiempo total de gestión."
+    },
+    {
+      "titulo": "Botones de consulta del encabezado",
+      "texto": "A la derecha del encabezado hay accesos que solo abren información, sin cambiar nada: **Adjuntos del caso** (fotos y documentos, con el conteo de cada uno), **Ver contrato** (ficha del contrato de arrendamiento con propietario titular, copropietarios con su porcentaje de participación, arrendatario, canon, administración, aseguradora y accesos a documentos), **Ficha técnica del inmueble** y **Ver historial del inmueble**. Según el caso también aparecen **Ver perturbación**, **Magnitud correctiva**, **Ver revisión preventiva**, **Magnitud preventiva**, **Ver revisión antes de la ocupación** y, en casos de entrega, **Ver asegurable**, **Ver documentos** y **Ver llaves**."
+    },
+    {
+      "titulo": "Descripción del caso",
+      "texto": "Al inicio de la columna principal está **Descripción del caso**: lo que escribió quien lo creó. En casos de revisión preventiva sin revisión hecha se muestra además el resumen de constancias por no autorización de acceso."
+    },
+    {
+      "titulo": "Acciones del caso",
+      "texto": "Bloque con los botones de trabajo, en grupos. **Complementarias**: **Acta de solución y firma**, **Crear / Gestionar revisión correctiva**, **Crear / Gestionar revisión preventiva**, **Enviar revisión preventiva**, **Crear / Gestionar revisión antes de la ocupación**, **Crear o gestionar inventario** y **Crear / Gestionar inventario anterior**, según el tipo de caso. **Cotización**: **Añadir cotización** (o **Añadir nueva cotización** si ya hay una), **Gestionar cotizaciones** y **Seguimiento reparaciones**. En un caso cerrado casi todos desaparecen y solo quedan los de consulta."
+    },
+    {
+      "titulo": "Caja para escribir (Responder, Seguimiento, Nota Interna)",
+      "texto": "Tiene tres pestañas. **Responder caso**: mensaje para el cliente; aquí también puedes cambiar el **Estado administrativo**, marcar **Cerrar caso al responder**, cambiar **Ejecutado por** y responder la cotización. **Seguimiento**: avance de la gestión que queda en el historial y también puede notificarse. **Nota Interna (Privada)**: solo la ven funcionarios; no se envía a nadie. Debajo están **Notificar:** (Arrendatario, Propietario, Administrativos, Ninguno), **Correos adicionales (CC)** y las herramientas **Adjuntar imagen**, **Pegar (Ctrl+V)**, **Adjuntar documento**, el botón de respuesta rápida y el de checklist de diagnóstico. Abajo, **Descartar** y el botón de enviar, que cambia de nombre según la pestaña: **Responder caso**, **Registrar Seguimiento** o **Guardar Nota Interna**."
+    },
+    {
+      "titulo": "Historial de Actividad & Seguimiento",
+      "texto": "Línea de tiempo única, de lo más reciente a lo más antiguo, con todo lo que ha pasado en el caso. Cada registro lleva una etiqueta: **Respuesta**, **Seguimiento** o **Nota Interna**, con el autor, la fecha, el texto y sus adjuntos. Con **Filtrar por:** eliges **Todo el historial**, **Solo respuestas**, **Solo seguimientos** o **Solo notas internas**. Las respuestas que el cliente envía desde su enlace aparecen aquí con su nombre y su rol entre paréntesis (por ejemplo, Arrendatario). También quedan aquí los traslados, postergaciones, activaciones, citas, cotizaciones, órdenes y actas."
+    },
+    {
+      "titulo": "Columna lateral: Estado & Cumplimiento",
+      "texto": "Muestra el **Estado Operativo**, el estado administrativo, el **Tiempo de Gestión** y la **Etapa** actual con el tiempo que lleva en ella. Debajo, **Magnitud** del daño y, en casos de mantenimiento (o de preventiva con cotización), **Ejecuta:** quién ejecuta la reparación. En preventivas aparece **Constancias preventivas** con cuántas comunicaciones se han generado. La flecha circular **Actualizar caso** recarga los datos. Aquí están los botones **Editar magnitud**, **Editar ejecutado**, **Editar datos del caso**, **Postergar caso** y, si el caso está postergado o cerrado, **Activar caso**."
+    },
+    {
+      "titulo": "Columna lateral: Partes Interesadas",
+      "texto": "**Responsable Asignado** muestra el funcionario a cargo con los botones **Ver agenda** (su calendario del mes), **Ver pendientes** (sus eventos vencidos, con un contador), **Agendar cita** y **Trasladar caso**. **Arrendatario** muestra nombre, celular y correo, con **Ver datos**, **Editar datos**, **Llamar** y **WhatsApp** (abre un chat directo con ese número). **Propietario del Inmueble** tiene **Ver datos** y **Editar datos**. En casos de entrega aparecen además las tarjetas **Consultor/a de Entrega** y **Llaves del Inmueble** con **Ver llaves registradas**."
+    },
+    {
+      "titulo": "Ventanas internas",
+      "texto": "Muchas acciones (postergar, trasladar, agendar cita, acta, editar datos, adjuntos, contrato) se abren en una ventana más pequeña encima del caso. Al guardar o cerrar esa ventana vuelves al caso. Los formularios largos (cotización, orden, envío de cotización) se abren como un cuadro centrado con sus propios botones **Cancelar** y de confirmación."
+    },
+    {
+      "titulo": "Estados que verás",
+      "texto": "El **estado** indica si el caso está vivo: al responder queda **En proceso** y al cerrarlo queda **Cerrado**. El **estado administrativo** indica en qué paso va la gestión: **Nuevo**, **En espera de respuesta**, **Por inspeccionar**, **Inspeccionado**, **Cotizado**, **En ejecucion**, **Finalizado**, **Trasladado**, **Entregado**, **Recibido**, **Desistido** y **Postergado** (este último lo pone el botón de postergar). El estado administrativo ya no dice quién ejecuta: eso se registra aparte en **Ejecutado por**."
+    },
+    {
+      "titulo": "Lo que ve el cliente (vista pública del caso)",
+      "texto": "Los correos y WhatsApp del caso llevan el botón **Ver caso**. Al cliente le abre, sin iniciar sesión, una página con **Caso #**, a quién va dirigida (propietario, arrendatario, copropiedad o solicitante), el asunto, el estado, tema, contrato, inmueble, dirección, fecha de registro, la **Descripción**, **Evidencias y documentos**, el **Historial del caso** y quién está a cargo. Tiene el botón **Imprimir**. Si el caso está abierto, al final aparece **Responder el caso** con **Tu respuesta**, **Agregar fotos**, **Agregar PDF** y **Enviar respuesta**. El enlace vence a los 30 días. El cliente no ve las notas internas."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Abrir un caso y ubicarte",
+      "pasos": [
+        "En cualquier lista de casos da clic en el caso (o en su botón **Ver caso**).",
+        "Lee el encabezado: número, asunto, dirección, contrato, inmueble y las etiquetas de estado, prioridad y estado administrativo.",
+        "Lee **Descripción del caso** y baja a **Historial de Actividad & Seguimiento** para ver qué se ha hecho. Usa **Filtrar por:** si el historial es largo.",
+        "Revisa en la columna lateral quién es el **Responsable Asignado** y los datos del arrendatario y del propietario.",
+        "Si alguien más trabajó el caso mientras lo tenías abierto, da clic en la flecha circular **Actualizar caso** para ver lo último.",
+        "Para salir, usa la X de la ventana."
+      ],
+      "nota": "Si abres un enlace de caso que te llegó por correo o WhatsApp y ya tienes la sesión iniciada, el caso se abre directamente en esta ventana. Si no, primero te pide iniciar sesión y luego te lleva al caso."
+    },
+    {
+      "titulo": "Consultar adjuntos, contrato, copropietarios, inmueble e historial del inmueble",
+      "pasos": [
+        "En el encabezado da clic en **Adjuntos del caso** para ver las fotos y documentos que se han subido al caso.",
+        "Da clic en **Ver contrato** para ver la ficha **Contrato de Arrendamiento**: número, estado, propietario titular, cada **Copropietario** con su porcentaje, arrendatario, canon mensual, administración, aseguradora y los accesos directos a documentos (por ejemplo **Ver hoja de cierre**, **Ver estudio aseguradora** o **Ver registro fotografico** cuando existen).",
+        "Da clic en **Ficha técnica del inmueble** para ver los datos del inmueble.",
+        "Da clic en **Ver historial del inmueble** para ver casos, revisiones y cotizaciones anteriores de ese inmueble.",
+        "En la columna lateral usa **Ver datos** en Arrendatario o Propietario para ver sus contactos completos, y **Editar datos** si debes corregir nombre, correo o celular."
+      ],
+      "nota": "Al usar **Editar datos**, los cambios actualizan de inmediato las fichas vinculadas al inmueble y los contactos que usa el sistema para notificar. Verifica bien antes de guardar."
+    },
+    {
+      "titulo": "Responder al cliente",
+      "pasos": [
+        "En la caja de escritura deja activa la pestaña **Responder caso**.",
+        "Escribe el mensaje. Si quieres, usa el botón de respuesta rápida para insertar un texto base, o el de checklist para insertar la plantilla de diagnóstico técnico.",
+        "Si necesitas, cambia **Estado administrativo** (por defecto queda en **Sin cambio**; al lado te muestra el actual).",
+        "En **Notificar:** marca a quién le llega. Por defecto vienen marcados **Arrendatario** y **Administrativos**; marca **Propietario** si también debe enterarse. Si marcas **Ninguno**, se guarda sin avisar a nadie.",
+        "Si alguien más debe recibir copia, escribe sus correos en **Correos adicionales (CC)**.",
+        "Adjunta fotos con **Adjuntar imagen** o **Pegar (Ctrl+V)**, y archivos con **Adjuntar documento** (ponle un título a cada documento).",
+        "Da clic en **Responder caso**. Verás el aviso **Respuesta publicada con éxito.** y la respuesta aparece en el historial."
+      ],
+      "nota": "Al responder, el caso queda en estado **En proceso**. El cliente recibe un correo con tu respuesta y el botón **Ver caso**; los destinatarios marcados que tengan celular registrado reciben además un WhatsApp con el mismo acceso. El mensaje no puede ir vacío: el sistema te pide escribir algo antes de guardar. Puedes subir hasta 10 imágenes y 10 documentos por respuesta."
+    },
+    {
+      "titulo": "Usar los correos adicionales en copia (se guardan en el caso)",
+      "pasos": [
+        "En **Correos adicionales (CC)** escribe los correos separados por coma, punto y coma o salto de línea. Máximo 20.",
+        "Envía la respuesta o el seguimiento. Los correos quedan guardados en el caso.",
+        "La próxima vez que escribas en ese caso verás **Correos guardados en el caso**. Da clic en un correo para **Agregar a este envío** (vuelve a dar clic para quitarlo de ese envío), o en **Usar todos**.",
+        "Para borrar un correo guardado, da clic en la X que tiene al lado y confirma en **¿Quitar correo del caso?** con **Sí, quitar**."
+      ],
+      "nota": "Quitar un correo guardado no afecta los envíos que ya se hicieron. Si un correo está mal escrito o pasas de 20, aparece **Revisa los correos adicionales. Ingresa direcciones válidas, máximo 20.** Los correos adicionales solo reciben correo, no WhatsApp."
+    },
+    {
+      "titulo": "Registrar un seguimiento",
+      "pasos": [
+        "Da clic en la pestaña **Seguimiento**.",
+        "Escribe el avance de la gestión.",
+        "Revisa **Notificar:** (en seguimiento vienen marcados todos los destinatarios; desmarca los que no deban recibirlo o marca **Ninguno**).",
+        "Adjunta fotos o documentos si hace falta.",
+        "Da clic en **Registrar Seguimiento**. Verás **Seguimiento registrado con éxito.**"
+      ],
+      "nota": "El seguimiento no cambia el estado ni el estado administrativo del caso, y desde esta pestaña no se puede cerrar. Sí permite cambiar **Ejecutado por** en los casos donde aplica."
+    },
+    {
+      "titulo": "Dejar una nota interna",
+      "pasos": [
+        "Da clic en la pestaña **Nota Interna (Privada)**.",
+        "Escribe la nota para el equipo.",
+        "Da clic en **Guardar Nota Interna**. Verás **Nota interna guardada con éxito.**"
+      ],
+      "nota": "La nota no se envía a nadie y no la ve el cliente en su enlace. En esta pestaña no hay destinatarios ni adjuntos: si necesitas adjuntar algo, usa Seguimiento con **Ninguno**."
+    },
+    {
+      "titulo": "Cambiar el estado administrativo",
+      "pasos": [
+        "En la pestaña **Responder caso** abre la lista **Estado administrativo**.",
+        "Elige el nuevo estado: **Nuevo**, **En espera de respuesta**, **Por inspeccionar**, **Inspeccionado**, **Cotizado**, **En ejecucion**, **Finalizado**, **Trasladado**, **Entregado**, **Recibido** o **Desistido**.",
+        "Escribe el mensaje que explica el cambio y elige a quién notificar (marca **Ninguno** si es solo un cambio interno).",
+        "Da clic en **Responder caso**."
+      ],
+      "nota": "El estado administrativo se cambia junto con una respuesta; no hay un botón aparte. Varias acciones lo cambian solas: agendar una cita lo deja en **Por inspeccionar**, crear una cotización en **Cotizado**, trasladar en **Trasladado**, postergar en **Postergado**, crear un acta o una orden en **En ejecucion**, y activar un caso en **Nuevo**."
+    },
+    {
+      "titulo": "Marcar quién ejecuta la reparación (Ejecutado por)",
+      "pasos": [
+        "En la columna lateral da clic en **Editar ejecutado** (debajo dice el valor **Actual:**).",
+        "En **¿Quién ejecuta?** elige **Propietario**, **Arrendatario**, **Copropiedad**, **Inmobiliaria**, **Externo** o **Sin definir**.",
+        "Da clic en **Guardar**. Verás **Quién ejecuta el caso actualizado.**",
+        "Otra forma: al responder o registrar un seguimiento, cambia la lista **Ejecutado por** (por defecto está en **Sin cambio**) y envía."
+      ],
+      "nota": "Solo aparece en casos de mantenimiento, y en casos de preventiva que tengan cotización. Cada cambio queda como nota interna con quién lo hizo, el valor anterior y el nuevo; el cliente no lo ve. Crear o editar una cotización deja el caso en **Inmobiliaria**; el acta de solución copia quién realizó la solución. No confundas este dato con **¿Quién aprobará la cotización?**, que es otro campo y solo define a quién se le envía la cotización."
+    },
+    {
+      "titulo": "Editar magnitud y datos del caso",
+      "pasos": [
+        "Para la severidad del daño da clic en **Editar magnitud**, elige el nivel y guarda. Esta magnitud es manual y queda guardada en el caso.",
+        "Para corregir el caso da clic en **Editar datos del caso**: puedes cambiar asunto, tema, prioridad y departamento.",
+        "Da clic en **Guardar cambios**."
+      ],
+      "nota": "El asunto es obligatorio. Los cambios de datos quedan registrados como nota interna del caso."
+    },
+    {
+      "titulo": "Postergar un caso",
+      "pasos": [
+        "En la columna lateral da clic en **Postergar caso**.",
+        "Escribe el **Motivo de postergación** (obligatorio).",
+        "Si quieres, adjunta **Imagenes / Evidencias**, pega una captura en **Pegar captura** o agrega archivos con **+ Agregar documento**.",
+        "En **Notificar por correo** marca a quién avisar o **Ninguno**.",
+        "Da clic en **Guardar postergación**."
+      ],
+      "nota": "El caso sigue abierto, pero su estado administrativo pasa a **Postergado** y se mueve a la lista de Postergados. El formulario no pide fecha: la postergación no vence sola. El caso se queda postergado hasta que alguien lo reactive con **Activar caso**. No se puede postergar un caso que tiene un acta pendiente de firma: primero anula el acta."
+    },
+    {
+      "titulo": "Activar (reabrir) un caso postergado o cerrado",
+      "pasos": [
+        "Abre el caso desde Postergados o Cerrados.",
+        "En la columna lateral da clic en **Activar caso**.",
+        "En **Mensaje de activacion** escribe el motivo (obligatorio).",
+        "Da clic en **Activar**."
+      ],
+      "nota": "El caso vuelve a **En proceso** con estado administrativo **Nuevo**, y el motivo queda en el historial como «Caso activado». Esta acción no envía correos. Si el caso se cerró con un acta firmada, debes activarlo expresamente antes de poder registrar nuevas respuestas."
+    },
+    {
+      "titulo": "Trasladar el caso a otro funcionario",
+      "pasos": [
+        "En **Responsable Asignado** da clic en **Trasladar caso**.",
+        "Revisa **Funcionario actual a cargo**.",
+        "En **Nuevo funcionario responsable** elige a quién pasa el caso.",
+        "Deja marcado **Notificar al funcionario responsable** para que el nuevo encargado reciba el aviso.",
+        "En **Notificar por correo** marca si además avisas a Solicitante, Arrendatario, Propietario o Administrativos, o **Ninguno**.",
+        "Escribe el **Motivo o notas del traslado** (opcional).",
+        "Da clic en **Trasladar caso**."
+      ],
+      "nota": "El caso queda a nombre del nuevo funcionario, con estado administrativo **Trasladado**. En el historial queda de quién a quién se trasladó, quién lo hizo y el motivo. Para pasar el caso a otra área, traslada al funcionario de esa área y, si hace falta, cambia el departamento con **Editar datos del caso**."
+    },
+    {
+      "titulo": "Agendar una cita o visita desde el caso",
+      "pasos": [
+        "Antes de agendar, usa **Ver agenda** para ver el calendario del funcionario asignado y **Ver pendientes** para ver sus eventos vencidos.",
+        "Da clic en **Agendar cita**. Se abre **Agendar cita del caso**.",
+        "Revisa el **Título del evento** y elige la **Categoría**.",
+        "Elige **Fecha**, **Hora inicio** y **Hora fin**. Con **Ver agenda en paralelo** compruebas que el funcionario esté libre en esa franja.",
+        "Revisa **Ubicación del inmueble** y **Descripción e instrucciones** (se llena sola con el texto de la cita; puedes ajustarla).",
+        "Da clic en **Crear y Notificar Evento**."
+      ],
+      "nota": "La cita debe ser el mismo día entre 8:00 a. m. y 9:00 p. m. y no puede quedar en el pasado. Al crearla, el caso queda **En proceso** con estado administrativo **Por inspeccionar**, se deja registro en el historial y se avisa al solicitante con el enlace del caso. Si el funcionario tiene eventos vencidos sin cerrar, el sistema te lo advierte y te pide confirmar para crear la cita de todos modos. Un caso cerrado no recibe citas."
+    },
+    {
+      "titulo": "Crear una cotización de mantenimiento (asistente paso a paso)",
+      "pasos": [
+        "En **Acciones del caso › Cotización** da clic en **Añadir cotización**.",
+        "Si el caso ya tiene una cotización activa, aparece **Este caso ya tiene una cotización activa**. Elige **Agregar como adicional** (la nueva se guarda aparte y la anterior no cambia; úsalo si la anterior ya fue aprobada o facturada y aparecieron otros daños) o **Reemplazar la anterior** (la anterior queda **Desaprobada**; úsalo solo si la nueva la corrige o la sustituye).",
+        "Paso **Destinatario**: elige **¿Quién aprobará la cotización?** y confirma **Destinatario**, **Email**, **Indicativo** (código del país del celular) y **Celular**.",
+        "Paso **Mano de obra**: en cada fila escribe **Descripción**, **Unidad**, **Cantidad** y **Valor**. Usa **Agregar mano de obra** para más filas y **Quitar** para borrar una.",
+        "Paso **Materiales**: arma una oferta por proveedor. Escribe el **Proveedor de esta oferta**, agrega los materiales con unidad, cantidad y valor unitario, y da clic en **Generar oferta**. La oferta pasa a **Materiales generados** y el formulario se limpia para el siguiente proveedor. Si ya tienes la cotización del proveedor en foto, súbela en **Subir mejores ofertas adicionales**.",
+        "Paso **Equipos y otros**: agrega **Maquinarias y equipos** y **Otros costos** (transporte, aseo, escombros). Ambos son opcionales.",
+        "Paso **Perturbación**: indica la duración del trabajo, valora los criterios de severidad y elige la **Responsabilidad probable**. El sistema calcula el nivel y la bonificación sugerida. Tienes **Ver guía de criterios** y **Ver guía de responsabilidad** para apoyarte.",
+        "Paso **Resumen**: revisa los totales por rubro y el **Total cotización**, escribe las **Observaciones** y guarda.",
+        "Avanza con **Siguiente** y regresa con **Anterior**; también puedes saltar a cualquier paso desde la barra numerada de arriba."
+      ],
+      "nota": "El botón solo aparece en casos de mantenimiento que ya tienen revisión correctiva, o en casos de preventiva cuya revisión encontró daños. Guardar la cotización no la envía: queda **Sin enviar**. El caso pasa a **Cotizado** y **Ejecutado por** queda en **Inmobiliaria**. Se avisa por correo a quien la creó y a los funcionarios configurados para ese aviso."
+    },
+    {
+      "titulo": "Enviar la cotización al destinatario (% de administración sugerido)",
+      "pasos": [
+        "En el caso da clic en **Gestionar cotizaciones**. Se abre **Cotizaciones del caso #** con cada cotización; las acciones se aplican a la que elijas.",
+        "En la cotización da clic en el botón de enviar. Se abre **Enviar cotización #**.",
+        "Revisa **Subtotal trabajos** y el campo **% Administración**. Debajo ves **Sugerido:** con el porcentaje que calcula el sistema. Da clic en **Usar sugerido** para aplicarlo, o en **¿Por qué este %?** para ver el cálculo paso a paso (valor de los trabajos, tarifa base, adicional por reparación pequeña y honorario).",
+        "Revisa **IVA administración**, **VR Administración**, **VR IVA administración** y **Total a enviar**.",
+        "Confirma **Destinatario**, **Correo**, **Indicativo** y **Celular WhatsApp**.",
+        "Da clic en **Enviar por correo y WhatsApp**."
+      ],
+      "nota": "El destinatario recibe un correo con el PDF adjunto y un WhatsApp con el PDF y un botón seguro para ver y responder la cotización. Si envías con un porcentaje distinto al sugerido, queda registrado quién lo ajustó y en la cotización aparece el botón **Ver cambios**, que muestra el **Registro de cambios** (solo visible en el panel, no para el cliente). Si editas una cotización ya enviada, su envío y respuesta se reinician: hay que enviarla y aprobarla de nuevo."
+    },
+    {
+      "titulo": "Ver o registrar la respuesta de la cotización",
+      "pasos": [
+        "Si el destinatario responde desde su enlace, la cotización cambia sola a **Aprobada** o **Desaprobada**. Quien la creó y los funcionarios configurados reciben aviso por correo y WhatsApp con el botón **Ver cotizacion**.",
+        "Para ver el estado, abre **Gestionar cotizaciones**: cada cotización muestra si **Fue enviada** o está **Sin enviar** y su estado. Usa **Ver cotización**, **Ver totales** y **Ver saldos** para el detalle.",
+        "Si el cliente te respondió por otro medio (llamada, chat), regístralo tú: en la pestaña **Responder caso** ve al recuadro **Responder cotización #** y elige **Aprobada** o **Desaprobada**.",
+        "Si es **Desaprobada**, elige el **Motivo de desaprobación**: **Por costo** o **Ejecución por cuenta propia**.",
+        "Si es **Aprobada**, indica **Financiación** (**Si**, **No** o sin respuesta). Con **Si**, escribe **¿A cuántos meses?**; el sistema te indica el máximo que puede pedir.",
+        "Escribe la **Observación cotización** y envía con **Responder caso**. Desde **Gestionar cotizaciones** también está **Marcar como aprobada** si tu cargo lo permite."
+      ],
+      "nota": "Aprobar una cotización no cambia **Ejecutado por**. Si la cotización lleva más de 10 días enviada sin respuesta, aparece el botón **Seguimiento reparaciones** para generar la comunicación de seguimiento."
+    },
+    {
+      "titulo": "Desaprobar o anular una cotización",
+      "pasos": [
+        "Abre **Gestionar cotizaciones** y ubica la cotización.",
+        "Da clic en **Desaprobar / anular cotización**.",
+        "Elige el **Motivo**: **Por costo**, **Ejecución por cuenta propia**, **Duplicada** o **Error de registro**.",
+        "Escribe las **Observaciones a la cotización**.",
+        "Da clic en **Desaprobar / anular**."
+      ],
+      "nota": "La cotización no se borra: queda como **Desaprobada** con el motivo y la observación, y deja de ser la cotización vigente del caso. Una cotización desaprobada ya no se puede editar."
+    },
+    {
+      "titulo": "Financiación de la cotización y Solicitar crédito",
+      "pasos": [
+        "Abre **Gestionar cotizaciones**. Cuando la cotización ya fue enviada o respondida aparece **Configurar financiamiento ·** con el valor actual (Sí, No o Sin definir).",
+        "Da clic y deja la financiación en **Sí** si el propietario quiere pagar a cuotas.",
+        "Con la financiación en **Sí** aparece **Solicitar crédito ·** con el estado del crédito (por ejemplo **Sin evaluar**).",
+        "Da clic en **Solicitar crédito** para abrir el liquidador de créditos; si aún no existe la solicitud, se crea en ese momento."
+      ],
+      "nota": "El resto del proceso (estudio, aprobación, pagaré y plan de pagos) se hace en el módulo de crédito al propietario."
+    },
+    {
+      "titulo": "Crear o editar una orden de mantenimiento",
+      "pasos": [
+        "La cotización debe estar **Aprobada**. Abre **Gestionar cotizaciones** y da clic en el botón para añadir orden. Se abre **Añadir orden de mantenimiento**.",
+        "Elige **Tipo de orden**: **Mano de obra**, **Materiales**, **Maquinarias** u **Otros costos**. Arriba verás el saldo disponible de ese tipo.",
+        "Escribe el **Valor** (mayor que cero y sin superar el saldo) y el **Concepto**.",
+        "En **Proveedor** elige uno existente o deja «Proveedor nuevo» y completa sus datos: nombre, identificación, correo, celular, titular de la cuenta, tipo y número de cuenta, banco y **Correo pago**. Si el banco no está en la lista, usa **Agregar banco**.",
+        "Da clic en **Guardar orden**.",
+        "Para verla, usa **Ver órdenes**. En cada orden tienes **Ver orden**, **Generar documento para pago**, **Editar orden** y, si te corresponde autorizar, **Responder orden** (con **Aprobar orden** o **Desaprobar orden**).",
+        "Para corregirla da clic en **Editar orden**, cambia lo necesario y confirma con **Guardar y solicitar aprobación**."
+      ],
+      "nota": "Crear la orden descuenta el saldo del tipo elegido y deja el caso **En ejecucion**. Al editar se conserva el número de la orden, se ajusta el saldo (devuelve el valor anterior y descuenta el nuevo) y la orden vuelve a **Esperando respuesta**: hay que aprobarla otra vez. Se pueden editar órdenes pendientes, aprobadas o desaprobadas, no las anuladas. Si otra persona cambió la orden mientras la tenías abierta, el sistema rechaza tu versión y debes volver a abrirla. Cuando no queda saldo en ningún tipo verás **Sin saldo para nuevas órdenes**. Se pueden crear órdenes aunque ya exista acta, mientras haya saldo."
+    },
+    {
+      "titulo": "Generar el acta de solución y solicitar la firma",
+      "pasos": [
+        "En **Acciones del caso** da clic en **Acta de solución y firma**. Si el caso tiene una cotización aprobada, el acta se crea desde **Gestionar cotizaciones** con el botón de crear acta de cotización.",
+        "En **¿Quién realizó la solución?** elige el responsable. En el acta de solución del caso se ofrecen Propietario, Arrendatario o Copropiedad; en el acta de una cotización aprobada siempre es Inmobiliaria.",
+        "En **¿A quién se solicita la firma?** elige el firmante. Puede ser distinto de quien ejecutó.",
+        "Revisa **Nombre completo de la persona que firma**, **Correo para recibir la firma** y **WhatsApp para recibir la firma**. Si piden que llegue a otro correo o celular, cámbialos ahí mismo.",
+        "En **Enviar invitación y copia firmada por** elige **Correo y WhatsApp**, **Solo correo** o **Solo WhatsApp**.",
+        "En **Daños encontrados y soluciones realizadas** escribe cada **Daño encontrado** y su **Solución realizada**, y adjunta las fotos. Usa **Agregar otro daño y solución** para más filas.",
+        "Escribe las **Observaciones finales**, confirma la casilla de revisión y el valor administrativo, y guarda."
+      ],
+      "nota": "Cambiar el correo o el WhatsApp aplica solo a esa acta: no modifica los datos registrados de la persona, y el cambio queda en el historial. Para empresas o copropiedades indica el nombre de quien firma en su representación. Al generar el acta el caso queda **En proceso** y **En ejecucion**, y se guarda quién realizó la solución en **Ejecutado por**. Mientras escribes se guarda un borrador en ese mismo navegador (dura siete días). El acta admite hasta 30 daños; las fotos se comprimen solas y en total no pueden superar 8 MB. Este tipo de acta no aparece en casos de entrega, recibo, contractuales, servicios públicos, contables o certificaciones."
+    },
+    {
+      "titulo": "Reenviar, corregir o anular un acta, y qué pasa cuando la firman",
+      "pasos": [
+        "Vuelve a abrir **Acta de solución y firma** (o el acta desde la cotización) para ver las actas del caso.",
+        "Para volver a mandar la invitación usa el botón de reenviar y confirma con **Reenviar**: llega por los canales registrados en el acta.",
+        "Para corregir un acta pendiente usa el enlace de editar: al guardar se envía una invitación nueva y el enlace anterior deja de servir.",
+        "Para descartarla, escribe el **Motivo de anulación** y da clic en **Anular acta pendiente**. Podrás preparar otra versión.",
+        "También existen **Archivar** (saca el acta de pendientes; no cierra el caso ni genera cobro) y **Eliminar** (pide escribir ELIMINAR para confirmar), según tus permisos."
+      ],
+      "nota": "El firmante abre su enlace personal, revisa el documento, pide un código de verificación que le llega al contacto del acta, escribe su nombre, dibuja la firma y acepta. El código vence a los 10 minutos. Cuando firma, el caso se cierra solo (**Cerrado / Finalizado**), se genera el reporte administrativo del servicio y se le envía un enlace para descargar su copia en PDF. Quien creó el acta y los funcionarios configurados reciben aviso por correo y WhatsApp. El enlace de firma vence a los 30 días."
+    },
+    {
+      "titulo": "Cerrar un caso (incluido el cierre con acta pendiente)",
+      "pasos": [
+        "En la pestaña **Responder caso** escribe el mensaje de cierre para el cliente.",
+        "Marca la casilla **Cerrar caso al responder**.",
+        "Si corresponde, cambia **Estado administrativo** (por ejemplo a **Finalizado**) y elige a quién notificar.",
+        "Da clic en **Responder caso**.",
+        "Si el caso tiene un acta pendiente de firma, aparece **¿Seguro que deseas cerrar el caso?** Lee el aviso y elige **Sí, cerrar caso** o **No, volver**."
+      ],
+      "nota": "Al cerrar, el caso queda en estado **Cerrado** y el cliente recibe el correo con asunto de caso cerrado. Si confirmas el cierre con acta pendiente, el acta sigue vigente: si el destinatario la firma después, el caso quedará cerrado con el acta; en el historial queda que se cerró manualmente con el acta pendiente. Los casos con acta también se cierran solos cuando el destinatario firma. Un caso cerrado se reabre con **Activar caso**."
+    },
+    {
+      "titulo": "Casos de revisión preventiva: constancia por no autorización de acceso",
+      "pasos": [
+        "En un caso de preventiva que aún no tiene revisión, ve a la pestaña **Responder caso**.",
+        "Marca **Crear y enviar comunicación / acta preventiva por no autorización de acceso (Constancia #)**. El estado administrativo pasa solo a **En espera de respuesta**.",
+        "Escribe el mensaje y da clic en **Responder caso**."
+      ],
+      "nota": "Se genera la constancia oficial en PDF con su número consecutivo, se anexa a los documentos del caso y se notifica al arrendatario. El contador **Constancias preventivas** de la columna lateral muestra cuántas van y cuál es la próxima. Si cambias el estado administrativo a otro valor, la casilla se desmarca."
+    },
+    {
+      "titulo": "Botones propios según el tipo de caso",
+      "pasos": [
+        "Casos de mantenimiento: **Crear revisión correctiva** (o **Gestionar revisión correctiva**) abre el diagnóstico detallado de daños. Es el paso previo para poder cotizar.",
+        "Casos de revisión preventiva: **Crear revisión preventiva** (o **Gestionar revisión preventiva**) abre el formulario de la revisión, y **Enviar revisión preventiva** manda el informe al propietario y al arrendatario cuando aún no se ha enviado.",
+        "Casos de entrega: **Crear revisión antes de la ocupación** (o **Gestionar…**) abre ese formulario, y **Crear o gestionar inventario** abre el inventario inicial del inmueble.",
+        "Casos de recibo: **Crear inventario anterior** aparece solo si el contrato no tiene inventario (no genera cobro ni envío); luego cambia a **Gestionar inventario anterior**.",
+        "Hoja de cierre, estudio de aseguradora y registro fotográfico: se abren desde **Ver contrato**, en los accesos directos a documentos, cuando existen.",
+        "En casos cerrados, los botones de revisión cambian a solo consulta (**Revisión preventiva** o **Revisión antes de la ocupación** con el número del informe)."
+      ],
+      "nota": "Cada uno de esos formularios tiene su propia página en este manual; revisa los módulos relacionados."
+    },
+    {
+      "titulo": "Qué hacer cuando el cliente responde desde su enlace",
+      "pasos": [
+        "El cliente abre **Ver caso** desde el correo o WhatsApp, escribe en **Tu respuesta**, adjunta si quiere fotos o PDF y da clic en **Enviar respuesta**. Ve el mensaje **Recibimos tu respuesta.**",
+        "Al funcionario asignado (y a los funcionarios configurados para ese aviso) le llega un correo y un WhatsApp con el botón **Responder en el panel**, que abre el caso.",
+        "Abre el caso: la respuesta aparece en el historial con el nombre del cliente y su rol.",
+        "Contesta con la pestaña **Responder caso**."
+      ],
+      "nota": "La respuesta del cliente solo se registra en el historial: no cambia el estado ni el estado administrativo. El cliente puede adjuntar hasta 5 fotos (JPG, PNG o WebP) y 3 PDF, de máximo 10 MB cada uno y 20 MB en total, y su texto puede tener hasta 3000 caracteres. Si el caso está cerrado, ya no puede responder y ve el aviso **Este caso está cerrado.**"
+    }
+  ],
+  "consejos": [
+    "Usa **Responder caso** para lo que debe leer el cliente, **Seguimiento** para avances de la gestión y **Nota Interna** para lo que solo debe saber el equipo.",
+    "Antes de enviar, mira siempre la fila **Notificar:**. En Responder viene marcado el arrendatario pero no el propietario; márcalo cuando el tema le corresponda.",
+    "Si el cliente pide que le copien a otra persona (un familiar, el administrador del edificio), usa **Correos adicionales (CC)**: quedan guardados para los próximos envíos de ese caso.",
+    "Si solo quieres dejar constancia de un cambio de estado sin escribirle a nadie, responde marcando **Ninguno**.",
+    "Antes de agendar una cita abre **Ver agenda** y **Ver pendientes** del funcionario para no cruzar horarios.",
+    "Si ya existe una cotización aprobada o facturada y aparecen daños nuevos, crea la nueva como **Agregar como adicional**. **Reemplazar la anterior** la deja desaprobada.",
+    "En el envío de la cotización da clic en **¿Por qué este %?** para poder explicarle al propietario cómo sale el porcentaje de administración.",
+    "No cierres a mano un caso con acta pendiente salvo que el destinatario no vaya a firmar: lo normal es que la firma cierre el caso.",
+    "Usa **Pegar (Ctrl+V)** para adjuntar capturas de pantalla sin tener que guardarlas primero.",
+    "Si la información que ves parece desactualizada, da clic en **Actualizar caso** antes de responder."
+  ],
+  "avisos": [
+    "Responder caso: correo a los destinatarios marcados con el botón **Ver caso**, copia a los administrativos configurados y a los correos adicionales; WhatsApp a arrendatario y propietario marcados que tengan celular, y al funcionario asignado cuando responde otra persona. El mensaje de confirmación te dice cuántos correos y WhatsApp quedaron programados.",
+    "Los envíos se programan en cola: «programado» no significa «entregado». Si un cliente dice que no le llegó, verifica su correo y celular con **Ver datos**.",
+    "Respuesta del cliente desde su enlace: correo y WhatsApp al funcionario asignado y a los funcionarios configurados para ese aviso.",
+    "Traslado: correo al nuevo responsable (si dejas marcada la casilla) y a los destinatarios que marques; queda registrado en el historial del caso.",
+    "Postergación: correo a los destinatarios marcados. Activar un caso no envía correos.",
+    "Cita del caso: aviso al solicitante con el enlace del caso y correo al responsable, con copia a quien la creó y a las personas configuradas en la categoría del calendario.",
+    "Cotización: al guardarla, correo a quien la creó y a los funcionarios configurados; al enviarla, correo con PDF y WhatsApp al destinatario; cuando el destinatario responde, correo y WhatsApp a quien la creó y a los funcionarios configurados.",
+    "Orden de mantenimiento creada o editada: correo y WhatsApp a los funcionarios configurados para autorizar órdenes.",
+    "Acta: invitación a firmar por el canal elegido; al firmar, copia al firmante y aviso por correo y WhatsApp a quien creó el acta y a los funcionarios configurados.",
+    "Bloqueo: **Este caso tiene un acta pendiente de firma.** aparece al intentar postergar, o al cerrar sin confirmar. Anula el acta o confirma el cierre.",
+    "Bloqueo: **El caso ya fue cerrado con un acta firmada. Actívalo expresamente antes de registrar nuevas respuestas.** Usa **Activar caso** primero.",
+    "Errores comunes al escribir: **Por favor escriba una observación o respuesta antes de guardar.**, **Revisa los correos adicionales. Ingresa direcciones válidas, máximo 20.** y **Por favor selecciona el archivo correspondiente a cada documento con título o elimina la fila.**",
+    "Mensajes de permiso como **No tienes permiso para responder casos.** o **No tienes permiso para trasladar casos.** indican que tu cargo no tiene esa acción habilitada.",
+    "Para la constancia de no acceso en preventivas el estado administrativo debe ser **En espera de respuesta**; si lo cambias, el sistema no la genera.",
+    "El enlace público del caso vence a los 30 días. Si al cliente le aparece **Caso no disponible**, respóndele de nuevo para que reciba un enlace vigente."
+  ],
+  "relacionados": [
+    "abiertos",
+    "mis-tickets",
+    "postergados",
+    "cerrados",
+    "nuevo-caso",
+    "cotizaciones-mantenimiento",
+    "ordenes-mantenimiento",
+    "actas-satisfaccion",
+    "formulario-revision-preventiva",
+    "formulario-revision-ocupacion",
+    "formulario-inventario",
+    "formulario-hoja-cierre",
+    "preventivas-pendientes",
+    "inventarios-entrega",
+    "credito-propietario",
+    "solicitud-credito",
+    "historial-inmueble",
+    "mine",
+    "due",
+    "notificaciones"
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "titulo": "Añadir precaptación",
+  "icono": "add_location_alt",
+  "ruta": "Actividades comerciales › Registrar › Añadir precaptación",
+  "url": "?tab=precaptacion&subtab=registrar",
+  "resumen": "Una precaptación es una oportunidad de captación que encuentras en campo: un inmueble con aviso de arriendo o venta, con su ubicación, el contacto y las fotos como evidencia. Con este formulario la registras y queda a tu cargo para llamar al contacto y anotar el resultado.",
+  "quien": "Quien tiene habilitada la vista Precaptación y el permiso «Registrar precaptaciones». Para ver los botones **Añadir barrio** y poder agregar una inmobiliaria nueva necesitas además el permiso «Crear barrios e inmobiliarias». Si tu cargo no puede registrar, la página muestra «Tu cargo no puede registrar precaptaciones»: pídelo a un administrador.",
+  "pantalla": [
+    {
+      "titulo": "Encabezado",
+      "texto": "Muestra el título Añadir precaptación, una etiqueta con cuántas tienes («N a tu cargo») y el botón **Mis precaptaciones**, que te lleva a tu listado."
+    },
+    {
+      "titulo": "1 · Inmueble",
+      "texto": "**Origen** (de dónde salió la oportunidad), **Aliado PPH** (solo aparece si el origen es Club PPH), **Tipo de inmueble** y **Categoría** (Arriendo, Venta o Arriendo o venta). Las listas cortas se muestran como burbujas: da clic en la que corresponda."
+    },
+    {
+      "titulo": "2 · Ubicación",
+      "texto": "**Barrio** (lista con buscador y, si tienes permiso, el botón **Añadir barrio**), **Dirección** (por ejemplo «Calle 10 # 20-30») y **Punto de referencia** (cómo identificar el inmueble)."
+    },
+    {
+      "titulo": "3 · Contacto",
+      "texto": "**¿De quién tiene contacto?**, **Nombre**, **País / indicativo** (para mensajes por SMS o WhatsApp), **Celular** (obligatorio, de 7 a 15 dígitos sin indicativo), **Teléfono**, **¿Promocionado por?** (puedes elegir varias opciones) y **Competencia** (solo aparece si lo promociona una inmobiliaria)."
+    },
+    {
+      "titulo": "4 · Evidencias",
+      "texto": "**Fotografías del inmueble** (una o dos, obligatorias) y **Observaciones** (detalles útiles para la llamada)."
+    },
+    {
+      "titulo": "Pie del formulario",
+      "texto": "Recuerda que «Los campos con * son obligatorios» y tiene el botón **Guardar precaptación**. Encima del botón aparecen los mensajes de avance y de error."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Registrar una precaptación",
+      "pasos": [
+        "Entra por Actividades comerciales › Registrar › **Añadir precaptación**.",
+        "En **Inmueble** elige el **Origen**, el **Tipo de inmueble** y la **Categoría**.",
+        "En **Ubicación** busca y elige el **Barrio**, escribe la **Dirección** y un **Punto de referencia**.",
+        "En **Contacto** indica de quién es el contacto, su **Nombre**, el **País / indicativo** y el **Celular** que viste en el aviso.",
+        "En **¿Promocionado por?** marca quién ofrece el inmueble.",
+        "En **Evidencias** adjunta una o dos fotografías y escribe las **Observaciones**.",
+        "Pulsa **Guardar precaptación**. Verás «Comprimiendo fotografías…» y luego «Subiendo fotografías y guardando…». No cierres la ventana.",
+        "Al terminar aparece el aviso «Precaptación #… registrada. Quedó a tu cargo para llamar al contacto y registrar el resultado», con los botones **Ver mis precaptaciones** y **Registrar otra precaptación**."
+      ]
+    },
+    {
+      "titulo": "Adjuntar la evidencia fotográfica",
+      "pasos": [
+        "Da clic en **Fotografías del inmueble** y elige una o dos fotos (desde el celular puedes tomarlas en el momento).",
+        "También puedes pegar una captura con Ctrl + V.",
+        "Verás la vista previa de cada foto con su nombre.",
+        "Cada foto puede pesar hasta 30 MB: el sistema las comprime automáticamente antes de subirlas."
+      ],
+      "nota": "Sin al menos una foto no se puede guardar. Si eliges más de dos o una demasiado pesada, aparece «Adjunta una o dos fotografías de hasta 30 MB cada una». Si después de comprimir una foto sigue pasando de 10 MB, guárdala como JPG o elige una imagen más pequeña."
+    },
+    {
+      "titulo": "Añadir un barrio que no está en la lista",
+      "pasos": [
+        "Junto al campo Barrio pulsa **Añadir barrio** (o búscalo en la lista y, si no hay coincidencias, usa la opción **Añadir barrio** que aparece ahí).",
+        "Escribe el nombre del **Barrio**.",
+        "Elige el **País** y la **Ciudad**. Si no están, pulsa **Agregar país** o **Agregar ciudad** para escribirlos (el botón cambia a **Escoger de lista** para volver).",
+        "Mientras escribes, el sistema verifica: «Este barrio ya existe… Al guardar se seleccionará ese registro» o «No existe todavía con ese país y ciudad. Puedes crearlo al guardar».",
+        "Completa **Latitud**, **Longitud** y **Código postal** (obligatorios).",
+        "Pulsa **Guardar y seleccionar**. El barrio queda creado y elegido en el formulario, sin salir de él."
+      ],
+      "nota": "La comparación ignora mayúsculas, tildes y espacios repetidos, y tiene en cuenta país y ciudad. Si el barrio ya existía, se reutiliza: «Ya existe. Se seleccionó el registro existente»."
+    },
+    {
+      "titulo": "Añadir una inmobiliaria de la competencia",
+      "pasos": [
+        "En **¿Promocionado por?** marca la opción de inmobiliaria: aparece el campo **Competencia**, que pasa a ser obligatorio.",
+        "Busca la inmobiliaria y selecciónala. Puedes elegir varias.",
+        "Si no está en la lista, escribe su nombre y elige **Agregar**: se crea en el catálogo al guardar la precaptación."
+      ],
+      "nota": "El nombre de la inmobiliaria admite hasta 180 caracteres. Si ya existe con otra escritura (mayúsculas o tildes), se usa la existente."
+    },
+    {
+      "titulo": "Registrar una precaptación referida por un aliado del Club PPH",
+      "pasos": [
+        "En **Origen** elige Club PPH.",
+        "Aparece el campo **Aliado PPH**, obligatorio: busca al aliado por nombre o código y selecciónalo.",
+        "Completa el resto y guarda. La precaptación queda ligada a ese aliado para el manejo de sus puntos."
+      ]
+    },
+    {
+      "titulo": "Indicar otro tipo de contacto",
+      "pasos": [
+        "En **¿De quién tiene contacto?** elige Otro.",
+        "Aparece un campo para escribir el tipo de contacto: llénalo (es obligatorio en ese caso)."
+      ]
+    },
+    {
+      "titulo": "Registrar varias seguidas",
+      "pasos": [
+        "Después de guardar, pulsa **Registrar otra precaptación**: el formulario se limpia y queda listo.",
+        "Cuando termines, pulsa **Ver mis precaptaciones** para empezar a llamar."
+      ]
+    }
+  ],
+  "consejos": [
+    "Toma la foto de modo que se lea el aviso y el teléfono: es tu evidencia y te sirve al llamar.",
+    "Escribe el celular sin indicativo ni espacios; el país se elige aparte.",
+    "Usa el punto de referencia para que cualquier compañero pueda ubicar el inmueble.",
+    "Las listas largas tienen buscador: escribe parte del nombre para afinar."
+  ],
+  "avisos": [
+    "Al guardar, el sistema envía un correo de aviso a las personas marcadas en Configuración › Notificaciones internas para precaptaciones nuevas.",
+    "No se permiten duplicados: si ya hay una precaptación con el mismo teléfono y dirección, verás «Ya existe la precaptación #… con el mismo teléfono y dirección. Gestiona ese registro o solicita su reapertura».",
+    "Si falta un dato obligatorio aparece «Revisa el campo: [nombre del campo]».",
+    "Otros mensajes: «El celular debe tener entre 7 y 15 dígitos sin indicativo», «Selecciona al menos una inmobiliaria en competencia», «Selecciona un barrio existente o créalo desde el formulario», «Selecciona un aliado PPH válido».",
+    "La precaptación nueva queda en estado «Por llamar» y aparece en tus pendientes de Inicio."
+  ],
+  "relacionados": ["precaptacion-mias", "precaptacion-listado", "club-pph-aliados", "anadir-aviso", "inicio"]
+}

@@ -1,0 +1,431 @@
+[
+  {
+    "fecha": "2026-12-02",
+    "cambios": [
+      {"tipo": "nuevo", "modulo": "detalle-tarea", "titulo": "Cancelar citas y eventos que no se hicieron", "texto": "Desde la tarea, el calendario y Pendientes puedes cancelar una cita o evento indicando el motivo. Queda como Cancelado (no cuenta como realizado ni vencido, no pide reporte ni cobra transporte), se avisa al responsable por correo y el motivo queda en el historial de la tarea."},
+      {"tipo": "nuevo", "modulo": "detalle-tarea", "titulo": "Eventos internos y tiempo de transporte en la cita", "texto": "Desde la tarea también puedes agendar Elaboración de contrato y Búsqueda de llaves, que son eventos internos sin aviso al cliente. Además, la cita admite tiempo de transporte: tu agenda se ocupa desde la hora de salida y el cliente recibe la hora de la cita."},
+      {"tipo": "mejora", "modulo": "cotizaciones", "titulo": "Notas de la cotización con negrita", "texto": "Las notas de la cotización pueden resaltar texto en negrita, y la nota de arriendo destaca el 20 % más IVA y el mínimo de 12 meses de contrato."},
+      {"tipo": "mejora", "modulo": "ficha-inmueble", "titulo": "Total arriendo, matrícula y video plegado en la ficha", "texto": "La ficha muestra el Total arriendo (canon más administración, o solo canon si está incluida), la matrícula inmobiliaria, la referencia catastral y el PDF del uso del suelo. El recorrido en video queda cerrado y se abre con **Ver video**."},
+      {"tipo": "mejora", "modulo": "detalle-tarea", "titulo": "Asistente de IA más rápido y con avisos de espera", "texto": "El análisis de la tarea responde más rápido, falla menos y muestra los errores en español. Mientras se genera, te avisa que sigue trabajando para que no cierres la ventana."},
+      {"tipo": "mejora", "modulo": "estudios", "titulo": "Avisos de estudio separados", "texto": "Ahora hay dos avisos configurables, por correo y WhatsApp: Respuesta de un estudio (cualquier resultado) y Estudio aprobado (solo aprobados). Quien registra la respuesta no recibe su propio aviso."},
+      {"tipo": "nuevo", "modulo": "mis-tickets", "titulo": "Opción Todas en Mis tareas", "texto": "Mis tareas suma la opción **Todas** para ver tus tareas en cualquier estado, con embudo y filtros. Al entrar sigue abriendo en Abiertas."},
+      {"tipo": "nuevo", "modulo": "inmuebles", "titulo": "Vista Todos los inmuebles", "texto": "Nueva vista con todo el inventario, píldoras por estado y filtros. La tarjeta del inmueble ahora muestra el valor completo: en arriendo canon más administración (salvo que esté incluida) y en venta solo el precio."},
+      {"tipo": "mejora", "modulo": "detalle-tarea", "titulo": "El cliente siempre a la vista en la tarea", "texto": "La tarjeta Detalles & Contacto pasa al inicio de la ventana de la tarea y el encabezado fijo muestra el nombre y el celular del cliente."},
+      {"tipo": "mejora", "modulo": "estudio-aseguradora", "titulo": "Aprobación del estudio en 4 pasos", "texto": "La respuesta Aprobado se llena en pasos (Inmueble, Llaves y servicios, Documentos y Confirmar), con validación en cada uno y un resumen final antes de guardar. El buscador del inmueble abre con los cotizados en la tarea y los archivos elegidos se listan con la opción **Quitar**."},
+      {"tipo": "mejora", "modulo": "estudio-aseguradora", "titulo": "Rechazado o Desistido: tú decides si se cierra la tarea", "texto": "Al responder un estudio Rechazado o Desistido, el sistema pregunta si se cierra la tarea. Si la dejas abierta, vuelve a Mostrando para registrar otro estudio con la misma u otra aseguradora."},
+      {"tipo": "correccion", "modulo": "estudio-aseguradora", "titulo": "Facturas en PDF que se rechazaban", "texto": "Algunos PDF de facturas de servicios públicos se rechazaban al adjuntarlos en la aprobación del estudio; ya se aceptan y, si un archivo está dañado, el mensaje lo explica."},
+      {"tipo": "correccion", "modulo": "actualizaciones", "titulo": "Actualizar inmueble se hace dentro del panel", "texto": "Los botones y enlaces de Actualizaciones, del calendario y de las cotizaciones vencidas abren el formulario interno **Actualizar inmueble** (y la ventana interna de Despublicar) en lugar de llevarte a la página web anterior."},
+      {"tipo": "correccion", "modulo": "", "titulo": "El menú Registros no repite lo de Mi portafolio", "texto": "Precaptaciones, Cotizaciones, Estudios, Mandatos, Hojas de cierre y Club PPH de Registros solo aparecen a los cargos que ven a todo el equipo; los demás los encuentran en Mi portafolio."},
+      {"tipo": "nuevo", "modulo": "abiertos", "titulo": "Filtro por Tema de ayuda en las tareas", "texto": "Abiertas, Postergadas, Cerradas y Mis tareas se pueden filtrar por tema de ayuda; con un tema elegido, el embudo cuenta solo ese tema."},
+      {"tipo": "correccion", "modulo": "mis-tickets", "titulo": "El embudo por estado ya filtra en Mis tareas", "texto": "Al dar clic en una píldora del embudo en Mis tareas, la lista ahora sí se filtra por ese estado."},
+      {"tipo": "mejora", "modulo": "configuracion", "titulo": "Permiso del reporte comercial y Guardar sin cerrar", "texto": "Los cargos que llenan el reporte comercial al cerrar eventos se marcan ahora en Permisos, en las acciones del Calendario. Además, al guardar en Configuración la ventana ya no se cierra y puedes seguir editando."},
+      {"tipo": "correccion", "modulo": "mandato", "titulo": "El formulario del mandato ya se desplaza en la tarea", "texto": "Dentro de la ventana de la tarea, el formulario del mandato permite desplazarse hasta el final, con los pasos y los botones siempre visibles."},
+      {"tipo": "nuevo", "modulo": "mandato", "titulo": "Anexo 3 de titularidad en el mandato", "texto": "Cuando algún propietario no es Propietario pleno, el contrato incluye un anexo con la declaración sobre la titularidad y la tabla de quiénes no son plenos y su calidad. El formulario te avisa al elegir la calidad."},
+      {"tipo": "correccion", "modulo": "detalle-tarea", "titulo": "Agendar cita exige cotización en Arriendo y Venta", "texto": "En las tareas de Arriendo y Venta no se puede agendar una cita sin haber cotizado; el botón avisa qué falta y ofrece **Cotizar inmuebles**."},
+      {"tipo": "nuevo", "modulo": "comisiones-arriendo", "titulo": "Comisión del 2 % por primer arriendo", "texto": "El captador ve en Mis reportes los inmuebles que se arrendaron por primera vez, con el 2 % de canon más administración ya calculado, y con **Cobrar** crea su reporte para la cuenta de cobro. La nueva subpestaña Comisiones de arriendo muestra al equipo lo que está por cobrar, cobrado y ya pagado."},
+      {"tipo": "mejora", "modulo": "reportes-consolidado", "titulo": "Reportes abren la tarea y la ficha; Marcar todos pagados", "texto": "Desde la tabla de reportes puedes abrir la tarea y la ficha del inmueble. El Consolidado suma **Marcar todos pagados** para todos los pendientes que cumplen los filtros, con confirmación y total."}
+    ]
+  },
+  {
+    "fecha": "2026-12-01",
+    "cambios": [
+      {"tipo": "nuevo", "modulo": "llamadas", "titulo": "Llenado inteligente con capturas de WhatsApp", "texto": "En Registrar llamada puedes pegar, elegir o arrastrar hasta 3 capturas del chat de WhatsApp y la IA llena el formulario con lo que dijo el cliente. Las imágenes no se guardan."},
+      {"tipo": "nuevo", "modulo": "inmuebles", "titulo": "Texto para WhatsApp del inmueble", "texto": "Desde la tarjeta del inmueble y desde la ficha puedes copiar un texto listo para WhatsApp, de arriendo o de venta, con el formato del equipo y sin datos vacíos."},
+      {"tipo": "mejora", "modulo": "club-pph-registrar", "titulo": "Registrar aliado del Club PPH en página propia", "texto": "El registro del aliado se abre desde el menú Registrar › Club PPH, en tres secciones y con Colombia elegida por defecto en País. Al guardar muestra la tarjeta de bienvenida asignada y las opciones **Ver aliados** y **Registrar otro aliado**."},
+      {"tipo": "mejora", "modulo": "club-pph-registrar", "titulo": "Familiar, Amistad y Funcionario sin propiedad horizontal", "texto": "Para esos tipos de aliado el formulario ya no pide la propiedad horizontal ni su barrio."},
+      {"tipo": "mejora", "modulo": "precaptacion-registrar", "titulo": "Precaptación en páginas propias y con nuevo diseño", "texto": "Añadir precaptación, Precaptaciones y Mis precaptaciones son ahora páginas separadas del menú. El formulario tiene secciones numeradas, opciones como burbujas y permite escribir una inmobiliaria nueva; al guardar ofrece **Ver mis precaptaciones** y **Registrar otra**."},
+      {"tipo": "mejora", "modulo": "anadir-aviso", "titulo": "El retoque de aviso ya no pide tarea", "texto": "Para registrar un retoque solo se consulta el inmueble. El aviso nuevo sí sigue exigiendo la tarea."},
+      {"tipo": "nuevo", "modulo": "inmuebles", "titulo": "Solicitudes del propietario", "texto": "Nueva vista en Inmuebles con lo que piden los propietarios (actualización, cambio de precio, publicar de nuevo o retirar). Se atienden solas al actualizar, publicar o despublicar, o puedes cerrarlas con respuesta por correo. Las solicitudes nuevas se avisan al consultor/a del inmueble por correo y WhatsApp."},
+      {"tipo": "nuevo", "modulo": "inmuebles", "titulo": "Vista Negocio desistido", "texto": "Lista los inmuebles que volvieron a borrador por un negocio desistido, con el motivo y el estudio. El consultor/a del inmueble recibe siempre el aviso por correo y WhatsApp."},
+      {"tipo": "mejora", "modulo": "inmuebles", "titulo": "Ordenar por y carga visible en Inmuebles", "texto": "Inmuebles tiene **Ordenar por** (destacados, más recientes, código y precio) y muestra el indicador de carga al filtrar, paginar o limpiar. Los filtros de destinación, destacados, estado y características ya se aplican sin recargar."},
+      {"tipo": "mejora", "modulo": "inmuebles", "titulo": "Ayudas al instante en los botones", "texto": "Los botones de las tarjetas de inmuebles y los botones de solo ícono de todo el panel muestran al instante qué hacen, también al tocarlos en el celular."},
+      {"tipo": "mejora", "modulo": "", "titulo": "Pegar capturas con Ctrl + V", "texto": "En cualquier campo de imagen del panel puedes pegar una captura directamente con Ctrl + V."},
+      {"tipo": "mejora", "modulo": "", "titulo": "Indicador de carga en los formularios que tardan", "texto": "Tareas, avisos en fachada, mandatos, cotizaciones, Club PPH, campañas, fotos, fichas, herramientas, precaptación y los formularios de inmueble muestran el indicador de carga mientras guardan y avisan si no terminó."},
+      {"tipo": "correccion", "modulo": "ingresar-inmueble", "titulo": "Datos que no se cambian al actualizar un inmueble", "texto": "Al actualizar, el tipo de captación y el código anterior se muestran bloqueados. El consultor/a asignado tampoco se cambia al editar, publicar o actualizar: solo con **Transferir**."},
+      {"tipo": "correccion", "modulo": "ingresar-inmueble", "titulo": "Fotos del inmueble que no cargaban", "texto": "Las fotos subidas desde el panel ya se ven correctamente en el detalle del inmueble."},
+      {"tipo": "mejora", "modulo": "ingresar-inmueble", "titulo": "Mínimo de fotos por tipo de inmueble", "texto": "La galería pide un mínimo de 6 fotos para locales, lotes y bodegas y de 12 para los demás, y admite hasta 30."},
+      {"tipo": "correccion", "modulo": "ingresar-inmueble", "titulo": "Título y descripción con IA más limpios", "texto": "Los textos generados con IA salen sin caracteres raros ni palabras en otro idioma, pensados para buscadores y sin mencionar el conjunto ni puntos de referencia."},
+      {"tipo": "mejora", "modulo": "ingresar-inmueble", "titulo": "Vista previa del video desde el inicio", "texto": "Al cambiar la música, el estilo o el cierre del video, la vista previa vuelve a reproducirse desde el comienzo."},
+      {"tipo": "mejora", "modulo": "configuracion", "titulo": "Permisos más claros por cargo", "texto": "El encabezado de cada cargo resume cuántas pestañas y acciones tiene permitidas y aclara que el conteo es de funcionarios activos. Con acceso total, los permisos se ven todos marcados y bloqueados."},
+      {"tipo": "mejora", "modulo": "configuracion", "titulo": "Categorías del calendario por panel", "texto": "Cada categoría del calendario indica si aplica al panel comercial, al inmobiliario o a ambos."},
+      {"tipo": "correccion", "modulo": "", "titulo": "Avisos a funcionarios en un solo correo", "texto": "Los avisos a funcionarios (incluido el de inmueble ingresado) llegan como un solo correo con copias, con enlaces para revisar el inmueble, ver la tarea y su página pública."},
+      {"tipo": "mejora", "modulo": "detalle-tarea", "titulo": "Reglas de las citas desde la tarea", "texto": "La cita con cliente pide cotización, la captación pide el inmueble de la tarea y la precaptación en campo no necesita inmueble. Los reportes de la cita y la captación solo se hacen sobre los inmuebles de esa tarea, y al agendar se propone la fecha de hoy."},
+      {"tipo": "correccion", "modulo": "calendario-mine", "titulo": "Mi calendario muestra siempre tus eventos", "texto": "Tus eventos aparecen aunque tu cargo no esté entre los del calendario, y las citas se pueden marcar como realizadas desde la tarea. Los correos de eventos dicen qué evento es y de qué tarea, con enlace para abrirla."}
+    ]
+  },
+  {
+    "fecha": "2026-11-30",
+    "cambios": [
+      {"tipo": "nuevo", "modulo": "ingresar-inmueble", "titulo": "Autoguardado del inmueble y del mandato", "texto": "Lo que escribes en el ingreso del inmueble y en el mandato se guarda solo a los pocos segundos. Al volver, el inmueble recupera el borrador y el mandato te ofrece continuar o descartarlo. Cada persona ve solo sus borradores, que se borran a los 30 días o al guardar."},
+      {"tipo": "mejora", "modulo": "ingresar-inmueble", "titulo": "Llenado inteligente con dictado en más pestañas", "texto": "Datos, Detalles y Características tienen llenado inteligente por dictado, y cada pestaña muestra lo que ya tiene y lo que falta. En Características solo marca características (piscina, canchas, etc.), sin precios ni áreas."},
+      {"tipo": "mejora", "modulo": "ingresar-inmueble", "titulo": "Ajustes del formulario de ingreso", "texto": "Tipo de apartamento trae una guía de cada opción; Título y Fotos se habilitan al completar lo anterior; el aviso de un campo faltante sale justo debajo del campo; los horarios de la copropiedad se llenan con los habituales, y una copropiedad nueva solo pide nombre y NIT."},
+      {"tipo": "correccion", "modulo": "ingresar-inmueble", "titulo": "Correcciones en el ingreso del inmueble", "texto": "El año de construcción ya no se llena solo con el año actual, ¿Acepta permutas? está en su sección, el barrio recuperado del borrador se muestra seleccionado con sus sugerencias, y con el aviso nuevo ya montado ¿Desea aviso? queda en Sí."},
+      {"tipo": "mejora", "modulo": "ingresar-inmueble", "titulo": "Registro de propietario con Colombia por defecto", "texto": "Al registrar un propietario, Colombia, Bolívar y Cartagena quedan elegidos de entrada y los departamentos se filtran por el país."},
+      {"tipo": "nuevo", "modulo": "avisos", "titulo": "Página pública del aviso", "texto": "Cada aviso tiene un enlace que muestra sus datos y fotos sin iniciar sesión (solo lectura y sin la ubicación). Va en el correo del aviso y en **Ver aviso**, con las opciones **Abrir página pública** y **Copiar enlace**."},
+      {"tipo": "mejora", "modulo": "anadir-aviso", "titulo": "Un solo aviso nuevo por tarea", "texto": "Al guardar el aviso nuevo desde la tarea vuelves a ella, y el botón pasa a **Ver aviso nuevo**. Las entradas del historial ofrecen **Ver aviso** con fotos y ubicación. Los retoques se siguen registrando sin límite."},
+      {"tipo": "mejora", "modulo": "anadir-aviso", "titulo": "Mejoras al añadir un aviso", "texto": "Puedes escribir inmobiliarias nuevas sin duplicarlas, las fotos se reducen antes de subir, el aviso desde una tarea con inmueble deja fijos la tarea y el código, y el aviso sobre un código adelantado toma barrio, tipo y categoría de la tarea."},
+      {"tipo": "correccion", "modulo": "anadir-aviso", "titulo": "Ubicación del aviso", "texto": "En el celular se toma la lectura más precisa del GPS. En el computador se acepta la ubicación aproximada y se avisa para que la revises en el mapa."},
+      {"tipo": "nuevo", "modulo": "mis-reportes-avisos", "titulo": "Mis reportes de avisos y Reportes de avisos", "texto": "Cada funcionario exporta a Excel sus reportes de retoque, que quedan pendientes de pago. Quien administra ve los de todo el equipo por estado y marca pagados los exportados, con el nombre de quien autoriza."},
+      {"tipo": "mejora", "modulo": "reportes-avisos", "titulo": "Ver aviso en el panel y eliminar reportes no pagados", "texto": "**Ver aviso** abre los datos y las fotos en una ventana del panel. Con el permiso correspondiente se pueden eliminar reportes de avisos no pagados, indicando el motivo, que queda en el historial del inmueble."},
+      {"tipo": "mejora", "modulo": "configuracion", "titulo": "Copias de avisos y quién cobra por aviso, configurables", "texto": "La copia de cada aviso registrado se configura en Notificaciones internas, y en Configuración › Inmuebles › Avisos en fachada se eligen los funcionarios que cobran por aviso."},
+      {"tipo": "nuevo", "modulo": "configuracion", "titulo": "Ubicaciones en Configuración", "texto": "Barrios, rutas, ciudades, departamentos y países se administran desde Configuración › Inmuebles › Ubicaciones: crear, editar, eliminar con confirmación y asignar barrios a rutas. No se elimina lo que todavía se usa."},
+      {"tipo": "mejora", "modulo": "", "titulo": "Selecciones múltiples con burbujas y buscador", "texto": "En los campos donde se eligen varias opciones, lo elegido queda en burbujas que se quitan con × y un buscador permite agregar más."},
+      {"tipo": "mejora", "modulo": "", "titulo": "Campos de archivo con el estilo de la marca", "texto": "Los campos para subir archivos de todo el panel y de la página pública de la tarea tienen un recuadro y un botón uniformes."},
+      {"tipo": "mejora", "modulo": "videos-inmuebles", "titulo": "Videos de inmuebles y Banner y revista pasan a Promoción", "texto": "Salen de Configuración para que el equipo de Promoción los cambie cada mes, con sus propios permisos de edición."},
+      {"tipo": "nuevo", "modulo": "ingresar-inmueble", "titulo": "Nuevo estudio de video del inmueble", "texto": "El video se arma en el navegador con portada de la marca, las fotos de la galería con transiciones, el recorrido en video si lo hay, música para escoger por estilo y un cierre con el celular comercial. Tipo, ciudad y barrio se eligen de las listas, y para publicar un inmueble se exige el enlace del video de YouTube."},
+      {"tipo": "correccion", "modulo": "ingresar-inmueble", "titulo": "Las fotos guardadas se ven al editar", "texto": "Al editar, actualizar o publicar un inmueble ya se muestran las fotos guardadas, y el video omite las que no cargan en lugar de fallar."},
+      {"tipo": "mejora", "modulo": "mandato", "titulo": "Diez calidades del propietario con guía", "texto": "El mandato reemplaza las cuatro calidades anteriores por diez nuevas, con el botón **Guías** y la definición de la elegida. Los mandatos que decían Propietario pasaron a Propietario pleno."},
+      {"tipo": "nuevo", "modulo": "club-pph", "titulo": "Club PPH dentro del panel", "texto": "Registrar aliados, Registros › Club PPH y Mis Club PPH, con aviso de aliado nuevo. Incluye las secciones Aliados, Historial de puntos, Premios otorgados y Fondo PPH, y la configuración de puntos en Configuración."},
+      {"tipo": "nuevo", "modulo": "menu-usuario", "titulo": "Menú del usuario", "texto": "Al dar clic en tu nombre se abren Mi perfil, Mis políticas (con **Leí y entiendo**), Mis funciones y Mis presupuestos comerciales."},
+      {"tipo": "correccion", "modulo": "guias", "titulo": "Pestaña Estados comerciales de las guías", "texto": "La pestaña Estados comerciales ya no muestra las respuestas guía debajo."}
+    ]
+  },
+  {
+    "fecha": "2026-11-29",
+    "cambios": [
+      {"tipo": "nuevo", "modulo": "guias", "titulo": "Estados comerciales en las guías de la tarea", "texto": "La ventana de guías de la tarea tiene la pestaña Estados comerciales con el significado de cada estado."},
+      {"tipo": "mejora", "modulo": "configuracion", "titulo": "Correo o WhatsApp por cada aviso interno", "texto": "En Notificaciones internas se elige, aviso por aviso, si las copias llegan por correo o por WhatsApp. Las copias de inmuebles van solo por correo."},
+      {"tipo": "nuevo", "modulo": "ingresar-inmueble", "titulo": "WhatsApp al propietario al publicar o actualizar", "texto": "Cuando un inmueble se publica o se actualiza, el propietario recibe un WhatsApp con el PDF de términos, y quien lo ingresó recibe aviso."},
+      {"tipo": "nuevo", "modulo": "ingresar-inmueble", "titulo": "Editar, actualizar y publicar con el formulario de ingreso", "texto": "Desde el listado (y editar, también desde la tarea) se abre el mismo formulario con todo lo guardado. Actualizar registra motivo y evidencia; Publicar exige la portada, cierra la tarea como Captado o Recaptado y suma los puntos del Club PPH."},
+      {"tipo": "mejora", "modulo": "ingresar-inmueble", "titulo": "Sugerencias de características y llenado que no pisa lo lleno", "texto": "El formulario sugiere alrededores comunes del barrio, zonas sociales de la copropiedad y pistas por tipo de inmueble. El llenado inteligente muestra lo que ya hay y lo que falta, y no reemplaza campos llenos."},
+      {"tipo": "mejora", "modulo": "ingresar-inmueble", "titulo": "Horarios de la copropiedad", "texto": "Los horarios se guardan en la copropiedad y llenan el formulario al elegirla; si no los tiene, se usan los habituales."}
+    ]
+  },
+  {
+    "fecha": "2026-11-28",
+    "cambios": [
+      {"tipo": "nuevo", "modulo": "inmuebles", "titulo": "Despublicar inmueble desde el listado", "texto": "Con su permiso, puedes despublicar un inmueble indicando estado, motivo, información y evidencia. Se avisa al propietario, al consultor/a del inmueble y a las copias configuradas."},
+      {"tipo": "nuevo", "modulo": "ingresar-inmueble", "titulo": "IA en Ingresar inmueble", "texto": "El formulario pasa a seis pasos. El llenado inteligente completa campos y características a partir de lo que dictas o escribes, y **Escribir con IA** arma título y descripción, con hasta 5 versiones y la opción de volver a la anterior."},
+      {"tipo": "mejora", "modulo": "ingresar-inmueble", "titulo": "Barrio, copropiedad y propietario: buscar o registrar", "texto": "El barrio se busca o se registra sin duplicar y llena ruta, coordenadas y código postal. Si es propiedad horizontal se pide la copropiedad (buscar o registrar), y el propietario se busca por nombre o documento o se registra ahí mismo. Si la referencia catastral ya existe, se avisa."},
+      {"tipo": "mejora", "modulo": "ingresar-inmueble", "titulo": "Autollenado con datos de la copropiedad y del barrio", "texto": "Al elegir la copropiedad se llenan zonas sociales y horarios, y al elegir el barrio se marcan los alrededores más comunes."},
+      {"tipo": "mejora", "modulo": "ingresar-inmueble", "titulo": "Formulario más cómodo", "texto": "Tipo de oferta y Destinación se eligen con tarjetas, ¿Presenta aviso? se calcula solo, Cartagena aparece de primera, cerrar con cambios pide confirmación y los nombres de campos y secciones son más claros."},
+      {"tipo": "nuevo", "modulo": "ingresar-inmueble", "titulo": "Correo de bienvenida al propietario nuevo", "texto": "El propietario registrado desde Ingresar inmueble recibe un correo de bienvenida con su consultor/a asignado y el acceso a su menú de propietario."},
+      {"tipo": "mejora", "modulo": "detalle-tarea", "titulo": "Un solo botón Ingresar inmueble", "texto": "Sin inmueble vinculado, **Ingresar inmueble** pregunta si quieres generar un código adelantado (para registrar primero el aviso) o ingresar desde cero."},
+      {"tipo": "correccion", "modulo": "ingresar-inmueble", "titulo": "Precios con separador de miles y procedencia fija", "texto": "Los precios y el avalúo catastral se muestran con separador de miles. La procedencia es el medio de la tarea y no se puede cambiar."},
+      {"tipo": "mejora", "modulo": "ingresar-inmueble", "titulo": "Nuevo diseño de Ingresar inmueble, Añadir aviso y Multimedia", "texto": "Las tres pantallas adoptan el diseño de Inmuebles, con secciones como píldoras; en el celular las secciones inactivas muestran solo su ícono."},
+      {"tipo": "correccion", "modulo": "detalle-tarea", "titulo": "Botón de WhatsApp en la vista pública", "texto": "En la vista que ve el cliente, el botón para escribirle al consultor/a por WhatsApp queda al pie, junto a sus datos."}
+    ]
+  },
+  {
+    "fecha": "2026-11-27",
+    "cambios": [
+      {"tipo": "mejora", "modulo": "llamadas", "titulo": "Llamadas que no merecían tarea", "texto": "Una llamada marcada como No merece tarea ya no ofrece Crear tarea. Si después sí la merece, edítala y marca **Ahora sí merece tarea** para abrir su tarea."},
+      {"tipo": "mejora", "modulo": "llamadas", "titulo": "Crear tarea pregunta de qué solicitud", "texto": "Cuando el contacto tiene varias solicitudes sin tarea, **Crear tarea** pregunta de cuál; con una sola abre el formulario directo."},
+      {"tipo": "nuevo", "modulo": "detalle-tarea", "titulo": "Editar datos de la tarea", "texto": "Con su permiso, **Editar datos** permite cambiar asunto, descripción, tema, prioridad y responsable. Cambiar el responsable es un traslado: pide el motivo y avisa igual."},
+      {"tipo": "mejora", "modulo": "configuracion", "titulo": "Permisos más específicos", "texto": "Hay permisos separados para agendar citas, el análisis de IA, exportar tareas, la multimedia del inmueble y los destacados. Permisos avisa cuando un cargo ve listas de tareas sin poder abrir el detalle."},
+      {"tipo": "correccion", "modulo": "configuracion", "titulo": "Ventana de Permisos estable", "texto": "La ventana de Permisos ya no se descuadra al elegir el alcance (solo lo suyo o todo el equipo)."},
+      {"tipo": "correccion", "modulo": "detalle-tarea", "titulo": "El seguimiento es interno", "texto": "El seguimiento ya no envía correo al cliente. Le llega al responsable si lo registra otra persona y a las copias configuradas."},
+      {"tipo": "nuevo", "modulo": "configuracion", "titulo": "Copia de la respuesta enviada al cliente", "texto": "Notificaciones internas incluye el aviso Respuesta enviada al cliente: llega por correo y WhatsApp al responsable, si respondió otra persona, y a los funcionarios marcados."},
+      {"tipo": "mejora", "modulo": "calendario-mine", "titulo": "Avisos del calendario en un solo correo", "texto": "Cada aviso de evento llega como un solo correo al responsable, con los demás funcionarios en copia."}
+    ]
+  },
+  {
+    "fecha": "2026-11-26",
+    "cambios": [
+      {"tipo": "mejora", "modulo": "llamadas", "titulo": "Crear la tarea de cada solicitud desde el historial", "texto": "El historial del contacto permite crear la tarea de cada solicitud que no la tiene."},
+      {"tipo": "mejora", "modulo": "llamadas", "titulo": "Registrar llamada de captación más corto", "texto": "En captación solo se pide tipo de inmueble, destinación y barrio, y se pregunta para qué ofrece el inmueble (Arriendo, Venta o Arriendo o venta). Tipo de cliente solo aparece cuando el motivo es Arriendo, Venta o Arriendo o venta."},
+      {"tipo": "mejora", "modulo": "", "titulo": "Ahora se dice tarea en vez de ticket", "texto": "Todos los textos visibles (mensajes, historial, correos, botones y títulos) dicen tarea."},
+      {"tipo": "correccion", "modulo": "detalle-tarea", "titulo": "Las acciones ya no cierran la ventana de la tarea", "texto": "Postergar, activar, cerrar, cambiar estado, trasladar, responder o registrar seguimiento recargan la tarea con el resultado sin cerrarla. También hay un botón **Actualizar** junto a la X."},
+      {"tipo": "nuevo", "modulo": "detalle-tarea", "titulo": "Código adelantado desde la tarea", "texto": "Puedes reservar el código del inmueble desde la tarea para registrar el aviso nuevo antes de ingresarlo, y luego usar **Completar inmueble** con ese código."},
+      {"tipo": "mejora", "modulo": "detalle-tarea", "titulo": "Vista pública con WhatsApp al consultor/a", "texto": "La vista que ve el cliente tiene un botón para escribirle por WhatsApp a su consultor/a y otro que lleva a la última actualización."},
+      {"tipo": "nuevo", "modulo": "configuracion", "titulo": "Avisos de postergar, cerrar y reabrir", "texto": "Estos movimientos avisan a los funcionarios configurados en Notificaciones internas, y el cliente recibe aviso cuando se reabre su tarea."},
+      {"tipo": "mejora", "modulo": "detalle-tarea", "titulo": "Reasignar ahora se llama Trasladar", "texto": "El botón, los mensajes y los permisos dicen Trasladar. Al trasladar una tarea, el cliente recibe correo y WhatsApp con el contacto de su nuevo consultor/a."},
+      {"tipo": "nuevo", "modulo": "abiertos", "titulo": "Ordenar la tabla de tareas", "texto": "Todas las vistas de tareas tienen el selector **Ordenar**: por creación, actividad, más tiempo sin actividad y, en Postergadas, próximas a retomar. La columna del estado comercial ahora se llama Estado comercial."},
+      {"tipo": "mejora", "modulo": "postergados", "titulo": "Postergar con cualquier fecha desde mañana", "texto": "Ya no hay tope de días para postergar. La fecha para retomar se borra cuando la tarea sale de Postergado por cualquier camino."},
+      {"tipo": "mejora", "modulo": "cotizar-inmuebles", "titulo": "Buscador de la cotización con más filtros", "texto": "Filtros por precio, área, habitaciones, baños, parqueaderos, estrato, antigüedad, amoblado, permuta, turístico, administración incluida, tipo de apartamento y piso, entre otros, también en las vistas de Inmuebles. Los principales quedan a la vista y el resto en **Más filtros**."},
+      {"tipo": "mejora", "modulo": "cotizar-inmuebles", "titulo": "Ver ficha desde la cotización", "texto": "**Ver ficha** abre la ficha completa del panel; quien solo cotiza no ve los datos privados del propietario."},
+      {"tipo": "correccion", "modulo": "inmuebles", "titulo": "Buscar inmuebles por propietario", "texto": "El buscador de Inmuebles encuentra por nombre o documento del propietario, y la ficha muestra el nombre del propietario aunque faltara en el inmueble."},
+      {"tipo": "mejora", "modulo": "detalle-tarea", "titulo": "El asistente analiza todo el proceso", "texto": "El asistente de la tarea tiene en cuenta también cotizaciones, estudios de aseguradora, mandatos y hoja de cierre, y ubica la tarea en su etapa del flujo."},
+      {"tipo": "mejora", "modulo": "configuracion", "titulo": "A quién se avisa por categoría del calendario", "texto": "En Configuración, cada categoría del calendario permite elegir los funcionarios que reciben copia de sus eventos."}
+    ]
+  },
+  {
+    "fecha": "2026-11-25",
+    "cambios": [
+      {"tipo": "mejora", "modulo": "postergados", "titulo": "Las postergadas vuelven solas", "texto": "Al llegar su fecha para retomar, la tarea postergada vuelve a Nuevo a las 7:00 a. m. en día hábil, con nota interna y correo al responsable. El semáforo muestra hasta cuándo está postergada y cuántos días faltan."},
+      {"tipo": "mejora", "modulo": "detalle-tarea", "titulo": "Aviso de seguimiento al responsable", "texto": "El seguimiento de una tarea avisa al consultor/a asignado cuando lo registra otra persona, y a las copias configuradas."},
+      {"tipo": "correccion", "modulo": "detalle-tarea", "titulo": "Responder con estado ya no duplica la respuesta", "texto": "El cambio de estado comercial queda como nota interna y no como una segunda respuesta al cliente."},
+      {"tipo": "mejora", "modulo": "detalle-tarea", "titulo": "Gestión operativa en orden", "texto": "Estudio de aseguradora aparece cuando hay cotización, Contrato de mandato cuando hay estudio aprobado y Hoja de cierre cuando hay mandato."},
+      {"tipo": "mejora", "modulo": "llamadas", "titulo": "Crear tarea desde cualquier llamada", "texto": "Toda llamada sin tarea muestra **Crear tarea**. El resumen se arma solo con los datos, puedes cambiar el responsable en **Asignar a** y el cliente queda registrado sin duplicarse."},
+      {"tipo": "mejora", "modulo": "llamadas", "titulo": "Una fila por persona en Llamadas", "texto": "El listado muestra una fila por persona con su solicitud más reciente y un distintivo con cuántas tiene, que abre su historial."},
+      {"tipo": "nuevo", "modulo": "llamadas", "titulo": "Llenado inteligente por voz en Registrar llamada", "texto": "Dicta o pega lo que dijo el cliente y la IA completa el formulario. Se pregunta si el cliente cuenta con presupuesto, hay campo de barrio y la descripción y el asunto se arman solos con los datos."},
+      {"tipo": "mejora", "modulo": "llamadas", "titulo": "Llamada por un inmueble con código", "texto": "Registrar llamada pregunta primero si es por un inmueble con código; con el código trae sus datos. La nueva solicitud de un contacto que ya mereció tarea lleva tarea sin preguntar."},
+      {"tipo": "correccion", "modulo": "llamadas", "titulo": "El dictado ya funciona", "texto": "El micrófono estaba bloqueado en el panel; ahora el dictado funciona y muestra mensajes claros según la causa cuando no puede escuchar."},
+      {"tipo": "mejora", "modulo": "", "titulo": "Diseño unificado en todo el panel", "texto": "Actividades comerciales, la ventana de la tarea, Notificaciones, Configuración y Reportes adoptan el diseño de Inmuebles: encabezado con ícono, filtros suaves, estados en píldoras y tablas en tarjetas."},
+      {"tipo": "correccion", "modulo": "precaptacion-mias", "titulo": "Mis precaptaciones muestra solo las tuyas", "texto": "Se corrigió el listado para que muestre exactamente tus precaptaciones. Registrar › Precaptación abre el formulario y Registros › Precaptaciones el listado."},
+      {"tipo": "nuevo", "modulo": "cierres", "titulo": "Hojas de cierre y Mis cierres en el panel", "texto": "La hoja de cierre se crea desde Mandatos, Mis mandatos y la tarea. En Hojas de cierre puedes abrir la tarea, editar, desistir e imprimir."},
+      {"tipo": "mejora", "modulo": "mandatos", "titulo": "Lo que falta para enviar a firma, a la vista", "texto": "Las tarjetas y el listado de Mandatos muestran qué falta para enviar a firma o que ya está listo. Para firmar solo es obligatoria la hoja de cierre aprobada; la revisión del propietario es opcional y solo se advierte. **Reenviar a firma** solo aparece si hay cambios pendientes."},
+      {"tipo": "nuevo", "modulo": "mandatos", "titulo": "Ver contrato y Vista pública del mandato", "texto": "Cada mandato tiene **Ver contrato** (el contrato completo con sus anexos) y **Vista pública** (lo que ve el propietario)."},
+      {"tipo": "mejora", "modulo": "mandato", "titulo": "Formulario del mandato más claro", "texto": "Propietarios y copropiedad preguntan si ya están registrados y avisan si el documento ya existe. País es obligatorio (Colombia por defecto) y el propietario se divide en Identificación, Contacto y Pago del canon."},
+      {"tipo": "nuevo", "modulo": "mandatos", "titulo": "WhatsApp cuando el propietario responde el mandato", "texto": "Quien creó el mandato recibe WhatsApp, además del correo, cuando el propietario deja observaciones o aprueba, con un enlace que abre el mandato en el panel."},
+      {"tipo": "nuevo", "modulo": "configuracion", "titulo": "Editor de las plantillas del mandato", "texto": "Los administradores editan el texto de las plantillas del mandato desde Configuración, en un editor visual con vista previa, campos disponibles e historial de versiones."},
+      {"tipo": "correccion", "modulo": "estudios", "titulo": "Responder en el listado de estudios", "texto": "**Responder** abre su propia ventana y no la tarea."},
+      {"tipo": "correccion", "modulo": "detalle-tarea", "titulo": "Asistente de IA sin textos extraños", "texto": "Los análisis ya no muestran marcadores ni palabras en otros alfabetos."}
+    ]
+  },
+  {
+    "fecha": "2026-11-24",
+    "cambios": [
+      {"tipo": "nuevo", "modulo": "mandatos", "titulo": "Contratos de mandato en el panel", "texto": "Registros › Mandatos y Mis mandatos muestran los contratos con su estado. El mandato se crea y edita en un formulario por pasos, desde la tarea o desde el listado, y se envía a firma electrónica."},
+      {"tipo": "nuevo", "modulo": "mandatos", "titulo": "Revisión del propietario antes de la firma", "texto": "El propietario recibe un enlace por correo y WhatsApp para leer el contrato, dejar observaciones o aprobarlo. El equipo responde y resuelve las observaciones; si el mandato cambia, se pide revisar de nuevo."},
+      {"tipo": "nuevo", "modulo": "inmuebles", "titulo": "Historial, Transferir y Estado en las tarjetas", "texto": "Con sus permisos, desde la tarjeta del inmueble puedes ver el historial consolidado (con PDF), transferirlo a otro consultor/a comercial activo y cambiar su estado. Quien no ve todo el inventario solo actúa sobre sus inmuebles."},
+      {"tipo": "nuevo", "modulo": "estudios", "titulo": "Estudios de aseguradora dentro del panel", "texto": "Desde la tarea se crea el estudio, se registra la respuesta, se edita o se desiste el negocio, y se consultan en Registros › Estudios y Mis estudios. El cliente recibe los avisos por correo y WhatsApp."},
+      {"tipo": "mejora", "modulo": "estudio-aseguradora", "titulo": "Documentos del estudio subidos al panel", "texto": "Al aprobar se suben el asegurable, los recibos de servicios públicos y el documento del arrendatario, que se abren en un visor del panel. Los listados suman la columna Inmueble con su ficha, y los botones **Enlace** y **Responder**."},
+      {"tipo": "correccion", "modulo": "detalle-tarea", "titulo": "Calendario desde la agenda de la tarea", "texto": "**Abrir calendario comercial** desde la agenda de la tarea abre en otra pestaña."}
+    ]
+  },
+  {
+    "fecha": "2026-11-23",
+    "cambios": [
+      {"tipo": "nuevo", "modulo": "detalle-tarea", "titulo": "Editar y eliminar entradas del historial", "texto": "Con su permiso, el autor o un administrador puede editar (hasta 2 veces) o eliminar respuestas, seguimientos y notas. Las editadas quedan marcadas y no se reenvían al cliente."},
+      {"tipo": "mejora", "modulo": "ficha-inmueble", "titulo": "Ficha interna del inmueble en toda la app", "texto": "Los enlaces al inmueble desde tareas, avisos y calendario abren la ficha del panel; el enlace a la página web queda dentro de la ficha."},
+      {"tipo": "correccion", "modulo": "detalle-tarea", "titulo": "Ajustes en Responder y en el contacto", "texto": "**Otro inmueble** y **Enlace web** piden el dato en una ventana del panel, el botón de WhatsApp del contacto usa el número correcto y la tarjeta muestra el tiempo de atención real de la tarea."},
+      {"tipo": "nuevo", "modulo": "guias", "titulo": "Ventana de guías en la tarea", "texto": "El botón **Guías** y **Ver respuestas guía** abren una ventana con el significado de cada estado y sus respuestas guía. **Usar esta respuesta** la lleva a Responder; con permiso se crean, editan y eliminan ahí mismo."},
+      {"tipo": "mejora", "modulo": "detalle-tarea", "titulo": "Postergar y Cerrar avisan al cliente", "texto": "Postergar pide la fecha para retomar y avisa al cliente por correo y WhatsApp; cerrar también le avisa. La respuesta y el traslado se notifican siempre, sin casillas, y trasladar exige el motivo."},
+      {"tipo": "mejora", "modulo": "detalle-tarea", "titulo": "Botones según el tema de la tarea", "texto": "Aviso nuevo, Ingresar inmueble, Multimedia y Cotizar inmuebles solo aparecen en los temas donde se usan."},
+      {"tipo": "mejora", "modulo": "", "titulo": "Cotizaciones bajo Registros en el menú", "texto": "El menú agrupa Cotizaciones dentro de Registros."}
+    ]
+  },
+  {
+    "fecha": "2026-11-20",
+    "cambios": [
+      {"tipo": "mejora", "modulo": "simulador-ingreso-neto", "titulo": "El simulador encuentra propietarios sin contratos", "texto": "La búsqueda por cédula o NIT también trae los inmuebles registrados de un propietario que aún no tiene contrato, para simularlos."},
+      {"tipo": "mejora", "modulo": "simulador-ingreso-neto", "titulo": "Lo que recibe mes a mes", "texto": "Cada cuota de la póliza de servicios se descuenta en su mes. La tabla mes a mes, en pantalla y en el PDF, separa comisión, garantía, otros y la cuota de la póliza."},
+      {"tipo": "correccion", "modulo": "", "titulo": "Ningún enlace lleva a la página de tickets anterior", "texto": "Los enlaces de avisos y botones abren siempre la tarea en el panel o, para el cliente, su vista pública."}
+    ]
+  },
+  {
+    "fecha": "2026-11-19",
+    "cambios": [
+      {"tipo": "mejora", "modulo": "", "titulo": "Los avisos abren la tarea al instante", "texto": "El enlace **Ver tarea** de correos y WhatsApp abre directamente la ventana de la tarea; los avisos individuales además inician tu sesión."},
+      {"tipo": "mejora", "modulo": "detalle-tarea", "titulo": "Nueva vista pública de la tarea", "texto": "El cliente ve el resumen y el historial con fotos y PDF, y puede responder adjuntando hasta 5 fotos y 3 PDF. Las notas y seguimientos internos no se muestran."},
+      {"tipo": "mejora", "modulo": "detalle-tarea", "titulo": "Agenda de la tarea como calendario semanal", "texto": "**Ver agenda** muestra la semana con flechas y Hoy, resalta las citas de la tarea y abre el detalle de cada evento. Agendar cita ofrece Cita con cliente, Precaptación en campo y Captación, siempre a nombre del asignado."},
+      {"tipo": "nuevo", "modulo": "cotizaciones", "titulo": "PDF de la cotización", "texto": "La cotización genera un PDF con el membrete de la empresa, que va adjunto al correo y al WhatsApp del cliente y se descarga con **Descargar en PDF**. Si un inmueble cambia, el PDF se actualiza."},
+      {"tipo": "mejora", "modulo": "", "titulo": "Se dice consultor/a en lugar de asesor", "texto": "Los textos visibles dicen consultor/a y Su consultor/a asignado."}
+    ]
+  },
+  {
+    "fecha": "2026-11-18",
+    "cambios": [
+      {"tipo": "nuevo", "modulo": "cotizar-inmuebles", "titulo": "Cotizaciones de inmuebles desde la tarea", "texto": "**Cotizar inmuebles** busca inmuebles públicos, permite elegir varios y envía la cotización al cliente por correo y WhatsApp; la tarea pasa a Mostrando. Los inmuebles vencidos no se cotizan hasta actualizarlos."},
+      {"tipo": "nuevo", "modulo": "cotizaciones", "titulo": "Listados y vista pública de la cotización", "texto": "El cliente ve una página con galería, ventajas de cada inmueble y comparación. Las cotizaciones se consultan en Cotizaciones y Mis cotizaciones."}
+    ]
+  },
+  {
+    "fecha": "2026-11-17",
+    "cambios": [
+      {"tipo": "mejora", "modulo": "configuracion", "titulo": "Menú Configuración agrupado y Notificaciones internas renovadas", "texto": "Configuración queda en 6 entradas agrupadas como el menú principal. Notificaciones internas muestra una tarjeta por aviso con búsqueda, marcar o desmarcar todos y conteo."},
+      {"tipo": "correccion", "modulo": "material-pop", "titulo": "Entregas de Material POP", "texto": "Una entrega o ajuste ya guardado no se muestra como error si falla el aviso de stock bajo."}
+    ]
+  },
+  {
+    "fecha": "2026-11-12",
+    "cambios": [
+      {"tipo": "mejora", "modulo": "precaptacion-registrar", "titulo": "La tarea de precaptación avisa como la de Llamadas", "texto": "Llega correo y WhatsApp al asignado y al cliente, con enlace público para responder. La tarea queda a nombre de quien se elige en **Asignar a**."}
+    ]
+  },
+  {
+    "fecha": "2026-11-11",
+    "cambios": [
+      {"tipo": "nuevo", "modulo": "fichas-funcionarios", "titulo": "Fichas de funcionarios en Promoción", "texto": "Nueva sección con la ficha de cada funcionario. El WhatsApp de solicitud registrada que recibe el cliente lleva de encabezado la ficha de su consultor/a asignado."},
+      {"tipo": "mejora", "modulo": "", "titulo": "WhatsApp de las tareas con contacto y firma", "texto": "Los avisos de WhatsApp de las tareas están activos por defecto e incluyen el contacto del consultor/a; la respuesta del funcionario lleva su firma."}
+    ]
+  },
+  {
+    "fecha": "2026-11-10",
+    "cambios": [
+      {"tipo": "nuevo", "modulo": "detalle-tarea", "titulo": "Conversación pública con el cliente", "texto": "El cliente recibe un enlace para ver su solicitud y responder; el responsable recibe aviso por correo o WhatsApp."},
+      {"tipo": "nuevo", "modulo": "configuracion", "titulo": "Notificaciones internas", "texto": "Lista configurable de funcionarios que reciben copia de cada tipo de aviso, para todos los módulos."},
+      {"tipo": "mejora", "modulo": "llamadas", "titulo": "Formulario de llamadas más simple", "texto": "Los motivos se limitan a los comerciales y se quita el campo Observación. Editar una llamada solo cambia datos personales: si cambia lo que pide el cliente, se registra una nueva solicitud."}
+    ]
+  },
+  {
+    "fecha": "2026-11-09",
+    "cambios": [
+      {"tipo": "nuevo", "modulo": "llamadas", "titulo": "Módulo de Llamadas", "texto": "Listado con filtros, edición, historial del contacto, nueva solicitud con su propio medio, tarjeta del aliado Club PPH y paso directo de la llamada a su tarea."},
+      {"tipo": "mejora", "modulo": "calendario-mine", "titulo": "Formulario del calendario renovado", "texto": "Formulario único y más ancho, con buscador de tarea relacionada, Descripción y Repetir siempre a la vista y recordatorios que se repiten. Solo se pueden crear eventos desde una hora atrás, y la hora queda vacía para que la escribas."},
+      {"tipo": "nuevo", "modulo": "calendario-mine", "titulo": "Reporte comercial y transporte al cerrar un evento", "texto": "Al cerrar un evento comercial se llena el reporte y se pregunta por el cobro de transporte, que el sistema calcula."},
+      {"tipo": "mejora", "modulo": "calendario-mine", "titulo": "Por marcar realizado en Sin cerrar", "texto": "La ventana Sin cerrar lista aparte los eventos que ya terminaron y siguen en plazo."},
+      {"tipo": "mejora", "modulo": "calendario-mine", "titulo": "Sin Google Calendar", "texto": "Se retira del calendario la conexión y sincronización con Google Calendar."},
+      {"tipo": "nuevo", "modulo": "mis-reportes", "titulo": "Reportes comerciales y cuentas de cobro", "texto": "Llegan Mis reportes, Consolidado y Cuentas de cobro, con permisos por sección. Las cuentas tienen día límite y se marcan Fuera de plazo."},
+      {"tipo": "correccion", "modulo": "", "titulo": "Las advertencias ya no dicen Guardado", "texto": "Los mensajes de advertencia, como el de horario no disponible, se muestran como advertencia y no como éxito."}
+    ]
+  },
+  {
+    "fecha": "2026-11-06",
+    "cambios": [
+      {"tipo": "nuevo", "modulo": "mis-tickets", "titulo": "Nace Mi portafolio", "texto": "Actividades comerciales suma el apartado Mi portafolio con lo tuyo: Mis tareas, Mis inmuebles, Mis precaptaciones, Inmuebles por vencer y Avisos pendientes. Mis tareas muestra solo las de la persona, también a administradores."},
+      {"tipo": "mejora", "modulo": "inmuebles", "titulo": "Cada vista de Inmuebles con pantalla propia", "texto": "Cada vista tiene su título, descripción, conteo y filtros, y el menú muestra cuántos inmuebles hay en cada una. Mis inmuebles se separa por estado con su conteo."},
+      {"tipo": "mejora", "modulo": "actualizaciones", "titulo": "Filtro de pendientes en actualizaciones y avisos", "texto": "Nuevo filtro con lo vencido, lo que está por vencer y lo atrasado. Los títulos aclaran cuándo se muestra lo de todo el equipo."},
+      {"tipo": "correccion", "modulo": "actualizaciones", "titulo": "Lo de cada persona se filtra exacto", "texto": "Las pantallas personales de actualizaciones y avisos ya no muestran inmuebles de otras personas."},
+      {"tipo": "mejora", "modulo": "campanas", "titulo": "Envíos masivos agrupados en campañas", "texto": "El envío se arma en tres pasos, se asocia a una campaña y calcula a quién llega y cuándo termina. Cada campaña tiene un informe que suma sus envíos, visitas e inmuebles."},
+      {"tipo": "mejora", "modulo": "analitica-web", "titulo": "Más análisis en Analítica web", "texto": "Suma campaña y canal, inmuebles y ubicación por campaña, composición de audiencia y calidad del tráfico. Las campañas se pueden renombrar y, con permiso, eliminar si están terminadas o canceladas."},
+      {"tipo": "nuevo", "modulo": "banner-revista", "titulo": "Banner y revista", "texto": "Nueva sección para cambiar el banner y la revista; los correos usan ese banner."}
+    ]
+  },
+  {
+    "fecha": "2026-11-05",
+    "cambios": [
+      {"tipo": "mejora", "modulo": "redes-sociales", "titulo": "Redes sociales más completa", "texto": "Comparación contra el periodo anterior, agrupación por día, semana o mes, detalle de publicaciones y videos, y anuncios con sus acciones. Se corrigen cifras de YouTube, TikTok, Instagram, Facebook y publicidad."},
+      {"tipo": "nuevo", "modulo": "redes-sociales", "titulo": "Sincronizar redes desde el panel", "texto": "Con permiso, **Sincronizar ahora** actualiza los datos, y se pueden conectar, reconectar y desconectar YouTube y TikTok desde la pantalla."},
+      {"tipo": "nuevo", "modulo": "banco-piezas", "titulo": "Banco de piezas", "texto": "Promoción suma las piezas de marca con sus indicadores y su vínculo a publicaciones, con permisos para gestionarlas y archivarlas."}
+    ]
+  },
+  {
+    "fecha": "2026-11-04",
+    "cambios": [
+      {"tipo": "nuevo", "modulo": "redes-sociales", "titulo": "Promoción › Redes sociales", "texto": "Tablero de Instagram, Facebook, publicidad, YouTube y TikTok con seguidores, alcance, interacciones, publicaciones destacadas y audiencia. La inversión solo se ve con su permiso."},
+      {"tipo": "nuevo", "modulo": "campanas", "titulo": "Campañas y Plantillas de correo", "texto": "Notificaciones suma envíos masivos a varias listas (propietarios, arrendatarios, clientes, Club PPH y más), con cálculo previo de quién recibe, vista previa, envío por lotes, pausa y cancelación, y medición de aperturas. Las plantillas de correo se editan con vista en vivo, se duplican y se archivan."},
+      {"tipo": "nuevo", "modulo": "material-pop", "titulo": "Promoción › Material POP", "texto": "Inventario de souvenirs y Club PPH: existencias, entregas con evidencia, anulación con motivo, movimientos y alerta de stock bajo por correo. Los costos solo se ven con su permiso."},
+      {"tipo": "nuevo", "modulo": "plan-estrategico", "titulo": "Plan estratégico en Herramientas", "texto": "Dos pestañas, Mis tareas y Gestiones, con recorrido por niveles (gestión, objetivo, meta, tarea y campaña) abriendo **Ver** desde cada uno. Incluye indicadores, glosario y bitácoras de avances y resultados."},
+      {"tipo": "mejora", "modulo": "generador-utm", "titulo": "Lista única de Medios", "texto": "Los medios se administran en Configuración › Medios y se usan igual en los registros, el Generador UTM y la Analítica web. Cada asistente de IA (ChatGPT, Gemini y otros) es ahora su propio medio."},
+      {"tipo": "mejora", "modulo": "", "titulo": "Nuevo orden del encabezado", "texto": "El menú queda en el orden Inmuebles, Promoción, Notificaciones y Herramientas."}
+    ]
+  },
+  {
+    "fecha": "2026-11-03",
+    "cambios": [
+      {"tipo": "nuevo", "modulo": "analitica-web", "titulo": "Promoción con Analítica web y Actividad de portales", "texto": "Nueva pestaña Promoción (se habilita por cargo). Analítica web muestra indicadores, gráfico por día y listas de campañas, fuentes, medios, páginas, países, ciudades e inmuebles; Actividad de portales muestra los accesos por día, portal, menú y usuario."},
+      {"tipo": "nuevo", "modulo": "generador-utm", "titulo": "Generador UTM", "texto": "Arma enlaces de campaña con sus parámetros, los copia al portapapeles y sugiere campañas, fuentes y medios ya usados. El catálogo se administra en Configuración."},
+      {"tipo": "mejora", "modulo": "simulador-ingreso-neto", "titulo": "Tasa del crédito en el simulador", "texto": "El simulador muestra la tasa estimada del crédito y su fecha de actualización en el resumen, el mensaje de WhatsApp y el PDF. La póliza de servicios aclara que es un promedio mensual."}
+    ]
+  },
+  {
+    "fecha": "2026-10-29",
+    "cambios": [
+      {"tipo": "nuevo", "modulo": "calculadora-mercado", "titulo": "Calculadora de mercado", "texto": "Calcula el precio por m² de venta y arriendo con filtros. La estadística completa, los atípicos y la exportación requieren un permiso adicional."},
+      {"tipo": "nuevo", "modulo": "calculadora-aseo", "titulo": "Calculadora de aseo", "texto": "Genera la cotización de aseo y su PDF para el cliente. Costos y márgenes solo se ven con permiso."},
+      {"tipo": "mejora", "modulo": "configuracion", "titulo": "Alcance por pestaña en los permisos", "texto": "Cada cargo elige, pestaña por pestaña, si ve solo lo suyo o lo de todo el equipo. Los accesos se agrupan como el menú."},
+      {"tipo": "mejora", "modulo": "", "titulo": "La app se llama Dashboard comercial", "texto": "Cambia el título de la aplicación."}
+    ]
+  },
+  {
+    "fecha": "2026-10-28",
+    "cambios": [
+      {"tipo": "nuevo", "modulo": "simulador-ingreso-neto", "titulo": "Simulador de ingreso neto del propietario", "texto": "Reemplaza a Cupo preaprobado. Simula cada inmueble con las tarifas vigentes y destaca el ingreso neto y el crédito preaprobado, con un mensaje para copiar a WhatsApp y un PDF con vista previa."},
+      {"tipo": "mejora", "modulo": "simulador-ingreso-neto", "titulo": "Ajustes del simulador", "texto": "Cédula o NIT, celular y correo son obligatorios; la duración se indica en meses; se elige el tipo de garantía; se detecta si la póliza de servicios ya se pagó, y los contratos por entregar se simulan como inmueble nuevo. El PDF suma las condiciones para la aprobación del crédito."},
+      {"tipo": "correccion", "modulo": "simulador-ingreso-neto", "titulo": "Cálculos corregidos en el simulador", "texto": "La comisión se calcula sobre canon más administración y el plazo del crédito cuenta bien los meses de contratos que aún no empiezan."},
+      {"tipo": "mejora", "modulo": "", "titulo": "Menú reorganizado", "texto": "Tareas, actualizaciones y avisos en fachada pasan al menú Actividades comerciales. El encabezado dice Dashboard Comercial y se quita el buscador rápido."},
+      {"tipo": "mejora", "modulo": "configuracion", "titulo": "Permisos por cargo reorganizados", "texto": "Se elige un cargo y se configuran por separado sus pestañas y sus acciones."}
+    ]
+  },
+  {
+    "fecha": "2026-10-27",
+    "cambios": [
+      {"tipo": "nuevo", "modulo": "ganancia-ocasional", "titulo": "Menú Herramientas", "texto": "Llega con Cupo preaprobado del propietario (con PDF) y la Calculadora de ganancia ocasional. Se retira Solicitud de crédito de Actividades comerciales."},
+      {"tipo": "mejora", "modulo": "calendario-mine", "titulo": "Calendario comercial rediseñado", "texto": "Diseño más sobrio, filtros que se aplican al cambiar, crear con doble clic en un día y vistas de semana y día con franja Todo el día, citas lado a lado y línea de hora actual. Desde la tarea se agenda la cita y se ven agenda y pendientes."},
+      {"tipo": "mejora", "modulo": "calendario-due", "titulo": "Vencimientos comerciales", "texto": "El calendario muestra vencimientos de tareas, seguimientos, actualizaciones, avisos y precaptación. Lo vencido de meses anteriores se agrupa aparte, y quien ve a todo el equipo puede filtrar por funcionario."},
+      {"tipo": "nuevo", "modulo": "configuracion", "titulo": "Menú Configuración", "texto": "Solo para administradores: permisos, calendario, tiempos de atención por tema, avisos en fachada, plazos de actualización de inmuebles y cupos de destacados. Las guías quedan en **Ver guías** para todos."}
+    ]
+  },
+  {
+    "fecha": "2026-10-26",
+    "cambios": [
+      {"tipo": "nuevo", "modulo": "", "titulo": "Solicitud de crédito de propietarios", "texto": "Se podía registrar la solicitud de crédito de un propietario buscándolo por cédula o NIT. Esta opción se retiró al día siguiente, al llegar el menú Herramientas."}
+    ]
+  },
+  {
+    "fecha": "2026-10-21",
+    "cambios": [
+      {"tipo": "nuevo", "modulo": "anadir-aviso", "titulo": "Avisos e inmuebles desde las tareas", "texto": "Los avisos nuevos y los retoques se registran en un solo formulario, y desde la tarea se registran avisos e inmuebles."},
+      {"tipo": "mejora", "modulo": "ingresar-inmueble", "titulo": "Ingreso de inmuebles con fotos y multimedia", "texto": "El ingreso se unifica con las fotos y las características visuales, e incorpora el editor de fotos con retoque y la generación de video desde la galería."}
+    ]
+  },
+  {
+    "fecha": "2026-10-10",
+    "cambios": [
+      {"tipo": "mejora", "modulo": "precaptacion-registrar", "titulo": "Mejoras al formulario de precaptación", "texto": "Se mejora el formulario para registrar precaptaciones."}
+    ]
+  },
+  {
+    "fecha": "2026-10-09",
+    "cambios": [
+      {"tipo": "nuevo", "modulo": "enviar-notificaciones", "titulo": "Vista previa e informe de notificaciones", "texto": "Enviar notificaciones suma la vista previa del mensaje, un informe de lo enviado agrupado por funcionario y, para administradores, la eliminación de envíos."},
+      {"tipo": "nuevo", "modulo": "enviar-notificaciones", "titulo": "Editar datos del destinatario", "texto": "Con su permiso, **Editar datos** permite corregir documento, nombre, correo y celular de un destinatario, revisando antes en qué registros relacionados se aplicará el cambio y confirmando la comparación."}
+    ]
+  },
+  {
+    "fecha": "2026-10-07",
+    "cambios": [
+      {"tipo": "nuevo", "modulo": "precaptacion-listado", "titulo": "Precaptación integrada al panel", "texto": "La precaptación llega al panel con formulario renovado, seguimiento de contacto, resultados explícitos de cada intento, seguimientos programados y fotos que se comprimen antes de subir. Inicio muestra las llamadas pendientes asignadas."},
+      {"tipo": "mejora", "modulo": "configuracion", "titulo": "Permisos por cargo con selección masiva", "texto": "Los permisos por cargo se pueden marcar en bloque y se configuran también las subpestañas."},
+      {"tipo": "correccion", "modulo": "inmuebles", "titulo": "Tarjetas de inmuebles más compactas", "texto": "El listado de inmuebles muestra tarjetas más compactas."}
+    ]
+  },
+  {
+    "fecha": "2026-10-06",
+    "cambios": [
+      {"tipo": "mejora", "modulo": "enviar-notificaciones", "titulo": "Confirmación antes de enviar notificaciones", "texto": "El envío pide confirmación y muestra el resultado en una ventana."},
+      {"tipo": "mejora", "modulo": "", "titulo": "Página de acceso denegado", "texto": "Si entras a una pantalla para la que no tienes permiso, verás una página que lo explica."}
+    ]
+  },
+  {
+    "fecha": "2026-10-05",
+    "cambios": [
+      {"tipo": "nuevo", "modulo": "enviar-notificaciones", "titulo": "Enviar notificaciones", "texto": "Nuevo módulo para enviar mensajes por correo y WhatsApp a destinatarios según tu alcance, separados por actividad de contrato, con una ventana para redactar por canal."}
+    ]
+  },
+  {
+    "fecha": "2026-10-02",
+    "cambios": [
+      {"tipo": "correccion", "modulo": "ficha-inmueble", "titulo": "Ficha del inmueble y destacados", "texto": "Se corrige un error al abrir la ficha del inmueble. La ficha muestra los portales donde está destacado, con liberación rápida, y no deja solicitar destacados cuando no hay cupos."}
+    ]
+  },
+  {
+    "fecha": "2026-10-01",
+    "cambios": [
+      {"tipo": "nuevo", "modulo": "inmuebles", "titulo": "Destacados en Inmuebles", "texto": "Los consultores pueden solicitar destacar sus inmuebles por portal, ver sus cupos y gestionar sus solicitudes. El listado ordena primero los destacados y suma filtros y mejoras en la ficha."}
+    ]
+  },
+  {
+    "fecha": "2026-09-30",
+    "cambios": [
+      {"tipo": "nuevo", "modulo": "inmuebles", "titulo": "Módulo de Inmuebles", "texto": "Nueva pestaña Inmuebles con las vistas Públicos, Pendientes, No públicos y Mis inmuebles."},
+      {"tipo": "correccion", "modulo": "inmuebles", "titulo": "Inmuebles sin duplicados", "texto": "Se eliminan duplicados del listado y se corrige a qué consultor/a y propietario corresponde cada inmueble."}
+    ]
+  },
+  {
+    "fecha": "2026-09-29",
+    "cambios": [
+      {"tipo": "mejora", "modulo": "detalle-tarea", "titulo": "Gestión operativa en la ventana de la tarea", "texto": "Responder permite cambiar el estado e insertar enlaces, y al reasignar una tarea el nuevo responsable recibe WhatsApp."},
+      {"tipo": "mejora", "modulo": "inicio", "titulo": "Inicio con accesos rápidos", "texto": "Inicio deja de mostrar la tabla de tareas, suma accesos rápidos y abre los avisos pendientes solo cuando hay atrasados."},
+      {"tipo": "correccion", "modulo": "campana-avisos", "titulo": "Contador de la campana", "texto": "La campana cuenta las tareas recientes y se corrige la carga de inmuebles y avisos."}
+    ]
+  },
+  {
+    "fecha": "2026-09-28",
+    "cambios": [
+      {"tipo": "mejora", "modulo": "", "titulo": "Nueva interfaz del panel", "texto": "Todo el panel estrena diseño, incluida la ventana de la tarea y el asistente de IA, con menú de tareas por tema y estado."},
+      {"tipo": "nuevo", "modulo": "calendario-mine", "titulo": "Calendario completo y campana de avisos", "texto": "Llega el calendario con vistas de mes, semana y día, y la campana con las tareas recientes."},
+      {"tipo": "correccion", "modulo": "abiertos", "titulo": "Agrupación correcta de tareas", "texto": "Cerradas y postergadas se agrupan bien, los temas se limitan a los comerciales y las tareas finalizadas no cuentan como atrasadas."}
+    ]
+  },
+  {
+    "fecha": "2026-09-10",
+    "cambios": [
+      {"tipo": "nuevo", "modulo": "configuracion", "titulo": "Permisos editables por cargo", "texto": "Los permisos de cada cargo se pueden editar desde el panel."},
+      {"tipo": "mejora", "modulo": "avisos-emergentes", "titulo": "Avisos emergentes unificados en Inicio", "texto": "Los avisos de inmuebles y de avisos en fachada se muestran en una sola ventana al entrar."}
+    ]
+  },
+  {
+    "fecha": "2026-09-09",
+    "cambios": [
+      {"tipo": "nuevo", "modulo": "avisos-emergentes", "titulo": "Alertas comerciales al entrar", "texto": "Inicio muestra alertas de lo pendiente, que se abren solas y con mejor contraste."},
+      {"tipo": "nuevo", "modulo": "actualizaciones", "titulo": "Controles de inmuebles y de avisos", "texto": "Se agregan controles independientes para las actualizaciones de inmuebles y los avisos en fachada."}
+    ]
+  },
+  {
+    "fecha": "2026-09-08",
+    "cambios": [
+      {"tipo": "nuevo", "modulo": "mis-tickets", "titulo": "Vista Mis tareas", "texto": "Cada funcionario ve sus tareas, separadas por etapa y tema."},
+      {"tipo": "nuevo", "modulo": "inicio", "titulo": "Inicio con métricas y avisos", "texto": "Nueva pantalla de inicio con indicadores y avisos."},
+      {"tipo": "nuevo", "modulo": "detalle-tarea", "titulo": "Asistente de IA para las tareas", "texto": "El asistente analiza la tarea y guarda el análisis para consultarlo después."}
+    ]
+  },
+  {
+    "fecha": "2026-08-21",
+    "cambios": [
+      {"tipo": "nuevo", "modulo": "abiertos", "titulo": "Primera versión del panel comercial", "texto": "Panel de tareas comerciales con filtros, control de atrasados, historial e inmueble en cada tarea, y adjuntos en las acciones."}
+    ]
+  }
+]

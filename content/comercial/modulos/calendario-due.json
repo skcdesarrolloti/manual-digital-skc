@@ -1,0 +1,128 @@
+{
+  "titulo": "Vencimientos",
+  "icono": "schedule",
+  "ruta": "Menú › Calendario › Vencimientos",
+  "url": "?tab=calendario&subtab=due",
+  "resumen": "Es un calendario de plazos: reúne en un solo lugar todo lo que se te vence o ya se te venció en el trabajo comercial (tareas, seguimientos, tareas postergadas, actualizaciones de inmuebles, avisos en fachada y llamadas de precaptación). No se crean eventos aquí; sirve para saber qué atender primero y saltar directo a cada caso.",
+  "quien": "Funcionarios con la vista Vencimientos del calendario. Según tu nivel de acceso ves solo tus vencimientos o los de todo el equipo. Los tipos de inmuebles, avisos y precaptación solo aparecen si además tienes acceso a esos módulos.",
+  "pantalla": [
+    {
+      "titulo": "Encabezado y contadores",
+      "texto": "La pantalla se titula «Vencimientos comerciales». En la barra del calendario están **Hoy**, las flechas para cambiar de periodo, las vistas **Mes**, **Semana** y **Día**, y tres contadores: cuántos vencimientos hay **en total** en el periodo, cuántos están **vencidos** y cuántos **vencen hoy**. Aquí no hay botones para crear eventos ni recordatorios."
+    },
+    {
+      "titulo": "Leyenda y filtro por tipo",
+      "texto": "Debajo de la barra hay una fila con cada tipo de vencimiento y un punto de su color. Funciona como leyenda y como filtro: da clic en un tipo para ocultarlo (queda tachado) y otro clic para volver a mostrarlo. Colores: **Tareas atrasadas** rojo, **Tareas por vencer** amarillo, **Seguimientos programados** azul, **Tareas postergadas por retomar** morado, **Actualizaciones de inmuebles** violeta, **Retoques de aviso** verde azulado, **Avisos nuevos sin instalar** azul claro y **Llamadas de precaptación** naranja."
+    },
+    {
+      "titulo": "Filtro de funcionario (solo lo suyo o todo el equipo)",
+      "texto": "Si tu nivel de acceso es «solo sus vencimientos», la pantalla muestra únicamente lo tuyo y no hay selector. Si tienes «vencimientos de todo el equipo», aparece una lista que arranca en **Todo el equipo** y permite elegir a un funcionario para ver solo sus plazos."
+    },
+    {
+      "titulo": "Calendario",
+      "texto": "En la vista **Mes** cada día muestra hasta tres vencimientos con su punto de color y «N más» si hay otros. En **Semana** y **Día**, los vencimientos que no tienen hora (tareas, inmuebles, avisos) aparecen en la franja «Todo el día»; los seguimientos y las llamadas de precaptación que tienen hora aparecen en su horario. Cada vencimiento se ubica en el día en que se cumple el plazo."
+    },
+    {
+      "titulo": "Atrasados de meses anteriores",
+      "texto": "Lo que venció antes del mes que estás viendo y sigue pendiente no se pierde: se acumula en la fecha de hoy y se muestra aparte, en el panel «Atrasados de meses anteriores» de la derecha, agrupado por tipo con su cantidad. Da clic en un tipo para desplegar la lista, ordenada del más atrasado al más reciente. Se listan hasta 40 por tipo; si hay más, verás «y N más. Revísalos desde su módulo». Este panel aparece cuando el periodo visible incluye el día de hoy."
+    },
+    {
+      "titulo": "Panel del día y Próximos vencimientos",
+      "texto": "Al dar clic en un día, a la derecha se listan sus vencimientos: título, descripción, y el estado («Vence fecha» o, en rojo, «N días vencido»), con los enlaces para ir al caso. Debajo, **Próximos vencimientos** muestra los dos siguientes del mes; **Ver todos** despliega la lista completa. El ícono **Actualizar** recarga los datos."
+    },
+    {
+      "titulo": "Tareas atrasadas y tareas por vencer",
+      "texto": "Salen de los tiempos de atención definidos para cada tema de tarea. El plazo se cuenta en días hábiles (sin sábados, domingos ni festivos de Colombia) desde la última gestión de la tarea. Si el plazo aún no se cumple, la tarea aparece como **por vencer** en el día en que vence; si ya se cumplió, aparece como **atrasada**. El título es «Tarea #número · tema» y la descripción trae el asunto, el solicitante, el responsable y el plazo («Plazo: N días hábiles desde la última gestión»)."
+    },
+    {
+      "titulo": "Seguimientos programados",
+      "texto": "Son las tareas abiertas a las que se les puso una fecha de seguimiento. Aparecen en ese día y a esa hora con el título «Seguimiento tarea #número · tema»."
+    },
+    {
+      "titulo": "Tareas postergadas por retomar",
+      "texto": "Cuando postergas una tarea, el sistema pide la fecha en que la vas a retomar. Ese día aparece aquí como «Retomar tarea #número · tema», con la indicación «Postergada: actívala para seguir la gestión»."
+    },
+    {
+      "titulo": "Actualizaciones de inmuebles",
+      "texto": "Inmuebles a los que se les cumple el tiempo máximo sin actualizar. El título es «Actualizar inmueble #código» y la descripción indica cuántos días lleva frente al máximo permitido («N de M días»), la dirección y el responsable."
+    },
+    {
+      "titulo": "Retoques de aviso y avisos nuevos sin instalar",
+      "texto": "**Retoques de aviso** son los avisos en fachada a los que les toca mantenimiento («Retoque de aviso · inmueble #código»). **Avisos nuevos sin instalar** son inmuebles que aún esperan su aviso («Instalar aviso · inmueble #código»). Ambos muestran los días transcurridos frente al máximo, la dirección y el responsable."
+    },
+    {
+      "titulo": "Llamadas de precaptación",
+      "texto": "Son los contactos de precaptación que tienen programada una próxima llamada. Aparecen en la fecha y hora acordadas como «Llamar a nombre del contacto», con el número de la precaptación, su estado, el celular y el responsable."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo revisar qué se te vence hoy",
+      "pasos": [
+        "Entra por el menú **Calendario** y elige **Vencimientos**.",
+        "Mira el contador **vencen hoy** en la barra del calendario.",
+        "Da clic en **Hoy** y luego en la casilla del día para ver la lista en el panel de la derecha.",
+        "Revisa también el panel «Atrasados de meses anteriores»: lo que hay allí es más urgente."
+      ]
+    },
+    {
+      "titulo": "Cómo abrir el caso de un vencimiento",
+      "pasos": [
+        "Da clic en el vencimiento dentro del calendario. Se abre una ficha pequeña con el título, la fecha, el tipo, la descripción, cuándo vence (o cuántos días lleva vencido) y el funcionario.",
+        "Usa el enlace de la parte de abajo según el tipo: **Ver tarea** abre la tarea; **Actualizar** abre la actualización del inmueble; **Ver ubicación** abre el mapa del aviso; **Ir a precaptación** lleva al módulo de precaptación; **Ver inmueble** abre la ficha del inmueble.",
+        "Los mismos enlaces están en cada renglón del panel del día y de «Atrasados de meses anteriores».",
+        "Para cerrar la ficha da clic en la X, fuera de ella o presiona Esc."
+      ],
+      "nota": "El vencimiento desaparece del calendario cuando haces la gestión correspondiente: gestionar la tarea, retomar la postergada, actualizar el inmueble, registrar el retoque o la instalación del aviso, o registrar la llamada."
+    },
+    {
+      "titulo": "Cómo ver solo un tipo de vencimiento",
+      "pasos": [
+        "En la fila de tipos, da clic en los que no quieres ver: quedan tachados y salen del calendario.",
+        "Deja activo solo el que te interesa, por ejemplo **Tareas atrasadas**.",
+        "Para volver a ver todo, da clic de nuevo en los tipos tachados."
+      ]
+    },
+    {
+      "titulo": "Cómo ponerte al día con los atrasados de meses anteriores",
+      "pasos": [
+        "Ubica a la derecha el panel «Atrasados de meses anteriores».",
+        "Da clic en un tipo para desplegar su lista; el número indica cuántos hay.",
+        "Empieza por los de arriba: son los que más días llevan vencidos.",
+        "Abre cada uno con su enlace (**Ver tarea**, **Actualizar**, **Ver inmueble**…) y gestiónalo.",
+        "Da clic en **Actualizar** para ver cómo baja la cantidad."
+      ]
+    },
+    {
+      "titulo": "Cómo ver los vencimientos de un funcionario o de todo el equipo",
+      "pasos": [
+        "En la fila de filtros abre la lista de funcionarios (solo aparece si tienes acceso a los vencimientos de todo el equipo).",
+        "Elige **Todo el equipo** o el nombre de una persona.",
+        "El calendario, los contadores y el panel de atrasados se recalculan para esa selección."
+      ]
+    },
+    {
+      "titulo": "Cómo planear la semana con los vencimientos",
+      "pasos": [
+        "Cambia a la vista **Semana**.",
+        "En la franja «Todo el día» verás los plazos de tareas, inmuebles y avisos de cada día.",
+        "En la cuadrícula por horas verás los seguimientos y las llamadas de precaptación con su hora.",
+        "Usa las flechas para revisar la semana siguiente y anticiparte."
+      ]
+    }
+  ],
+  "consejos": [
+    "Revisa esta pantalla al empezar el día: primero «Atrasados de meses anteriores», luego lo rojo y después lo que vence hoy.",
+    "Una tarea deja de estar atrasada cuando registras una gestión en ella: el plazo se vuelve a contar desde esa gestión.",
+    "Si vas a tardar en una tarea, postérgala con una fecha realista: ese día te aparecerá aquí para retomarla.",
+    "También puedes llegar aquí desde el menú Actividades comerciales › Gestión de tareas › Calendario de vencimientos."
+  ],
+  "avisos": [
+    "Esta pantalla es de consulta: no envía correos ni WhatsApp por sí misma y no permite crear ni editar eventos.",
+    "Los plazos de las tareas dependen de los tiempos de atención por tema que configuran los administradores; si un tema no tiene tiempo definido, sus tareas no aparecen como atrasadas ni por vencer.",
+    "Si no ves los tipos de inmuebles, avisos o precaptación es porque no tienes acceso a esos módulos; pide a un administrador que te lo active.",
+    "Si uno de los orígenes de datos falla, el calendario muestra los demás en lugar de quedar vacío; usa **Actualizar** para reintentar.",
+    "Los días vencidos se cuentan en días calendario desde la fecha en que se cumplió el plazo."
+  ],
+  "relacionados": ["calendario-mine", "calendario-team", "mis-tickets", "postergados", "detalle-tarea", "actualizaciones", "avisos", "precaptacion-mias", "configuracion"]
+}

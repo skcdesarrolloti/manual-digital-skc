@@ -1,0 +1,153 @@
+{
+  "titulo": "Casos Abiertos",
+  "icono": "inbox",
+  "ruta": "Menú › Gestión de Casos › Casos Abiertos",
+  "url": "?tab=abiertos",
+  "resumen": "Es la lista de todos los casos que están en curso (en estado Nuevo o En proceso), de todos los funcionarios y de todas las áreas. Los casos están separados en pestañas por tema: Mantenimiento, Preventiva, Entrega, Recibo, Contractual, Servicios públicos, Contable y Certificaciones. Desde aquí buscas un caso, ves qué tan atrasado está y abres su detalle para gestionarlo.",
+  "quien": "La ve quien tenga marcada la opción Casos abiertos en los permisos de su cargo (Configuración › Permisos por cargo). Algunos botones dependen de permisos aparte: Exportar Excel y Calcular magnitud daño solo aparecen si tu cargo los tiene.",
+  "pantalla": [
+    {
+      "titulo": "Encabezado «Mesa Operativa de Casos»",
+      "texto": "Arriba aparece el título **Mesa Operativa de Casos** y cuatro botones para saltar entre las vistas de casos: **Casos Abiertos**, **Mis Casos**, **Casos Postergados** y **Casos Cerrados**. Solo ves los botones de las vistas que tu cargo tiene permitidas."
+    },
+    {
+      "titulo": "Pestañas por tema",
+      "texto": "Debajo hay una fila de pestañas: **Mantenimiento**, **Preventiva**, **Entrega**, **Recibo**, **Contractual**, **Servicios públicos**, **Contable** y **Certificaciones**. Cada caso aparece en una sola pestaña, según su tema. Mantenimiento reúne las reparaciones necesarias, locativas y voluntarias, las mejoras útiles y las reparaciones antes de la entrega o del recibo. Contractual reúne procesos jurídicos, solicitudes contractuales, no prórroga, terminación y retención de contrato y otros servicios. Servicios públicos reúne las solicitudes de servicios públicos y los casos de servicio público crítico. Al dar clic en una pestaña se cargan sus casos; mientras tanto verás el mensaje «Cargando casos...»."
+    },
+    {
+      "titulo": "Indicadores (tarjetas con números)",
+      "texto": "Cada pestaña muestra arriba unas tarjetas con conteos. Todas tienen **Total**. Mantenimiento y Preventiva muestran además **Con cotización**, **Sin cotización**, **Con revisión** y **Sin revisión**; Preventiva agrega **Con daños** y **Sin daños**. Entrega muestra con y sin revisión de entrega y con y sin inventario. Recibo muestra **Con cita**, **Sin cita** y con y sin revisión de recibo. Contractual, Servicios públicos, Contable y Certificaciones muestran **Nuevo** y **En proceso**. En Mantenimiento y Preventiva, el botón **Ver más indicadores** despliega dos grupos más: **Magnitud del caso** (Críticos, Altos, Medios, Bajos) y **¿Quién ejecuta?** (Inmobiliaria, Propietario, Arrendatario, Copropiedad, Sin definir). Las tarjetas sirven de filtro rápido: un clic filtra la lista por ese indicador, un segundo clic quita el filtro y la tarjeta **Total** vuelve a mostrar todo."
+    },
+    {
+      "titulo": "Filtros de Mantenimiento («Filtros Avanzados de Casos»)",
+      "texto": "Campos: **Estado** , **Estado administrativo**, **Funcionario asignado**, **Inmueble SIMI**, **Contrato**, **# Caso**, **Asunto / Descripción**, **Arrendatario**, **Propietario**, **Barrio / Sector**, **Rango de fecha** (desde – hasta), **Magnitud / Severidad** (Crítico, Alto, Medio, Bajo), **Revisión** (con o sin), **Perturbación** (con o sin), **Cotización** (con o sin; si eliges «Con cotización» aparecen **Fue enviada**, **Estado cotización** y **Financiamiento de cotización**), **Estado de actualización** (Al día o Atrasado), **Sin actualizar desde gestión** (+1, +3 o +7 días), **Tuvo seguimiento** (Sí o No) y **Ejecutado por** (Inmobiliaria, Propietario, Arrendatario, Copropiedad, Externo, Sin definir). El contador azul indica cuántos criterios tienes activos y **Colapsar panel** esconde los filtros para dejar más espacio (el sistema recuerda tu elección). Botones: **Filtrar Casos**, **Exportar Excel**, **Calcular magnitud daño** y **Limpiar filtros**."
+    },
+    {
+      "titulo": "Filtros de las demás pestañas («Filtros»)",
+      "texto": "Todas traen: **Estado** (Nuevo o En proceso), **Estado administrativo**, **Funcionario**, **Inmueble SIMI**, **Contrato**, **# caso**, **Asunto**, **Arrendatario**, **Propietario**, **Barrio**, **Ordenar por**, **Fecha** (desde – hasta), **Sin actualizar desde gestión** y **Tuvo seguimiento**. Además: en **Servicios públicos** está **Tipo de caso**, con las opciones **Solicitudes normales** y **Críticos (72 h)**; en **Entrega** están **Número aseguradora** y **Consultor de entrega**; en **Preventiva** están **Magnitud caso**, **Revisión**, **Perturbación**, **Cotización** (con sus campos dependientes), **Daños**, **Estado de actualización** y **Ejecutado por**, más el botón **Calcular magnitud daño**. Botones: **Filtrar** y **Limpiar**."
+    },
+    {
+      "titulo": "Encabezado de la lista y orden",
+      "texto": "En Mantenimiento la lista se titula **Casos en Gestión Activa** y al lado indica cuántos casos estás viendo del total (por ejemplo «Mostrando 10 de 84») o «Sin casos registrados». **Ordenar por** permite: Fecha de creación reciente, Fecha de creación antigua, Más tiempo sin actualizar, Actualizados recientemente, Mayor magnitud y Menor magnitud."
+    },
+    {
+      "titulo": "Tarjeta de cada caso",
+      "texto": "Cada caso es una tarjeta con: el **número del caso** (#), una etiqueta de **magnitud** (Crítico, Alto, Medio, Bajo o Sin clasificar), hace cuánto se creó («Hace 3 horas», «Ayer», «Hace 5 días»), el **tema** en mayúsculas, el **título** del caso, el **Contrato**, el **Inmueble simi** y el **Inquilino** (o el **Propietario** si no hay arrendatario). Más abajo aparece el funcionario responsable con sus iniciales y la palabra **Asignado** (o «Sin asignar»), el **Estado** del caso y, en Mantenimiento y Preventiva, la etiqueta **Con Cotización** o **Sin Cotización**."
+    },
+    {
+      "titulo": "Tiempos de la tarjeta: días hábiles, Al día y Atrasado",
+      "texto": "Cada tarjeta trae hasta tres etiquetas de tiempo. **En ejec:** es el tiempo transcurrido desde que se creó el caso. **Sin act:** son los días hábiles (sin contar domingos ni festivos de Colombia) desde la última vez que alguien modificó el caso. **Al día** o **Atrasado** solo aparece en casos de mantenimiento y de revisión preventiva: el caso está al día mientras no supere el límite de días hábiles sin actualizar, que por defecto es de 7 días para mantenimiento y 5 para preventiva (la administración puede cambiarlo en la configuración de vencimientos)."
+    },
+    {
+      "titulo": "Botón Ver Detalle y paginación",
+      "texto": "El botón **Ver Detalle** de cada tarjeta abre la ventana del caso, donde se responde, se agregan notas y se hace toda la gestión. Al final de la lista está la paginación: muestra «Página X de Y | Total: N» y botones para ir a la primera, anterior, siguiente y última página. Se muestran 10 casos por página."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo encontrar un caso por su número",
+      "pasos": [
+        "Entra a **Gestión de Casos › Casos Abiertos**.",
+        "Da clic en la pestaña del tema del caso (por ejemplo **Mantenimiento** o **Contractual**).",
+        "En los filtros, escribe el número en el campo **# Caso**.",
+        "Da clic en **Filtrar Casos** (o **Filtrar**) o presiona Enter.",
+        "Cuando aparezca la tarjeta, da clic en **Ver Detalle**."
+      ],
+      "nota": "Si no aparece, puede que el caso sea de otro tema, o que esté postergado o cerrado. Búscalo en las otras pestañas o en Casos Postergados y Casos Cerrados."
+    },
+    {
+      "titulo": "Cómo buscar los casos de un inmueble, contrato o persona",
+      "pasos": [
+        "Abre la pestaña del tema que te interesa.",
+        "Escribe el dato en el campo que corresponda: **Inmueble SIMI**, **Contrato**, **Arrendatario** o **Propietario**. También puedes escribir una palabra en **Asunto / Descripción**.",
+        "Da clic en **Filtrar Casos** (o **Filtrar**).",
+        "Para volver a ver todo, da clic en **Limpiar filtros** (o **Limpiar**)."
+      ],
+      "nota": "Las listas desplegables (estado, funcionario, barrio, magnitud, etc.) filtran apenas eliges una opción. Los campos donde escribes necesitan que des clic en Filtrar o presiones Enter."
+    },
+    {
+      "titulo": "Cómo ver los casos atrasados o sin actualizar",
+      "pasos": [
+        "Abre la pestaña **Mantenimiento** o **Preventiva**.",
+        "En **Estado de actualización** elige **Atrasado** para ver solo los que superaron el límite de días hábiles sin actualizar, o **Al día** para ver los que van bien.",
+        "Si quieres afinar más, usa **Sin actualizar desde gestión** y elige **+1 día**, **+3 días** o **+7 días**.",
+        "En **Ordenar por** elige **Más tiempo sin actualizar** para que los más abandonados salgan primero.",
+        "Abre cada caso con **Ver Detalle** y regístrale una gestión."
+      ],
+      "nota": "El filtro Estado de actualización solo existe en Mantenimiento y Preventiva. En las demás pestañas usa «Sin actualizar desde gestión» y el orden «Más tiempo sin actualizar»."
+    },
+    {
+      "titulo": "Cómo ver los casos de un funcionario",
+      "pasos": [
+        "Abre la pestaña del tema.",
+        "En **Funcionario asignado** (o **Funcionario**) elige el nombre.",
+        "La lista se actualiza sola con los casos de esa persona.",
+        "Repite en las otras pestañas si quieres ver sus casos de otros temas."
+      ],
+      "nota": "Para ver solo tus propios casos es más cómodo usar Mis Casos."
+    },
+    {
+      "titulo": "Cómo filtrar con las tarjetas de indicadores",
+      "pasos": [
+        "Abre la pestaña del tema.",
+        "Da clic en la tarjeta del indicador que te interesa, por ejemplo **Sin cotiz.**, **Sin revisión** o **Nuevo**.",
+        "La lista queda filtrada y la tarjeta se resalta.",
+        "Da clic otra vez en la misma tarjeta para quitar el filtro, o en **Total** para ver todos.",
+        "En Mantenimiento y Preventiva, da clic en **Ver más indicadores** para filtrar por magnitud (Críticos, Altos, Medios, Bajos) o por quién ejecuta."
+      ]
+    },
+    {
+      "titulo": "Cómo separar las solicitudes normales de los casos críticos de servicios públicos",
+      "pasos": [
+        "Abre la pestaña **Servicios públicos**.",
+        "En el filtro **Tipo de caso** elige **Solicitudes normales** para ver las peticiones comunes de servicios públicos.",
+        "Elige **Críticos (72 h)** para ver solo los casos que nacen cuando una revisión de servicios públicos encuentra un servicio en estado crítico.",
+        "Elige **Todos** para verlos juntos."
+      ],
+      "nota": "Un caso crítico se crea automáticamente al guardar una revisión con servicios en estado crítico, queda asignado a quien hizo la revisión y tiene un plazo de 72 horas calendario desde ese momento."
+    },
+    {
+      "titulo": "Cómo abrir el detalle de un caso",
+      "pasos": [
+        "Ubica la tarjeta del caso en la lista.",
+        "Da clic en **Ver Detalle**.",
+        "Se abre la ventana del caso con su descripción, historial y botones de gestión."
+      ],
+      "nota": "Todo lo que se hace dentro de esa ventana (responder, nota interna, postergar, trasladar, cerrar, cotización, acta, etc.) se explica en el módulo Detalle del caso."
+    },
+    {
+      "titulo": "Cómo exportar los casos de mantenimiento a Excel",
+      "pasos": [
+        "Abre la pestaña **Mantenimiento**.",
+        "Aplica los filtros que necesites (el archivo sale con lo que tengas filtrado).",
+        "Da clic en **Exportar Excel**.",
+        "El archivo se genera en una pestaña nueva del navegador."
+      ],
+      "nota": "El botón solo aparece si tu cargo tiene el permiso de exportar casos a Excel, y solo existe en la pestaña Mantenimiento."
+    },
+    {
+      "titulo": "Cómo calcular la magnitud del daño",
+      "pasos": [
+        "Abre la pestaña **Mantenimiento** (o **Preventiva**).",
+        "Da clic en **Calcular magnitud daño**.",
+        "El botón cambia a «Clasificando...» mientras el sistema calcula la magnitud de los casos a partir de sus revisiones.",
+        "Al terminar, la lista se recarga y las tarjetas muestran su etiqueta de magnitud (Crítico, Alto, Medio o Bajo)."
+      ],
+      "nota": "Solo lo pueden usar los cargos con ese permiso. Si no lo tienes verás el aviso «Tu cargo no tiene permiso para calcular la magnitud del daño.»"
+    }
+  ],
+  "consejos": [
+    "Empieza el día ordenando por **Más tiempo sin actualizar**: así atiendes primero lo más olvidado.",
+    "Si una pestaña parece vacía, revisa que no te haya quedado un filtro puesto y da clic en **Limpiar filtros**.",
+    "Los casos que alguien posterga dejan de salir aquí y pasan a Casos Postergados; los que se cierran pasan a Casos Cerrados.",
+    "Para crear un caso nuevo usa el botón **Nuevo Caso** de la barra superior; no se crean desde esta lista.",
+    "En el celular los indicadores vienen recogidos: da clic en **Ver más indicadores** para verlos."
+  ],
+  "avisos": [
+    "Esta lista solo muestra casos en estado Nuevo o En proceso. No incluye los postergados, los que están en espera de respuesta, los cerrados ni los desistidos.",
+    "Si no hay resultados verás «No se encontraron casos.»",
+    "Si la sesión se vence mientras filtras, el sistema te pedirá iniciar sesión otra vez y repetir la acción.",
+    "Los casos de servicio público crítico vencen a las 72 horas calendario de registrada la revisión; al cerrarlos se retira su vencimiento."
+  ],
+  "relacionados": ["detalle-caso", "mis-tickets", "postergados", "cerrados", "nuevo-caso", "due", "servicios-publicos-pendientes", "cotizaciones-mantenimiento", "preventivas-pendientes"]
+}

@@ -1,0 +1,71 @@
+{
+  "titulo": "Desocupaciones",
+  "icono": "logout",
+  "ruta": "Menú › Actividades de Cartera › Desocupaciones",
+  "url": "?tab=cartera_desocupaciones",
+  "resumen": "Lista los contratos terminados: los inmuebles que ya fueron recibidos en el periodo que elijas. Se cuentan por la fecha de recibo (o por el fin del contrato si no tiene fecha de recibo). A cartera le sirve para saber qué contratos dejan de facturar y para ver cuáles están próximos a desocupar.",
+  "quien": "El área de cartera y quien tenga el permiso de la vista **Desocupaciones** de Actividades de Cartera.",
+  "pantalla": [
+    {
+      "titulo": "Encabezado",
+      "texto": "Título **Desocupaciones**, la explicación de qué se cuenta, la hora de los datos y los botones **Exportar Excel** y **Actualizar**. Debajo están los botones para pasar a las otras vistas de contratos a las que tengas permiso."
+    },
+    {
+      "titulo": "Tarjetas de resumen",
+      "texto": "**Total desocupaciones** del periodo, **Canon promedio**, **Vivienda** (cantidad y porcentaje del total), **Canon promedio vivienda**, **Comercio** y **Canon promedio comercio**."
+    },
+    {
+      "titulo": "Filtros",
+      "texto": "**Año**, **Mes** (se activa cuando eliges un año), **Funcionario**, **Tipo de inmueble**, **Destinación**, **Arrendatario**, **Inmueble** (código o dirección) y **Contrato**. Se aplican solos al cambiar; los activos aparecen como etiquetas que puedes quitar, y **Limpiar filtros** los borra todos."
+    },
+    {
+      "titulo": "Por desocupar",
+      "texto": "Desplegable **Por desocupar · N en estado Por recibir**: los contratos que todavía no se han recibido, con **Fin previsto** (marca **Vencido** si la fecha ya pasó), **Contrato**, **Inmueble**, **Dirección**, **Funcionario** y **Canon**."
+    },
+    {
+      "titulo": "Detalle de desocupaciones",
+      "texto": "Tabla con **Fecha recibo**, **Fin contrato**, **Contrato**, **Inmueble**, **Dirección**, **Arrendatario**, **Tipo**, **Destinación**, **Funcionario**, **Duración**, **Permanencia** (meses que estuvo el arrendatario), **% Derechos**, **% Admin.**, **Canon**, **Administración**, **Total**, **Estado SIMI** y **Observaciones SIMI**, con fila de totales y paginación. Encima están el filtro **Auditoría SIMI** y el botón **Informe SIMI**."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo consultar las desocupaciones de un mes",
+      "pasos": [
+        "Entra por **Menú › Actividades de Cartera › Desocupaciones**.",
+        "Elige el **Año** y el **Mes**.",
+        "Si quieres, filtra por **Funcionario**, **Tipo de inmueble** o **Destinación**, o busca por arrendatario, inmueble o contrato.",
+        "Lee las tarjetas y baja a **Detalle de desocupaciones**.",
+        "Abre **Por desocupar** para ver los contratos que siguen pendientes de recibir y cuáles tienen la fecha vencida."
+      ],
+      "nota": "Un contrato recibido que no tiene fecha de recibo ni de fin no se cuenta; la pantalla avisa cuáles son."
+    },
+    {
+      "titulo": "Cómo auditar un contrato contra SIMI",
+      "pasos": [
+        "En la columna **Estado SIMI**, da clic en el botón de la fila.",
+        "Elige **Correcto** o **Incorrecto**.",
+        "Corrige en **Condiciones del contrato** solo lo que no coincida.",
+        "Escribe las **Observaciones** y da clic en **Guardar auditoría**."
+      ],
+      "nota": "Queda registrado en el historial del inmueble y del contrato."
+    },
+    {
+      "titulo": "Cómo exportar a Excel",
+      "pasos": [
+        "Deja puestos los filtros del periodo.",
+        "Da clic en **Exportar Excel** para bajar el listado que estás viendo.",
+        "Da clic en **Informe SIMI** si necesitas el archivo con el estado SIMI y las observaciones de cada contrato."
+      ]
+    }
+  ],
+  "consejos": [
+    "Revisa **Por desocupar** a comienzo de mes: los marcados como **Vencido** ya pasaron su fecha y siguen sin recibirse.",
+    "Compara la columna **Fecha recibo** con **Fin contrato** para detectar entregas anticipadas o tardías.",
+    "Para el seguimiento de los contratos que están por terminar con caso de recibo abierto, usa **Contratos por terminar**."
+  ],
+  "avisos": [
+    "No envía correos ni WhatsApp. La auditoría SIMI deja registro en el historial del inmueble y del contrato.",
+    "Si falla la consulta verás «No se pudieron cargar los contratos»; intenta con **Actualizar**."
+  ],
+  "relacionados": ["cartera-ocupaciones", "metricas-por-terminar", "metricas-aumentos", "desocupaciones", "ocupaciones-vs-desocupaciones", "contracts-ending", "hojas-cierre"]
+}

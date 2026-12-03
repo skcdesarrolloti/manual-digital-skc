@@ -1,0 +1,107 @@
+{
+  "titulo": "Inmuebles por vencer (actualizaciones)",
+  "icono": "published_with_changes",
+  "ruta": "Menú › Actividades comerciales › Mi portafolio › Inmuebles por vencer",
+  "url": "?tab=actualizaciones",
+  "resumen": "Es el control de actualizaciones de los inmuebles públicos: muestra cuántos días lleva cada uno sin actualizarse y si está al día, en alerta o vencido. Desde aquí abres el formulario para actualizarlo o lo despublicas si ya no debe promocionarse.",
+  "quien": "Lo usa quien tiene la vista «Actualizaciones de inmuebles». Según tu cargo ves solo tus inmuebles o los de todo el equipo. El botón Actualizar necesita el permiso para actualizar inmuebles públicos y el botón Despublicar el permiso para despublicar; si no los ves, pídelos a un administrador.",
+  "pantalla": [
+    {
+      "titulo": "Encabezado",
+      "texto": "Muestra «Módulo Operativo», la fecha y el título. Si entras por Mi portafolio se llama **Inmuebles por vencer** y trae solo tus inmuebles con la actualización vencida o por vencer. Si entras al control completo se llama «Actualizaciones de inmuebles» o, si ves todo el equipo, «Actualizaciones del equipo»."
+    },
+    {
+      "titulo": "Panel para actualizar inmuebles",
+      "texto": "A la derecha del título del panel hay una etiqueta con el total de inmuebles que cumplen el filtro. Debajo de los filtros hay una línea de resumen: «Al día: X · Alerta: X · Vencidos: X»."
+    },
+    {
+      "titulo": "Filtros",
+      "texto": "**Código** (escribe el código del inmueble), **Gestión** (Todas, Arriendo o Venta), **Funcionario** (solo si ves los inmuebles de todo el equipo) y **Estado** (Todos, Pendientes, Vencidos, Alerta o Al día). «Pendientes» reúne lo que pide acción: lo vencido y lo que está en alerta. **Filtrar** aplica lo elegido y **Limpiar** lo borra."
+    },
+    {
+      "titulo": "Tabla de inmuebles",
+      "texto": "Columnas: **Código**, **Funcionario** (solo con vista de equipo), **Gestión** (arriendo, venta o ambos), **Estado**, **Tiempo** y **Acciones**. El estado aparece como etiqueta: «OK» (al día), «Alerta» en ámbar o «Vencido» en rojo. Tiempo se lee «días transcurridos / días máximos», por ejemplo «85 / 90 días». Si nada cumple el filtro verás «Sin inmuebles para este filtro.»"
+    },
+    {
+      "titulo": "Estados y plazos",
+      "texto": "Los días se cuentan desde la última actualización del inmueble; si nunca se ha actualizado, desde su publicación. **Al día**: todavía no llega al plazo de alerta. **Alerta**: ya pasó el plazo de alerta y está por vencer. **Vencido**: llegó al plazo máximo. Los plazos dependen del negocio y los define un administrador en Configuración; de entrada son: arriendo, alerta a los 80 días y vencido a los 90; venta, 110 y 120; arriendo y venta, 100 y 110."
+    },
+    {
+      "titulo": "Botones de cada fila",
+      "texto": "**Actualizar**: abre el formulario Actualizar inmueble para poner al día el precio, las fotos y los datos. **Ficha**: abre la ficha técnica resumida, con el resumen del inmueble (arriendo, venta, administración, tipo, barrio, dirección, áreas, habitaciones y baños), el propietario (nombre, correo y celular) y la gestión de llaves (ubicación, en dónde, contacto y teléfono). **Despublicar** (rojo): quita el inmueble del portal con su estado y motivo. Actualizar y Despublicar solo aparecen si tu cargo tiene ese permiso."
+    },
+    {
+      "titulo": "Accesos por estado en el menú",
+      "texto": "En el menú Actividades comerciales, bajo el nombre del control, hay tres accesos que abren la tabla ya filtrada: **Al Día**, **En Alerta** y **Vencidos**."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo ver tus inmuebles por vencer",
+      "pasos": [
+        "Abre Menú › Actividades comerciales › Mi portafolio › **Inmuebles por vencer**.",
+        "La tabla abre con el estado **Pendientes**: tus inmuebles vencidos y en alerta.",
+        "Mira la columna **Tiempo** para saber cuántos días lleva cada uno y cuál es su máximo.",
+        "Empieza por los que dicen «Vencido»."
+      ],
+      "nota": "Para ver también los que están al día, cambia **Estado** a Todos o a Al día y da clic en **Filtrar**."
+    },
+    {
+      "titulo": "Cómo filtrar el control",
+      "pasos": [
+        "Escribe el **Código** si buscas un inmueble puntual.",
+        "Elige la **Gestión** (Arriendo o Venta) y el **Estado**.",
+        "Si ves todo el equipo, elige el **Funcionario**.",
+        "Da clic en **Filtrar**.",
+        "Para volver a empezar, da clic en **Limpiar**."
+      ]
+    },
+    {
+      "titulo": "Cómo actualizar un inmueble desde el control",
+      "pasos": [
+        "En la fila del inmueble da clic en **Actualizar**.",
+        "Se abre el formulario Actualizar inmueble con todo lo guardado.",
+        "En el primer paso elige **¿Qué se actualizó?** y, si quieres, escribe la información adicional y adjunta una evidencia.",
+        "Cambia el precio, los datos o las fotos que correspondan.",
+        "En el último paso da clic en **Actualizar inmueble**.",
+        "Vuelve al control: el inmueble reinicia sus días y pasa a estar al día."
+      ],
+      "nota": "Antes de actualizar, confirma con el propietario que el inmueble sigue disponible y que el precio es el mismo."
+    },
+    {
+      "titulo": "Cómo consultar los datos del propietario y las llaves",
+      "pasos": [
+        "En la fila del inmueble da clic en **Ficha**.",
+        "Revisa el bloque **Propietario** para llamarlo o escribirle.",
+        "Revisa **Gestión de llaves** si necesitas visitar el inmueble.",
+        "Cierra la ventana con la X."
+      ]
+    },
+    {
+      "titulo": "Cómo despublicar un inmueble que ya no está disponible",
+      "pasos": [
+        "En la fila del inmueble da clic en **Despublicar**.",
+        "En **¿Cómo queda el inmueble?** elige el estado: Arrendado, Desistido, Ocupado, Vendido o Vetado.",
+        "Elige el **Motivo de la despublicación**.",
+        "Si quieres, escribe la información adicional y adjunta una evidencia (JPG o PNG).",
+        "Da clic en **Despublicar**."
+      ],
+      "nota": "El inmueble sale del sitio web, los portales lo retiran en su próxima sincronización y desaparece de este control, que solo muestra inmuebles públicos."
+    }
+  ],
+  "consejos": [
+    "Revisa este control al comenzar la semana y atiende primero lo vencido y después lo que está en alerta.",
+    "No esperes al último día: cuando el inmueble entra en alerta ya puedes actualizarlo.",
+    "Si el propietario te confirma que todo sigue igual, también cuenta: elige el motivo que corresponda en ¿Qué se actualizó? y deja la conversación como evidencia.",
+    "Registrar un retoque de aviso en fachada también reinicia los días de actualización del inmueble.",
+    "Si el inmueble ya se arrendó o se vendió, no lo actualices: despublícalo."
+  ],
+  "avisos": [
+    "Este control solo muestra inmuebles en estado Público.",
+    "Un inmueble con la actualización vencida no se puede cotizar hasta que se actualice.",
+    "Actualizar le avisa por correo y WhatsApp al propietario (salvo que haya bloqueado ese canal) y al consultor/a asignado, a quien ingresó el inmueble y a las notificaciones internas de inmuebles.",
+    "Despublicar le envía un correo al propietario, al consultor/a del inmueble y a las personas marcadas en las notificaciones internas.",
+    "Si no ves el botón **Actualizar** o **Despublicar**, tu cargo no tiene ese permiso."
+  ],
+  "relacionados": ["inmuebles", "ingresar-inmueble", "ficha-inmueble", "avisos", "cotizar-inmuebles", "inicio", "configuracion"]
+}

@@ -1,0 +1,192 @@
+{
+  "titulo": "Casos jurídicos",
+  "icono": "gavel",
+  "ruta": "Menú › Actividades contractuales › Casos jurídicos",
+  "url": "?tab=casos_juridicos",
+  "resumen": "Es el expediente de los asuntos especiales del área contractual: siniestros, reclamaciones, PQR, temas jurídicos y similares. Cada caso reúne sus partes, notas, documentos, respuestas recibidas y las comunicaciones enviadas a terceros por correo o WhatsApp, todo ordenado en una línea de tiempo. Son independientes de los casos (tickets) de atención: no cambian su estado ni sus métricas.",
+  "quien": "Lo usa el área contractual y quien tenga marcada la pestaña Casos jurídicos en Permisos por cargo. Con solo la pestaña puedes consultar casos, documentos y comunicaciones. Para lo demás hay cuatro permisos separados, que nacen apagados: crear y gestionar casos (partes, notas, documentos y estados), enviar comunicaciones a terceros, exportar a PDF, y configurar tipos y plantillas. Además, tu usuario debe estar asociado a un funcionario activo.",
+  "pantalla": [
+    {
+      "titulo": "Encabezado y vistas",
+      "texto": "Arriba están los botones **Actualizar** (vuelve a cargar la información) y **Nuevo caso** (solo si puedes gestionar casos). Debajo hay dos vistas: **Casos**, que es la lista de expedientes, y **Comunicaciones enviadas**, que reúne todo lo que se ha enviado a terceros desde cualquier caso."
+    },
+    {
+      "titulo": "Contadores",
+      "texto": "Cuatro tarjetas resumen todos los casos: **Abiertos**, **En trámite**, **Vencen en 7 días** (casos sin cerrar cuya fecha límite cae entre hoy y siete días) y **Vencidos** (casos sin cerrar con la fecha límite ya pasada). Las dos últimas se resaltan cuando su número es mayor que cero. Los contadores no cambian con los filtros."
+    },
+    {
+      "titulo": "Filtros de la lista",
+      "texto": "**Buscar** encuentra por código del caso (por ejemplo CASO-0012 o solo 12), nombre, descripción, contrato, inmueble, dirección o por el nombre, empresa o correo de una parte. **Estado** filtra por Abierto, En trámite o Cerrado. **Tipo** filtra por el tipo de caso. **Responsable** filtra por funcionario. **Inmueble** busca por código o dirección. La lista se actualiza sola mientras escribes o eliges."
+    },
+    {
+      "titulo": "Lista de casos",
+      "texto": "Columnas: **Caso** (código, nombre y tipo; el código abre el detalle), **Contrato / inmueble** (o «Sin contrato»), **Responsable**, **Estado** y **Fecha límite** con la próxima acción debajo (o «Sin fecha»). La fecha se resalta cuando el caso está vencido. Primero aparecen los casos sin cerrar, ordenados por la fecha límite más cercana; los cerrados van al final. Se muestran 25 por página, con los botones **Anterior** y **Siguiente**."
+    },
+    {
+      "titulo": "Detalle del caso",
+      "texto": "Se abre en una ventana con el código y el nombre. Arriba muestra el estado y los botones **Editar**, **Cambiar estado**, **Exportar PDF** y **Nueva comunicación** (cada uno aparece solo si tienes ese permiso). Luego los datos: Tipo, Responsable, Contrato, Inmueble, Apertura, Fecha límite y Próxima acción, y la **Descripción** si la tiene. Siguen las secciones **Partes involucradas** (nombre, rol, empresa, correo y celular, con **Agregar parte** y el icono para retirar), **Documentos** y **Línea de tiempo**."
+    },
+    {
+      "titulo": "Línea de tiempo",
+      "texto": "Es el historial completo del caso; cada registro muestra quién lo hizo y cuándo. Trae los botones **Nota interna**, **Registrar respuesta** y **Cargar documentos**, y filtros para ver solo una parte: **Todo**, **Comunicaciones**, **Respuestas**, **Notas**, **Documentos**, **Estados** y **Bitácora** (creación y ediciones del caso, partes agregadas o retiradas, constancias exportadas y recordatorios). Los registros no se pueden editar ni borrar."
+    },
+    {
+      "titulo": "Estados del caso",
+      "texto": "Un caso nace **Abierto** y puede pasar a **En trámite** o **Cerrado**. Puedes cambiar a cualquier estado distinto del actual, incluso reabrir un caso cerrado. Un caso cerrado deja de contarse como vencido, sale del calendario de vencimientos y ya no genera recordatorios."
+    },
+    {
+      "titulo": "Vista Comunicaciones enviadas",
+      "texto": "Filtros: **Destinatario** (nombre, correo o celular), **Caso** (código o nombre), **Canal** (Correo o WhatsApp), **Desde** y **Hasta**. Columnas: **Comunicación** (asunto, quién la envió y cuándo; el asunto abre el detalle), **Caso** (abre el expediente), **Destinatarios**, **Canal** y **Estado**. El estado es un resumen: «fallido(s)» si alguno falló, «en cola» si alguno sigue pendiente, o «Aceptado» si todos fueron aceptados."
+    },
+    {
+      "titulo": "Detalle de una comunicación",
+      "texto": "Muestra quién la envió, fecha, canales y a qué correo llegan las respuestas. La tabla **Destinatarios y estado** tiene una fila por cada destinatario y canal, con su estado: **En cola** (pendiente de salir), **Aceptado por el servidor** (con fecha y hora), **Fallido** (con el motivo) o **Cancelado**. El enlace **Ver** muestra el texto exacto que recibió esa persona. También lista los **Adjuntos** con su huella SHA-256 y, si tienes permiso de exportar, el botón **Constancia PDF**."
+    },
+    {
+      "titulo": "Lo que ve el tercero",
+      "texto": "Por correo recibe el mensaje completo con los adjuntos; si responde, la respuesta llega al buzón del funcionario que envió. Por WhatsApp recibe un aviso con el código del caso, el asunto y un botón que abre una página de consulta, sin usuario ni contraseña. Esa página muestra el asunto, **Para**, **Referencia** (código del caso), **Fecha**, el texto completo con la firma del funcionario y los **Documentos adjuntos**, que se pueden ver y bajar con **Descargar**. Tiene el botón **Imprimir**. Desde ahí no se puede responder. El enlace sirve 180 días; después aparece «Enlace no válido o vencido» y debe pedir uno nuevo a la inmobiliaria."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo crear un caso con sus partes",
+      "pasos": [
+        "Da clic en **Nuevo caso**.",
+        "Escribe el **Nombre del caso**, elige el **Tipo** y el **Responsable** (viene con tu nombre) y revisa la **Fecha de apertura** (viene con la de hoy).",
+        "Si el caso tiene un plazo, llena **Fecha límite** y **Próxima acción**. Agrega la **Descripción** si hace falta.",
+        "En **Contrato o inmueble (opcional)** elige en **Buscar por** (Contrato, Inmueble del contrato, Propietario, Arrendatario, Documento o Inmueble sin contrato), escribe el texto, da clic en **Buscar** y elige un resultado. Con **Quitar** deshaces la elección.",
+        "Al elegir un contrato se cargan solos sus propietarios y su arrendatario en **Partes involucradas**. Quita con la X los que no apliquen.",
+        "Para sumar a alguien más abre **Agregar otra parte**, llena Rol (Propietario, Arrendatario o Tercero), Nombre, Empresa, Documento, Correo y Celular, y da clic en **Agregar a la lista**.",
+        "Da clic en **Crear caso**. El caso queda en estado Abierto, recibe su código (por ejemplo CASO-0001) y se abre su detalle."
+      ],
+      "nota": "La fecha límite no puede ser anterior a la de apertura. De cada parte solo el nombre es obligatorio, pero sin correo ni celular no podrás enviarle comunicaciones."
+    },
+    {
+      "titulo": "Cómo editar un caso, sus partes o su estado",
+      "pasos": [
+        "Abre el caso dando clic en su código.",
+        "Para cambiar datos da clic en **Editar**, ajusta lo necesario y da clic en **Guardar cambios**. En la línea de tiempo queda cada campo con su valor anterior y el nuevo.",
+        "Para sumar una persona da clic en **Agregar parte**, llena sus datos y da clic en **Agregar**.",
+        "Para quitar una persona da clic en el icono de retirar junto a su nombre y confirma con **Retirar**. Las comunicaciones ya enviadas se conservan.",
+        "Para cambiar el estado da clic en **Cambiar estado**, elige el **Nuevo estado**, escribe una **Observación (opcional)** y da clic en **Cambiar estado**."
+      ],
+      "nota": "Si al editar cambias el contrato, los propietarios y el arrendatario del nuevo contrato se suman a las partes que ya tenía el caso."
+    },
+    {
+      "titulo": "Cómo agregar una nota interna",
+      "pasos": [
+        "Abre el caso y, en **Línea de tiempo**, da clic en **Nota interna**.",
+        "Escribe la nota (máximo 5000 caracteres).",
+        "Da clic en **Guardar**. La nota queda en la línea de tiempo con tu nombre y la fecha."
+      ],
+      "nota": "Las notas no se envían a nadie: solo las ve quien entra al caso."
+    },
+    {
+      "titulo": "Cómo registrar una respuesta recibida",
+      "pasos": [
+        "Abre el caso y da clic en **Registrar respuesta**.",
+        "En **Llegó por** elige Correo, WhatsApp, Físico u Otro.",
+        "Indica la **Fecha de recepción** (no puede ser futura) y **Quién respondió**.",
+        "Escribe el **Asunto (opcional)** y copia el texto en **Contenido de la respuesta**.",
+        "Si la respuesta traía archivos, cárgalos en **Adjuntos (opcional)**.",
+        "Da clic en **Guardar**. Queda en la línea de tiempo como «Respuesta recibida» y los adjuntos pasan a los documentos del caso."
+      ],
+      "nota": "El sistema no captura respuestas por sí solo. Las respuestas por correo llegan al buzón de quien envió la comunicación, y hay que registrarlas a mano para que queden en el expediente."
+    },
+    {
+      "titulo": "Cómo cargar y consultar documentos",
+      "pasos": [
+        "Abre el caso y da clic en **Cargar documentos**.",
+        "Elige hasta 10 archivos a la vez. Se aceptan PDF, Word, Excel, texto, CSV e imágenes (JPG, PNG, WEBP).",
+        "Da clic en **Guardar**. Quedan en la sección **Documentos** y en la línea de tiempo como «Documentos cargados».",
+        "Para consultar uno, da clic en su nombre. Los PDF y las imágenes se ven ahí mismo; los demás se bajan con **Descargar**.",
+        "En la vista previa verás quién lo cargó, cuándo y su huella SHA-256, que sirve para comprobar que el archivo no ha cambiado."
+      ],
+      "nota": "La pantalla no ofrece opción para borrar documentos ya cargados."
+    },
+    {
+      "titulo": "Cómo enviar una comunicación a un tercero",
+      "pasos": [
+        "Abre el caso y da clic en **Nueva comunicación**.",
+        "En **Destinatarios**, elige para cada parte **Para**, **Copia** o **No incluir**. Si la persona no está entre las partes, abre **Escribir otro destinatario**, llena Nombre, Correo o Celular, elige **Para** o **Copia** y da clic en **Agregar destinatario**.",
+        "En **Canales** marca **Correo**, **WhatsApp** o ambos. Correo viene marcado.",
+        "Si quieres partir de un texto guardado, elige una **Plantilla (opcional)**. Si ya habías escrito algo, el sistema pregunta si lo reemplaza (**Reemplazar**) o lo deja (**Conservar lo escrito**).",
+        "Escribe el **Asunto** y redacta el mensaje en el editor (títulos, negrita, cursiva, subrayado, listas, cita y enlaces). Los botones con llaves insertan datos que se llenan solos: nombre del destinatario, número de contrato, dirección del inmueble, fecha, código del caso y funcionario.",
+        "En **Adjuntos** marca documentos que ya estén en el caso o carga archivos nuevos (estos también quedan guardados en el caso).",
+        "Da clic en **Revisar y enviar**. Se abre **Revisar antes de enviar** con cuántos correos y WhatsApp saldrán, a quiénes, las copias, a qué correo llegarán las respuestas y una vista previa del mensaje.",
+        "Si todo está bien da clic en **Confirmar envío**; si no, en **Volver a editar**."
+      ],
+      "nota": "Una vez enviada, la comunicación no se puede editar ni borrar. El sistema agrega al final la firma «Atentamente» con tu nombre, cargo y celular. Cada destinatario en **Para** recibe su propio mensaje personalizado."
+    },
+    {
+      "titulo": "Cómo revisar si una comunicación salió",
+      "pasos": [
+        "Entra a la vista **Comunicaciones enviadas**, o en la línea de tiempo del caso da clic en **Ver comunicación**.",
+        "Usa los filtros para encontrarla y da clic en el asunto.",
+        "Mira la tabla **Destinatarios y estado**: **En cola** significa que aún está pendiente de salir; **Aceptado por el servidor**, que el servicio de correo o de WhatsApp recibió el mensaje; **Fallido**, que no salió (debajo aparece el motivo); **Cancelado**, que el envío se canceló.",
+        "Da clic en **Ver** para leer el contenido exacto que recibió cada destinatario.",
+        "Si un envío sigue **En cola**, da clic en **Actualizar** o vuelve a abrir la comunicación más tarde para ver el estado al día."
+      ],
+      "nota": "«Aceptado por el servidor» no confirma que el mensaje haya llegado ni que se haya leído. El sistema no registra entrega, apertura, lectura ni rebote."
+    },
+    {
+      "titulo": "Cómo exportar la constancia en PDF",
+      "pasos": [
+        "Para el expediente completo, abre el caso y da clic en **Exportar PDF**. El PDF trae los datos del caso, las partes, toda la línea de tiempo, la lista de documentos con su huella y cada comunicación con destinatarios, estados y contenido enviado.",
+        "Para una sola comunicación, ábrela y da clic en **Constancia PDF**. Trae quién la envió, fecha y hora, canales, destinatarios con su estado y el contenido enviado a cada uno.",
+        "El PDF se muestra en pantalla; da clic en **Descargar** para guardarlo.",
+        "Cada exportación queda en la línea de tiempo como «Constancia exportada», con tu nombre y la fecha."
+      ],
+      "nota": "La constancia aclara que el estado «Aceptado por el servidor» no certifica entrega, apertura ni lectura. Al pie indica quién la generó y cuándo."
+    },
+    {
+      "titulo": "Cómo controlar la fecha límite y los recordatorios",
+      "pasos": [
+        "Al crear o editar el caso, llena **Fecha límite** y **Próxima acción**.",
+        "Vigila las tarjetas **Vencen en 7 días** y **Vencidos**, y las fechas resaltadas en la lista.",
+        "El responsable del caso recibe un correo tres días antes de la fecha límite y otro el día en que se cumple. Salen en días hábiles, desde las 9:00 a. m., y traen el botón **Ver caso**, que abre el expediente.",
+        "En el calendario de vencimientos los casos sin cerrar con fecha límite aparecen en el grupo **Casos jurídicos**, con responsable y próxima acción, y un botón **Ver caso**.",
+        "Cuando el asunto termine, cambia el estado a **Cerrado** para que deje de avisar."
+      ],
+      "nota": "Cada recordatorio enviado queda en la línea de tiempo como «Recordatorio de fecha límite». Si cambias la fecha límite, los recordatorios vuelven a salir para la nueva fecha."
+    },
+    {
+      "titulo": "Cómo configurar tipos de caso y plantillas",
+      "pasos": [
+        "Abre el menú **Configuración** y elige **Casos jurídicos** (Tipos de caso y plantillas de comunicación). Solo funciona si tienes el permiso de configurar.",
+        "En **Tipos de caso** da clic en **Nuevo tipo** o en **Editar**, escribe el **Nombre**, deja marcado **Activo** y da clic en **Guardar**.",
+        "En **Plantillas de comunicación** da clic en **Nueva plantilla** o en **Editar**, escribe **Nombre**, **Asunto** y el contenido (puedes insertar los mismos datos automáticos con llaves), y da clic en **Guardar**.",
+        "Para dejar de usar un tipo o una plantilla, desmarca **Activo** y guarda."
+      ],
+      "nota": "Los tipos no se borran: al desactivarlos dejan de ofrecerse en casos nuevos, pero los casos existentes conservan el suyo. De inicio vienen Siniestro, Reclamación, PQR, Jurídico, No prórroga y Otro."
+    }
+  ],
+  "consejos": [
+    "Registra el correo y el celular de cada parte desde el principio: sin esos datos no podrás incluirla en una comunicación.",
+    "Antes de enviar, lee con calma la vista previa: lo enviado no se puede corregir ni borrar.",
+    "Si usas los datos automáticos de número de contrato o dirección del inmueble, el caso debe tener contrato o inmueble asociado; si no, el sistema te pide quitarlos.",
+    "Una copia siempre va por correo y necesita al menos un destinatario principal con correo. Las copias reciben el mensaje del primer destinatario con correo, con el texto personalizado para esa persona.",
+    "Por WhatsApp solo llega un aviso con enlace, no el texto completo. Para asuntos formales marca también Correo.",
+    "Registra las respuestas el mismo día que lleguen, con sus adjuntos: así el expediente y la constancia PDF quedan completos.",
+    "Mantén al día la Próxima acción: aparece en la lista, en el calendario y en el correo de recordatorio."
+  ],
+  "avisos": [
+    "Recordatorio de fecha límite: le llega por correo al responsable del caso, tres días antes y el día de la fecha, en días hábiles desde las 9:00 a. m. Recibe copia quien esté elegido en Notificaciones internas › Casos jurídicos › Fecha límite de casos jurídicos.",
+    "Calendario de vencimientos: los casos se ven solo si tu cargo tiene activa la alerta «Casos jurídicos · fecha límite» en Permisos por cargo.",
+    "Comunicaciones: le llegan únicamente a los terceros que elegiste como Para o Copia. Las respuestas por correo llegan al buzón del funcionario que envió; por eso tu ficha de funcionario debe tener un correo válido.",
+    "Crear o editar casos, notas, respuestas registradas, documentos y cambios de estado no envían avisos a nadie: solo quedan en la línea de tiempo.",
+    "El envío es todo o nada: si un destinatario no se puede poner en cola, no se envía a nadie y aparece el mensaje «No se envió nada».",
+    "Si el aviso de WhatsApp aún no está aprobado por el proveedor, esos envíos quedan como Fallido; el correo no se afecta.",
+    "Bloqueos frecuentes al enviar: «Elige al menos un canal», «Elige al menos un destinatario principal», un destinatario sin datos de contacto para los canales elegidos, correo o celular no válido, más de 50 destinatarios, adjuntos que superan 20 MB por correo o más de 10 archivos cargados a la vez.",
+    "Si no tienes el permiso, verás mensajes como «Tu cargo no tiene permiso para gestionar casos jurídicos», «…para enviar comunicaciones» o «…para exportar». Si tu usuario no está ligado a un funcionario activo, no podrás guardar ni enviar.",
+    "Si el PDF no se puede generar, aparece un aviso para intentar de nuevo más tarde."
+  ],
+  "relacionados": [
+    "due",
+    "configuracion",
+    "notificaciones",
+    "contratos-arrendamiento",
+    "contract-owners",
+    "contract-non-renewal"
+  ]
+}

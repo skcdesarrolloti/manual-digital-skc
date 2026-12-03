@@ -1,0 +1,95 @@
+{
+  "titulo": "Revisión preventiva",
+  "icono": "pending_actions",
+  "ruta": "Menú › Métricas › Mantenimiento › Revisión preventiva",
+  "url": "?tab=metricas_preventivas",
+  "resumen": "Muestra si la empresa está cumpliendo la meta de revisiones preventivas, en qué paso se están frenando las pendientes y cuánto dinero dejan los daños encontrados cuando se cotizan y se aprueban.",
+  "quien": "Lo usan el coordinador de mantenimiento y gerencia. Necesitas la opción **Métricas › Revisión preventiva** en Permisos por cargo.",
+  "pantalla": [
+    {
+      "titulo": "Encabezado y botones",
+      "texto": "**Exportar Excel** descarga todas las tablas de la pantalla en un archivo que se abre con Excel. **Actualizar** vuelve a calcular."
+    },
+    {
+      "titulo": "Periodo",
+      "texto": "Botones **Mes actual**, **Por mes**, **Anual** y **Acumulado**. En Acumulado eliges **Desde** y **Hasta** y das clic en **Aplicar**. El cumplimiento se lee del mes en que termina el periodo. El periodo aplica a revisiones, daños, cotizaciones y casos creados; la situación actual no cambia con el periodo."
+    },
+    {
+      "titulo": "Lectura rápida",
+      "texto": "Frases con ícono verde, amarillo o rojo: el cumplimiento acumulado del año frente al mínimo, cuántas revisiones hay pendientes a la fecha, en qué paso hay más represadas, cuántas revisiones del periodo encontraron daños sin cotizar y la administración ganada y por ganar."
+    },
+    {
+      "titulo": "Cumplimiento",
+      "texto": "Dos tarjetas con las mismas cifras de Mis presupuestos y ejecuciones: el **acumulado del año** y el **mes**. Cada una muestra el porcentaje, la etiqueta **✓ Cumple**, **◷ Mes en curso** o **✕ No cumple**, una barra con la marca del **Mínimo 80%**, cuántas revisiones faltan para llegar, las cifras (Realizadas o A tiempo, Hechas tarde, Pendientes, Total a realizar) y el recuadro **Cómo se calcula**. La regla: cada contrato entregado debe tener una revisión preventiva al año."
+    },
+    {
+      "titulo": "Situación actual · dónde están las pendientes",
+      "texto": "**Pendientes a la fecha**: vencidas más las de este mes (indica también las que faltan antes de fin de año y las que no tienen caso). **Casos sin cita**: casos preventivos abiertos sin cita en el calendario. **Con cita sin realizar**: cita agendada que no se ha marcado como realizada. **Revisiones sin enviar**: informe hecho que falta enviar al destinatario. Cada tarjeta indica cuántos están vencidos."
+    },
+    {
+      "titulo": "Cumplimiento mes a mes",
+      "texto": "Tabla por mes con Total a realizar, A tiempo, Tarde, Pendientes y Cumplimiento (verde si alcanza el mínimo, rojo si no)."
+    },
+    {
+      "titulo": "Tarjetas del periodo",
+      "texto": "**Revisiones realizadas** (cuántas enviadas, cuántas sin enviar y en cuántos días se envían normalmente). **Con daños** y su porcentaje. **Daños con cotización** (y cuántas con daños siguen sin cotizar). **Administración ganada** de las cotizaciones aprobadas, sin IVA, con lo que falta por ganar."
+    },
+    {
+      "titulo": "De la revisión a la administración ganada",
+      "texto": "Embudo de cuatro pasos: Revisiones realizadas, Encontraron daños, Daños cotizados y Cotizaciones aprobadas. Permite ver en qué paso se pierde más. A su lado, la barra **Estado de las cotizaciones de preventivas**: Aprobadas, Esperando respuesta, Sin enviar y Desaprobadas."
+    },
+    {
+      "titulo": "Tablas finales",
+      "texto": "**Valores de las cotizaciones**: Total cotizado, Total aprobado, Administración ganada y Administración por ganar. **Revisiones por mes**: Revisiones, Enviadas y Con daños. **Por funcionario**: Revisiones, Con daños y Sin enviar de cada persona."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo saber si se está cumpliendo la meta",
+      "pasos": [
+        "Entra por **Métricas › Mantenimiento › Revisión preventiva**.",
+        "Mira la tarjeta de cumplimiento **Acumulado**: la etiqueta dice si cumple el mínimo de 80 %.",
+        "Lee debajo del porcentaje cuántas revisiones faltan para llegar al mínimo.",
+        "Revisa la tabla **Cumplimiento mes a mes** para ver en qué meses se quedó por debajo."
+      ],
+      "nota": "Un mes que aún no termina aparece como «Mes en curso»: todavía no incumple."
+    },
+    {
+      "titulo": "Cómo encontrar dónde se frenan las pendientes",
+      "pasos": [
+        "Ve a **Situación actual · dónde están las pendientes**.",
+        "Compara **Casos sin cita**, **Con cita sin realizar** y **Revisiones sin enviar**.",
+        "Atiende primero la tarjeta con más vencidos: agenda citas, marca las realizadas o envía los informes pendientes desde Preventivas pendientes."
+      ]
+    },
+    {
+      "titulo": "Cómo ver cuánto dejan los daños encontrados",
+      "pasos": [
+        "Elige el periodo (por ejemplo **Anual**).",
+        "Mira el embudo **De la revisión a la administración ganada**.",
+        "Si hay muchas revisiones con daños sin cotizar, ahí hay dinero por ganar.",
+        "Consulta la tabla **Valores de las cotizaciones** para ver lo ganado y lo que está por ganar."
+      ]
+    },
+    {
+      "titulo": "Cómo exportar la información",
+      "pasos": [
+        "Deja cargado el periodo que necesitas.",
+        "Da clic en **Exportar Excel**.",
+        "Abre el archivo descargado: trae cada tabla con su título."
+      ]
+    }
+  ],
+  "consejos": [
+    "En la vista del mes, una revisión cuenta en el mes en que vencía y solo suma si se hizo a tiempo; las hechas tarde suman en el acumulado.",
+    "Los contratos entregados este año no cuentan en el cumplimiento de preventivas.",
+    "La tabla **Por funcionario** ayuda a ver quién tiene informes sin enviar."
+  ],
+  "avisos": [
+    "Es una pantalla de consulta: no cambia revisiones ni envía avisos.",
+    "Si aparece «Reportes no entregó este cumplimiento.», las tarjetas de cumplimiento no se pueden mostrar, pero el resto del informe sí está actualizado.",
+    "Aviso «Carga las métricas antes de exportar.»: espera a que cargue la información antes de exportar.",
+    "Error «No se pudieron cargar las métricas.»: da clic en **Actualizar**."
+  ],
+  "relacionados": ["preventivas-pendientes", "formulario-revision-preventiva", "metricas-cotizaciones", "metricas-costo-beneficio", "mis-presupuestos", "due"]
+}

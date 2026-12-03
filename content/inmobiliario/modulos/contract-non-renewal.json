@@ -1,0 +1,92 @@
+{
+  "titulo": "Solicitudes de no prórroga de contrato",
+  "icono": "event_busy",
+  "ruta": "Menú › Actividades contractuales › Solicitudes de no prórroga de contrato",
+  "url": "?tab=contract_non_renewal",
+  "resumen": "Reúne los avisos en los que una de las partes informa que no quiere prorrogar el contrato cuando llegue su vencimiento. Funciona igual que las solicitudes de terminación: clasificas si llegó dentro o fuera de término, decides si se crea un caso de retención y respondes con un acta que se envía y cierra el caso.",
+  "quien": "La ve quien tenga marcada la pestaña Solicitudes de no prórroga en Permisos por cargo. Eliminar una solicitud y volver a poner en proceso una contestada dependen de permisos adicionales.",
+  "pantalla": [
+    {
+      "titulo": "Encabezado",
+      "texto": "Título, explicación corta y los botones **Ver contestadas** (alterna entre pendientes y respondidas) y **Actualizar**."
+    },
+    {
+      "titulo": "Tarjetas resumen",
+      "texto": "En pendientes: cuántas solicitudes esperan respuesta, cuántas están dentro y fuera de término y la acción **Responder y cerrar**. En contestadas: las solicitudes respondidas y la acción **Poner en proceso**."
+    },
+    {
+      "titulo": "Listado y filtros",
+      "texto": "El **Listado de casos** dice cuántos registros hay. **Filtrar** abre dos filtros: **Buscar caso** (por caso, contrato, inmueble o solicitante) y **Término** (Dentro de término, Fuera de término o Sin cálculo de término). **Exportar** descarga la lista visible para hoja de cálculo."
+    },
+    {
+      "titulo": "Tarjeta de cada solicitud",
+      "texto": "Muestra contrato, inmueble, dirección, solicitante, fecha de creación, estado del caso y la etiqueta de término con la fecha fin y la fecha **Límite**. Botones: **Ver caso**, el de responder y, según permisos, **Eliminar caso** o **Poner en proceso**."
+    },
+    {
+      "titulo": "Ventana Responder no prórroga",
+      "texto": "Tiene cuatro pasos: **1 Solicitud** (lo que se recibió), **2 Clasificación** (cálculo del término, clasificación, fecha fin y observaciones), **3 Retención** (crear o conservar el caso comercial) y **4 Notificar** (resumen y destinatarios). Se avanza con **Siguiente**, se vuelve con **Anterior** y se termina con **Responder y cerrar** en el último paso."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo responder una solicitud de no prórroga",
+      "pasos": [
+        "Ubica la solicitud en pendientes y ábrela para responder.",
+        "En **1 Solicitud**, lee la descripción y abre los adjuntos con **Ver**. Da clic en **Siguiente**.",
+        "En **2 Clasificación**, revisa la **Fecha fin del contrato** (corrígela si está mal), elige **Dentro de término** o **Fuera de término** y escribe las **Observaciones de la respuesta** si hacen falta. Da clic en **Siguiente**.",
+        "En **3 Retención**, deja marcada o desmarca **Crear caso y enviar segundo mensaje** y elige el consultor responsable. Da clic en **Siguiente**.",
+        "En **4 Notificar**, revisa el resumen y marca destinatarios y canales.",
+        "Da clic en **Responder y cerrar**."
+      ],
+      "nota": "Se genera el acta, se envían los avisos y el caso se cierra. Si el paso tiene algo pendiente, **Siguiente** no avanza y te dice qué falta."
+    },
+    {
+      "titulo": "Cómo saber si la solicitud está dentro de término",
+      "pasos": [
+        "Mira la etiqueta de término en la tarjeta o el cálculo en el paso 2.",
+        "La fecha límite es tres meses calendario antes de la fecha fin del contrato, contando ese día.",
+        "Si la solicitud se recibió antes o el día límite, el cálculo sugiere **Dentro de término**; si llegó después, **Fuera de término**.",
+        "Elige tú la clasificación definitiva: el cálculo es una guía."
+      ],
+      "nota": "Si aparece «Sin cálculo de término», falta la fecha de la solicitud o una fecha fin válida. Escribe la fecha fin correcta en el paso 2 para que se calcule."
+    },
+    {
+      "titulo": "Cómo manejar la retención",
+      "pasos": [
+        "En el paso **3 Retención**, revisa si ya hay un caso de retención para ese contrato.",
+        "Con una **Retención abierta**, se conserva y no se crea otra. Con **Ver caso #** la consultas y al cerrarla vuelves al mismo paso.",
+        "Si la retención anterior está cerrada o no existe, puedes crear una nueva y asignarla a un consultor de arriendo.",
+        "Si desmarcas la creación, solo se responde y se cierra la solicitud."
+      ]
+    },
+    {
+      "titulo": "Cómo elegir destinatarios y canales",
+      "pasos": [
+        "En **Notificar a**, revisa arrendatario, propietario y funcionarios internos.",
+        "Marca o desmarca **Correo** y **WhatsApp** en cada uno. Un canal sin dato válido queda apagado.",
+        "Para no avisar a nadie, marca **No notificar la respuesta**."
+      ],
+      "nota": "Los funcionarios internos se configuran en Configuración › Notificaciones internas › Contratos › Solicitudes de no prórroga de contrato."
+    },
+    {
+      "titulo": "Cómo reabrir o eliminar una solicitud",
+      "pasos": [
+        "Para reabrir: da clic en **Ver contestadas**, luego en **Poner en proceso** y confirma. Vuelve a pendientes con estado Nuevo y conserva las respuestas y actas anteriores.",
+        "Para eliminar: da clic en **Eliminar caso** y confirma con **Sí, eliminar caso y solicitud**. Es permanente; solo queda un registro de auditoría."
+      ]
+    }
+  ],
+  "consejos": [
+    "No prórroga y terminación se responden igual; la diferencia está en qué pidió el cliente y en a qué funcionarios internos se avisa.",
+    "Corrige la fecha fin en la misma ventana si ves que está mal: se guarda en el contrato al responder.",
+    "Aprovecha la retención: es la oportunidad para que un consultor le ofrezca al cliente otro inmueble."
+  ],
+  "avisos": [
+    "Al responder: correo y WhatsApp con acceso al acta a los destinatarios y canales marcados. El WhatsApp indica el contrato, el inmueble, el caso y si quedó dentro o fuera de término, con un botón para ver el acta.",
+    "Si respondes **Dentro de término**, la probabilidad de renovación del contrato pasa a 0 % en Contratos por terminar y queda en el historial.",
+    "Si creas la retención: avisos por correo y WhatsApp al consultor asignado y al solicitante, por separado de la respuesta.",
+    "Las observaciones quedan en el acta, en el correo, en el historial del caso y en el historial del inmueble.",
+    "El número de avisos «en cola» que ves al responder no confirma la entrega."
+  ],
+  "relacionados": ["contract-termination", "contracts-ending", "contratos-arrendamiento", "detalle-caso", "notificaciones"]
+}

@@ -1,0 +1,86 @@
+{
+  "titulo": "Cuentas de cobro",
+  "icono": "request_quote",
+  "ruta": "Menú › Reportes › Cuentas de cobro",
+  "url": "?tab=cuentas_cobro",
+  "resumen": "Lista las cuentas de cobro comerciales que crearon los funcionarios desde Mis reportes. Aquí se revisa el detalle de cada cuenta, se descarga en PDF o Excel y se marca como pagada, con lo que también quedan pagados todos sus reportes.",
+  "quien": "La usan gerencia y quien paga. El menú Reportes no viene activo por defecto: un administrador debe darte acceso a Reportes y a la sección Cuentas de cobro. Para marcar cuentas como pagadas necesitas además el permiso «Reportes comerciales: marcar reportes y cuentas de cobro como pagados»; sin él puedes consultar y descargar, pero no pagar.",
+  "pantalla": [
+    {
+      "titulo": "De dónde salen las cuentas",
+      "texto": "Cada funcionario selecciona sus reportes en Mis reportes y pulsa **Crear cuenta de cobro**. La cuenta aparece aquí en estado **Pendiente**. Cuando se marca como pagada pasa a **Pagada** y sus reportes pasan a Pagados."
+    },
+    {
+      "titulo": "Totales",
+      "texto": "Dos tarjetas arriba: **Pendiente de pago** (suma de las cuentas que faltan por pagar) y **Pagado** (suma de las cuentas ya pagadas). Junto al título verás cuántas cuentas hay en la lista."
+    },
+    {
+      "titulo": "Filtros",
+      "texto": "**N° cuenta**, **Funcionario**, **Desde**, **Hasta** y **Estado** (Pendiente o Pagada). Se aplican con **Filtrar** y se borran con el botón de la flecha circular (Limpiar filtros)."
+    },
+    {
+      "titulo": "Tabla de cuentas",
+      "texto": "Columnas: N° cuenta, Fecha, Funcionario, Período (rango de fechas que cubre la cuenta), Reportes (cantidad), Total, Estado y Acciones. El estado muestra **Pendiente** o **Pagada**, y además la etiqueta roja **Fuera de plazo** si el funcionario creó la cuenta después del día límite. Si tienes el permiso de pagos, las cuentas pendientes tienen una casilla para seleccionarlas."
+    },
+    {
+      "titulo": "Acciones de cada cuenta",
+      "texto": "**Ver** abre una ventana con el funcionario, el período, el total y la tabla de reportes incluidos (Consecutivo, Fecha, Tipo, Tarea, Inmueble, Valor y Observación). **PDF** descarga la cuenta de cobro con el membrete de la empresa. **Excel** descarga el detalle en una hoja de cálculo."
+    },
+    {
+      "titulo": "Barra de selección",
+      "texto": "Si tienes el permiso de pagos, sobre la tabla aparece una barra que dice cuántas cuentas llevas seleccionadas y el botón **Marcar cuentas como pagadas**. El botón se activa al seleccionar al menos una cuenta."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo revisar una cuenta de cobro",
+      "pasos": [
+        "Entra por el menú Reportes › Cuentas de cobro.",
+        "Busca la cuenta por su número o por el nombre del funcionario y pulsa **Filtrar**.",
+        "Pulsa **Ver** en la fila.",
+        "Revisa cada reporte de la cuenta y el total. Cierra la ventana con la X."
+      ]
+    },
+    {
+      "titulo": "Cómo descargar una cuenta en PDF o Excel",
+      "pasos": [
+        "Ubica la cuenta en la tabla.",
+        "Pulsa **PDF** para el documento con membrete, o **Excel** para el detalle en hoja de cálculo.",
+        "Espera a que termine el aviso «Generando PDF» o «Generando Excel»: el archivo se descarga solo."
+      ],
+      "nota": "Si aparece «No se pudo generar el archivo.», intenta de nuevo en unos minutos; si sigue fallando, avisa a un administrador."
+    },
+    {
+      "titulo": "Cómo marcar una o varias cuentas como pagadas",
+      "pasos": [
+        "Filtra por **Estado** › Pendiente para ver solo lo que falta por pagar.",
+        "Marca la casilla de cada cuenta que se pagó, o la casilla de arriba para marcarlas todas.",
+        "Pulsa **Marcar cuentas como pagadas**.",
+        "Lee la ventana «Pagar cuentas de cobro»: indica cuántas cuentas se pagarán, con todos sus reportes.",
+        "Pulsa **Marcar pagadas**.",
+        "El sistema confirma cuántas cuentas se pagaron y cuántos reportes se actualizaron. Las cuentas quedan en **Pagada**."
+      ],
+      "nota": "Marca la cuenta solo cuando el pago realmente se haya hecho: el funcionario la verá como Pagada en Mis reportes."
+    },
+    {
+      "titulo": "Cómo saber cuánto falta por pagar",
+      "pasos": [
+        "Limpia los filtros para ver todas las cuentas.",
+        "Mira la tarjeta **Pendiente de pago**.",
+        "Si quieres el dato de un período, usa **Desde** y **Hasta** y pulsa **Filtrar**."
+      ]
+    }
+  ],
+  "consejos": [
+    "Revisa primero las cuentas con la etiqueta **Fuera de plazo**: se crearon después del día límite de la semana.",
+    "Antes de pagar, abre la cuenta con **Ver** y confirma que los valores coinciden con el documento que te entregó el funcionario.",
+    "Pagar la cuenta completa desde aquí es más seguro que marcar reporte por reporte en el Consolidado."
+  ],
+  "avisos": [
+    "Después de creada, una cuenta de cobro no se puede modificar: no se le agregan ni quitan reportes ni se cambian sus valores.",
+    "Las cuentas ya pagadas no tienen casilla: no se pueden volver a pagar.",
+    "Aquí solo aparecen las cuentas de cobro comerciales, no las de otros paneles de la empresa.",
+    "El panel no envía la cuenta ni avisa por correo: el funcionario la descarga y la entrega, y ve el cambio de estado en Mis reportes."
+  ],
+  "relacionados": ["mis-reportes", "reportes-consolidado", "comisiones-arriendo", "reportes-avisos"]
+}

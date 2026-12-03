@@ -1,0 +1,103 @@
+{
+  "titulo": "Cotizaciones",
+  "icono": "request_quote",
+  "ruta": "Menú › Métricas › Mantenimiento › Cotizaciones",
+  "url": "?tab=metricas_cotizaciones",
+  "resumen": "Muestra cuántas cotizaciones de mantenimiento se crearon en el periodo, cuánto valen, cuántas faltan por enviar y cuánta administración ganó la empresa con las que fueron aprobadas. Incluye una pestaña para conciliar esas cifras con el auxiliar contable.",
+  "quien": "Lo usan el coordinador de mantenimiento, contabilidad y gerencia. Necesitas la opción **Métricas › Cotizaciones** en Permisos por cargo. Para corregir datos en la conciliación se necesitan además los permisos de responder cotizaciones (estado y fecha de respuesta) y de editar cotizaciones (fecha de creación, valor total y administración).",
+  "pantalla": [
+    {
+      "titulo": "Encabezado y botones",
+      "texto": "Indica la hora de los datos. **Actualizar** vuelve a consultar las cotizaciones. **Exportar mes a mes** solo aparece en la pestaña Cotizaciones cuando el periodo es **Anual** o **Acumulado**."
+    },
+    {
+      "titulo": "Pestañas",
+      "texto": "**Cotizaciones**: los indicadores. **Conciliar con el auxiliar contable**: la comparación con contabilidad."
+    },
+    {
+      "titulo": "Filtros de la pestaña Cotizaciones",
+      "texto": "**Periodo**: **Mes actual**, **Por mes**, **Anual** o **Acumulado** (con **Desde** y **Hasta**). **Categoría**: para ver solo un tipo de cotización."
+    },
+    {
+      "titulo": "Creadas en el periodo",
+      "texto": "Cuatro tarjetas que cuentan por la fecha de la cotización: **Cotizaciones creadas**, **Valor total** (suma del total de las cotizaciones), **Administración** (administración cotizada, sin IVA) y **Sin enviar** (en rojo si hay alguna, con su valor; en verde «Todas enviadas»)."
+    },
+    {
+      "titulo": "Aprobadas en el periodo · por fecha de respuesta",
+      "texto": "Tres tarjetas que cuentan por la fecha en que el cliente respondió: **Aprobadas**, **Valor total aprobado** y **Administración ganada** (la administración sin IVA de las aprobadas). Una cotización creada en un mes y aprobada en otro cuenta como creada en el primero y como ganada en el segundo."
+    },
+    {
+      "titulo": "Mes a mes (solo en Anual y Acumulado)",
+      "texto": "Gráfica de barras **Administración ganada mes a mes** y tabla **Mes a mes** con dos grupos: Creadas (Cantidad, Valor, Administración, Sin enviar) y Aprobadas (Cantidad, Valor, Administración ganada), con fila de Total. Al dar clic en un mes de la gráfica o de la tabla se abre ese mes."
+    },
+    {
+      "titulo": "Detalle del periodo",
+      "texto": "Tres vistas con su contador: **Creadas**, **Aprobadas** y **Sin enviar**, y un buscador por cotización, caso, contrato, inmueble o dirección. La tabla muestra Cotización, fecha (Creada o Respuesta), Caso, Contrato, Inmueble, Dirección, Destinatario, Categoría, Estado, **Valor total** y **Administración**, con fila de total y paginación (**Anterior** / **Siguiente**). El estado sale con colores: Aprobada, Desaprobada o pendiente; si no se ha enviado dice «Sin enviar». El botón **Ver caso** abre el caso de esa cotización."
+    },
+    {
+      "titulo": "Conciliar con el auxiliar contable · Por auxiliar contable",
+      "texto": "Subes el auxiliar de administración exportado de contabilidad (.xls o .xlsx) y das clic en **Conciliar**. Aparecen seis tarjetas: **Inmuebles en el auxiliar**, **Total auxiliar**, **Administración en el sistema**, **Cuadran**, **Por revisar** y **Aprobadas fuera del auxiliar**. Debajo, por cada número de inmueble, se muestran sus cotizaciones con el movimiento contable que les corresponde y el resultado (cuadra, hay diferencia, valor repetido o no está en el auxiliar). Filtros **Por revisar** y **Todos**, buscador y botón **Exportar conciliación**."
+    },
+    {
+      "titulo": "Conciliar con el auxiliar contable · Todas las cotizaciones",
+      "texto": "Lista de cotizaciones para corregir datos sin subir archivo. Filtros: **Mes**, **Por fecha de** (Creación o Respuesta de las aprobadas), **Contrato** e **Inmueble**; el botón **Todos los meses** quita el mes. Cada fila permite cambiar estado, fecha de creación, fecha de respuesta, valor total y administración, y guardar con **Guardar** (según tus permisos)."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo ver la administración ganada del mes",
+      "pasos": [
+        "Entra por **Métricas › Mantenimiento › Cotizaciones**. Abre en **Mes actual**.",
+        "Mira la sección **Aprobadas en … · por fecha de respuesta**.",
+        "Lee la tarjeta **Administración ganada**: es lo que ganó la empresa por las cotizaciones aprobadas en ese mes.",
+        "Si quieres ver cuáles fueron, baja al detalle y da clic en la vista **Aprobadas**."
+      ]
+    },
+    {
+      "titulo": "Cómo encontrar las cotizaciones que faltan por enviar",
+      "pasos": [
+        "Elige el periodo que quieres revisar.",
+        "Mira la tarjeta **Sin enviar**: si está en rojo, hay cotizaciones creadas que el cliente aún no ha recibido.",
+        "En el detalle da clic en la vista **Sin enviar**.",
+        "Da clic en **Ver caso** de cada una para abrir el caso y enviarla."
+      ]
+    },
+    {
+      "titulo": "Cómo comparar los meses del año y exportarlos",
+      "pasos": [
+        "En **Periodo** da clic en **Anual** y elige el año (o usa **Acumulado** con **Desde** y **Hasta**).",
+        "Revisa la gráfica **Administración ganada mes a mes** y la tabla **Mes a mes**.",
+        "Da clic en un mes para ver su detalle.",
+        "Vuelve a **Anual** y da clic en **Exportar mes a mes** para descargar la tabla y abrirla en Excel."
+      ]
+    },
+    {
+      "titulo": "Cómo conciliar con el auxiliar contable",
+      "pasos": [
+        "Abre la pestaña **Conciliar con el auxiliar contable**.",
+        "En **Por auxiliar contable** da clic en **Buscar archivo** y elige el auxiliar de administración en .xls o .xlsx (máximo 5 MB).",
+        "Da clic en **Conciliar**.",
+        "Compara las tarjetas **Total auxiliar** y **Administración en el sistema**.",
+        "Deja el filtro **Por revisar** y abre cada inmueble con diferencias.",
+        "Si el error está en el sistema y tienes permiso, corrige la fecha de respuesta, el valor total o la administración de la cotización y da clic en **Guardar**.",
+        "Revisa al final la lista de aprobadas cuyo inmueble no está en el auxiliar.",
+        "Da clic en **Exportar conciliación** si necesitas enviar el resultado."
+      ],
+      "nota": "Al cambiar la administración se recalcula su IVA y, si no cambias el total, el total se ajusta solo."
+    }
+  ],
+  "consejos": [
+    "«Creadas» y «Aprobadas» usan fechas distintas (fecha de la cotización y fecha de respuesta): no esperes que las cifras de un mismo mes correspondan a las mismas cotizaciones.",
+    "Si en una fecha de respuesta ves la nota «fecha del caso», esa fecha se tomó del caso porque la cotización no tenía una propia.",
+    "En la conciliación, una aprobada puede no aparecer en contabilidad porque no la han causado, porque tiene otro inmueble o porque su fecha de respuesta está fuera del periodo del auxiliar.",
+    "Usa el filtro **Categoría** para separar, por ejemplo, las cotizaciones de preventivas de las correctivas."
+  ],
+  "avisos": [
+    "La pestaña Cotizaciones es solo de consulta. En la conciliación, los cambios que guardes sí modifican la cotización y quedan registrados con tu usuario.",
+    "Error «Sube el auxiliar contable (.xls o .xlsx).» o «El auxiliar supera 5 MB.»: revisa el archivo.",
+    "Error «No tienes permiso para cambiar el estado o la fecha de respuesta.» o «No tienes permiso para editar cotizaciones.»: tu cargo no tiene esa acción.",
+    "Aviso «No hay cambios para guardar.»: no modificaste ningún campo de la fila.",
+    "Error «No se pudieron cargar las cotizaciones.»: da clic en **Actualizar**."
+  ],
+  "relacionados": ["cotizaciones-mantenimiento", "ordenes-mantenimiento", "metricas-costo-beneficio", "metricas-preventivas", "detalle-caso"]
+}

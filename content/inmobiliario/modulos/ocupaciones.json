@@ -1,0 +1,89 @@
+{
+  "titulo": "Ocupaciones",
+  "icono": "login",
+  "ruta": "Menú › Métricas › Contratos › Ocupaciones",
+  "url": "?tab=ocupaciones",
+  "resumen": "Muestra los contratos de arrendamiento nuevos, es decir, los inmuebles que se entregaron al arrendatario en el periodo que elijas. Sirve para saber cuántos inmuebles se arrendaron, con qué canon promedio y cuáles fueron, y para auditar cada contrato contra SIMI.",
+  "quien": "Gerencia, directores y coordinadores. Necesitas la opción **Métricas › Ocupaciones** en Permisos por cargo. El área de cartera puede ver la misma pantalla desde **Actividades de Cartera › Ocupaciones**, con su propio permiso.",
+  "pantalla": [
+    {
+      "titulo": "Encabezado y botones",
+      "texto": "Arriba dice **Ocupaciones** y explica qué se cuenta: contratos entregados al arrendatario según su fecha de entrega (o el inicio del contrato si no la tiene). A la derecha se indica la hora de los datos («Datos de las …»), el botón **Exportar Excel** y el botón **Actualizar**, que vuelve a consultar los contratos."
+    },
+    {
+      "titulo": "Tarjetas de indicadores",
+      "texto": "**Total ocupaciones**: cuántos contratos se entregaron en el periodo (dice «Histórico completo» si no eliges año). **Canon promedio**: promedio del canon de todos los inmuebles del periodo. **Vivienda** y **Comercio**: cuántos son de cada destinación y qué porcentaje del total representan. **Canon promedio vivienda** y **Canon promedio comercio**: el promedio de cada grupo."
+    },
+    {
+      "titulo": "Filtros",
+      "texto": "**Año** y **Mes** definen el periodo. **Funcionario**, **Tipo de inmueble** y **Destinación** acotan la lista. **Estado actual** es propio de esta pantalla: **Entregado**, **Por recibir** o **Recibido (ya salió)**. También puedes buscar por **Arrendatario** (nombre), **Inmueble** (código o dirección) y **Contrato** (número). **Limpiar filtros** los quita todos. Los filtros que tienes puestos aparecen como etiquetas: da clic en la x de una etiqueta para quitar solo ese filtro."
+    },
+    {
+      "titulo": "Detalle de ocupaciones",
+      "texto": "Tabla con un contrato por fila, del más reciente al más antiguo, 15 por página. Columnas: **Fecha entrega**, **Contrato**, **Inmueble**, **Dirección**, **Arrendatario**, **Tipo**, **Destinación**, **Funcionario**, **Duración** (meses), **Días de gracia**, **% Derechos** (derechos inmobiliarios), **% Admin.** (tasa de administración), **Canon**, **Administración**, **Total**, **Estado actual**, **Estado SIMI** y **Observaciones SIMI**. Si el contrato no tiene fecha de entrega, se muestra la fecha de inicio con la nota «inicio del contrato»."
+    },
+    {
+      "titulo": "Auditoría SIMI",
+      "texto": "Encima de la tabla hay un filtro (**Auditoría SIMI: todas**, **Correcto**, **Incorrecto**, **Sin auditar**) y el botón **Informe SIMI**, que descarga un Excel con contrato, inmueble, estado SIMI y observaciones. En cada fila, la etiqueta de **Estado SIMI** (Correcto en verde, Incorrecto en rojo o **Sin auditar**) es un botón que abre la ventana para auditar ese contrato."
+    },
+    {
+      "titulo": "Notas al pie",
+      "texto": "Si hay contratos sin fecha de entrega ni de inicio, una nota avisa cuántos no se cuentan y lista sus números para que se corrijan."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo ver las ocupaciones de un mes",
+      "pasos": [
+        "Entra por **Métricas › Ocupaciones**.",
+        "Elige el **Año** y luego el **Mes**.",
+        "Lee las tarjetas: total, canon promedio y reparto entre vivienda y comercio.",
+        "Baja a **Detalle de ocupaciones** para ver contrato por contrato.",
+        "Si quieres ver solo los de una persona, elige el **Funcionario**."
+      ],
+      "nota": "Sin año elegido, la pantalla muestra todo el histórico."
+    },
+    {
+      "titulo": "Cómo auditar un contrato contra SIMI",
+      "pasos": [
+        "En la tabla de detalle, da clic en la etiqueta de la columna **Estado SIMI** del contrato.",
+        "Se abre **Auditoría SIMI · contrato …** con el inmueble, la dirección y el arrendatario.",
+        "Marca **Correcto** o **Incorrecto**.",
+        "Si alguna condición no coincide con SIMI o con el contrato firmado, corrígela en **Condiciones del contrato** (canon, administración, duración, % derechos, % administración, días de gracia). Corrige solo lo que no coincide.",
+        "Escribe en **Observaciones** qué revisaste o qué se debe corregir en SIMI.",
+        "Da clic en **Guardar auditoría**."
+      ],
+      "nota": "Si no eliges Correcto o Incorrecto aparece «Selecciona Correcto o Incorrecto». Al guardar queda registrado en el historial del inmueble y del contrato, y cada corrección guarda el valor anterior."
+    },
+    {
+      "titulo": "Cómo exportar a Excel",
+      "pasos": [
+        "Aplica los filtros que necesites (periodo, funcionario, destinación, etc.).",
+        "Da clic en **Exportar Excel**.",
+        "Se descarga un archivo con todas las filas del detalle filtrado, incluidas fechas, días de gracia, canon, administración, total y estado SIMI.",
+        "Si solo necesitas el control de auditoría, usa **Informe SIMI**."
+      ]
+    },
+    {
+      "titulo": "Cómo interpretar la pantalla",
+      "pasos": [
+        "Compara **Total ocupaciones** de un mes con el de otros meses para ver si se está arrendando más o menos.",
+        "Mira el **Canon promedio** por vivienda y por comercio: si baja, se están arrendando inmuebles de menor valor.",
+        "Usa el filtro **Estado actual** en **Recibido (ya salió)** para ver cuántos contratos que entraron en ese periodo ya terminaron.",
+        "Filtra **Auditoría SIMI** en **Sin auditar** para saber qué contratos faltan por revisar."
+      ]
+    }
+  ],
+  "consejos": [
+    "Si un contrato no aparece, revisa la nota al pie: puede no tener fecha de entrega ni de inicio.",
+    "Usa las etiquetas de filtros aplicados para quitar un filtro sin borrar los demás.",
+    "Da clic en **Actualizar** si acabas de registrar un contrato y aún no lo ves."
+  ],
+  "avisos": [
+    "«Cargando contratos…» o «Actualizando contratos…» mientras se consultan los datos.",
+    "«No se pudieron cargar los contratos»: da clic en **Actualizar**; si sigue, recarga la página.",
+    "«No hay movimientos en este periodo»: no hubo entregas con esos filtros.",
+    "«Ningún contrato coincide con el filtro de auditoría SIMI»: cambia el filtro de auditoría."
+  ],
+  "relacionados": ["desocupaciones", "ocupaciones-vs-desocupaciones", "metricas-crecimiento", "cartera-ocupaciones", "contratos-arrendamiento", "historial-inmueble"]
+}

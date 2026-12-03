@@ -1,0 +1,185 @@
+{
+  "titulo": "Nuevo Caso",
+  "icono": "add_circle",
+  "ruta": "Barra superior › Nuevo Caso",
+  "url": "",
+  "resumen": "Es el formulario interno para que un funcionario registre un caso a nombre de la inmobiliaria. Te guía en cuatro pasos: encontrar el contrato o la copropiedad, describir y asignar el caso, adjuntar evidencias y elegir a quién avisar. Al guardar, el caso queda asignado a un responsable y se envían los avisos por correo y WhatsApp.",
+  "quien": "Cualquier funcionario activo cuyo cargo tenga habilitada alguna opción del grupo Métricas en los permisos. Sin ese permiso el formulario muestra «No tienes permiso para crear casos desde este panel.». El caso queda registrado como creado por ti (Funcionario, desde el Panel administrativo).",
+  "pantalla": [
+    {
+      "titulo": "Botón Nuevo Caso y ventana «Crear nuevo caso»",
+      "texto": "El botón **Nuevo Caso** está en la barra superior, visible desde cualquier pantalla. Abre la ventana **Crear nuevo caso** con el subtítulo «Vincula un contrato o una copropiedad y asigna la gestión a tu equipo.». La ventana no se cierra al dar clic por fuera ni con la tecla Escape: solo con la **X** de la esquina o con **Cancelar**, y en ambos casos primero guarda el borrador. Mientras carga verás «Cargando temas y funcionarios…»."
+    },
+    {
+      "titulo": "Barra del borrador",
+      "texto": "Arriba del formulario aparece el estado del autoguardado: «El borrador se guardará en este navegador durante 24 horas.», «Guardando borrador…» o «Borrador guardado en este navegador. Se puede recuperar durante 24 horas, incluidos los archivos.». A la derecha está el enlace **Descartar borrador**, que pide confirmar con **Sí, descartar** o **Conservar borrador**."
+    },
+    {
+      "titulo": "Paso 1 · Encuentra el contrato",
+      "texto": "Tiene la lista **Buscar por** con cinco opciones: **Contrato** (número del contrato), **Inmueble SIMI** (código o nombre del inmueble), **Propietario** (nombre o documento), **Arrendatario** (nombre o documento) y **Copropiedad** (nombre o NIT). Al lado están el cuadro de búsqueda y el botón **Buscar** (también sirve la tecla Enter). Debajo salen los resultados: cada contrato muestra número, inmueble SIMI, dirección, estado, propietario y arrendatario. Se muestran máximo 30 contratos o 15 copropiedades por búsqueda."
+    },
+    {
+      "titulo": "Recuadro azul de la selección",
+      "texto": "Al elegir un resultado aparece un recuadro azul con los datos cargados. Para un contrato: **Contrato**, **SIMI**, dirección, **Propietario** y **Arrendatario**. Para una copropiedad: nombre, NIT, dirección, administrador, correo y celular de su ficha (o el aviso «La ficha de la copropiedad no tiene correo ni celular registrados.»), más la lista **¿El caso es de un contrato?**, que viene en **No, caso general (sin contrato)** y permite elegir uno de los contratos vinculados a esa copropiedad."
+    },
+    {
+      "titulo": "Pregunta del asistente",
+      "texto": "Después de seleccionar aparece la pregunta **¿Quieres rellenar la información del caso con el asistente?** con dos botones: **Sí, usar el asistente** y **No, completar manualmente**. Hasta que respondas, los demás pasos y el botón **Crear caso** permanecen ocultos."
+    },
+    {
+      "titulo": "Asistente para preparar el caso (inteligencia artificial)",
+      "texto": "Solo aparece si elegiste **Sí, usar el asistente**. Tiene el cuadro **Contenido del correo o WhatsApp** (hasta 20.000 caracteres), los botones **Adjuntar captura** y **Pegar (Ctrl+V)** (máximo 4 capturas JPG, PNG o WebP, 5 MB cada una y 12 MB en total) y el botón **Analizar solicitud**. El resultado sale en **Propuesta para revisar** con **Título**, **Descripción**, **Tema**, **Departamento** y **Por revisar**, y los botones **Completar formulario** y **Deshacer autocompletado**. Si no está activo verás «El asistente está pendiente de activar. Puedes elegir completar el caso manualmente.»."
+    },
+    {
+      "titulo": "Paso 2 · Describe y asigna el caso",
+      "texto": "Campos obligatorios: **Título** (máximo 200 caracteres), **Descripción** (máximo 10.000), **Tema**, **Departamento** y **Asignar a**. Los departamentos son **Servicio al propietario**, **Servicio al arrendatario** y **Servicio a la copropiedad**. Los temas son los definidos en **Configuración › Temas de ayuda**; si no se han personalizado, son: Reparaciones necesarias, Reparaciones locativas, Mejoras utiles, Reparaciones voluntarias, Contable y tributaria, Certificaciones tributarias, Procesos juridicos, Solicitud contractual, Solicitud de servicios publicos, Otros servicios, Reparaciones antes de la entrega, Reparaciones antes del recibo y Servicio publico critico. **Asignar a** lista a los funcionarios activos de los cargos habilitados, con su cargo y la marca «Sin correo» cuando les falta. Debajo se indica por qué canales recibirá el aviso el responsable elegido (su correo y, si WhatsApp está activo, su celular)."
+    },
+    {
+      "titulo": "Paso 3 · Adjunta las evidencias",
+      "texto": "La lista **¿El caso tiene adjuntos?** es obligatoria: **No, continuar sin adjuntos** o **Sí, agregar imágenes o documentos**. Con Sí aparecen los botones **Adjuntar imagen**, **Pegar (Ctrl+V)** y **Adjuntar documento**. Límites: hasta 10 archivos, máximo 10 MB por archivo (el formulario muestra el límite exacto) y 25 MB en total. Imágenes JPG, PNG o WebP de máximo 16 megapíxeles; documentos solo en PDF. Las capturas pegadas se ven en miniatura con el botón **Quitar**, y debajo se lista cada archivo con su peso."
+    },
+    {
+      "titulo": "Paso 4 · Notifica a los interesados",
+      "texto": "Es opcional. Tiene tres casillas: **Propietario**, **Arrendatario** y **Copropiedad**. Ninguna viene marcada. A quien marques le llega correo y WhatsApp con el título, el tema, el contrato y el responsable; el correo incluye además la descripción. Los datos de contacto se toman del contrato y de la ficha de cada persona; no se pueden escribir correos ni teléfonos a mano. En un caso sin contrato solo queda habilitada **Copropiedad**."
+    },
+    {
+      "titulo": "Pie del formulario y confirmación",
+      "texto": "Abajo están los botones **Cancelar** y **Crear caso**, y la franja roja donde aparecen los errores. Al guardar, la ventana cambia a **Caso #… creado**, con cuántos correos y WhatsApp quedaron en cola, el recuadro **Detalle de los avisos de WhatsApp** (uno por destinatario) y el botón **Aceptar**, que cierra la ventana y abre el detalle del caso recién creado."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo crear un caso sobre un contrato",
+      "pasos": [
+        "Da clic en **Nuevo Caso** en la barra superior.",
+        "En **Buscar por** deja **Contrato**, escribe el número (mínimo 2 caracteres) y da clic en **Buscar**.",
+        "Da clic sobre el contrato correcto en la lista de resultados. Verifica en el recuadro azul la dirección, el propietario y el arrendatario.",
+        "Responde la pregunta del asistente con **No, completar manualmente**.",
+        "Escribe el **Título** y la **Descripción**, y elige el **Tema** y el **Departamento**.",
+        "En **Asignar a** elige al funcionario que va a gestionar el caso.",
+        "En **¿El caso tiene adjuntos?** elige **No, continuar sin adjuntos** o **Sí, agregar imágenes o documentos** y carga los archivos.",
+        "Si quieres avisar al cliente, marca **Propietario**, **Arrendatario** y/o **Copropiedad**.",
+        "Da clic en **Crear caso**. Espera el mensaje **Caso #… creado** y da clic en **Aceptar** para abrir el caso."
+      ],
+      "nota": "Si cambias el texto de búsqueda o el tipo de búsqueda después de seleccionar, se pierde la selección y debes elegir de nuevo el contrato y responder otra vez la pregunta del asistente."
+    },
+    {
+      "titulo": "Cómo encontrar el contrato si no sabes el número",
+      "pasos": [
+        "En **Buscar por** elige **Inmueble SIMI**, **Propietario** o **Arrendatario**.",
+        "Escribe el código o nombre del inmueble, o el nombre o el documento de la persona.",
+        "Da clic en **Buscar**.",
+        "Revisa los resultados: cada uno muestra contrato, SIMI, dirección, estado, propietario y arrendatario.",
+        "Da clic en el contrato correcto. Si salen 30 resultados y no lo ves, escribe un dato más preciso y busca de nuevo."
+      ],
+      "nota": "Al buscar por el documento de un propietario también aparecen los contratos donde esa persona figura como copropietaria. El recuadro del contrato solo muestra el propietario principal y el arrendatario."
+    },
+    {
+      "titulo": "Cómo crear un caso de una copropiedad (con o sin contrato)",
+      "pasos": [
+        "En **Buscar por** elige **Copropiedad**.",
+        "Escribe el nombre o el NIT sin dígito de verificación y da clic en **Buscar**.",
+        "Da clic en la copropiedad. Cada resultado indica su dirección, su administrador y cuántos contratos tiene vinculados.",
+        "En **¿El caso es de un contrato?** deja **No, caso general (sin contrato)** si el tema es del edificio o de zonas comunes, o elige el contrato si el caso es de un inmueble en particular.",
+        "Responde la pregunta del asistente y completa los pasos 2 y 3. El departamento se sugiere como **Servicio a la copropiedad**; puedes cambiarlo.",
+        "En el paso 4 marca **Copropiedad** si quieres avisarle. Propietario y arrendatario solo se pueden marcar si elegiste un contrato.",
+        "Da clic en **Crear caso**."
+      ],
+      "nota": "Un caso general sin contrato usa la dirección de la ficha de la copropiedad y no deja registro en el historial de ningún inmueble."
+    },
+    {
+      "titulo": "Cómo usar el asistente para llenar el caso",
+      "pasos": [
+        "Selecciona el contrato o la copropiedad y da clic en **Sí, usar el asistente**.",
+        "Pega en **Contenido del correo o WhatsApp** el mensaje del cliente, o agrega capturas con **Adjuntar captura** o **Pegar (Ctrl+V)**.",
+        "Da clic en **Analizar solicitud** y espera mientras dice «Analizando…».",
+        "Lee la **Propuesta para revisar**, en especial el apartado **Por revisar**.",
+        "Da clic en **Completar formulario**: se llenan el título, la descripción y, si coinciden con las opciones reales, el tema y el departamento.",
+        "Corrige lo necesario. Si no te sirve, da clic en **Deshacer autocompletado** para volver a lo que tenías.",
+        "Elige tú mismo el responsable, los adjuntos y los avisos, y da clic en **Crear caso**."
+      ],
+      "nota": "Al analizar, el texto y las capturas se envían a un servicio externo de inteligencia artificial, junto con el número de contrato, el SIMI y la dirección. Las capturas del asistente no se guardan como evidencias del caso: si quieres conservarlas, agrégalas en el paso 3."
+    },
+    {
+      "titulo": "Cómo adjuntar fotos, capturas y documentos",
+      "pasos": [
+        "En el paso 3 elige **Sí, agregar imágenes o documentos**.",
+        "Da clic en **Adjuntar imagen** para elegir fotos JPG, PNG o WebP de tu equipo.",
+        "Para una captura de pantalla, cópiala y presiona Ctrl+V dentro de la ventana, o da clic en **Pegar (Ctrl+V)**. Si el navegador pide permiso para leer el portapapeles, acéptalo.",
+        "Da clic en **Adjuntar documento** para elegir archivos PDF.",
+        "Revisa la lista de archivos y las miniaturas. Usa **Quitar** para retirar una captura pegada.",
+        "Continúa con el paso 4 y crea el caso."
+      ],
+      "nota": "Pegar una captura cambia la opción a Sí automáticamente. Si vuelves a elegir **No, continuar sin adjuntos**, se borran las capturas y los archivos seleccionados."
+    },
+    {
+      "titulo": "Cómo elegir a quién se avisa del caso",
+      "pasos": [
+        "En **Asignar a** elige al responsable: siempre recibe el correo de asignación y, si WhatsApp está activo, también un mensaje con el botón **Ver caso**.",
+        "Lee la línea de ayuda bajo **Asignar a**: muestra el correo y el celular a los que llegará el aviso, o advierte si falta alguno.",
+        "En el paso 4 marca **Propietario**, **Arrendatario** y/o **Copropiedad** solo si quieres que el cliente se entere de que se abrió el caso.",
+        "Crea el caso y revisa en la confirmación el **Detalle de los avisos de WhatsApp** para saber a quién se le encoló mensaje y a quién no."
+      ],
+      "nota": "Este formulario no tiene un campo para escribir correos adicionales. Las copias a otros funcionarios se definen en **Notificaciones internas › Gestión del caso › Crear caso desde el panel**."
+    },
+    {
+      "titulo": "Cómo crear un caso de recibo de inmueble",
+      "pasos": [
+        "Busca y selecciona el contrato (un recibo siempre necesita contrato).",
+        "En **Tema** elige el tema de recibo de inmuebles, si está disponible en tu lista de temas.",
+        "Verifica lo que se llenó solo: el título «Recibo de inmueble contrato #…», la descripción, el departamento **Servicio al arrendatario** y los adjuntos en **No**.",
+        "Revisa la **Fecha prevista de recibo**: viene de la fecha fin del contrato y la puedes ajustar. Si el contrato no tiene fecha fin, debes escribirla.",
+        "Elige el responsable en **Asignar a**.",
+        "En el paso 4 la casilla **Arrendatario** queda marcada; propietario y copropiedad no aplican. Desmárcala solo si no quieres avisarle al arrendatario.",
+        "Da clic en **Crear caso**."
+      ],
+      "nota": "El sistema genera el aviso previo de revisión antes de la desocupación del inmueble. Con WhatsApp activo, el arrendatario lo recibe con el PDF del aviso, y el responsable y los funcionarios configurados reciben el mensaje de caso asignado."
+    },
+    {
+      "titulo": "Cómo registrar un caso de servicio público crítico",
+      "pasos": [
+        "Selecciona el contrato del inmueble afectado.",
+        "En **Tema** elige **Servicio publico critico**. El departamento se sugiere como **Servicio al arrendatario**; puedes cambiarlo.",
+        "Describe el servicio afectado y lo que se debe gestionar.",
+        "Asigna el responsable, adjunta las evidencias y elige los avisos.",
+        "Da clic en **Crear caso**."
+      ],
+      "nota": "Normalmente estos casos se crean solos al guardar una revisión de servicios públicos con algún servicio en **Estado crítico**: ese caso nace con plazo de 72 horas desde el registro de la revisión, aparece en vencimientos en el grupo **Servicios críticos · 72 horas** y avisa al arrendatario y a los funcionarios configurados. Un caso creado a mano con este tema queda clasificado como crítico en la pestaña Servicios públicos."
+    },
+    {
+      "titulo": "Cómo retomar o descartar un borrador",
+      "pasos": [
+        "Si necesitas salir, da clic en **Cancelar** o en la **X**: el borrador se guarda antes de cerrar.",
+        "Vuelve a dar clic en **Nuevo Caso**. Verás «Borrador recuperado, incluidos los archivos. Revisa los datos antes de crear el caso.».",
+        "Si aparece «Borrador recuperado. Selecciona nuevamente el contrato o la copropiedad para continuar.», busca y elige de nuevo el contrato.",
+        "Para empezar de cero, da clic en **Descartar borrador** y confirma con **Sí, descartar**."
+      ],
+      "nota": "El borrador vive solo en ese navegador y en ese equipo, dura 24 horas y es individual por funcionario. Al crear el caso se borra solo."
+    }
+  ],
+  "consejos": [
+    "Verifica siempre la dirección y los nombres del recuadro azul antes de continuar: es la forma de confirmar que elegiste el contrato correcto.",
+    "Escribe un título corto y claro; es lo que el cliente y el responsable leen primero en el correo y en WhatsApp.",
+    "Trata la propuesta del asistente como un borrador: léela completa antes de guardar.",
+    "Si el responsable aparece con «Sin correo», pide que actualicen su ficha o elige a otro funcionario.",
+    "También puedes abrir este formulario desde la ficha de un contrato en Contratos de arrendamiento: llega con ese contrato ya buscado.",
+    "Si das doble clic en **Crear caso** o se cae la conexión, no se duplica: el sistema reconoce el mismo envío y devuelve el caso ya creado."
+  ],
+  "avisos": [
+    "Al responsable le llega el correo «Nuevo caso asignado» con título, tema, departamento, responsable, contrato, inmueble SIMI, dirección, quién lo creó, la descripción y el número de adjuntos. Los funcionarios configurados como copia reciben el mismo aviso.",
+    "A cada interesado marcado le llega el correo «Caso registrado» y un WhatsApp con el botón **Ver caso**, que abre una consulta del caso válida por 30 días.",
+    "Si WhatsApp aún no está activo verás «WhatsApp pendiente de activar en la configuración interna del sistema.» y solo se envían correos.",
+    "Los contadores de la confirmación indican mensajes puestos en cola, no entregas confirmadas. Si dos personas comparten celular se envía un solo mensaje a ese número, y quien no tiene celular válido aparece como «sin WhatsApp».",
+    "En el historial del inmueble queda la anotación «Caso creado desde el panel. Asignado a …» con tu nombre.",
+    "Búsqueda: «Escribe al menos 2 caracteres para buscar.», «No se encontraron contratos. Revisa el dato o cambia el tipo de búsqueda.», «No se encontraron copropiedades. Revisa el nombre o el NIT (sin dígito de verificación).»",
+    "Selección: «Busca y selecciona un contrato o una copropiedad antes de crear el caso.», «Elige si quieres usar el asistente o completar el caso manualmente.», «El contrato seleccionado no pertenece a esa copropiedad.»",
+    "Datos del caso: «Completa el título (máximo 200 caracteres) y la descripción (máximo 10.000).», «Selecciona un tema y un departamento válidos.»",
+    "Responsable: «Selecciona un responsable activo de los cargos habilitados en Configuración.», «El responsable no tiene un correo válido. Actualiza su ficha antes de asignarlo.», «El responsable necesita un celular válido para recibir WhatsApp. Actualiza su ficha.»",
+    "Interesados: «Actualiza el correo y celular de Propietario en el contrato o su ficha antes de notificarle.» (igual para Arrendatario y Copropiedad) y «Sin contrato solo se puede avisar a la copropiedad.»",
+    "Adjuntos: «Revisa los adjuntos: agrega al menos uno si elegiste Sí, máximo 10 archivos y respeta los límites de tamaño.», «Usa imágenes JPG, PNG o WebP de máximo 16 megapíxeles.», «Los documentos deben estar en formato PDF.», «Carga máximo 10 adjuntos y 25 MB en total.», «Pega imágenes en formato JPG, PNG o WebP.»",
+    "Asistente: «Pega el contenido del mensaje o agrega una captura.», «Usa máximo 4 capturas JPG, PNG o WebP, 5 MB por captura y 12 MB en total.», «Se alcanzó el límite de análisis. Espera unos minutos o completa el caso manualmente.» (6 análisis cada 5 minutos por funcionario) y «Espera a que termine el análisis antes de crear el caso.»",
+    "Recibo: «El recibo de inmuebles necesita un contrato. Elige uno de los contratos de la copropiedad.», «Este contrato ya tiene el caso de recibo #… para esa fecha de recibo.», «El arrendatario necesita un correo válido para recibir el aviso previo de revisión antes de la desocupación.», «La fecha prevista de recibo no es válida.»",
+    "Si falla el envío de algún aviso al guardar, el caso no se crea y verás, por ejemplo, «No se pudieron encolar todos los correos. El caso no se guardó; intenta nuevamente.». Corrige y vuelve a dar clic en **Crear caso**."
+  ],
+  "relacionados": ["detalle-caso", "abiertos", "mis-tickets", "contratos-arrendamiento", "servicios-publicos-pendientes", "formulario-revision-servicios-publicos", "contracts-ending", "configuracion", "notificaciones"]
+}

@@ -1,0 +1,182 @@
+{
+  "titulo": "Gestiones de Cobro",
+  "icono": "payments",
+  "ruta": "Menú › Actividades de Cartera › Gestiones de Cobro",
+  "url": "?tab=gestiones_cobro",
+  "resumen": "Es el centro de trabajo de cartera. Aquí se actualizan los saldos de los arrendatarios subiendo el auxiliar contable 1380, se ve quién debe, quién está al día y quién pagó, y se registra cada gestión de cobro. Desde el mismo lugar se envían recordatorios de pago, cartas prejurídicas y avisos previos de siniestro, y queda el historial de todo.",
+  "quien": "El área de cartera y quien tenga el permiso de la pestaña **Gestiones de Cobro**. Hay permisos aparte para importar la cartera (subir el auxiliar) y para registrar gestiones; si tu cargo no los tiene, el sistema lo avisa al intentar la acción.",
+  "pantalla": [
+    {
+      "titulo": "Encabezado «Control de cartera y gestiones de cobro»",
+      "texto": "Cuatro cifras rápidas: **Cuentas visibles**, **Con deuda**, **Cartera pendiente** (valor total que se debe) y **Corte 1380** (la fecha del último auxiliar cargado, o «Sin auxiliar cargado»)."
+    },
+    {
+      "titulo": "Pestañas internas",
+      "texto": "**Cartera principal** (operación diaria), **Todos los contratos** (auditoría completa), **Informe gerencial** (resumen para dirección), **Historial** (trazabilidad completa) y **Cola de notificaciones** (envíos de cartera)."
+    },
+    {
+      "titulo": "Guía de acciones y «Actualizar con auxiliar 1380»",
+      "texto": "En **Cartera principal** hay cuatro pasos explicados (Hacer gestión, Preparar carta prejurídica, Notificar siniestro, Marcar/Quitar siniestro) y el recuadro **Fuente de saldos** para subir el archivo: muestra la leyenda **Positivo: con deuda**, **0: al día**, **Negativo: saldo a favor**, el dato del **Último cargue** (archivo, corte, fecha y quién lo subió), el campo **Archivo .xls o .xlsx** y el botón **Procesar cartera**."
+    },
+    {
+      "titulo": "Cartera actual: filtros",
+      "texto": "**Buscar** (arrendatario, documento, contrato o inmueble), **Estado de saldo** (Todos, Con deuda, Al día, Saldo a favor, Contrato sin dato, Cuenta sin contrato), **Etapa** (Todas, Cobro normal, Prejurídico, Siniestro) y **Movimiento** (Todos o **Pagaron en el último cargue**). Botones **Filtrar** y **Limpiar**."
+    },
+    {
+      "titulo": "Cartera actual: tabla",
+      "texto": "Columnas **Estado** (etiqueta de color: rojo con deuda, verde al día, azul saldo a favor, amarillo cuenta sin contrato, gris sin dato), **Arrendatario** (nombre y documento), **Contrato**, **Inmueble** (código y dirección), **Saldo actual**, **Variación** (cuánto cambió frente al cargue anterior), **Etapa**, **Última acción** (qué se hizo y cuándo) y **Acciones**. La casilla de la izquierda sirve para seleccionar varios."
+    },
+    {
+      "titulo": "Acciones de cada fila",
+      "texto": "**Hacer gestión**, **Trazabilidad**, **Anexar saldo**, **Notificar pago** y, cuando hay deuda, **Preparar prejurídico**, **Notificar siniestro** y **Marcar siniestro**. Si el contrato ya está en una etapa especial aparecen **Quitar siniestro** o **Quitar prejurídico**. Si la cuenta no se pudo vincular a un contrato verás «Cruce pendiente» y no hay acciones; si no hay deuda verás «Sin saldo para escalar»."
+    },
+    {
+      "titulo": "Acciones en lote",
+      "texto": "Barra encima de la tabla que cuenta los seleccionados. Botones **Usar todos los filtrados**, **Volver a selección visible**, **Quitar selección**, **Hacer gestión**, **Notificar pago**, **Prejurídico**, **Notificar siniestro** y **Marcar siniestro**."
+    },
+    {
+      "titulo": "Todos los contratos",
+      "texto": "Lista todos los contratos de arrendamiento activos, tengan o no saldo en el último auxiliar. Filtros **Buscar contrato** (arrendatario, documento, contrato, inmueble, celular o propietario), **Estado de saldo** (incluye **Sin dato 1380**) y **Etapa**; botones **Filtrar contratos**, **Limpiar** y **Seleccionar desde Excel**. La columna **Saldo 1380** dice **Sin cruce** cuando el contrato no apareció en el auxiliar."
+    },
+    {
+      "titulo": "Informe gerencial",
+      "texto": "Tarjetas con botón para ver el detalle: **Cartera pendiente**, **Contratos no al día**, **Contratos al día**, **Saldo a favor**, **Pagaron en el último cargue**, **Sin cruce**, **Aviso prejurídico**, **Aviso siniestro** y **Siniestrados**. Además: **Resumen del corte** (lectura en frases), **Calidad y exposición** (indicadores de control), **Etapas de cobro** (cobro normal, prejurídico y siniestro, con porcentaje) y **Gestiones por concepto**. Botón **Imprimir / guardar PDF**."
+    },
+    {
+      "titulo": "Historial y Cola de notificaciones",
+      "texto": "**Historial**: todas las gestiones con **Fecha**, **Contrato**, **Inmueble**, **Arrendatario**, **Concepto**, **Realizado por**, **Observación** y **Mensajes**; se filtra por fechas, concepto, contrato, inmueble y arrendatario. **Cola de notificaciones**: los correos, WhatsApp y SMS que salieron desde este módulo, con contadores **Total**, **Pendientes**, **Procesando**, **Enviadas** y **Fallidas**, filtros por fecha, estado, canal, destinatario y búsqueda, y el botón **Ver mensaje**."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo cargar el auxiliar contable 1380",
+      "pasos": [
+        "Exporta el auxiliar 1380 desde el sistema contable en formato .xls o .xlsx, completo y sin modificarlo.",
+        "Entra por **Menú › Actividades de Cartera › Gestiones de Cobro** y quédate en **Cartera principal**.",
+        "En **Actualizar con auxiliar 1380**, da clic en **Archivo .xls o .xlsx** y elige el archivo.",
+        "Da clic en **Procesar cartera** y espera el mensaje «Procesando saldos y cruzando contratos…».",
+        "Al terminar verás «Auxiliar procesado. La cartera y los pagos detectados quedaron actualizados».",
+        "Revisa el dato **Último cargue** y el **Corte 1380** del encabezado para confirmar que quedó el archivo correcto."
+      ],
+      "nota": "Cada cargue reemplaza la foto vigente de la cartera y conserva el historial. Si subes de nuevo el mismo archivo, el sistema lo detecta y avisa «Este auxiliar ya había sido procesado. La cartera no se duplicó»."
+    },
+    {
+      "titulo": "Cómo leer los saldos después del cargue",
+      "pasos": [
+        "Ten presente la regla: el sistema toma el saldo final de cada inmueble y documento (NIT o cédula) del auxiliar. Los subtotales y el total general del archivo no se usan.",
+        "Saldo **positivo** = **Con deuda**: el arrendatario debe ese valor.",
+        "Saldo en **0** = **Al día**.",
+        "Saldo **negativo** = **Saldo a favor**: pagó de más o tiene un anticipo.",
+        "Después, el sistema cruza cada cuenta con los contratos activos. Las que encuentra quedan vinculadas y se pueden gestionar.",
+        "Las que no encuentra quedan por revisar: **Cuenta sin contrato** (está en el auxiliar pero no hay contrato activo que coincida) o **Contrato sin dato** (hay contrato activo pero no apareció en el auxiliar).",
+        "Para ver quién pagó, en **Movimiento** elige **Pagaron en el último cargue** y da clic en **Filtrar**: son las cuentas que dejaron de tener saldo positivo frente al cargue anterior."
+      ],
+      "nota": "La columna **Variación** muestra cuánto subió o bajó el saldo frente al cargue anterior. Las cuentas por revisar aparecen sumadas en la tarjeta **Sin cruce** del Informe gerencial."
+    },
+    {
+      "titulo": "Cómo filtrar y encontrar un contrato",
+      "pasos": [
+        "En **Cartera principal**, escribe en **Buscar** el nombre o documento del arrendatario, el número de contrato o el inmueble.",
+        "Si quieres, elige un **Estado de saldo** y una **Etapa**.",
+        "Da clic en **Filtrar**. El contador a la derecha dice cuántos registros hay.",
+        "Usa la paginación de abajo para pasar de página.",
+        "Si el contrato no aparece porque no tiene saldo en el auxiliar, búscalo en la pestaña **Todos los contratos**.",
+        "Da clic en **Limpiar** para quitar los filtros."
+      ]
+    },
+    {
+      "titulo": "Cómo registrar una gestión de cobro",
+      "pasos": [
+        "En la fila del contrato da clic en **Hacer gestión**. Se abre **Registrar gestión de cobro**.",
+        "Elige el **Concepto**: **Canon**, **Administración** o **Servicios públicos**.",
+        "En **Observación** escribe qué pasó: a quién contactaste, qué se acordó y cuál es el siguiente paso. Es obligatoria y queda en el historial.",
+        "En **Notificar al guardar** deja marcados los canales por los que quieres avisar al arrendatario (**WhatsApp**, **Email**, **SMS**) o desmárcalos todos si solo quieres dejar la nota.",
+        "Revisa la **Vista previa del mensaje**.",
+        "En **Codeudores** marca quiénes también deben recibir el mensaje.",
+        "Da clic en **Guardar gestión**."
+      ],
+      "nota": "Registrar una gestión no cambia la etapa de cobro. Si no eliges ningún canal verás «Sin canales seleccionados: solo se registrará la gestión, no se enviará mensaje»."
+    },
+    {
+      "titulo": "Cómo dejar un compromiso de pago y recordar la fecha de pago",
+      "pasos": [
+        "Para dejar constancia de un compromiso, usa **Hacer gestión** y escribe en la **Observación** la fecha y el valor acordados (por ejemplo: «Se comprometió a pagar el 30/08 y enviar el soporte por WhatsApp»).",
+        "Para enviar un recordatorio de la fecha de pago, da clic en **Notificar pago** en la fila.",
+        "Escribe el **Día de pago** (un número entre 1 y 31).",
+        "Elige los canales y revisa la vista previa del mensaje.",
+        "Confirma. Queda registrada una gestión de concepto Canon con la «Notificación de fecha de pago» y el mensaje entra a la cola de envío."
+      ],
+      "nota": "El panel no tiene un campo aparte para compromisos: el compromiso queda escrito en la observación y se consulta en **Historial** o en **Trazabilidad**."
+    },
+    {
+      "titulo": "Cómo preparar y enviar una carta prejurídica",
+      "pasos": [
+        "En un contrato **Con deuda**, da clic en **Preparar prejurídico**.",
+        "Se abre la **Vista previa** de la carta en PDF. Revisa nombres, contrato, inmueble, saldo y destinatarios.",
+        "Si solo estabas mirando, da clic en **Cerrar**: la vista previa no cambia nada ni envía mensajes.",
+        "Para dejarla lista sin enviarla, da clic en **Descargar y registrar**: descarga el PDF y pasa el contrato a etapa **Prejurídico**.",
+        "Para enviarla, da clic en **Enviar y registrar**: además encola el correo para el arrendatario."
+      ],
+      "nota": "También queda un reporte en el historial del inmueble. Si el arrendatario no tiene un correo válido, la carta se genera y se registra, pero el sistema avisa que no pudo encolarla. Para devolver el contrato a cobro normal usa **Quitar prejurídico**."
+    },
+    {
+      "titulo": "Cómo avisar y marcar un siniestro",
+      "pasos": [
+        "Para enviar el aviso previo, da clic en **Notificar siniestro**. Verás la vista previa del mensaje.",
+        "Confirma. El aviso se encola por WhatsApp y email. Esto **no** cambia la etapa del contrato.",
+        "Cuando el contrato efectivamente se reporta a la aseguradora, da clic en **Marcar siniestro**.",
+        "Escribe el motivo y confirma en la ventana **Marcar contrato como siniestro**.",
+        "El contrato pasa a etapa **Siniestro**, se guarda un reporte en el historial del inmueble y se avisa al funcionario configurado.",
+        "Si fue un error o se normalizó, da clic en **Quitar siniestro**, indica por qué y confirma: vuelve a **Cobro normal** y el cambio queda en la trazabilidad."
+      ]
+    },
+    {
+      "titulo": "Cómo hacer la misma acción a varios contratos (en lote)",
+      "pasos": [
+        "Filtra la lista para dejar solo los contratos que te interesan.",
+        "Marca las casillas de las filas, o la casilla del encabezado para marcar todas las visibles.",
+        "Si quieres incluir todas las páginas del filtro, da clic en **Usar todos los filtrados**.",
+        "Da clic en la acción: **Hacer gestión**, **Notificar pago**, **Prejurídico**, **Notificar siniestro** o **Marcar siniestro**.",
+        "Completa lo que pida (la misma observación o el mismo día de pago para todos) y confirma.",
+        "Lee el resultado: indica cuántos se procesaron y cuáles no eran elegibles."
+      ],
+      "nota": "En **Todos los contratos** puedes usar **Seleccionar desde Excel**: sube un listado con cédula/NIT o código de inmueble (por ejemplo, el de facturación) y el sistema selecciona esos contratos. Te dice cuántas filas cruzaron y cuáles quedaron sin contrato activo. Con **Quitar lista** vuelves a la vista normal."
+    },
+    {
+      "titulo": "Cómo ver la trazabilidad, el historial y los mensajes enviados",
+      "pasos": [
+        "En la fila del contrato da clic en **Trazabilidad** para ver, en orden, los movimientos de cartera, las gestiones y los reportes del inmueble.",
+        "Para ver las gestiones de todos los contratos, abre la pestaña **Historial**, filtra por fechas, **Concepto**, **Contrato**, **Inmueble SIMI** o **Arrendatario** y da clic en **Filtrar historial**.",
+        "En la columna **Mensajes** de una gestión, da clic en el botón para ver los envíos que generó.",
+        "Para revisar si un mensaje salió, abre **Cola de notificaciones**, filtra por **Estado** (Pendiente, Procesando, Enviada, Fallida, Cancelada), **Canal** o **Destinatario** y da clic en **Consultar cola**.",
+        "Da clic en **Ver mensaje** para verlo tal como lo recibe el destinatario. Usa **Actualizar cola** para refrescar."
+      ]
+    },
+    {
+      "titulo": "Cómo sacar el informe para gerencia",
+      "pasos": [
+        "Abre la pestaña **Informe gerencial**.",
+        "Revisa las tarjetas y el **Resumen del corte**.",
+        "Da clic en el botón de una tarjeta (por ejemplo **Ver contratos** o **Ver pagos**) para abrir la lista de contratos de ese grupo. Dentro puedes buscar por nombre, contrato, inmueble o saldo.",
+        "Da clic en **Imprimir / guardar PDF** y, en la ventana de impresión, elige la impresora o guardar como PDF."
+      ]
+    }
+  ],
+  "consejos": [
+    "Carga el auxiliar con regularidad: así el sistema detecta los pagos solo y la lista de deuda se mantiene real.",
+    "Antes de escalar a prejurídico o siniestro, revisa la **Trazabilidad** del contrato para ver qué gestiones ya se hicieron.",
+    "Escribe observaciones completas: quién atendió, qué dijo, qué se comprometió y cuándo. Otra persona debe poder entenderla sin preguntarte.",
+    "**Anexar saldo** sirve para anexar o corregir un saldo a mano (ajustes o pruebas) y pide el motivo; el siguiente cargue del auxiliar vuelve a poner el saldo contable.",
+    "El botón **Limpiar pruebas 1380** borra los cargues y la foto actual de cartera (no toca contratos, gestiones históricas ni notificaciones) y pide escribir una palabra de confirmación. No lo uses en la operación normal."
+  ],
+  "avisos": [
+    "Al guardar una gestión con canales marcados, el arrendatario y los codeudores elegidos reciben el mensaje por WhatsApp, correo y/o SMS.",
+    "**Notificar pago** envía el recordatorio del día de pago por los canales elegidos.",
+    "**Enviar y registrar** la carta prejurídica envía un correo al arrendatario con la carta en PDF.",
+    "**Notificar siniestro** envía el aviso previo por WhatsApp y email; **Marcar siniestro** avisa al funcionario configurado y deja reporte en el historial del inmueble.",
+    "Todos los envíos se pueden consultar en **Cola de notificaciones**, con su estado y número de intentos.",
+    "Mensajes comunes: «Selecciona el auxiliar 1380», «Tu cargo no tiene permiso para importar la cartera», «Selecciona al menos un canal», «Indica un día de pago entre 1 y 31», «No hay contratos elegibles en los resultados filtrados para esta acción» y «Este registro no tiene arrendatario y contrato vinculados para notificar».",
+    "Las acciones en lote tienen un máximo de registros por operación; si el filtro es muy grande, el sistema pide refinarlo."
+  ],
+  "relacionados": ["auditoria-canon-aseguradoras", "notificaciones", "historial-inmueble", "contratos-arrendamiento", "casos-juridicos", "herramienta-mora"]
+}

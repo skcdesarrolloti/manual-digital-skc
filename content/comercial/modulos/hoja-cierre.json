@@ -1,0 +1,148 @@
+{
+  "titulo": "Hoja de cierre (abrir y crear)",
+  "icono": "handshake",
+  "ruta": "Mandatos o Mis mandatos › Crear hoja de cierre / Hoja de cierre #N · Ventana de la tarea › Gestión operativa › Hoja de cierre · Hojas de cierre › Abrir hoja",
+  "url": "",
+  "resumen": "La hoja de cierre resume el negocio de arriendo antes de la firma: condiciones, propietarios, arrendatario, codeudores y una lista de chequeo de documentos. Se crea desde el contrato de mandato y debe quedar **Aprobada** para poder enviar el mandato a firma digital. Desde este panel la abres o la creas con un clic; la hoja en sí pertenece al panel inmobiliario y se muestra dentro de una ventana, sin volver a iniciar sesión.",
+  "quien": "Consultores comerciales con el permiso “Mandatos: abrir y crear la hoja de cierre” (para abrirla desde el mandato o la tarea) o con la vista “Hojas de cierre” (para abrirla desde el listado). Lo que puedes hacer dentro de la hoja —añadirla, editarla, hacer la revisión de servicios, aprobarla o no, y desistir el negocio— depende de los permisos de tu cargo en el panel inmobiliario.",
+  "pantalla": [
+    {
+      "titulo": "Qué se hace en este panel y qué en el panel inmobiliario",
+      "texto": "**En el Dashboard Comercial**: encuentras el mandato o la hoja, das clic en el botón que la crea o la abre, ves su estado en el mandato, en la tarea y en el listado Hojas de cierre, y envías el mandato a firma cuando la hoja queda aprobada. **En el panel inmobiliario** (que se abre dentro de la ventana): se llena y se guarda la hoja, se hace la revisión de servicios públicos, se aprueba o no se aprueba, se edita, se desiste el negocio y se imprime. Los permisos, la lista de chequeo con sus documentos obligatorios y los avisos de la hoja son los del panel inmobiliario."
+    },
+    {
+      "titulo": "Dónde está el botón de la hoja",
+      "texto": "1) En **Mandatos** y **Mis mandatos**, en las acciones de cada mandato: **Crear hoja de cierre** si aún no tiene, o **Hoja de cierre #N** si ya tiene (se pinta resaltado mientras la hoja no esté aprobada). 2) En la ventana **Contrato de mandato** de la tarea, en la tarjeta de cada mandato. 3) En la ventana de la tarea, en Gestión operativa: el botón **Hoja de cierre** (o **Hoja de cierre #N** con su estado al lado) aparece cuando la tarea ya tiene contrato de mandato. 4) En el listado **Hojas de cierre** o **Mis cierres**, con **Abrir hoja**, **Editar**, **Imprimir** y **Desistir**."
+    },
+    {
+      "titulo": "Ventana de la hoja",
+      "texto": "Se abre sobre la pantalla con el título (por ejemplo “Crear hoja de cierre · Mandato #M” o “Hoja de cierre #N · Mandato #M”), el mensaje “Abriendo la hoja de cierre…” mientras carga, el botón **Abrir en otra pestaña** y la X para cerrar. Si el mandato no tiene hoja (o la última se desistió) se abre el formulario para crearla; si ya tiene, se abre la hoja para verla."
+    },
+    {
+      "titulo": "Formulario de la hoja · Paso 1: Datos del negocio",
+      "texto": "Los datos vienen precargados del mandato y se pueden ajustar: **Condiciones del negocio** (canon, administración, IVA, meses, comisión e incremento; lo que cambies aquí pasa también al mandato), servicios, propiedad horizontal y copropiedad, horarios, parqueadero y depósito; **Propietarios** (un bloque por cada uno, con sus porcentajes de participación, que deben sumar 100); **Arrendatario**; mascotas, vehículos y personas que ocuparán el inmueble; **Codeudores** (un bloque por cada uno); y acuerdos y referido PPH. La gestión es siempre Arriendo."
+    },
+    {
+      "titulo": "Sección Arrendatario",
+      "texto": "Tiene un buscador que encuentra al arrendatario por nombre, documento o celular: al elegirlo se llenan sus datos. Si no existe, **Crear arrendatario** abre una ventana para registrarlo. Si el documento ya está registrado, el sistema no crea otro y ofrece **Usar este arrendatario**. El arrendatario nuevo recibe un correo de bienvenida."
+    },
+    {
+      "titulo": "Formulario de la hoja · Paso 2: Lista de chequeo",
+      "texto": "Es la lista de requisitos y documentos del negocio. En cada ítem eliges su estado y puedes escribir una observación y adjuntar el documento con **Adjuntar**. El sistema sugiere el estado de algunos ítems con los datos del mandato y lo que escribiste en el paso 1, y te dice de dónde sale cada sugerencia (“Sugerido: …”); lo que tú eliges no se cambia."
+    },
+    {
+      "titulo": "La hoja como documento",
+      "texto": "Una hoja ya creada se muestra como documento: membrete, resumen del negocio, datos del estudio y de la entrega, las secciones de la hoja, los copropietarios, la revisión de servicios con sus fechas, la lista de chequeo con los archivos de cada ítem y el bloque final con quién la elaboró, quién la verificó y quién la autorizó. Desde ahí, según los permisos del cargo en el panel inmobiliario, se hace la revisión de servicios, se responde con **Aprobar** o **No aprobar**, se edita, se imprime y se usa **Desistir negocio**."
+    },
+    {
+      "titulo": "Estados de la hoja",
+      "texto": "**En verificación de servicios**: recién creada; falta la revisión de servicios públicos antes de la ocupación. **Esperando respuesta**: ya tiene la revisión; falta aprobarla o no. **No aprobada**: se respondió sin aprobar, con observación obligatoria. **Aprobada**: lista; el mandato se puede enviar a firma. **Realizada**: el negocio ya tiene contrato de arrendamiento (para la firma cuenta como aprobada). **Desistida**: el negocio se desistió."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo crear la hoja de cierre desde el mandato",
+      "pasos": [
+        "Entra a Actividades comerciales › Mi portafolio › Mis mandatos (o Registros › Mandatos) y ubica el mandato.",
+        "Da clic en **Crear hoja de cierre**.",
+        "Espera a que cargue el formulario en la ventana.",
+        "En el paso 1 revisa las condiciones del negocio y los propietarios, elige o crea el arrendatario y completa codeudores, ocupantes y acuerdos.",
+        "En el paso 2 marca el estado de cada ítem de la lista de chequeo y adjunta los documentos que se pidan.",
+        "Guarda la hoja.",
+        "Cierra la ventana: el mandato ahora muestra **Hoja de cierre #N** con su estado."
+      ],
+      "nota": "La hoja nace en estado **En verificación de servicios**. Solo se puede crear si el mandato existe; por eso el orden es primero el contrato de mandato y luego la hoja."
+    },
+    {
+      "titulo": "Cómo crear o abrir la hoja desde la tarea",
+      "pasos": [
+        "Abre la tarea del cliente que ya tiene contrato de mandato.",
+        "En Gestión operativa, da clic en **Hoja de cierre** (si ya existe, el botón dice **Hoja de cierre #N** y muestra su estado).",
+        "Trabaja la hoja en la ventana y ciérrala.",
+        "La tarea se actualiza sola con el estado nuevo de la hoja."
+      ],
+      "nota": "También puedes entrar por **Contrato de mandato** en la misma tarea y usar el botón de la hoja en la tarjeta del mandato."
+    },
+    {
+      "titulo": "Cómo elegir o crear el arrendatario",
+      "pasos": [
+        "En la sección **Arrendatario** del formulario, escribe el nombre, el documento o el celular en el buscador.",
+        "Da clic en el resultado correcto: se llenan sus datos.",
+        "Si no aparece, da clic en **Crear arrendatario**, llena sus datos y guarda.",
+        "Si el sistema avisa que el documento ya está registrado, da clic en **Usar este arrendatario**."
+      ],
+      "nota": "Si corriges datos del arrendatario en la hoja, al guardar también se actualiza su ficha."
+    },
+    {
+      "titulo": "Cómo retomar una hoja que dejaste a medias",
+      "pasos": [
+        "Vuelve a abrir la hoja desde el mismo mandato y en el mismo navegador.",
+        "Verás un aviso para recuperar el borrador o descartarlo.",
+        "Elige recuperarlo para seguir donde ibas."
+      ],
+      "nota": "El borrador se guarda solo mientras escribes, pero queda únicamente en ese navegador (no pasa a otro equipo) y se borra al guardar la hoja o a los 7 días."
+    },
+    {
+      "titulo": "Cómo seguir el avance de la hoja hasta que quede aprobada",
+      "pasos": [
+        "Recién creada, la hoja queda **En verificación de servicios**: las personas encargadas reciben el aviso para hacer la revisión de servicios públicos.",
+        "Cuando registran la revisión, pasa a **Esperando respuesta** y se avisa a quienes deben aprobarla.",
+        "Cuando la responden, queda **Aprobada** o **No aprobada**, y a ti te llega el aviso con la respuesta.",
+        "Consulta el estado en cualquier momento en el mandato, en la tarea o en Mis cierres."
+      ],
+      "nota": "La revisión de servicios y la aprobación las hace quien tenga esos permisos en el panel inmobiliario; por defecto, aprobar es de cargos administradores."
+    },
+    {
+      "titulo": "Cómo corregir una hoja no aprobada",
+      "pasos": [
+        "Abre la hoja y lee la observación de la respuesta.",
+        "Edita la hoja (desde Hojas de cierre con **Editar**, o desde la misma hoja), corrige y guarda.",
+        "La hoja vuelve a **Esperando respuesta** para que la aprueben de nuevo."
+      ],
+      "nota": "Editar una hoja ya **Aprobada** también la devuelve a Esperando respuesta: el formulario lo advierte antes de guardar. Mientras tanto, el mandato deja de estar listo para firma."
+    },
+    {
+      "titulo": "Cómo enviar el mandato a firma cuando la hoja está aprobada",
+      "pasos": [
+        "Verifica en Mandatos que el mandato diga **Listo para enviar a firma**.",
+        "Da clic en **Enviar a firma** y confirma con **Sí, enviar**."
+      ],
+      "nota": "Si la hoja no está aprobada, el sistema muestra “Todavía no se puede enviar a firma” con lo que falta. El envío a firma se explica en el módulo “Contrato de mandato (crear, revisar y firmar)”."
+    },
+    {
+      "titulo": "Cómo desistir el negocio",
+      "pasos": [
+        "Abre la hoja (o da clic en **Desistir** en el listado Hojas de cierre).",
+        "Da clic en **Desistir negocio**.",
+        "Elige el motivo, escribe una observación si hace falta y marca la casilla de confirmación.",
+        "Guarda: la hoja queda **Desistida**."
+      ],
+      "nota": "Desistir también marca como desistido el contrato pendiente del negocio, deja el inmueble en borrador, actualiza el estudio de aseguradora y cierra el caso de entrega. Se puede hacer mientras la hoja está En verificación de servicios, Esperando respuesta, No aprobada o Aprobada. Si después el negocio se retoma, el botón del mandato vuelve a decir **Crear hoja de cierre**."
+    },
+    {
+      "titulo": "Cómo imprimir la hoja",
+      "pasos": [
+        "En Hojas de cierre o Mis cierres, da clic en **Imprimir** en la fila de la hoja.",
+        "Confirma en la ventana de impresión del navegador."
+      ],
+      "nota": "La hoja se imprime sin botones ni formularios, con su membrete."
+    }
+  ],
+  "consejos": [
+    "Crea la hoja de cierre apenas tengas el mandato: la revisión de servicios y la aprobación toman tiempo y sin ellas no hay firma.",
+    "Ten a la mano los documentos del arrendatario y de los codeudores antes de empezar: la lista de chequeo los pide.",
+    "Si la ventana te queda pequeña, usa **Abrir en otra pestaña** para trabajar la hoja a pantalla completa.",
+    "Evita editar una hoja ya aprobada si no es necesario: tendrás que esperar una nueva aprobación."
+  ],
+  "avisos": [
+    "Al crear la hoja: reciben aviso las personas configuradas en el panel inmobiliario para “Hoja de cierre creada”, cada una con su enlace para hacer la revisión de servicios, y te llega copia a ti.",
+    "Al registrar la revisión de servicios: el propietario y los copropietarios reciben el resultado, y se avisa a las personas configuradas para “Hoja de cierre por responder”.",
+    "Al responder la hoja: se avisa a las personas configuradas para “Hoja de cierre respondida” y a quien hizo la hoja.",
+    "Al desistir desde la hoja: se avisa a las personas configuradas para “Negocio desistido” y a quien hizo la hoja.",
+    "Estos avisos salen por correo y por WhatsApp a quien tenga esos datos.",
+    "“Tu cargo no tiene permiso para abrir la hoja de cierre de este mandato.”: pide a un administrador el permiso de mandatos para abrir y crear la hoja de cierre.",
+    "Si dentro de la ventana no ves un botón (editar, aprobar, desistir), tu cargo no tiene ese permiso en el panel inmobiliario o el estado de la hoja ya no lo admite.",
+    "Si la ventana pide iniciar sesión, entra una vez con tu mismo usuario y continúa."
+  ],
+  "relacionados": ["cierres", "mandato", "mandatos", "estudio-aseguradora", "estudios", "detalle-tarea", "ficha-inmueble"]
+}

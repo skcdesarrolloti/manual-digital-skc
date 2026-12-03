@@ -1,0 +1,138 @@
+{
+  "titulo": "Precaptaciones (listado del equipo)",
+  "icono": "list_alt",
+  "ruta": "Actividades comerciales › Registros › Precaptaciones",
+  "url": "?tab=precaptacion&subtab=listado",
+  "resumen": "Es el control completo de las precaptaciones de todo el equipo. Sirve para hacer seguimiento a las llamadas de cada funcionario, depurar registros duplicados o sin información, reasignar responsables, cerrar o reabrir registros y crear la tarea cuando la oportunidad lo merece.",
+  "quien": "Solo aparece en el menú para los cargos que ven las precaptaciones de todo el equipo (coordinación y administración). Quien solo ve lo suyo usa Mi portafolio › Mis precaptaciones. Las acciones de administrar el proceso, marcar duplicadas y normalizar datos son de administradores.",
+  "pantalla": [
+    {
+      "titulo": "Encabezado",
+      "texto": "Título Precaptaciones con el total, la frase «Las oportunidades de captación de todo el equipo…» y el botón **↓ Exportar CSV**. Los administradores ven además **Normalizar promocionado por** y **Normalizar competencia**, con el número de registros por corregir."
+    },
+    {
+      "titulo": "Tarjetas de resumen",
+      "texto": "**Total precaptaciones**, **Sin información / Pendientes** (por depurar, con su porcentaje del listado), **Duplicadas identificadas** y **Conversión a tarea** (efectividad y cuántas tienen tarea). Se recalculan con los filtros."
+    },
+    {
+      "titulo": "Pestañas por estado",
+      "texto": "**Todos**, **Por llamar**, **No contestó**, **Contactado**, **En seguimiento**, **Pendiente de crear tarea**, **Cerrada** y **Convertida a tarea**, cada una con su conteo. El desplegable **¿Qué significa cada estado?** lo explica en pantalla."
+    },
+    {
+      "titulo": "Filtros principales",
+      "texto": "**Buscar** (contacto, dirección, barrio, referencia o tarea), **Estado del contacto**, **Agenda de llamadas** (programadas, vencidas, de hoy, por vencer en 24 horas), **Tipo de inmueble**, **Barrio** y **Funcionario**."
+    },
+    {
+      "titulo": "Más filtros",
+      "texto": "Con **Más filtros** se abren: fechas Desde / Hasta, **Celular**, **Tarea** (número), **Contactado?**, **¿Merece tarea?**, **¿Tiene tarea?**, **Ruta**, **Categoría** y, propios de este listado, **Promocionado por**, **Competencia**, **Origen**, **Razón** y **Tuvo seguimiento?**. Botones **Filtrar**, **Limpiar filtros** y el contador de filtros activos."
+    },
+    {
+      "titulo": "Tabla",
+      "texto": "Igual a la de Mis precaptaciones, con una columna más: **Funcionario** (quién la tiene). Columnas: Acciones, Evidencia, Fechas (Registro y Última respuesta), Funcionario, Barrio, Tipo de inmueble, Categoría, Contacto / Resultado, Razón / Detalle y Tarea. Puedes elegir 10, 25, 50 o 100 filas por página."
+    },
+    {
+      "titulo": "Botones de cada fila",
+      "texto": "**Detalles**, **Editar** (si no está cerrada ni tiene tarea), **Crear tarea** (si está pendiente de crear tarea) y, para administradores, **Duplicada** y **Sin información**."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Revisar el trabajo de un funcionario",
+      "pasos": [
+        "En el filtro **Funcionario** elige a la persona.",
+        "Pulsa **Filtrar**. Las tarjetas y las pestañas muestran solo sus números.",
+        "Usa **Agenda de llamadas** › «Llamadas vencidas» para ver lo que tiene atrasado."
+      ]
+    },
+    {
+      "titulo": "Registrar un resultado o crear la tarea",
+      "pasos": [
+        "Funciona igual que en Mis precaptaciones: pulsa **Editar**, elige el tipo de gestión, el resultado del contacto y si merece tarea, y guarda con **Guardar respuesta**.",
+        "Si marcas que merece tarea, se abre **Crear tarea comercial**; complétala y pulsa **Crear tarea comercial**."
+      ],
+      "nota": "El paso a paso completo está en el módulo Mis precaptaciones."
+    },
+    {
+      "titulo": "Reasignar el responsable de las llamadas",
+      "pasos": [
+        "Pulsa **Detalles** en la fila.",
+        "Baja a la sección **Administrar proceso**.",
+        "En **Responsable de llamadas** elige al nuevo funcionario.",
+        "Escribe el **Motivo de asignación** (obligatorio).",
+        "Pulsa **Asignar responsable**. Verás «Proceso actualizado» y el cambio queda en el historial de gestiones."
+      ],
+      "nota": "Solo se puede asignar a un funcionario activo cuyo cargo tenga acceso a Precaptación y permiso para editar resultados. La sección no aparece si la precaptación ya tiene tarea."
+    },
+    {
+      "titulo": "Cerrar un registro manualmente",
+      "pasos": [
+        "Abre **Detalles** y ve a **Administrar proceso**.",
+        "Escribe el **Motivo obligatorio**.",
+        "Pulsa **Cerrar registro**. Queda en estado Cerrada con ese motivo."
+      ]
+    },
+    {
+      "titulo": "Reabrir un registro cerrado",
+      "pasos": [
+        "Filtra por la pestaña **Cerrada** y abre **Detalles**.",
+        "En **Administrar proceso** escribe el motivo.",
+        "Pulsa **Reabrir e iniciar nuevo ciclo**."
+      ],
+      "nota": "Al reabrir, la precaptación vuelve a «Por llamar», empieza un ciclo nuevo y los contadores de llamadas e intentos sin respuesta arrancan en cero. El historial anterior se conserva."
+    },
+    {
+      "titulo": "Marcar una precaptación como duplicada",
+      "pasos": [
+        "En la fila pulsa **Duplicada**.",
+        "Confirma en la ventana «Marcar duplicada» con **Sí, marcar duplicada**.",
+        "El registro queda cerrado con la razón Duplicada y suma en la tarjeta «Duplicadas identificadas»."
+      ]
+    },
+    {
+      "titulo": "Marcar una precaptación sin información",
+      "pasos": [
+        "En la fila pulsa **Sin información**.",
+        "Confirma con **Sí, marcar sin información**: el sistema te pide confirmar que faltan los datos necesarios para continuar.",
+        "El registro queda cerrado con esa razón."
+      ]
+    },
+    {
+      "titulo": "Ver el historial de gestión de un registro",
+      "pasos": [
+        "Pulsa **Detalles**.",
+        "Revisa en **Gestión comercial** el captador del registro, el responsable de llamadas, las llamadas registradas, los intentos sin respuesta (de 3), el motivo de cierre y el estado de la tarea.",
+        "En **Historial de gestiones** verás cada movimiento: llamadas, actualizaciones de datos, asignaciones, cierres y reaperturas, con fecha, ciclo, funcionario, resultado y próxima llamada."
+      ]
+    },
+    {
+      "titulo": "Normalizar «promocionado por» y «competencia»",
+      "pasos": [
+        "Si el botón **Normalizar promocionado por** o **Normalizar competencia** muestra registros pendientes, púlsalo.",
+        "Confirma la acción. El sistema unifica la forma en que quedaron escritos esos datos en registros antiguos para que los filtros funcionen bien."
+      ],
+      "nota": "Es una corrección masiva solo para administradores; el botón se desactiva cuando no hay nada por corregir."
+    },
+    {
+      "titulo": "Exportar el listado del equipo",
+      "pasos": [
+        "Aplica los filtros (por ejemplo un funcionario y un rango de fechas).",
+        "Pulsa **↓ Exportar CSV**. Se descarga el archivo con las precaptaciones filtradas."
+      ]
+    }
+  ],
+  "consejos": [
+    "La pestaña «Pendiente de crear tarea» muestra oportunidades ya aprobadas que nadie ha convertido: revísala a diario.",
+    "Antes de marcar Duplicada, busca por celular con **Más filtros** para confirmar que el otro registro existe.",
+    "El desglose por responsable de los pendientes también está en el aviso de precaptaciones de Inicio.",
+    "Escribe motivos claros al asignar, cerrar o reabrir: quedan en el historial para siempre."
+  ],
+  "avisos": [
+    "Una precaptación se cierra sola al tercer intento seguido sin respuesta, con el motivo «Sin contacto: 3 intentos agotados».",
+    "Una precaptación con tarea ya no se administra aquí: aparece «Gestiona el registro desde su tarea vinculada».",
+    "«Solo puedes reabrir un registro cerrado» e «Indica el motivo de la acción» son los mensajes al administrar el proceso sin cumplir esas condiciones.",
+    "«No tienes permiso para exportar el panel administrativo» aparece si tu cargo no ve el equipo.",
+    "Cada precaptación nueva avisa por correo a las personas marcadas en Configuración › Notificaciones internas.",
+    "En Inicio, quien ve todo el equipo encuentra el total global: Por llamar, Sin respuesta, Llamadas vencidas y Tareas por crear."
+  ],
+  "relacionados": ["precaptacion-mias", "precaptacion-registrar", "detalle-tarea", "abiertos", "inicio", "configuracion"]
+}
