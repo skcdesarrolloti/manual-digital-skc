@@ -24,7 +24,7 @@
     },
     {
       "titulo": "Columna Acción o Detalle",
-      "texto": "En **Por cobrar**, con el permiso, cada fila tiene el botón **Ya pagado**; si la comisión no se puede cobrar verás el motivo: «El inmueble no tiene captador asignado.» o «El contrato no tiene canon.». En **Cobrados** el detalle dice en qué va el reporte: **Sin exportar**, **En cuenta de cobro** o **Pagado**. En **Ya pagados** dice quién lo marcó y su nota, o qué reporte anterior ya lo pagó."
+      "texto": "En **Por cobrar**, con el permiso, cada fila tiene el botón **Ya pagado** (también las que no se pueden cobrar). Sin el permiso, las filas que no se pueden cobrar muestran el motivo: «El inmueble no tiene captador asignado.» o «El contrato no tiene canon.». En **Cobrados** el detalle dice en qué va el reporte: **Sin exportar**, **En cuenta de cobro** o **Pagado**. En **Ya pagados** dice quién lo marcó y su nota, o qué reporte anterior ya lo pagó."
     },
     {
       "titulo": "Formulario Marcar inmuebles con la comisión ya pagada",
@@ -82,6 +82,28 @@
         "Mira la columna Reporte (número del reporte) y la columna Detalle: **Sin exportar**, **En cuenta de cobro** o **Pagado**.",
         "Para pagarla, busca ese reporte en el Consolidado o su cuenta en Cuentas de cobro."
       ]
+    }
+  ],
+  "preguntas": [
+    {
+      "pregunta": "¿Cómo se calcula la comisión?",
+      "respuesta": "Es el porcentaje que indica el recuadro de la pantalla (hoy, 2 %) sobre el canon más la administración del contrato. Si el contrato no tiene el canon escrito, se usan el precio de arriendo y la administración publicados en el inmueble."
+    },
+    {
+      "pregunta": "Un inmueble se arrendó y no aparece en la lista, ¿por qué?",
+      "respuesta": "Solo aparecen los contratos en estado Entregado, Por recibir o Recibido, entregados desde la fecha que indica el recuadro, y que sean el primer arriendo del inmueble (sin contratos anteriores que no estén desistidos). Si el inmueble ya tenía un reporte anterior de arriendo o entrega, o fue marcado como ya pagado, aparece en **Ya pagados**."
+    },
+    {
+      "pregunta": "¿Puedo marcar como ya pagado un inmueble que el captador ya cobró?",
+      "respuesta": "Puedes ponerle la marca, pero no cambia nada: si el captador ya creó su reporte, el inmueble sigue en **Cobrados** y su pago se hace por el camino normal (Consolidado o Cuentas de cobro)."
+    },
+    {
+      "pregunta": "Al quitar una marca sale «Ese inmueble no estaba marcado.», ¿qué pasó?",
+      "respuesta": "Otra persona ya le quitó la marca o el código no está en la lista. Recarga la página para ver la lista actualizada."
+    },
+    {
+      "pregunta": "¿Desde aquí se le paga la comisión al captador?",
+      "respuesta": "No. El captador la cobra en Mis reportes › **Arriendos por cobrar**, eso crea un reporte que entra en su cuenta de cobro y se paga en Cuentas de cobro o en el Consolidado. Aquí solo controlas y marcas los inmuebles que ya se pagaron por fuera."
     }
   ],
   "consejos": [

@@ -146,6 +146,32 @@
       "nota": "La eliminación queda registrada en el historial del caso. Solo se puede eliminar desde el caso, no desde el listado."
     }
   ],
+  "preguntas": [
+    {
+      "pregunta": "Me sale \"No tienes permiso para gestionar la revisión antes de la ocupación de este caso.\" ¿Por qué?",
+      "respuesta": "Tu cargo sí puede hacer revisiones, pero no tiene acceso a ese caso: con solo **Mis casos** únicamente trabajas los casos asignados a ti. Pide que te asignen el caso o que activen para tu cargo la pestaña de casos de entrega o Casos abiertos. Si el mensaje es \"No tienes permiso para gestionar revisiones antes de la ocupación.\", lo que falta es el permiso **Gestionar revisión antes de la ocupación (casos de entrega)**."
+    },
+    {
+      "pregunta": "No me deja guardar. ¿Qué me falta?",
+      "respuesta": "El mensaje te dice qué completar. Los más comunes: \"Pega el enlace del registro fotográfico (carpeta de Drive).\", \"Indica la fecha de toma de linderos.\", \"Indica la cantidad de pisos del inmueble (1 a 10).\", \"Completa el tipo, la cantidad y el número de parqueadero.\" e \"Indica la cantidad de depósitos.\". Vuelve con **Anterior** al paso correspondiente, complétalo y guarda otra vez."
+    },
+    {
+      "pregunta": "En el paso Espacios falta la ficha de una habitación o un baño. ¿Cómo la agrego?",
+      "respuesta": "Las fichas de habitaciones y baños salen de las cantidades por piso que escribiste en el paso **Inmueble**. Regresa a ese paso, corrige cuántas habitaciones o baños tiene cada piso y vuelve a Espacios. Para garaje, patio u otro espacio que no aparezca, usa el botón **Agregar …** de ese espacio en el piso que corresponde."
+    },
+    {
+      "pregunta": "Se me cerró el navegador a mitad de la revisión. ¿Perdí lo que llevaba?",
+      "respuesta": "No, si vuelves en el mismo equipo y navegador. Abre otra vez el formulario del caso y, en el aviso \"Hay un borrador sin guardar\", da clic en **Recuperar**. Desde otro computador o celular el borrador no aparece."
+    },
+    {
+      "pregunta": "¿El propietario o el arrendatario reciben esta revisión?",
+      "respuesta": "No se les envía nada automáticamente: los correos al guardar o editar son solo para funcionarios. Si un cliente la necesita, usa **Copiar vínculo** y envíale el enlace; lo abre sin usuario y tiene vigencia de unos seis meses."
+    },
+    {
+      "pregunta": "Guardé con un dato errado. ¿Cómo lo corrijo?",
+      "respuesta": "Abre la revisión desde el caso o desde el listado y da clic en **Editar**. Corrige y da clic en **Actualizar revisión**. Editar no cambia el estado del caso, pero sí vuelve a actualizar el contrato y la ficha del inmueble con los datos nuevos, y avisa a los funcionarios configurados para \"Revisión antes de la ocupación editada\"."
+    }
+  ],
   "consejos": [
     "Sube primero las fotos a Drive y ten a la mano las últimas facturas de servicios: así llenas el formulario de corrido.",
     "En inmuebles de varios pisos, reparte bien las habitaciones y los baños por piso en el primer paso: de eso depende cuántas fichas aparecen en el paso Espacios.",

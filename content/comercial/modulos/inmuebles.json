@@ -1,22 +1,22 @@
 {
   "titulo": "Inmuebles",
   "icono": "domain",
-  "ruta": "Menú › Inmuebles › Inmuebles públicos, Pendientes por publicar, Negocio desistido, Solicitudes del propietario, Inmuebles no públicos, Inmuebles destacados, Solicitudes por destacar o Mis inmuebles (también en Actividades comerciales › Mi portafolio › Mis inmuebles)",
+  "ruta": "Menú › Inmuebles › Inmuebles públicos, Pendientes por publicar, Negocio desistido, Solicitudes del propietario, Inmuebles no públicos, Todos los inmuebles, Inmuebles destacados, Solicitudes por destacar o Mis inmuebles (también en Actividades comerciales › Mi portafolio › Mis inmuebles)",
   "url": "?tab=inmuebles",
   "resumen": "Es el inventario de inmuebles de la inmobiliaria, repartido en vistas según su estado: los que están publicados, los que faltan por publicar, los que ya no se promocionan, los destacados en portales y los tuyos. Desde cada tarjeta abres la ficha, copias el texto para WhatsApp, editas, publicas, actualizas, despublicas, transfieres o cambias el estado del inmueble.",
-  "quien": "Lo usa quien tiene la vista Inmuebles. Cada vista del menú se habilita por cargo, y cada botón de la tarjeta (editar, publicar, actualizar, despublicar, cambiar estado, historial, transferir, destacados) tiene su propio permiso. Si tu cargo solo ve lo suyo, los botones de acción salen únicamente en los inmuebles que tienes asignados. Si te falta algo, pide a un administrador que te lo active en Configurar permisos.",
+  "quien": "Lo usa quien tiene la vista Inmuebles. Cada vista del menú se habilita por cargo, y cada botón de la tarjeta (editar, publicar, actualizar, despublicar, cambiar estado, historial, transferir, destacados) tiene su propio permiso. Si tu cargo solo ve lo suyo, los botones de acción salen únicamente en los inmuebles que tienes asignados. La vista **Todos los inmuebles** (todo el inventario) solo la tienen los administradores y los cargos con el alcance de Inmuebles «Todo el equipo: destacados, negocio desistido y Todos los inmuebles». Si te falta algo, pide a un administrador que te lo active en Configuración › Permisos del panel.",
   "pantalla": [
     {
       "titulo": "Las vistas del menú Inmuebles",
-      "texto": "**Inmuebles públicos**: los inmuebles activos en el portal web; arriba a la derecha tiene el botón **Ver Portal Web**, que abre el listado público en otra pestaña. **Pendientes por publicar**: inmuebles en borrador o en revisión, antes de salir al portal. **Negocio desistido**: inmuebles que volvieron a borrador porque se desistió el negocio de su estudio; la tarjeta muestra la fecha, el número del estudio y el motivo, para que los revises y los publiques de nuevo. **Solicitudes del propietario**: lo que piden los propietarios desde su menú. **Inmuebles no públicos**: arrendados, vendidos o inactivos. **Inmuebles destacados**: los destacados y promocionados en los portales. **Solicitudes por destacar**: tus cupos por portal y el seguimiento de tus solicitudes. **Mis inmuebles**: todos los inmuebles asignados a tu gestión, en cualquier estado. Si tu cargo solo ve lo suyo, algunas vistas cambian de nombre: «Mis inmuebles con negocio desistido», «Solicitudes de mis propietarios», «Mis inmuebles destacados» y «Mis solicitudes por destacar». Junto a cada entrada del menú aparece cuántos inmuebles tiene."
+      "texto": "**Inmuebles públicos**: los inmuebles activos en el portal web; arriba a la derecha tiene el botón **Ver Portal Web**, que abre el listado público en otra pestaña. **Pendientes por publicar**: inmuebles en borrador o en revisión, antes de salir al portal. **Negocio desistido**: inmuebles que volvieron a borrador porque se desistió el negocio de su estudio; la tarjeta muestra la fecha, el número del estudio y el motivo, para que los revises y los publiques de nuevo. **Solicitudes del propietario**: lo que piden los propietarios desde su menú. **Inmuebles no públicos**: arrendados, vendidos o inactivos. **Todos los inmuebles**: todo el inventario de la inmobiliaria en cualquier estado, de todos los funcionarios; solo aparece si tu cargo ve Inmuebles de todo el equipo. **Inmuebles destacados**: los destacados y promocionados en los portales. **Solicitudes por destacar**: tus cupos por portal y el seguimiento de tus solicitudes. **Mis inmuebles**: todos los inmuebles asignados a tu gestión, en cualquier estado. Si tu cargo solo ve lo suyo, algunas vistas cambian de nombre: «Mis inmuebles con negocio desistido», «Solicitudes de mis propietarios», «Mis inmuebles destacados» y «Mis solicitudes por destacar». Junto a cada entrada del menú aparece cuántos inmuebles tiene."
     },
     {
       "titulo": "Encabezado y contador",
       "texto": "Cada vista muestra su nombre, una frase que explica qué contiene y una etiqueta con el total de inmuebles. Debajo del buscador verás «Mostrando X de Y inmuebles» y, al final de la lista, la paginación (**Anterior**, números de página y **Siguiente**)."
     },
     {
-      "titulo": "Estados en Mis inmuebles",
-      "texto": "En **Mis inmuebles** aparece una fila de botones con cada estado y su cantidad (Todos, Público, En borrador, Arrendado, Vendido…). Da clic en uno para ver solo los inmuebles de ese estado; **Todos** quita el filtro."
+      "titulo": "Estados en Mis inmuebles y en Todos los inmuebles",
+      "texto": "En **Mis inmuebles** y en **Todos los inmuebles** aparece una fila de botones con cada estado y su cantidad (Todos, Público, En borrador, Arrendado, Vendido…). Da clic en uno para ver solo los inmuebles de ese estado; **Todos** quita el filtro. Ojo: el botón **Todos** dentro de Mis inmuebles sigue mostrando solo tus inmuebles; el inventario completo está en la vista **Todos los inmuebles** del menú."
     },
     {
       "titulo": "Buscador y filtros principales",
@@ -191,6 +191,32 @@
         "Si lo que pide ya estaba hecho o no procede, da clic en **Responder**, escribe la **Respuesta para el propietario** y da clic en **Enviar y cerrar**."
       ],
       "nota": "Si usas **Editar** en un inmueble en borrador, la solicitud no se cierra sola: después ciérrala con **Responder**."
+    }
+  ],
+  "preguntas": [
+    {
+      "pregunta": "¿Por qué no veo la vista «Todos los inmuebles» en el menú?",
+      "respuesta": "Porque es todo el inventario de la inmobiliaria y solo se muestra a los administradores y a los cargos que tienen en Inmuebles el alcance «Todo el equipo: destacados, negocio desistido y Todos los inmuebles». Si tu cargo ve «Solo los suyos», la vista no aparece (ni en el menú ni en el celular) aunque esté marcada. Pide a un administrador que revise el alcance de tu cargo en Configuración › Permisos del panel."
+    },
+    {
+      "pregunta": "En Mis inmuebles di clic en «Todos» y no salen los inmuebles de mis compañeros, ¿es un error?",
+      "respuesta": "No. El botón **Todos** dentro de **Mis inmuebles** solo quita el filtro de estado: muestra todos tus inmuebles, en cualquier estado, pero siguen siendo solo los asignados a ti. Para ver el inventario de todos los funcionarios usa la vista **Todos los inmuebles**, si tu cargo la tiene."
+    },
+    {
+      "pregunta": "¿Por qué al entrar a Inmuebles me abre Mis inmuebles y no Inmuebles públicos?",
+      "respuesta": "Si no eliges una vista, la página abre **Mis inmuebles** para que empieces por lo tuyo (los administradores entran a **Inmuebles públicos**). Para ir a otra vista elígela en Menú › Inmuebles. Si abres un enlace de una vista que tu cargo no tiene, verás «No tienes permiso para entrar a esta subpestaña.»."
+    },
+    {
+      "pregunta": "¿Por qué en la tarjeta de un inmueble no me salen Editar, Publicar, Actualizar o Despublicar?",
+      "respuesta": "Por tres razones posibles: tu cargo no tiene ese permiso (por ejemplo «Inmuebles: publicar un inmueble en borrador (cierra su tarea y avisa al propietario)»); el inmueble no está asignado a ti y tu cargo solo ve lo suyo; o el estado no corresponde: **Editar** y **Publicar** salen solo en inmuebles en borrador, y **Actualizar** y **Despublicar** solo en inmuebles públicos."
+    },
+    {
+      "pregunta": "Al pedir un destacado me sale «No cuentas con cupos disponibles en…» o «Ya existe una solicitud pendiente para este portal.», ¿qué hago?",
+      "respuesta": "El primero significa que ya usaste o tienes pendientes todos tus cupos de ese portal: revisa **Solicitudes por destacar**, cancela una solicitud pendiente que ya no necesites o libera el cupo de un inmueble que ya se arrendó o vendió. El segundo significa que ese inmueble ya tiene una solicitud esperando en ese portal: espera a que la gestionen o cancélala para pedirla de nuevo."
+    },
+    {
+      "pregunta": "Al transferir un inmueble sale «Solo puedes transferir tus inmuebles.» o «Solo puedes transferir el inmueble a personal comercial activo.», ¿por qué?",
+      "respuesta": "El primero aparece cuando tu cargo solo ve lo suyo e intentas pasar un inmueble que no está asignado a ti. El segundo, cuando la persona que elegiste no está activa como personal comercial; elige a otra persona de la lista **¿Transferir a?**."
     }
   ],
   "consejos": [

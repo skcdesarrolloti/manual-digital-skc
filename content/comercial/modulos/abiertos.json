@@ -8,7 +8,7 @@
   "pantalla": [
     {
       "titulo": "Menú Gestión de tareas",
-      "texto": "En el menú **Actividades comerciales**, la columna **Gestión de tareas** tiene los accesos **Tareas Abiertas**, **Tareas Postergadas** y **Tareas Cerradas**, cada uno con su contador, y **Calendario de vencimientos**. Debajo está **Por Tema de Ayuda**: la lista de temas (Arriendo, Venta, Captación, Recaptación, Retoque, Ruta…) con la cantidad de tareas abiertas de cada uno. Da clic en un tema para ver sus tareas abiertas; la flecha a la derecha del tema despliega sus **estados comerciales** con el número de tareas en cada estado, y **Ver todas las tareas** abre el tema completo."
+      "texto": "En el menú **Actividades comerciales**, la columna **Gestión de tareas** tiene los accesos **Tareas Abiertas**, **Tareas Postergadas** y **Tareas Cerradas**, cada uno con su contador; **Todas las tareas** (solo si ves las tres de todo el equipo) y **Calendario de vencimientos**. Debajo está **Por Tema de Ayuda**: la lista de temas (Arriendo, Venta, Captación, Recaptación, Retoque, Ruta…) con la cantidad de tareas abiertas de cada uno. Da clic en un tema para ver sus tareas abiertas; la flecha a la derecha del tema despliega sus **estados comerciales** con el número de tareas en cada estado, y **Ver todas las tareas** abre el tema completo."
     },
     {
       "titulo": "Encabezado de la página",
@@ -24,19 +24,19 @@
     },
     {
       "titulo": "Filtros Operativos de Tareas",
-      "texto": "**Búsqueda rápida** (título, cliente o dirección), **ID Tarea**, **Responsable** (lista de consultores; solo la ve quien tiene alcance de todo el equipo), **Tema de ayuda**, **Tipo Gestión** (medio por el que llegó), **Zona / Barrio** y **Semáforo SLA** (Atrasados o Al día). Con **Opciones Avanzadas** se despliegan **Solicitante**, **Correo**, **Celular**, **Fecha Desde** y **Fecha Hasta**. **Aplicar Filtros** ejecuta la búsqueda y **Restablecer** limpia los filtros (conserva el responsable elegido). La etiqueta **Filtros Activos** indica cuántos tienes puestos."
+      "texto": "**Búsqueda rápida** (título, cliente o dirección), **ID Tarea**, **Responsable** (lista de consultores; solo la ve quien tiene alcance de todo el equipo), **Tema de ayuda**, **Tipo Gestión** (medio por el que llegó), **Zona / Barrio** y **¿Va a tiempo?** (**Todas**, **Fuera de plazo (atrasadas)** o **A tiempo**). Con **Opciones Avanzadas** se despliegan **Solicitante**, **Correo**, **Celular**, **Fecha Desde** y **Fecha Hasta**. **Aplicar Filtros** ejecuta la búsqueda y **Restablecer** limpia los filtros (conserva el responsable elegido). La etiqueta **Filtros Activos** indica cuántos tienes puestos."
     },
     {
       "titulo": "Tabla de tareas",
-      "texto": "Encima de la tabla: **Mostrando X de Y**, el selector **Ordenar**, **Actualizar vista** y **Exportar CSV**. Columnas: **ID / Código** (número y prioridad), **Tarea & Solicitante** (asunto, cliente y celular), **Responsable** (funcionario y cargo), **Inmueble / Zona**, **Estado comercial**, **Semáforo de Tiempo** y **Acciones** (WhatsApp al cliente, **Ver ficha completa** y **Más opciones**, que abren el detalle). Al final, la paginación: 24 tareas por página con **Anterior**, **Siguiente** y los números de página."
+      "texto": "Encima de la tabla: **Mostrando X de Y**, el selector **Ordenar**, **Actualizar vista** y **Exportar CSV**. Columnas: **ID / Código** (número y prioridad), **Tarea & Solicitante** (asunto, cliente y celular), **Responsable** (funcionario y cargo), **Inmueble / Zona**, **Estado comercial**, **¿Va a tiempo?** y **Acciones** (WhatsApp al cliente, **Ver ficha completa** y **Más opciones**, que abren el detalle). Al final, la paginación: 24 tareas por página con **Anterior**, **Siguiente** y los números de página."
     },
     {
       "titulo": "Orden de la lista",
       "texto": "Por defecto las abiertas salen **Más urgentes primero**: arriba las atrasadas y, entre ellas, las que llevan más días sin atender. En **Ordenar** también puedes elegir **Actividad más reciente**, **Más tiempo sin actividad**, **Creadas: más recientes primero** y **Creadas: más antiguas primero**."
     },
     {
-      "titulo": "Semáforo de Tiempo (SLA)",
-      "texto": "Indica los días hábiles (sin domingos ni festivos de Colombia) que lleva la tarea sin movimiento frente al plazo de su tema, por ejemplo «2 / 2 días». Etiquetas: **OK** (a tiempo), **Por Vencer** (ya va en cerca del 80 % del plazo) y **Vencido** (superó el plazo y cuenta como atrasada). Los plazos por tema se configuran en Configuración › Actividades comerciales › Tiempos de atención; si un tema no tiene plazo propio se usan 5 días hábiles."
+      "titulo": "Columna ¿Va a tiempo?",
+      "texto": "Es el plazo que tiene la tarea para atenderla. Indica los días hábiles (sin domingos ni festivos de Colombia) que lleva la tarea sin movimiento frente al plazo de su tema, por ejemplo «2 / 2 días». Etiquetas: **OK** (a tiempo), **Por Vencer** (ya va en cerca del 80 % del plazo) y **Vencido** (superó el plazo y cuenta como atrasada). Los plazos por tema se configuran en Configuración › Actividades comerciales › Tiempos de atención; si un tema no tiene plazo propio se usan 5 días hábiles."
     },
     {
       "titulo": "Panel Auditoría: Tareas Atrasadas",
@@ -75,7 +75,7 @@
     {
       "titulo": "Cómo filtrar por tiempo de atención",
       "pasos": [
-        "En **Semáforo SLA** elige **Atrasados** o **Al día**.",
+        "En **¿Va a tiempo?** elige **Fuera de plazo (atrasadas)** o **A tiempo** (con **Todas** se quita el filtro).",
         "Da clic en **Aplicar Filtros**.",
         "Combínalo con **Tema de ayuda** o **Responsable** si quieres afinar la búsqueda."
       ]
@@ -107,6 +107,24 @@
       "nota": "Se exportan solo las filas visibles de la página actual. Requiere el permiso para exportar tareas."
     }
   ],
+  "preguntas": [
+    {
+      "pregunta": "¿Por qué no veo el filtro Responsable?",
+      "respuesta": "Solo aparece si tu cargo tiene en Tareas abiertas el alcance **Tareas de todo el equipo** (o acceso total). Con el alcance **Solo sus tareas**, la lista ya muestra únicamente las tuyas y no hay a quién más filtrar. Si necesitas ver las de otros, pídele a un administrador que cambie el alcance de tu cargo en Configuración › Permisos."
+    },
+    {
+      "pregunta": "Al abrir una tarea me sale «Esta tarea no está asignada a tu usuario.» ¿Por qué?",
+      "respuesta": "Tu cargo solo ve sus propias tareas y esa tarea es de otro funcionario. Para abrir tareas ajenas, tu cargo necesita ver todo el equipo en alguna pestaña de tareas (Inicio, Abiertas, Postergadas o Cerradas). Si debe pasar a tu nombre, pide que te la trasladen."
+    },
+    {
+      "pregunta": "Veo la lista pero no puedo abrir ninguna tarea. ¿Qué falta?",
+      "respuesta": "A tu cargo le falta el permiso «Ver detalle de la tarea»: sin él la lista se ve, pero no se puede abrir ni hacer nada en las tareas. Pídeselo a un administrador."
+    },
+    {
+      "pregunta": "¿Qué significa Fuera de plazo en el filtro ¿Va a tiempo??",
+      "respuesta": "Son las tareas abiertas que llevan más días hábiles sin movimiento que el plazo de su tema; en la columna **¿Va a tiempo?** salen como **Vencido**. **A tiempo** son las demás. Dejan de estar fuera de plazo cuando registras movimiento en la tarea, por ejemplo una respuesta o un seguimiento."
+    }
+  ],
   "consejos": [
     "El contador junto a **Tareas Abiertas** en el menú te dice de un vistazo cuánto trabajo activo hay.",
     "Para repartir carga, ordena por **Más tiempo sin actividad** y revisa quién tiene tareas quietas.",
@@ -114,9 +132,9 @@
   ],
   "avisos": [
     "Las tareas salen de esta lista cuando se postergan o se cierran, y regresan cuando se activan o cuando una postergada llega a su fecha para retomar.",
-    "Los días del semáforo son días hábiles de Colombia: no cuentan domingos ni festivos.",
-    "El filtro **Semáforo SLA** y el panel de auditoría aplican a las tareas abiertas; las postergadas y cerradas no cuentan plazo.",
+    "Los días de la columna **¿Va a tiempo?** son días hábiles de Colombia: no cuentan domingos ni festivos.",
+    "El filtro **¿Va a tiempo?** y el panel de auditoría aplican a las tareas abiertas; las postergadas y cerradas no cuentan plazo.",
     "Si no ves la columna **Gestión de tareas** en el menú, tu cargo no tiene habilitadas estas vistas: tus tareas están en **Mi portafolio › Mis tareas**."
   ],
-  "relacionados": ["detalle-tarea", "mis-tickets", "postergados", "cerrados", "calendario-due", "inicio", "configuracion"]
+  "relacionados": ["detalle-tarea", "mis-tickets", "postergados", "cerrados", "todas", "calendario-due", "inicio", "configuracion"]
 }

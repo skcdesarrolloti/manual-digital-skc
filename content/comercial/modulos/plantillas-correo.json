@@ -33,7 +33,7 @@
         "Revisa la **Vista previa** a la derecha.",
         "Da clic en **Guardar plantilla**."
       ],
-      "nota": "Al guardar, el sistema quita por seguridad los scripts y formularios que traiga el HTML."
+      "nota": "Al guardar, el sistema quita por seguridad los scripts, formularios (con sus campos y botones), marcos y contenidos incrustados que traiga el HTML."
     },
     {
       "titulo": "Personalizar con el nombre de la persona",
@@ -74,6 +74,24 @@
         "En el paso 2, en **Contenido del correo**, elige la plantilla.",
         "Si dejas el asunto vacío se usa el de la plantilla."
       ]
+    }
+  ],
+  "preguntas": [
+    {
+      "pregunta": "¿Por qué no veo Nueva plantilla ni los botones Editar, Duplicar y Archivar?",
+      "respuesta": "Solo aparecen si tu cargo tiene el permiso «Plantillas de correo: crear, editar, duplicar y archivar». Sin él puedes ver las plantillas con **Ver**, pero no cambiarlas."
+    },
+    {
+      "pregunta": "Al guardar sale «Ya existe otra plantilla con ese nombre». ¿Qué hago?",
+      "respuesta": "Cada plantilla necesita un nombre distinto (sin importar mayúsculas). Agrégale, por ejemplo, el mes y el año. Al usar **Duplicar**, la copia queda con «(copia)» al final para que no choque."
+    },
+    {
+      "pregunta": "Sale «Pega el HTML del correo (máximo 300 KB)». ¿Por qué?",
+      "respuesta": "El campo **HTML del correo** está vacío o el contenido pesa más de 300 KB. Pega el HTML completo o pide a diseño una versión más liviana."
+    },
+    {
+      "pregunta": "Si archivo una plantilla, ¿qué pasa con los envíos que la usan?",
+      "respuesta": "Los envíos ya programados o enviados no cambian, porque sus mensajes se arman al programar. La plantilla deja de ofrecerse en los envíos nuevos; si alguien intenta usarla verá «La plantilla de correo elegida no existe o está archivada». Puedes reactivarla cuando quieras."
     }
   ],
   "consejos": [

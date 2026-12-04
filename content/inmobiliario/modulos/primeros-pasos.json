@@ -135,6 +135,24 @@
       ]
     }
   ],
+  "preguntas": [
+    {
+      "pregunta": "Un compañero ve una opción del menú que yo no veo. ¿Está fallando mi panel?",
+      "respuesta": "No. Cada cargo ve solo los grupos, opciones y botones que tiene permitidos en los permisos por cargo. Si por tu trabajo necesitas esa opción, pídele a tu jefe o a quien administra los permisos que la habilite para tu cargo. Lo mismo pasa con los botones de la barra superior, como **Solicitud de crédito**."
+    },
+    {
+      "pregunta": "Olvidé mi contraseña o quedé bloqueado por intentos fallidos.",
+      "respuesta": "La pantalla de ingreso no tiene opción para recuperar la contraseña: pide ayuda a quien administra los usuarios. Si ves «Demasiados intentos fallidos. Intenta nuevamente en X minutos», espera el tiempo que indica (máximo 15 minutos) sin seguir intentando, y luego entra con calma."
+    },
+    {
+      "pregunta": "Se me cerró la sesión mientras llenaba un formulario. ¿Perdí lo que escribí?",
+      "respuesta": "Normalmente no. Si el aviso **Tu sesión terminó** dice **Tu trabajo no se perdió**, entra otra vez con **Iniciar sesión nuevamente**: vuelves a la misma pantalla con el mensaje «Recuperamos el formulario que estabas editando». Revisa los datos y guarda. Aun así, no confíes solo en esta ayuda: guarda tu trabajo con frecuencia."
+    },
+    {
+      "pregunta": "¿Puedo reenviarle a un compañero el enlace de un aviso que me llegó por correo o WhatsApp?",
+      "respuesta": "No lo hagas si es un enlace con ingreso automático: es personal y quien lo abra entra al panel con tu nombre. Si tu compañero necesita ver el mismo caso o documento, que lo busque en el panel con su propio usuario."
+    }
+  ],
   "consejos": [
     "Cierra sesión siempre que uses un computador compartido.",
     "Si no encuentras una opción del menú, primero confirma con tu jefe o con quien administra los permisos si tu cargo debe tenerla.",

@@ -1,7 +1,7 @@
 {
   "titulo": "Formulario de revisión de servicios públicos",
   "icono": "bolt",
-  "ruta": "Actividades Administrativas › Revisiones de Servicios Públicos › Pendientes › Agregar revisión / editar servicios",
+  "ruta": "Actividades Administrativas › Servicios Públicos › Revisiones de Servicios Públicos › Pendientes › Agregar revisión / editar servicios",
   "url": "",
   "resumen": "Es la ventana donde se registra la revisión trimestral de energía, agua y gas de un contrato y, al mismo tiempo, se corrigen los servicios que tiene el inmueble (cuentas y medidores). Al guardar genera un acta en PDF por cada servicio revisado, avisa por correo a las partes y programa la siguiente revisión. Si un servicio queda en estado crítico, crea un caso con plazo de 72 horas.",
   "quien": "Funcionarios que tienen activa la pestaña **Revisiones de Servicios Públicos**. La revisión queda siempre a nombre del funcionario que inició sesión: no se puede elegir otro autor.",
@@ -47,7 +47,7 @@
     {
       "titulo": "Cómo abrir el formulario",
       "pasos": [
-        "Entra a **Actividades Administrativas › Revisiones de Servicios Públicos**.",
+        "Entra a **Actividades Administrativas › Servicios Públicos › Revisiones de Servicios Públicos**.",
         "En la pestaña **Pendientes**, busca el contrato.",
         "Da clic en **Agregar revisión / editar servicios**. Si el contrato está en el grupo sin servicios, el botón se llama **Configurar servicios**.",
         "Verifica en el encabezado que el contrato, el inmueble y tu nombre sean correctos."
@@ -115,6 +115,32 @@
         "Da clic en **Ver hoja de cierre** para volver a la hoja."
       ],
       "nota": "Esta revisión es distinta de la trimestral: pertenece al proceso de hoja de cierre, antes de la ocupación. Si la hoja ya avanzó de estado, verás el mensaje \"Esta hoja ya no admite revisión\"."
+    }
+  ],
+  "preguntas": [
+    {
+      "pregunta": "Sale «Completa identificador, medidor y resultado para…», ¿qué falta?",
+      "respuesta": "En el servicio que nombra el mensaje está marcada **Revisar ahora**, pero falta la **Cuenta**, el **Número de medidor** o el resultado. Complétalos, o desmarca **Revisar ahora** en ese servicio si hoy no lo vas a revisar."
+    },
+    {
+      "pregunta": "¿Por qué me dice que el valor debe ser 0 o mayor que 0?",
+      "respuesta": "Si eliges **Al día / sin mora**, el **Valor reportado (COP)** tiene que ser 0. Si eliges **30 días**, **60 días** o **Estado crítico / superior a 90 días**, aparece «Indica un valor adeudado mayor que 0 para…» hasta que escribas el valor de la deuda."
+    },
+    {
+      "pregunta": "Sale «Activa el servicio en el contrato antes de incluirlo en la revisión» o «Selecciona por lo menos un servicio para registrar la revisión».",
+      "respuesta": "En el primer caso marcaste **Revisar ahora** en un servicio sin marcar **El inmueble tiene este servicio**: activa las dos. En el segundo no hay ningún servicio marcado para revisar; si solo quieres corregir cuentas o medidores, el botón debe decir **Guardar servicios**."
+    },
+    {
+      "pregunta": "Sale «El formulario venció o no corresponde a este contrato y funcionario. Recárgalo». ¿Qué pasó?",
+      "respuesta": "El formulario dura 24 horas abierto y queda ligado a tu sesión y al contrato. Si lo dejaste abierto mucho tiempo, ciérralo, vuelve a abrirlo desde el listado y repite el registro. Si en cambio sale «La revisión o programación de este contrato cambió», otra persona registró o reprogramó ese contrato mientras lo tenías abierto: recarga el listado antes de seguir."
+    },
+    {
+      "pregunta": "Me equivoqué en un resultado o en un valor después de guardar, ¿puedo editar la revisión?",
+      "respuesta": "No. El panel no tiene opción para editar ni borrar una revisión ya registrada, y sus actas conservan su contenido. Si la revisión se registró y la programación quedó mal, un administrador puede corregir la fecha con **Ajustar fecha** en Pendientes, dejando el motivo."
+    },
+    {
+      "pregunta": "¿El propietario se entera cuando un servicio queda en estado crítico?",
+      "respuesta": "Recibe el correo de la revisión con las actas como siempre, pero el aviso del caso de 72 horas solo le llega si marcaste **Notificar también al propietario del estado crítico** antes de guardar. El arrendatario, tú y los funcionarios configurados para el evento crítico lo reciben siempre."
     }
   ],
   "consejos": [

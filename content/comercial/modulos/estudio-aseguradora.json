@@ -8,11 +8,15 @@
   "pantalla": [
     {
       "titulo": "Dónde está en el flujo del negocio",
-      "texto": "El negocio de arriendo avanza en este orden: 1) **Tarea** del cliente (llega por una llamada o una precaptación). 2) **Cotización** de inmuebles desde la tarea. 3) **Estudio de aseguradora** (esta ventana). 4) **Contrato de mandato** con el propietario. 5) **Hoja de cierre** del negocio, que debe quedar aprobada. 6) Envío del mandato a **firma digital**. Cada paso habilita el botón del siguiente dentro de la tarea."
+      "texto": "El negocio de arriendo avanza en este orden: 1) **Tarea** del cliente (llega por una llamada o una precaptación). 2) **Cotización** de inmuebles desde la tarea. 3) **Estudio de aseguradora** (esta ventana). 4) **Contrato de mandato** con el propietario. 5) **Hoja de cierre** del negocio, que debe quedar aprobada. 6) Envío del mandato a **firma digital**. Los pasos 4 a 6 se hacen desde el botón **Cierre del negocio** de la tarea, que se habilita cuando el estudio queda aprobado."
     },
     {
       "titulo": "Cuándo aparece el botón",
-      "texto": "El botón **Estudio de aseguradora** sale en Gestión operativa de las tareas de tema Arriendo o Arriendo o venta que ya tienen al menos una cotización, y en cualquier tarea que ya tenga estudios. Cuando la tarea tiene estudios, el botón muestra la cantidad en un círculo amarillo."
+      "texto": "El botón **Estudio de aseguradora** sale en Gestión operativa (grupo **Avanzar el negocio**) de las tareas de tema Arriendo o Arriendo o venta que ya tienen al menos una cotización, y en cualquier tarea que ya tenga estudios. Cuando la tarea tiene estudios, el botón muestra la cantidad en un círculo amarillo."
+    },
+    {
+      "titulo": "Lo que cambia en la tarea con el estudio",
+      "texto": "Desde que la tarea tiene un estudio aparece también **Cierre del negocio**, apagado con el texto “Se habilita con el estudio aprobado” mientras la aseguradora no apruebe. Cuando el estudio queda **Aprobado**, ese botón se habilita y **Cotizar inmuebles** deja de salir en la tarea, porque el negocio ya sigue hacia el cierre. Si el negocio del estudio aprobado se desiste (y la tarea todavía no tiene contrato de mandato), **Cierre del negocio** vuelve a quedar apagado y **Cotizar inmuebles** vuelve a salir."
     },
     {
       "titulo": "Encabezado de la ventana",
@@ -153,9 +157,33 @@
       "titulo": "Cómo continuar con el contrato de mandato",
       "pasos": [
         "Cuando el estudio quede aprobado, da clic en **Volver a la tarea**.",
-        "En Gestión operativa aparece el botón **Contrato de mandato**: da clic para crear el mandato con el propietario.",
-        "Cuando la tarea tenga mandato, aparecerá también el botón **Hoja de cierre**."
-      ]
+        "En Gestión operativa, el botón **Cierre del negocio** ya está habilitado y muestra 1/4 (estudio aprobado): da clic.",
+        "La ventana muestra la ruta del cierre con el estudio como primer paso cumplido. Da clic en **Nuevo mandato** para crear el contrato con el propietario.",
+        "Sigue los pasos que te marca la ruta: revisión del propietario (opcional), hoja de cierre y firma digital."
+      ],
+      "nota": "Desde el paso **Estudio de aseguradora aprobado** de esa ruta puedes volver a este estudio con **Ver estudio**."
+    }
+  ],
+  "preguntas": [
+    {
+      "pregunta": "¿Por qué no me aparece el botón Estudio de aseguradora en la tarea?",
+      "respuesta": "Sale solo en tareas de tema Arriendo o Arriendo o venta que ya tienen al menos una cotización (o en tareas que ya tienen estudios), y tu cargo necesita alguno de los permisos de estudios: crear y editar, registrar la respuesta o desistir el negocio. Si la tarea es de otro tema, sale “Estudio de aseguradora no aplica a las tareas de …”."
+    },
+    {
+      "pregunta": "Ya aprobé el estudio. ¿Dónde sigo con el contrato de mandato y la hoja de cierre?",
+      "respuesta": "En el botón **Cierre del negocio** de Gestión operativa. Se habilita apenas el estudio queda aprobado y te guía paso a paso: contrato de mandato, revisión del propietario (opcional), hoja de cierre y firma. Si no ves ese botón, a tu cargo le falta la vista “Contratos de mandato”."
+    },
+    {
+      "pregunta": "¿Por qué desapareció Cotizar inmuebles de la tarea?",
+      "respuesta": "Porque la tarea ya tiene el estudio aprobado (o su contrato de mandato): el negocio sigue en **Cierre del negocio** y ya no se cotiza. Si el negocio del estudio se desiste y la tarea no tiene mandato, **Cotizar inmuebles** vuelve a aparecer."
+    },
+    {
+      "pregunta": "Me equivoqué al registrar la respuesta. ¿Puedo responder otra vez?",
+      "respuesta": "Un estudio aprobado, rechazado o desistido no se vuelve a responder: el sistema dice “El estudio #… ya fue respondido (…)”. Puedes corregir los datos del estudio con **Editar** (salvo si está desistido). Si se aprobó con un inmueble equivocado, usa **Desistir negocio** con el motivo **Cambio de inmueble**: el estudio vuelve a “Esperando respuesta” para aprobarlo con el inmueble correcto."
+    },
+    {
+      "pregunta": "¿Por qué no veo el botón Desistir negocio en un estudio aprobado?",
+      "respuesta": "Solo aparece si el estudio está aprobado, tiene caso de entrega, el inmueble aún no se entregó y tu cargo tiene el permiso “Estudios de aseguradora: desistir el negocio de un estudio aprobado”. Si el contrato de arrendamiento ya tiene número, el sistema dice “El contrato #… ya se creó: desístelo desde Contratos de arrendamiento del panel inmobiliario”."
     }
   ],
   "consejos": [

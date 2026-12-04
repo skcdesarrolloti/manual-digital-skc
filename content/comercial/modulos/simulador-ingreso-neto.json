@@ -101,6 +101,24 @@
       ]
     }
   ],
+  "preguntas": [
+    {
+      "pregunta": "¿Por qué puedo copiar el mensaje de WhatsApp pero no ver el PDF?",
+      "respuesta": "Para copiar el mensaje basta con que cada inmueble tenga canon y el ingreso neto sea mayor que $0. Para el PDF además son obligatorios el nombre, la cédula o NIT, el celular y un correo válido del propietario; si falta uno, la pantalla te dice cuál, por ejemplo «Escribe el celular del propietario: es obligatorio y aparece en el PDF.»."
+    },
+    {
+      "pregunta": "Busqué la cédula y sale «No encontramos a este propietario…», ¿qué hago?",
+      "respuesta": "No tiene contratos Entregado o Por entregar ni está registrado como propietario. Revisa que el documento esté bien escrito (mínimo 4 caracteres); si es correcto, pulsa **Aún no registrado** o **Agregar inmueble** y simula sus inmuebles a mano."
+    },
+    {
+      "pregunta": "¿Por qué aparece la alerta de créditos aprobados vigentes?",
+      "respuesta": "El propietario ya tiene uno o más créditos aprobados vigentes. La simulación no los resta, pero el crédito que realmente podrá recibir será menor, porque el analista descuenta lo que aún debe. Explícaselo antes de mostrarle la cifra."
+    },
+    {
+      "pregunta": "¿Por qué el ingreso neto es un promedio y no lo que recibe cada mes?",
+      "respuesta": "Porque la póliza de servicios públicos se descuenta solo en los meses de sus cuotas (1 pago en el mes 1, 2 cuotas en los meses 1 y 2…). El ingreso neto mensual es el promedio de 12 meses; abre **Lo que recibe mes a mes** para ver el valor exacto de cada mes."
+    }
+  ],
   "consejos": [
     "Todo se recalcula mientras escribes: prueba distintas formas de pago del seguro para mostrarle al propietario cómo cambia lo que recibe.",
     "Abre **Lo que recibe mes a mes** para explicar por qué los primeros meses recibe menos cuando la póliza va en cuotas.",

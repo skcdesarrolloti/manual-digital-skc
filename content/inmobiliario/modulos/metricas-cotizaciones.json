@@ -86,6 +86,20 @@
       "nota": "Al cambiar la administración se recalcula su IVA y, si no cambias el total, el total se ajusta solo."
     }
   ],
+  "preguntas": [
+    {
+      "pregunta": "¿Por qué no veo el botón Exportar mes a mes?",
+      "respuesta": "Solo aparece en la pestaña **Cotizaciones** cuando el **Periodo** es **Anual** o **Acumulado**. En **Mes actual** o **Por mes** no hay tabla mes a mes para exportar."
+    },
+    {
+      "pregunta": "¿Por qué una cotización aprobada este mes no suma en las creadas del mes?",
+      "respuesta": "Porque cada bloque usa una fecha distinta: **Creadas** cuenta por la fecha de la cotización y **Aprobadas** por la fecha en que el cliente respondió. Una cotización creada en octubre y aprobada en noviembre cuenta como creada en octubre y como ganada en noviembre."
+    },
+    {
+      "pregunta": "En la conciliación no me deja guardar el cambio de una fila, ¿por qué?",
+      "respuesta": "Si sale «No tienes permiso para cambiar el estado o la fecha de respuesta» o «No tienes permiso para editar cotizaciones», tu cargo no tiene esa acción: pídele a quien tenga el permiso que haga la corrección. Si sale «No hay cambios para guardar», no modificaste ningún campo de esa fila."
+    }
+  ],
   "consejos": [
     "«Creadas» y «Aprobadas» usan fechas distintas (fecha de la cotización y fecha de respuesta): no esperes que las cifras de un mismo mes correspondan a las mismas cotizaciones.",
     "Si en una fecha de respuesta ves la nota «fecha del caso», esa fecha se tomó del caso porque la cotización no tenía una propia.",

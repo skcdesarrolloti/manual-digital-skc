@@ -32,7 +32,7 @@
     },
     {
       "titulo": "Ventana Ver cotización",
-      "texto": "**Ver cotización** abre el documento completo tal como lo recibe el destinatario, con los saldos internos visibles solo para ti. Tiene los botones **Ampliar** (lo abre en una ventana aparte) e **Imprimir / guardar PDF**."
+      "texto": "**Ver cotización** abre el documento completo tal como lo recibe el destinatario, con los saldos internos visibles solo para ti. Si el destinatario ya respondió, incluye la sección **Respuesta a la cotización** con la respuesta, la fecha, el motivo (si la desaprobó), si pidió financiación y a cuántos meses, y la observación. Tiene los botones **Ampliar** (lo abre en una ventana aparte) e **Imprimir / guardar PDF**."
     },
     {
       "titulo": "Página pública del destinatario",
@@ -132,9 +132,10 @@
         "Cuando desde el caso añades una cotización y ya existe una activa, aparece el aviso **Este caso ya tiene una cotización activa**.",
         "Elige **Agregar como adicional** si la anterior ya fue aprobada, facturada o digitada en contabilidad y aparecieron otros daños o detalles. La nueva se guarda aparte y la anterior no cambia.",
         "Elige **Reemplazar la anterior** solo si la nueva la corrige o la sustituye. La anterior quedará **Desaprobada** con el motivo «Reemplazada por cotización».",
-        "Termina el asistente y guarda."
+        "Si no estás seguro, da clic en **Cancelar**: no se crea nada y la anterior no cambia.",
+        "Termina el asistente y da clic en **Crear cotización adicional** (o en **Crear cotización** si elegiste reemplazar)."
       ],
-      "nota": "Cada cotización adicional tiene su propio envío, respuesta, órdenes y acta, y en la lista se distingue con la etiqueta **Adicional**. El caso siempre refleja la cotización más reciente."
+      "nota": "Cada cotización adicional tiene su propio envío, respuesta, órdenes y acta, y en la lista se distingue con la etiqueta **Adicional**. El caso siempre refleja la cotización más reciente: al crear la adicional vuelve a **Cotizado**. Con cotizaciones adicionales, el caso se cierra cuando se firma el acta de la última que sigue en curso."
     },
     {
       "titulo": "Cómo hacer seguimiento cuando no responden",
@@ -155,6 +156,32 @@
         "Si la cotización ya tiene acta, el botón cambia a **Gestionar acta** con su estado, o **Ver acta** si solo puedes consultarla."
       ],
       "nota": "El detalle de las órdenes está en «Órdenes de Mantenimiento» y el de las actas en «Actas de Satisfacción»."
+    }
+  ],
+  "preguntas": [
+    {
+      "pregunta": "¿Por qué no me deja crear la cotización desde el caso?",
+      "respuesta": "Si aparece «Solo puedes crear cotización si el caso tiene revisión correctiva o preventiva con daños», el caso todavía no tiene una revisión con daños registrados. Haz primero la revisión correctiva o preventiva con sus daños y luego crea la cotización."
+    },
+    {
+      "pregunta": "¿Por qué no veo algunos botones en la tarjeta?",
+      "respuesta": "Cada botón depende del estado de la cotización y de un permiso de tu cargo. Por ejemplo, **Enviar cotización** solo sale si no se ha enviado; **Marcar como aprobada** y **Desaprobar / anular cotización** solo mientras no tenga respuesta, y **Responder cotización** solo si además ya se envió; **Ver órdenes** y **Añadir orden** solo cuando está aprobada (y **Añadir orden** solo si queda saldo); **Editar cotización** no sale en las desaprobadas. Si el estado es el correcto y aun así no ves el botón, pide a un administrador que revise los permisos de tu cargo."
+    },
+    {
+      "pregunta": "El cliente dice que no le llegó la cotización, ¿qué hago?",
+      "respuesta": "Una cotización que ya se envió no se puede volver a enviar («Esta cotización ya fue enviada y está esperando respuesta»). Confirma con el cliente su correo y celular y da clic en **Copiar enlace directo**: es el mismo enlace que recibió y lo puedes pegar en un mensaje. Si al enviar apareció «No se pudo encolar el correo ni el WhatsApp. La cotización quedó sin marcar como enviada», corrige los datos de contacto y da clic de nuevo en **Enviar cotización**."
+    },
+    {
+      "pregunta": "Me equivoqué en una cotización que ya envié, ¿cómo la corrijo?",
+      "respuesta": "Si no está desaprobada, usa **Editar cotización**, corrige y guarda. Ten en cuenta que editar reinicia el envío y la respuesta: tendrás que enviarla otra vez y el cliente debe volver a aprobarla antes de crear o editar órdenes. Si la cotización no sirve, desaprúebala con el motivo **Error de registro** o **Duplicada**."
+    },
+    {
+      "pregunta": "¿Dónde veo lo que respondió el cliente y a quién le llega el aviso?",
+      "respuesta": "Da clic en **Ver cotización**: si ya hay respuesta aparece la sección **Respuesta a la cotización** con el estado, la fecha, el motivo, la financiación y la observación. Cuando el cliente responde (o un funcionario registra la respuesta) llega un aviso por correo y WhatsApp al creador de la cotización y a los funcionarios elegidos en Notificaciones internas › Respuesta de cotización."
+    },
+    {
+      "pregunta": "Si agrego una cotización adicional, ¿qué pasa con la anterior y con el cierre del caso?",
+      "respuesta": "Con **Agregar como adicional** la anterior queda igual: su estado, sus órdenes, sus saldos y su acta no cambian. Cada cotización tiene su propia acta de satisfacción y el caso se cierra solo cuando se firma la última que sigue en curso. Si en cambio eliges **Reemplazar la anterior**, esa queda **Desaprobada** con el motivo «Reemplazada por cotización #…»."
     }
   ],
   "consejos": [

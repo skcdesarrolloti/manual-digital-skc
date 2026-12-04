@@ -16,7 +16,7 @@
     },
     {
       "titulo": "Paso 1 · Encuentra el contrato",
-      "texto": "Tiene la lista **Buscar por** con cinco opciones: **Contrato** (número del contrato), **Inmueble SIMI** (código o nombre del inmueble), **Propietario** (nombre o documento), **Arrendatario** (nombre o documento) y **Copropiedad** (nombre o NIT). Al lado están el cuadro de búsqueda y el botón **Buscar** (también sirve la tecla Enter). Debajo salen los resultados: cada contrato muestra número, inmueble SIMI, dirección, estado, propietario y arrendatario. Se muestran máximo 30 contratos o 15 copropiedades por búsqueda."
+      "texto": "Tiene la lista **Buscar por** con cinco opciones: **Contrato** (número del contrato), **Inmueble SIMI** (código o nombre del inmueble), **Propietario** (nombre o documento), **Arrendatario** (nombre o documento) y **Copropiedad** (nombre o NIT). Al lado están el cuadro de búsqueda y el botón **Buscar** (también sirve la tecla Enter). El título del paso, el nombre del cuadro y el ejemplo cambian según lo que elijas: por ejemplo **Número del contrato**, **Nombre o documento del propietario** o, con Copropiedad, **Encuentra la copropiedad** y **Nombre o NIT de la copropiedad**. Debajo salen los resultados: cada contrato muestra número, inmueble SIMI, dirección, estado, propietario y arrendatario. Se muestran máximo 30 contratos o 15 copropiedades por búsqueda."
     },
     {
       "titulo": "Recuadro azul de la selección",
@@ -155,6 +155,32 @@
         "Para empezar de cero, da clic en **Descartar borrador** y confirma con **Sí, descartar**."
       ],
       "nota": "El borrador vive solo en ese navegador y en ese equipo, dura 24 horas y es individual por funcionario. Al crear el caso se borra solo."
+    }
+  ],
+  "preguntas": [
+    {
+      "pregunta": "Me sale «No tienes permiso para crear casos desde este panel». ¿Por qué?",
+      "respuesta": "Crear casos desde el panel exige que tu cargo tenga habilitada alguna opción del grupo **Métricas** en los permisos por cargo. Pídele a quien administra los permisos que la active; mientras tanto, otro compañero con ese permiso puede crear el caso y asignártelo."
+    },
+    {
+      "pregunta": "El funcionario que necesito no aparece en «Asignar a», o no me deja asignarlo.",
+      "respuesta": "La lista solo muestra funcionarios activos de los cargos habilitados en Configuración. Si la persona está inactiva o su cargo no está habilitado, no aparece; pide el ajuste a quien administra la configuración. Si aparece con la marca «Sin correo», al guardar verás **El responsable no tiene un correo válido. Actualiza su ficha antes de asignarlo.**: hay que completar su ficha o asignar a otra persona. Con WhatsApp activo también necesita un celular válido."
+    },
+    {
+      "pregunta": "Creé el caso pero el cliente no recibió ningún aviso.",
+      "respuesta": "En el paso 4 ninguna casilla viene marcada: si no marcaste **Propietario**, **Arrendatario** o **Copropiedad**, solo se avisó al responsable y a las copias internas. Para avisarle ahora, abre el caso y respóndele desde **Responder caso**. Si sí lo marcaste, revisa en la confirmación el **Detalle de los avisos de WhatsApp**: los contadores indican mensajes puestos en cola, no entregados. Los datos de contacto salen del contrato y de la ficha de la persona; si están mal, corrígelos allí."
+    },
+    {
+      "pregunta": "Me apareció «No se pudieron encolar todos los correos. El caso no se guardó; intenta nuevamente». ¿Quedó creado el caso?",
+      "respuesta": "No. Cuando falla un aviso al guardar, el sistema no crea el caso ni envía nada, para que no queden casos a medias. Tus datos siguen en el formulario: espera un momento y vuelve a dar clic en **Crear caso**. Tampoco se duplica si das doble clic o se cae la conexión: el sistema reconoce el mismo envío."
+    },
+    {
+      "pregunta": "Cerré la ventana sin terminar. ¿Perdí lo que había escrito?",
+      "respuesta": "No, si fue con **Cancelar** o con la **X**: el borrador se guarda en ese mismo navegador durante 24 horas, incluidos los archivos. Abre otra vez **Nuevo Caso** y verás «Borrador recuperado…». El borrador no pasa a otro equipo ni a otro navegador."
+    },
+    {
+      "pregunta": "El asistente dice «Se alcanzó el límite de análisis» o «El asistente está pendiente de activar».",
+      "respuesta": "Cada funcionario puede hacer 6 análisis cada 5 minutos; espera unos minutos y vuelve a intentar. Si el asistente no está activo, completa el caso a mano con **No, completar manualmente**: el formulario funciona igual sin el asistente."
     }
   ],
   "consejos": [

@@ -107,6 +107,24 @@
       "nota": "La inmobiliaria nueva queda en la lista para la próxima vez. Si ya existía con otro uso de tildes o mayúsculas, se usa la existente y no se duplica."
     }
   ],
+  "preguntas": [
+    {
+      "pregunta": "¿Por qué no me sale el botón Aviso nuevo en la tarea?",
+      "respuesta": "Solo aparece en tareas de Captación, Recaptación, Retoque y Ruta, y tu cargo necesita la vista «Añadir aviso» y el permiso «Registrar avisos nuevos y retoques». Si la tarea ya tiene su aviso nuevo, en su lugar verás **Ver aviso nuevo**."
+    },
+    {
+      "pregunta": "Al guardar sale «Esta tarea ya tiene su aviso nuevo registrado.», ¿cómo registro la nueva visita?",
+      "respuesta": "Cada tarea lleva un solo aviso nuevo. Para consultarlo usa **Ver aviso nuevo** en la tarea; si volviste a pasar por el inmueble, registra la visita como **Retoque de aviso**."
+    },
+    {
+      "pregunta": "Hice un retoque y no me aparece en Mis reportes de avisos, ¿por qué?",
+      "respuesta": "Solo el retoque con **¿Pegó aviso?** en «Sí» genera el reporte para cobro. Un retoque en el que respondiste «No» y el aviso nuevo no generan reporte."
+    },
+    {
+      "pregunta": "Capturé la ubicación desde el computador y sale «Es aproximada porque este equipo no usa GPS…», ¿la puedo guardar?",
+      "respuesta": "Sí, se acepta, pero revisa con **Ver ubicación en Google Maps** que el punto caiga en el inmueble: sin GPS puede quedar a varias cuadras. Lo ideal es registrar el aviso desde el celular, frente al inmueble y con el GPS encendido."
+    }
+  ],
   "consejos": [
     "Registra el aviso en el sitio, no después: la ubicación debe ser la del inmueble.",
     "Toma fotos donde se vea el aviso y la fachada; con una basta, pero puedes subir hasta tres.",

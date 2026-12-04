@@ -20,11 +20,11 @@
     },
     {
       "titulo": "Filtros Operativos de Tareas",
-      "texto": "**Búsqueda rápida** (título, cliente o dirección), **ID Tarea**, **Responsable** (solo con alcance de todo el equipo), **Tema de ayuda**, **Tipo Gestión**, **Zona / Barrio** y, en **Opciones Avanzadas**, **Solicitante**, **Correo**, **Celular**, **Fecha Desde** y **Fecha Hasta**. **Aplicar Filtros** busca y **Restablecer** limpia. El filtro **Semáforo SLA** no tiene efecto aquí porque las cerradas ya no cuentan plazo."
+      "texto": "**Búsqueda rápida** (título, cliente o dirección), **ID Tarea**, **Responsable** (solo con alcance de todo el equipo), **Tema de ayuda**, **Tipo Gestión**, **Zona / Barrio** y, en **Opciones Avanzadas**, **Solicitante**, **Correo**, **Celular**, **Fecha Desde** y **Fecha Hasta**. **Aplicar Filtros** busca y **Restablecer** limpia. El filtro **¿Va a tiempo?** no tiene efecto aquí porque las cerradas ya no cuentan plazo."
     },
     {
       "titulo": "Tabla y columnas",
-      "texto": "Columnas: **ID / Código**, **Tarea & Solicitante**, **Responsable**, **Inmueble / Zona**, **Estado comercial** (el resultado del cierre), **Semáforo de Tiempo** (aparece la etiqueta **Cerrado** con la barra completa) y **Acciones** (WhatsApp al cliente y abrir el detalle). Encima están **Ordenar**, **Actualizar vista** y **Exportar CSV**; abajo, la paginación de 24 tareas por página."
+      "texto": "Columnas: **ID / Código**, **Tarea & Solicitante**, **Responsable**, **Inmueble / Zona**, **Estado comercial** (el resultado del cierre), **¿Va a tiempo?** (aparece la etiqueta **Cerrado** con la barra completa) y **Acciones** (WhatsApp al cliente y abrir el detalle). Encima están **Ordenar**, **Actualizar vista** y **Exportar CSV**; abajo, la paginación de 24 tareas por página."
     },
     {
       "titulo": "Orden de la lista",
@@ -65,9 +65,10 @@
         "Abre la tarea desde Mis tareas o Tareas abiertas.",
         "En **Gestión Operativa** da clic en **Cerrar Tarea**.",
         "Elige el resultado final en **Estado comercial** (por defecto **Finalizado**) y escribe las observaciones.",
+        "Si tienes soportes, adjúntalos en **Soportes y Evidencias Opcionales** (imágenes o documentos).",
         "Da clic en **Confirmar cierre de tarea**. La tarea pasa a esta lista."
       ],
-      "nota": "El paso a paso completo está en el módulo de la ventana de detalle de la tarea."
+      "nota": "También puedes elegir el resultado (Desistido, Vendido…) en la lista de estados de **Responder**: se abre Cerrar tarea con ese resultado. El paso a paso completo está en el módulo de la ventana de detalle de la tarea."
     },
     {
       "titulo": "Cómo exportar el histórico",
@@ -77,6 +78,24 @@
         "Abre el archivo descargado en Excel."
       ],
       "nota": "Solo se exportan las filas de la página que estás viendo; repite en cada página si necesitas más."
+    }
+  ],
+  "preguntas": [
+    {
+      "pregunta": "¿Por qué una tarea cerrada no tiene el botón Activar?",
+      "respuesta": "Activar solo sale si tu cargo tiene el permiso «Activar tareas postergadas o cerradas». Pídeselo a un administrador o a quien coordine la tarea."
+    },
+    {
+      "pregunta": "¿Por qué el cliente no recibió el aviso de cierre?",
+      "respuesta": "Si la tarea se cerró como **Duplicado** o **Trasladado**, no se le avisa, porque la gestión sigue en otra tarea. En los demás resultados se le envía la observación por correo y WhatsApp."
+    },
+    {
+      "pregunta": "Cerré la tarea con el resultado equivocado. ¿Cómo lo corrijo?",
+      "respuesta": "Ábrela, da clic en **Activar** con un motivo y vuelve a cerrarla con **Cerrar Tarea** eligiendo el resultado correcto. Ten en cuenta que activar y cerrar le avisan al cliente (salvo los cierres Duplicado y Trasladado)."
+    },
+    {
+      "pregunta": "¿Por qué no veo el filtro Responsable?",
+      "respuesta": "Solo aparece si tu cargo tiene en Tareas cerradas el alcance **Tareas de todo el equipo**. Con **Solo sus tareas** la lista ya muestra únicamente las tuyas."
     }
   ],
   "consejos": [
@@ -90,5 +109,5 @@
     "Publicar el inmueble de una captación cierra sola su tarea como **Captado** (o **Recaptado** si era recaptación).",
     "Las tareas cerradas no cuentan tiempo de atención."
   ],
-  "relacionados": ["detalle-tarea", "mis-tickets", "abiertos", "postergados", "mis-reportes", "reportes-consolidado"]
+  "relacionados": ["detalle-tarea", "mis-tickets", "abiertos", "postergados", "todas", "mis-reportes", "reportes-consolidado"]
 }

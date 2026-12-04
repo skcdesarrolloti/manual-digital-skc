@@ -84,6 +84,20 @@
       "nota": "El archivo trae las mismas columnas de la tabla Casos por funcionario para el periodo elegido."
     }
   ],
+  "preguntas": [
+    {
+      "pregunta": "Cerré casos hace un momento y los números no cambian. ¿Por qué?",
+      "respuesta": "Los datos se guardan unos minutos para que la pantalla abra rápido. Mira la hora en «Datos de las …» y da clic en **Actualizar** para volver a consultar los casos."
+    },
+    {
+      "pregunta": "¿Por qué la tarjeta de cumplimiento no cambia cuando filtro por funcionario o por tema?",
+      "respuesta": "La tarjeta **Cumplimiento casos al día** es una foto general de todos los funcionarios y no cambia con los filtros. Para ver el cumplimiento de una persona o de un tema, abre **Ver por funcionario y por tema** dentro de la misma tarjeta."
+    },
+    {
+      "pregunta": "¿Por qué un caso cerrado aparece en un mes distinto al que esperaba?",
+      "respuesta": "Los casos no guardan una fecha de cierre propia, así que «Cerrados» usa la última actualización del caso cerrado. Si alguien actualizó un caso después de cerrarlo, se cuenta en el mes de esa actualización."
+    }
+  ],
   "consejos": [
     "Los postergados no cuentan como abiertos: revísalos aparte para que no se queden olvidados.",
     "Si acabas de cerrar o reasignar casos y no ves el cambio, da clic en **Actualizar**.",

@@ -85,6 +85,20 @@
       ]
     }
   ],
+  "preguntas": [
+    {
+      "pregunta": "¿Por qué no me aparecen las tarjetas de cumplimiento?",
+      "respuesta": "Las tarjetas de revisiones preventivas, de servicios públicos y de casos al día solo salen para los cargos a los que se les mide ese indicador. Además, la de casos al día no sale en la vista **Acumulado**. Si crees que te deberían medir, consúltalo con tu jefe."
+    },
+    {
+      "pregunta": "Hice la revisión pero no subió mi porcentaje del mes, ¿por qué?",
+      "respuesta": "En la vista **Mes** solo suman las revisiones hechas a tiempo. Las que hiciste después del vencimiento aparecen como **Hechas tarde** y suman en la vista **Acumulado**, no en el mes."
+    },
+    {
+      "pregunta": "¿Qué significa «Sin dato» o «Reportes no entregó…»?",
+      "respuesta": "La meta o la ejecución viene del sistema de Reportes y no llegó en esa consulta. No es un error tuyo: da clic en **Actualizar** más tarde. Si nunca aparecen metas y sale «No tienes presupuestos cargados para» el año, todavía no te han registrado metas."
+    }
+  ],
   "consejos": [
     "Revisa esta pantalla cada semana: así sabes a tiempo cuántas revisiones o casos te faltan para llegar al mínimo.",
     "Si un porcentaje te parece raro, abre **Cómo se calcula**; ahí están los números exactos y la fecha de corte.",

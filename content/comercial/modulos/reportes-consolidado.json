@@ -82,6 +82,32 @@
       ]
     }
   ],
+  "preguntas": [
+    {
+      "pregunta": "¿Por qué no puedo editar la columna Valor?",
+      "respuesta": "La casilla para corregir el valor solo aparece en el estado **Sin exportar** y si tu cargo tiene el permiso «Reportes comerciales: corregir el valor de reportes sin exportar». En los demás estados, o sin el permiso, el valor se ve como texto."
+    },
+    {
+      "pregunta": "Escribí un valor nuevo y la casilla volvió al valor anterior, ¿qué pasó?",
+      "respuesta": "El cambio no se guardó y la pantalla mostró el motivo. El más común es «El reporte ya está en una cuenta de cobro o pagado; no se puede cambiar su valor.»: el funcionario lo incluyó en su cuenta mientras tú trabajabas. Recarga la lista para ver el estado actual."
+    },
+    {
+      "pregunta": "¿Por qué no veo los botones para marcar como pagados?",
+      "respuesta": "Solo aparecen en el estado **Pendientes de pago** y si tu cargo tiene el permiso «Reportes comerciales: marcar reportes y cuentas de cobro como pagados». En **Sin exportar** no se puede pagar: primero el funcionario debe meter el reporte en una cuenta de cobro."
+    },
+    {
+      "pregunta": "¿Marcar todos pagados paga solo lo que veo en la página?",
+      "respuesta": "No. Paga todos los reportes pendientes que cumplen los filtros, de todas las páginas; el número entre paréntesis es la cantidad exacta. Si no hay ninguno, el mensaje dice «No había reportes pendientes de pago con esos filtros.»."
+    },
+    {
+      "pregunta": "Marqué un pago por error, ¿lo puedo deshacer?",
+      "respuesta": "No. El panel no tiene una opción para devolver un reporte pagado a **Pendientes de pago**. Revisa los filtros, la cantidad y el total en la ventana de confirmación antes de aceptar."
+    },
+    {
+      "pregunta": "¿Qué significa la etiqueta Fuera de plazo en un reporte?",
+      "respuesta": "Que ya pasó el día límite para cobrarlo (el sábado de la semana en que se hizo) y el funcionario aún no lo ha incluido en una cuenta de cobro. Solo se muestra en reportes sin exportar."
+    }
+  ],
   "consejos": [
     "Corrige los valores antes del día límite de la semana: cuando el funcionario crea su cuenta de cobro ya no se pueden cambiar.",
     "Si vas a pagar una cuenta de cobro completa, es más fácil hacerlo desde Cuentas de cobro: marcas la cuenta y se pagan todos sus reportes.",

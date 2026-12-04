@@ -64,6 +64,20 @@
       ]
     }
   ],
+  "preguntas": [
+    {
+      "pregunta": "¿Por qué no veo la tabla de inmuebles ni las estadísticas avanzadas?",
+      "respuesta": "Esas partes solo aparecen si tu cargo tiene la **vista completa de estadística**; en ese caso verás esa etiqueta en el encabezado. Con el permiso básico ves solo los promedios. Pídela a quien administra los permisos si la necesitas."
+    },
+    {
+      "pregunta": "Me sale el aviso de Muestra pequeña. ¿Puedo usar el resultado?",
+      "respuesta": "Con menos de 5 inmuebles el promedio es poco confiable. Amplía los filtros: usa una **Ruta** en vez de un solo barrio, quita filtros como habitaciones o edad máxima, o marca más estados del inmueble."
+    },
+    {
+      "pregunta": "¿Por qué un inmueble que conozco no entra en el cálculo?",
+      "respuesta": "Los inmuebles sin área registrada no entran, porque sin área no se puede calcular el valor por m². También quedan fuera los que no cumplen los filtros o cuyo estado no está marcado. En la vista completa, la tabla de control dice cuántos no entraron por no tener área."
+    }
+  ],
   "consejos": [
     "Con menos de 5 inmuebles el promedio es poco confiable: amplía los filtros (por ejemplo usa la ruta en vez de un solo barrio).",
     "Cuando hay precios muy altos o muy bajos, confía más en la **Mediana m²** que en el promedio.",

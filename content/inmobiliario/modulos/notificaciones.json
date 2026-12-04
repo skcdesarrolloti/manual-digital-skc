@@ -159,6 +159,32 @@
       "nota": "Solo se pueden eliminar registros fallidos y solo si tu cargo tiene ese permiso."
     }
   ],
+  "preguntas": [
+    {
+      "pregunta": "El cliente dice que no le llegó el mensaje. ¿Qué reviso?",
+      "respuesta": "Abre la **Cola de notificaciones**, busca su nombre o su correo o celular y da clic en **Consultar cola**. Si está **Pendiente** o **Procesando**, aún no ha salido. Si está **Fallida**, lee la columna **Detalle**: dice el motivo (por ejemplo, «El número no tiene WhatsApp o no puede recibir mensajes.» o que el servidor rechazó la dirección de correo). Corrige el dato en la ficha del destinatario y vuelve a enviarle el mensaje desde **Destinatarios**. Si dice **Enviada**, el mensaje salió hacia el proveedor: pídele al cliente que revise su correo no deseado o que confirme su número."
+    },
+    {
+      "pregunta": "Me sale «Tu cargo no tiene permiso para enviar notificaciones.». ¿Por qué?",
+      "respuesta": "Tu cargo puede ver la pantalla de Notificaciones, pero no tiene la acción de enviar. Lo mismo pasa con importar archivos («Tu cargo no tiene permiso para importar bases de notificaciones.»), editar copropiedades o eliminar mensajes de la cola: cada una es un permiso aparte. Pídelo a quien administra los permisos."
+    },
+    {
+      "pregunta": "¿Qué significa «sin contacto valido» o «bloqueadas por preferencia» en el resumen del envío?",
+      "respuesta": "«Sin contacto valido» son destinatarios que no tienen correo o celular válido para el canal que elegiste: a ellos no se les envió nada por ese canal. «Bloqueadas por preferencia» son destinatarios que no aceptan esa categoría de mensajes según sus preferencias de notificación. Ninguno de los dos se envía; corrige los datos o escoge otro canal si hace falta."
+    },
+    {
+      "pregunta": "Envié un mensaje con un error. ¿Lo puedo anular?",
+      "respuesta": "Desde esta pantalla no se puede retirar un mensaje ya encolado: el sistema lo despacha por turno. Por eso, antes de un envío masivo usa **Modo prueba** y revisa la **Vista previa por canal**. Si ya salió, envía un mensaje aclaratorio a las mismas personas."
+    },
+    {
+      "pregunta": "¿Por qué no puedo eliminar un registro de la cola?",
+      "respuesta": "Solo se pueden eliminar registros en estado **Fallida**, solo los de Notificaciones administrativas y solo si tu cargo tiene el permiso de eliminar mensajes de la cola. Los registros enviados, pendientes o automáticos de otros módulos se quedan como historial."
+    },
+    {
+      "pregunta": "¿Por qué no puedo escribir libremente el texto del WhatsApp?",
+      "respuesta": "WhatsApp solo permite enviar plantillas oficiales aprobadas, así que el texto fijo no cambia y tú solo completas la parte variable. Si el mensaje queda muy largo, la cola lo marcará como fallido con un detalle que pide reducir el texto (la plantilla completa no puede pasar de 1024 caracteres)."
+    }
+  ],
   "consejos": [
     "Antes de un envío masivo, haz siempre una prueba con **Modo prueba** para ver cómo queda el mensaje.",
     "Revisa la vista previa de cada canal: el correo lleva banner y firma, el SMS es texto corto y el WhatsApp usa la plantilla aprobada.",

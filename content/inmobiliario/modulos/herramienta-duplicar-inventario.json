@@ -64,6 +64,24 @@
             "nota": "Mientras no des clic en Crear copia no se guarda nada: puedes previsualizar las veces que necesites."
         }
     ],
+    "preguntas": [
+        {
+            "pregunta": "No encuentro Duplicar inventario en el menú de Herramientas. ¿Por qué?",
+            "respuesta": "La herramienta no viene activa para ningún cargo: un administrador debe marcarla en Permisos por cargo para el tuyo. Si entras por un enlace sin tenerla, verás \"No tienes permiso para duplicar inventarios.\""
+        },
+        {
+            "pregunta": "Copié el inventario al caso equivocado. ¿Cómo lo deshago?",
+            "respuesta": "La herramienta no tiene botón para deshacer. Abre el caso de destino, entra a **Crear o gestionar inventario** y elimina el inventario copiado con **Eliminar**, escribiendo ELIMINAR para confirmar (necesitas el permiso **Eliminar inventarios**). Como la copia no genera cobro, no queda nada más por corregir. Luego vuelve a copiar al caso correcto."
+        },
+        {
+            "pregunta": "¿La copia trae los datos del arrendatario anterior?",
+            "respuesta": "No. Se copian los elementos y muebles del inventario de origen, pero las partes, los servicios y los linderos se toman del contrato del caso de destino. Aun así, revisa la copia con **Editar**: los estados y observaciones son los del inventario viejo."
+        },
+        {
+            "pregunta": "¿Por qué la copia quedó como adicional y no como principal?",
+            "respuesta": "Porque el contrato del caso de destino ya tenía un inventario principal. La vista previa te lo avisa antes de copiar con el número del inventario que ya existe. Si el inventario principal anterior sobra y lo eliminas desde el caso, otro inventario vigente del contrato pasa a ser el principal."
+        }
+    ],
     "consejos": [
         "Lo que se copia son los elementos, muebles y datos del inventario de origen. Las partes (propietario, arrendatario), los servicios y los linderos se toman del contrato de destino.",
         "La copia siempre queda como inventario tipo Nuevo, a nombre del funcionario que la crea y con la fecha del día.",
@@ -71,7 +89,7 @@
     ],
     "avisos": [
         "La copia no genera reporte administrativo (no se cobra como un inventario nuevo).",
-        "Cuando la copia queda como principal, el caso de destino pasa a estado En proceso y queda marcado con inventario realizado; además se registra una anotación en el historial del caso indicando de qué inventario se copió.",
+        "Cuando la copia queda como principal, el caso de destino pasa a estado En proceso, con estado administrativo En ejecución, y queda marcado con inventario realizado. Sea principal o adicional, se registra una anotación en el historial del caso indicando de qué inventario se copió.",
         "Errores comunes: \"No se encontró el inventario origen.\", \"El caso destino no tiene contrato.\", \"No tienes permiso para duplicar inventarios.\" y \"No fue posible copiar el inventario.\"",
         "Esta herramienta no envía correos ni mensajes de WhatsApp."
     ],

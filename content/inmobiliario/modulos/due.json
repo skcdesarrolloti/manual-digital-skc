@@ -104,6 +104,28 @@
       "nota": "Según la configuración de tu cargo, la lista muestra lo asignado a ti más lo del cargo sin responsable, o todo lo del cargo. Los conteos siempre son del cargo."
     }
   ],
+  "preguntas": [
+    {
+      "pregunta": "¿Por qué no veo un tipo de vencimiento que sí ve mi compañero?",
+      "respuesta": "Cada cargo ve solo los tipos que atiende, según **Vencimientos que atiende** en Configuración › Popups y avisos. Además, el tipo exige que tu cargo tenga la pestaña de ese tema (por ejemplo, Cotizaciones para las cotizaciones sin enviar). Si tu compañero tiene otro cargo, o su cargo puede ver todos los vencimientos, verá más tipos."
+    },
+    {
+      "pregunta": "Ya hice la gestión y el vencimiento sigue apareciendo. ¿Cómo lo quito?",
+      "respuesta": "Los vencimientos no se cierran a mano: desaparecen cuando se hace la gestión que faltaba (enviar la cotización, agendar o realizar la cita, responder la solicitud, etc.). Da clic en **Actualizar** para recargar. Si sigue, abre el caso y revisa que la gestión haya quedado guardada."
+    },
+    {
+      "pregunta": "¿Por qué el número de la pestaña no coincide con el total de vencimientos?",
+      "respuesta": "El número junto a la pestaña cuenta solo lo que está **en control**: lo vencido más todas las revisiones de servicios públicos pendientes, aunque aún no venzan. Lo que vence hoy o más adelante no suma. El **Total vencimientos** cuenta todo lo que se ve con los filtros activos."
+    },
+    {
+      "pregunta": "¿Quién recibe el recordatorio diario por correo o WhatsApp?",
+      "respuesta": "Cada funcionario cuyo cargo lo tenga activo recibe un solo mensaje al día con sus tareas vencidas o que vencen hoy, solo de los tipos marcados en **Tipos que entran en el recordatorio diario**. Nunca sale en festivo y quien no tiene tareas no recibe nada."
+    },
+    {
+      "pregunta": "¿Puedo cambiar los días de plazo de un vencimiento?",
+      "respuesta": "No desde esta pantalla. Los plazos se cambian en **Configuración › Configurar Vencimientos**, y solo quien tiene acceso a esa configuración puede hacerlo. El cambio afecta las bandejas, este calendario, los popups y los recordatorios."
+    }
+  ],
   "consejos": [
     "Revisa esta pestaña al empezar el día y atiende primero lo que está **En control**.",
     "El número junto a la pestaña es tu meta: el objetivo es dejarlo en cero.",

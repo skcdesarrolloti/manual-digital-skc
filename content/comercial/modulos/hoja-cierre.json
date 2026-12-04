@@ -1,7 +1,7 @@
 {
   "titulo": "Hoja de cierre (abrir y crear)",
   "icono": "handshake",
-  "ruta": "Mandatos o Mis mandatos › Crear hoja de cierre / Hoja de cierre #N · Ventana de la tarea › Gestión operativa › Hoja de cierre · Hojas de cierre › Abrir hoja",
+  "ruta": "Mandatos o Mis mandatos › Crear hoja de cierre / Hoja de cierre #N · Ventana de la tarea › Gestión operativa › Cierre del negocio › paso Hoja de cierre · Hojas de cierre › Abrir hoja",
   "url": "",
   "resumen": "La hoja de cierre resume el negocio de arriendo antes de la firma: condiciones, propietarios, arrendatario, codeudores y una lista de chequeo de documentos. Se crea desde el contrato de mandato y debe quedar **Aprobada** para poder enviar el mandato a firma digital. Desde este panel la abres o la creas con un clic; la hoja en sí pertenece al panel inmobiliario y se muestra dentro de una ventana, sin volver a iniciar sesión.",
   "quien": "Consultores comerciales con el permiso “Mandatos: abrir y crear la hoja de cierre” (para abrirla desde el mandato o la tarea) o con la vista “Hojas de cierre” (para abrirla desde el listado). Lo que puedes hacer dentro de la hoja —añadirla, editarla, hacer la revisión de servicios, aprobarla o no, y desistir el negocio— depende de los permisos de tu cargo en el panel inmobiliario.",
@@ -12,11 +12,11 @@
     },
     {
       "titulo": "Dónde está el botón de la hoja",
-      "texto": "1) En **Mandatos** y **Mis mandatos**, en las acciones de cada mandato: **Crear hoja de cierre** si aún no tiene, o **Hoja de cierre #N** si ya tiene (se pinta resaltado mientras la hoja no esté aprobada). 2) En la ventana **Contrato de mandato** de la tarea, en la tarjeta de cada mandato. 3) En la ventana de la tarea, en Gestión operativa: el botón **Hoja de cierre** (o **Hoja de cierre #N** con su estado al lado) aparece cuando la tarea ya tiene contrato de mandato. 4) En el listado **Hojas de cierre** o **Mis cierres**, con **Abrir hoja**, **Editar**, **Imprimir** y **Desistir**."
+      "texto": "1) En **Mandatos** y **Mis mandatos**, en las acciones de cada mandato: **Crear hoja de cierre** si aún no tiene, o **Hoja de cierre #N** si ya tiene (se pinta resaltado mientras la hoja no esté aprobada). 2) En la ventana de la tarea: en Gestión operativa da clic en **Cierre del negocio**; la hoja es el paso **4. Hoja de cierre** de la ruta, que muestra su estado (“Sin hoja de cierre”, el estado en que va o “Aprobada”) y el botón **Crear hoja de cierre** o **Hoja de cierre #N**. Ya no hay un botón de hoja de cierre aparte en Gestión operativa. 3) En el listado **Hojas de cierre** o **Mis cierres**, con **Abrir hoja**, **Editar**, **Imprimir** y **Desistir**."
     },
     {
       "titulo": "Ventana de la hoja",
-      "texto": "Se abre sobre la pantalla con el título (por ejemplo “Crear hoja de cierre · Mandato #M” o “Hoja de cierre #N · Mandato #M”), el mensaje “Abriendo la hoja de cierre…” mientras carga, el botón **Abrir en otra pestaña** y la X para cerrar. Si el mandato no tiene hoja (o la última se desistió) se abre el formulario para crearla; si ya tiene, se abre la hoja para verla."
+      "texto": "Se abre dentro del panel, sobre la pantalla, con el título (por ejemplo “Crear hoja de cierre · Mandato #M” o “Hoja de cierre #N · Mandato #M”), el mensaje “Abriendo la hoja de cierre…” mientras carga y la X para cerrar (también se cierra con Esc). Si el mandato no tiene hoja (o la última se desistió) se abre el formulario para crearla; si ya tiene, se abre la hoja para verla."
     },
     {
       "titulo": "Formulario de la hoja · Paso 1: Datos del negocio",
@@ -57,11 +57,12 @@
       "titulo": "Cómo crear o abrir la hoja desde la tarea",
       "pasos": [
         "Abre la tarea del cliente que ya tiene contrato de mandato.",
-        "En Gestión operativa, da clic en **Hoja de cierre** (si ya existe, el botón dice **Hoja de cierre #N** y muestra su estado).",
+        "En Gestión operativa, da clic en **Cierre del negocio**.",
+        "En el paso **Hoja de cierre** da clic en **Crear hoja de cierre** (si ya existe, el botón dice **Hoja de cierre #N**). Cuando es lo que sigue, el paso aparece resaltado con **Sigue aquí**.",
         "Trabaja la hoja en la ventana y ciérrala.",
-        "La tarea se actualiza sola con el estado nuevo de la hoja."
+        "Si guardaste algo, la ruta se actualiza sola con el estado nuevo de la hoja; cuando quede aprobada, el paso **Firma digital** pasa a ser el siguiente."
       ],
-      "nota": "También puedes entrar por **Contrato de mandato** en la misma tarea y usar el botón de la hoja en la tarjeta del mandato."
+      "nota": "El botón **Cierre del negocio** muestra la etapa del negocio (por ejemplo 2/4); con la hoja aprobada pasa a 3/4."
     },
     {
       "titulo": "Cómo elegir o crear el arrendatario",
@@ -104,8 +105,8 @@
     {
       "titulo": "Cómo enviar el mandato a firma cuando la hoja está aprobada",
       "pasos": [
-        "Verifica en Mandatos que el mandato diga **Listo para enviar a firma**.",
-        "Da clic en **Enviar a firma** y confirma con **Sí, enviar**."
+        "Verifica en Mandatos que el mandato diga **Listo para enviar a firma** (o, en la tarea, que el paso **Hoja de cierre** diga “Aprobada”).",
+        "Da clic en **Enviar a firma** (en la tarea está en el paso **Firma digital** de **Cierre del negocio**) y confirma con **Sí, enviar**."
       ],
       "nota": "Si la hoja no está aprobada, el sistema muestra “Todavía no se puede enviar a firma” con lo que falta. El envío a firma se explica en el módulo “Contrato de mandato (crear, revisar y firmar)”."
     },
@@ -128,10 +129,31 @@
       "nota": "La hoja se imprime sin botones ni formularios, con su membrete."
     }
   ],
+  "preguntas": [
+    {
+      "pregunta": "¿Dónde quedó el botón Hoja de cierre de la tarea?",
+      "respuesta": "Ahora está dentro de **Cierre del negocio**, en Gestión operativa: la hoja es el paso **Hoja de cierre** de la ruta, con el botón **Crear hoja de cierre** o **Hoja de cierre #N**. El paso aparece cuando la tarea ya tiene contrato de mandato; si aún no lo tiene, primero créalo con **Nuevo mandato** en la misma ventana."
+    },
+    {
+      "pregunta": "En el paso Hoja de cierre no aparece el botón para crearla o abrirla. ¿Por qué?",
+      "respuesta": "El botón solo sale si tu cargo tiene la vista “Contratos de mandato” y el permiso “Mandatos: abrir y crear la hoja de cierre”. Pídeselos a un administrador. Si al abrirla ves “Tu cargo no tiene permiso para abrir la hoja de cierre de este mandato.”, es la misma causa (o el mandato es de otra persona y tu cargo no ve los del equipo)."
+    },
+    {
+      "pregunta": "La hoja ya está creada, pero no me deja enviar el mandato a firma. ¿Qué falta?",
+      "respuesta": "Que la aprueben. Mientras no esté **Aprobada** (o **Realizada**), al dar clic en **Enviar a firma** sale “Todavía no se puede enviar a firma” con el motivo, por ejemplo “La hoja de cierre #… está \"Esperando respuesta\": debe estar aprobada.” Revisa su estado y, si quedó **No aprobada**, corrígela."
+    },
+    {
+      "pregunta": "Desistieron la hoja y el negocio se retomó. ¿Cómo hago una nueva?",
+      "respuesta": "Cuando la última hoja del mandato está **Desistida**, el botón vuelve a decir **Crear hoja de cierre**: dale clic en el mandato (en Mandatos o en el paso **Hoja de cierre** de la tarea) y se abre el formulario para crear otra."
+    },
+    {
+      "pregunta": "¿Por qué ya no está el botón Abrir en otra pestaña?",
+      "respuesta": "Porque todo se hace sin salir del panel: la hoja se abre en una ventana del panel, se trabaja allí y, al cerrarla con la X o con Esc, si guardaste algo, el mandato o la tarea se actualizan solos con el estado nuevo."
+    }
+  ],
   "consejos": [
     "Crea la hoja de cierre apenas tengas el mandato: la revisión de servicios y la aprobación toman tiempo y sin ellas no hay firma.",
     "Ten a la mano los documentos del arrendatario y de los codeudores antes de empezar: la lista de chequeo los pide.",
-    "Si la ventana te queda pequeña, usa **Abrir en otra pestaña** para trabajar la hoja a pantalla completa.",
     "Evita editar una hoja ya aprobada si no es necesario: tendrás que esperar una nueva aprobación."
   ],
   "avisos": [

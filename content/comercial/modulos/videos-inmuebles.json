@@ -59,6 +59,24 @@
       "nota": "Si sales de la página sin guardar, la imagen anterior sigue en uso."
     }
   ],
+  "preguntas": [
+    {
+      "pregunta": "Subí la imagen nueva pero los videos siguen saliendo con la anterior. ¿Por qué?",
+      "respuesta": "Subir la imagen no la deja en uso: hay que pulsar **Guardar** al final de la página y esperar el mensaje «Diseño de los videos guardado.». Además, el cambio solo aplica a los videos que se creen después; los ya creados no cambian."
+    },
+    {
+      "pregunta": "¿Por qué no puedo cambiar nada y abajo dice «Solo puedes ver este diseño»?",
+      "respuesta": "Te falta el permiso «Videos de inmuebles: cambiar el diseño de la portada y las imágenes de cierre». Sin él los colores y las barras aparecen bloqueados y no hay botones para subir imágenes ni para guardar."
+    },
+    {
+      "pregunta": "Pulsé Quitar por error. ¿Cómo lo deshago?",
+      "respuesta": "Mientras no pulses **Guardar** nada ha cambiado: sal de la página o vuelve a abrirla y la imagen anterior seguirá en uso. También puedes volver a subir la imagen en ese mismo espacio."
+    },
+    {
+      "pregunta": "Al guardar sale «Uno de los tipos de inmueble ya no existe. Recarga la configuración.». ¿Qué hago?",
+      "respuesta": "Alguien eliminó un tipo de inmueble mientras tenías la página abierta. Vuelve a abrir Promoción › Videos de inmuebles, revisa los cierres por tipo y pulsa **Guardar** de nuevo."
+    }
+  ],
   "consejos": [
     "Respeta el tamaño 1080 × 1920 px: los videos son verticales y otra medida se ve cortada o deformada.",
     "El marco debe ser PNG con fondo transparente para que se vea la foto del inmueble detrás.",

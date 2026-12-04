@@ -55,6 +55,20 @@
       ]
     }
   ],
+  "preguntas": [
+    {
+      "pregunta": "¿Por qué un contrato nuevo no aparece en el mes que esperaba?",
+      "respuesta": "Se cuenta por la fecha de entrega y, si no la tiene, por el inicio del contrato. Si el contrato no tiene ninguna de las dos fechas, no se cuenta y aparece en el aviso de contratos sin fecha. Revisa también que no tengas otros filtros activos (las etiquetas sobre la tabla) y da clic en **Actualizar**."
+    },
+    {
+      "pregunta": "Marqué la auditoría SIMI equivocada. ¿Cómo la cambio?",
+      "respuesta": "Vuelve a dar clic en el botón de **Estado SIMI** de la fila, elige el estado correcto, ajusta las observaciones y da clic en **Guardar auditoría**. El cambio también queda en el historial del inmueble y del contrato. Si no cambiaste nada, verás «No hubo cambios en la auditoría»."
+    },
+    {
+      "pregunta": "¿Qué pasa si corrijo el canon o la administración al auditar?",
+      "respuesta": "Se cambia el dato en el contrato de arrendamiento del panel y queda en el historial con el valor anterior y el nuevo. No cambia nada en SIMI: si allá está mal, escríbelo en **Observaciones** para que se corrija en SIMI."
+    }
+  ],
   "consejos": [
     "Usa el filtro **Auditoría SIMI › Sin auditar** para ver lo que te falta revisar del mes.",
     "Sin año elegido se muestra el histórico completo y el filtro de mes queda apagado.",

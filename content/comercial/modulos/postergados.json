@@ -16,15 +16,15 @@
     },
     {
       "titulo": "Filtros Operativos de Tareas",
-      "texto": "Los mismos de las demás listas: **Búsqueda rápida**, **ID Tarea**, **Responsable** (solo con alcance de todo el equipo), **Tema de ayuda**, **Tipo Gestión**, **Zona / Barrio** y, en **Opciones Avanzadas**, **Solicitante**, **Correo**, **Celular**, **Fecha Desde** y **Fecha Hasta**. **Aplicar Filtros** busca y **Restablecer** limpia. El filtro **Semáforo SLA** no tiene efecto aquí porque las postergadas no cuentan plazo."
+      "texto": "Los mismos de las demás listas: **Búsqueda rápida**, **ID Tarea**, **Responsable** (solo con alcance de todo el equipo), **Tema de ayuda**, **Tipo Gestión**, **Zona / Barrio** y, en **Opciones Avanzadas**, **Solicitante**, **Correo**, **Celular**, **Fecha Desde** y **Fecha Hasta**. **Aplicar Filtros** busca y **Restablecer** limpia. El filtro **¿Va a tiempo?** no tiene efecto aquí porque las postergadas no cuentan plazo."
     },
     {
       "titulo": "Tabla y columnas",
-      "texto": "Columnas: **ID / Código**, **Tarea & Solicitante**, **Responsable**, **Inmueble / Zona**, **Estado comercial**, **Semáforo de Tiempo** y **Acciones** (WhatsApp al cliente y abrir el detalle). Encima están **Ordenar**, **Actualizar vista** y **Exportar CSV**; abajo, la paginación de 24 tareas por página."
+      "texto": "Columnas: **ID / Código**, **Tarea & Solicitante**, **Responsable**, **Inmueble / Zona**, **Estado comercial**, **¿Va a tiempo?** y **Acciones** (WhatsApp al cliente y abrir el detalle). Encima están **Ordenar**, **Actualizar vista** y **Exportar CSV**; abajo, la paginación de 24 tareas por página."
     },
     {
-      "titulo": "Semáforo de las postergadas",
-      "texto": "En vez de días de atención muestra hasta cuándo está en pausa: **Hasta dd/mm/aaaa** y una etiqueta con lo que falta (**Faltan N días**, **Mañana** u **Hoy**). La barra se va llenando durante el último mes antes de la fecha. Si dice **Sin fecha para retomar**, es una tarea que se postergó antes de que existiera la fecha obligatoria."
+      "titulo": "Columna ¿Va a tiempo? en las postergadas",
+      "texto": "En vez de días de atención muestra hasta cuándo está en pausa: **Hasta dd/mm/aaaa** y una etiqueta con lo que falta (**Faltan N días**, **Mañana** u **Hoy**). La barra se va llenando durante el último mes antes de la fecha. Si dice **Sin fecha para retomar**, es una tarea que se postergó antes de que existiera la fecha obligatoria: no vuelve sola a Nuevo hasta que le pongas una desde la tarea con **Poner fecha**."
     },
     {
       "titulo": "Orden de la lista",
@@ -41,7 +41,7 @@
       "pasos": [
         "Entra a **Actividades comerciales › Gestión de tareas › Tareas Postergadas**.",
         "En **Ordenar** elige **Próximas a retomar**.",
-        "Lee en el semáforo la fecha (**Hasta…**) y lo que falta (**Hoy**, **Mañana**, **Faltan N días**).",
+        "Lee en la columna **¿Va a tiempo?** la fecha (**Hasta…**) y lo que falta (**Hoy**, **Mañana**, **Faltan N días**).",
         "Abre la tarea para leer en el historial el motivo de la postergación."
       ],
       "nota": "Las postergadas también aparecen en el Calendario de vencimientos, en el día en que se retoman."
@@ -68,6 +68,16 @@
       "nota": "El paso a paso completo, con lo que recibe el cliente, está en el módulo de la ventana de detalle de la tarea."
     },
     {
+      "titulo": "Cómo poner o cambiar la fecha para retomar sin reactivar la tarea",
+      "pasos": [
+        "Abre la tarea postergada dando clic en su asunto.",
+        "En **Gestión Operativa › Estado de la tarea** verás **Postergada hasta el** (fecha) o **Sin fecha para retomar**.",
+        "Da clic en **Cambiar fecha** o **Poner fecha**.",
+        "Elige el día en **Retomar la tarea el** (desde mañana) y da clic en **Guardar fecha**."
+      ],
+      "nota": "La tarea sigue postergada y ese día vuelve sola a Nuevo. Al cliente no se le avisa; queda una nota interna con la fecha nueva y la anterior. Necesitas el permiso para postergar tareas."
+    },
+    {
       "titulo": "Cómo revisar las postergadas de un consultor",
       "pasos": [
         "Elige al consultor en el filtro **Responsable** y da clic en **Aplicar Filtros**.",
@@ -86,6 +96,24 @@
       "nota": "Solo se exportan las filas de la página que estás viendo."
     }
   ],
+  "preguntas": [
+    {
+      "pregunta": "¿Por qué una tarea dice «Sin fecha para retomar» y no vuelve sola?",
+      "respuesta": "Se postergó antes de que Postergar pidiera la fecha. Ábrela y da clic en **Poner fecha** en Estado de la tarea; desde ese momento vuelve sola a Nuevo el día que elijas. Si eliges hoy o un día pasado, el panel responde «Elige la fecha para retomar la tarea: desde mañana en adelante.»"
+    },
+    {
+      "pregunta": "¿Cambiar la fecha para retomar le avisa al cliente?",
+      "respuesta": "No. **Cambiar fecha** o **Poner fecha** solo deja una nota interna en la cronología. En cambio, **Postergar** (la primera vez) y **Activar** sí le envían al cliente el motivo por correo y WhatsApp."
+    },
+    {
+      "pregunta": "No veo el botón Poner fecha / Cambiar fecha dentro de la tarea. ¿Por qué?",
+      "respuesta": "Ese botón solo sale en tareas postergadas y si tu cargo tiene el permiso «Postergar tareas con fecha para retomar». Sin el permiso igual ves hasta cuándo está postergada, pero no puedes cambiarlo."
+    },
+    {
+      "pregunta": "¿Por qué no veo el filtro Responsable?",
+      "respuesta": "Solo aparece si tu cargo tiene en Tareas postergadas el alcance **Tareas de todo el equipo**. Con **Solo sus tareas** la lista ya muestra únicamente las tuyas."
+    }
+  ],
   "consejos": [
     "Posterga solo cuando de verdad no hay nada que hacer hasta una fecha (el cliente viaja, el inmueble se desocupa después…). Mientras está postergada, la tarea no cuenta plazo.",
     "Escribe un motivo claro: el cliente lo recibe tal cual por correo y WhatsApp.",
@@ -97,5 +125,5 @@
     "Al activar, el cliente recibe correo y WhatsApp con el motivo.",
     "Mientras la tarea está postergada el cliente puede seguir viendo su tarea con su enlace."
   ],
-  "relacionados": ["detalle-tarea", "mis-tickets", "abiertos", "cerrados", "calendario-due"]
+  "relacionados": ["detalle-tarea", "mis-tickets", "abiertos", "cerrados", "todas", "calendario-due"]
 }

@@ -75,6 +75,24 @@
       ]
     }
   ],
+  "preguntas": [
+    {
+      "pregunta": "No veo el botón Solicitud de crédito en la barra superior.",
+      "respuesta": "El botón solo aparece si tu cargo tiene el permiso de crear créditos manuales. Pídelo a quien administra los permisos por cargo o pídele a un compañero que tenga el permiso que registre la solicitud."
+    },
+    {
+      "pregunta": "Busco al propietario y me sale «No encontramos contratos Entregado o Por entregar donde este documento sea de un propietario».",
+      "respuesta": "Solo se encuentran propietarios con contratos en estado Entregado o Por entregar. Revisa el número (puedes escribirlo con o sin puntos) o prueba buscando por nombre. Si el propietario no tiene contratos en esos estados, no se puede registrar la solicitud desde aquí."
+    },
+    {
+      "pregunta": "Me sale que el plazo supera el máximo de cuotas. ¿Qué hago?",
+      "respuesta": "El plazo solicitado no puede pasar del **Plazo máximo** del recuadro, que depende de la vigencia de los contratos. Baja los meses hasta ese máximo para poder registrar. Si el contrato fue renovado y la fecha de fin está desactualizada, el sistema deja registrar hasta un tope y el analista revisa la fecha fin en el liquidador."
+    },
+    {
+      "pregunta": "Registré la solicitud con el contrato o el propietario equivocado. ¿Cómo lo corrijo?",
+      "respuesta": "Mientras la solicitud está pendiente, quien tiene permiso para decidir créditos puede cambiar en el liquidador el contrato principal (entre los contratos de esa persona) y a quién es el crédito (entre los propietarios del contrato principal). El cambio queda registrado en el historial del crédito. Avísale al analista."
+    }
+  ],
   "consejos": [
     "Busca por documento siempre que lo tengas: es más exacto que el nombre.",
     "Registra lo que el propietario pidió, aunque creas que no cumple: el estudio y la decisión son del analista.",

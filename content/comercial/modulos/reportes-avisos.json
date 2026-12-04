@@ -81,6 +81,32 @@
       ]
     }
   ],
+  "preguntas": [
+    {
+      "pregunta": "¿Por qué no veo el botón Exportar y marcar pagados?",
+      "respuesta": "Solo aparece en el estado **Pendientes de pago** y si tu cargo tiene el permiso «Reportes de avisos: marcar como pagados los reportes exportados»."
+    },
+    {
+      "pregunta": "¿Por qué no veo el botón Eliminar?",
+      "respuesta": "Necesitas el permiso «Reportes de avisos: eliminar reportes no pagados (con motivo)», y solo aparece en **Sin exportar** y **Pendientes de pago**. Los reportes pagados no se pueden eliminar."
+    },
+    {
+      "pregunta": "¿Puedo pagar reportes que el funcionario aún no ha exportado?",
+      "respuesta": "No. En **Sin exportar** no hay botón de pago: el funcionario primero debe exportarlos desde Mis reportes de avisos para que pasen a **Pendientes de pago**."
+    },
+    {
+      "pregunta": "Al pagar sale «Algunos reportes ya se pagaron o no se han exportado. Recarga la lista.», ¿qué hago?",
+      "respuesta": "Otra persona pagó o modificó alguno de los reportes que marcaste. No se pagó nada ni se descargó el Excel: vuelve a filtrar, selecciona de nuevo y repite el pago."
+    },
+    {
+      "pregunta": "¿Dónde queda el nombre de quien autoriza el pago?",
+      "respuesta": "En el título del Excel del pago, junto al rango de fechas de los reportes. Guarda ese archivo: es el soporte del pago."
+    },
+    {
+      "pregunta": "¿Queda registro cuando elimino un reporte?",
+      "respuesta": "Sí. En el historial de cada inmueble queda el motivo que escribiste y quién lo eliminó. El reporte desaparece también de la lista del funcionario."
+    }
+  ],
   "consejos": [
     "Paga funcionario por funcionario usando el filtro: así cada Excel de pago corresponde a una sola persona.",
     "Revisa las fotos de los avisos antes de pagar; después de pagado un reporte ya no se puede eliminar.",

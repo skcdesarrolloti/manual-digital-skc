@@ -24,7 +24,7 @@
     },
     {
       "titulo": "Instagram y Facebook",
-      "texto": "Indicadores: **Seguidores**, **Alcance** (en Facebook, **Visualizaciones**), **Interacciones**, **Tasa de interacción**, **Visitas al perfil**, **Publicaciones** y **Clics al sitio web**. Dos gráficos por día, semana o mes según el rango: alcance o visualizaciones, e interacciones. Luego **Publicaciones destacadas** (las de más interacciones), **Publicaciones realizadas** agrupadas por mes (cada mes se abre y se cierra) y **Audiencia** por Edad, Género, Ciudades y Países. Cada publicación tiene **Detalles** y **Ver** (la abre en la red)."
+      "texto": "Indicadores: **Seguidores**, **Alcance** (en Facebook, **Visualizaciones**), **Interacciones**, **Tasa de interacción** (en Facebook, **Interacción / vistas**), **Visitas al perfil**, **Publicaciones** y **Clics al sitio web**. Dos gráficos por día, semana o mes según el rango: alcance o visualizaciones, e interacciones. Luego **Publicaciones destacadas** (las de más interacciones), **Publicaciones realizadas** agrupadas por mes (cada mes se abre y se cierra) y **Audiencia** por Edad, Género, Ciudades y Países. Cada publicación tiene **Detalles** y **Ver** (la abre en la red)."
     },
     {
       "titulo": "Publicidad en Meta",
@@ -98,6 +98,28 @@
         "En **Campañas** o **Anuncios** pulsa **Detalle** para ver las métricas explicadas y las acciones que generó."
       ],
       "nota": "La inversión, el costo por clic y el CPM solo los ve quien tiene el permiso."
+    }
+  ],
+  "preguntas": [
+    {
+      "pregunta": "¿Por qué no veo el botón Sincronizar este rango ni los de Conectar cuenta?",
+      "respuesta": "Esos botones solo aparecen con el permiso «Redes sociales: sincronizar y conectar o desconectar YouTube y TikTok». Sin él puedes consultar todas las estadísticas ya guardadas."
+    },
+    {
+      "pregunta": "En Publicidad en Meta no aparecen la Inversión ni el CPC. ¿Por qué?",
+      "respuesta": "El dinero invertido, el costo por clic y el CPM solo los ve quien tiene el permiso «Redes sociales: ver la inversión en publicidad, el costo por clic y el CPM». Las demás métricas (impresiones, alcance, clics, CTR) sí se ven sin él."
+    },
+    {
+      "pregunta": "Al sincronizar sale «Ya hay una sincronización en curso. Espera a que termine.». ¿Qué hago?",
+      "respuesta": "Ya se están trayendo datos de las redes en ese momento (la pidió otra persona o se está haciendo una sincronización programada). Espera unos minutos y vuelve a pulsar **Sincronizar este rango**."
+    },
+    {
+      "pregunta": "Bajo un indicador dice «Sin base anterior» o «Sin datos previos». ¿Qué significa?",
+      "respuesta": "«Sin base anterior» quiere decir que el periodo anterior no tiene datos guardados completos para comparar; la nota de comparación lo indica con «Aún no hay base completa para comparar contra…». «Sin datos previos» quiere decir que en el periodo anterior ese indicador estaba en cero, así que no se puede calcular el porcentaje."
+    },
+    {
+      "pregunta": "¿Cómo conecto Instagram, Facebook o la publicidad en Meta?",
+      "respuesta": "Desde esta pantalla solo se conectan **YouTube** y **TikTok**. Las cuentas de Meta no tienen botón de conexión aquí; si sus datos no llegan, avisa a sistemas."
     }
   ],
   "consejos": [

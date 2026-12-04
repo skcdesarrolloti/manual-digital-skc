@@ -73,6 +73,20 @@
       ]
     }
   ],
+  "preguntas": [
+    {
+      "pregunta": "¿Qué significa la etiqueta roja Vencido en Por desocupar?",
+      "respuesta": "Que la fecha de fin prevista del contrato ya pasó y el contrato sigue en estado Por recibir. Revisa con el área de recibos si el inmueble ya se recibió y falta registrarlo, o si el recibo está atrasado."
+    },
+    {
+      "pregunta": "¿Por qué en algunos contratos la fecha de recibo dice «fin del contrato»?",
+      "respuesta": "Ese contrato no tiene fecha de recibo registrada, así que se contó con la fecha de fin del contrato. Si el recibo real fue en otra fecha, corrígela en el contrato para que caiga en el mes correcto."
+    },
+    {
+      "pregunta": "¿Qué diferencia hay entre Duración y Permanencia?",
+      "respuesta": "**Duración** son los meses pactados en el contrato y **Permanencia** los meses que el arrendatario realmente estuvo. Si la permanencia es menor, el arrendatario salió antes de lo pactado."
+    }
+  ],
   "consejos": [
     "Compara la **Permanencia** con la **Duración**: una permanencia menor indica que el arrendatario salió antes de lo pactado.",
     "Revisa **Por desocupar** cada semana para que ningún recibo quede vencido.",

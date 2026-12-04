@@ -58,6 +58,20 @@
       ]
     }
   ],
+  "preguntas": [
+    {
+      "pregunta": "¿Por qué un contrato que ya terminó no aparece aquí?",
+      "respuesta": "Aquí solo están los contratos ya recibidos, contados por la fecha de recibo (o por el fin del contrato si no la tiene). Si el inmueble aún no se ha recibido, búscalo en el desplegable **Por desocupar**, donde están los contratos en estado Por recibir."
+    },
+    {
+      "pregunta": "¿Qué significa la marca Vencido en Por desocupar?",
+      "respuesta": "Que la fecha de fin prevista del contrato ya pasó y el inmueble sigue sin recibirse. Haz seguimiento con el funcionario de la fila o revisa el caso de recibo en **Contratos por terminar**."
+    },
+    {
+      "pregunta": "No me deja guardar la auditoría SIMI. ¿Qué reviso?",
+      "respuesta": "Si dice «Selecciona Correcto o Incorrecto», te faltó elegir el estado. Si dice «Tu usuario no tiene un id de funcionario asociado», tu usuario no está ligado a una ficha de funcionario: avísale a tu jefe. La auditoría queda a nombre de quien la guarda, por eso exige ese dato."
+    }
+  ],
   "consejos": [
     "Revisa **Por desocupar** a comienzo de mes: los marcados como **Vencido** ya pasaron su fecha y siguen sin recibirse.",
     "Compara la columna **Fecha recibo** con **Fin contrato** para detectar entregas anticipadas o tardías.",

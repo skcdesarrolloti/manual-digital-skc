@@ -59,6 +59,20 @@
       ]
     }
   ],
+  "preguntas": [
+    {
+      "pregunta": "Si genero otra vez el mismo periodo, ¿se pierde el archivo anterior?",
+      "respuesta": "Sí. Con la misma fecha de publicación el archivo nuevo reemplaza al anterior en el archivador; solo se puede descargar la última versión. La fila indica cuántas versiones se han generado y quién generó la última. Si necesitas conservar la anterior, descárgala antes de generar de nuevo."
+    },
+    {
+      "pregunta": "Me sale «El Excel no tiene facturas sin anular con valor a pagar…». ¿Qué reviso?",
+      "respuesta": "La herramienta solo toma las facturas cuya columna **A** (Anulada) dice False y que tienen valor en la columna **E**. Revisa que estés subiendo el Excel correcto, que los encabezados estén en la fila 1 de la primera hoja y que esas dos columnas tengan los datos."
+    },
+    {
+      "pregunta": "¿Por qué el archivo tiene menos facturas de las que esperaba?",
+      "respuesta": "Las facturas anuladas y las que no tienen valor a pagar no entran; el recuadro verde te dice cuántas se omitieron. Compara ese número con tu Excel antes de subir el archivo al banco."
+    }
+  ],
   "consejos": [
     "El recargo se aplica solo sobre el valor de la factura; el IVA, la administración de PH y las retenciones se suman o restan aparte, sin recargo.",
     "Si una fecha del mes pasado era el último día del mes, la sugerencia de este mes también será el último día.",

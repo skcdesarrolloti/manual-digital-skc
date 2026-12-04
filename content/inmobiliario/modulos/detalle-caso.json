@@ -288,7 +288,17 @@
         "Para descartarla, escribe el **Motivo de anulación** y da clic en **Anular acta pendiente**. Podrás preparar otra versión.",
         "También existen **Archivar** (saca el acta de pendientes; no cierra el caso ni genera cobro) y **Eliminar** (pide escribir ELIMINAR para confirmar), según tus permisos."
       ],
-      "nota": "El firmante abre su enlace personal, revisa el documento, pide un código de verificación que le llega al contacto del acta, escribe su nombre, dibuja la firma y acepta. El código vence a los 10 minutos. Cuando firma, el caso se cierra solo (**Cerrado / Finalizado**), se genera el reporte administrativo del servicio y se le envía un enlace para descargar su copia en PDF. Quien creó el acta y los funcionarios configurados reciben aviso por correo y WhatsApp. El enlace de firma vence a los 30 días."
+      "nota": "El firmante abre su enlace personal, revisa el documento, pide un código de verificación que le llega al contacto del acta, escribe su nombre, dibuja la firma y acepta. El código vence a los 10 minutos. Cuando firma, el caso se cierra solo (**Cerrado / Finalizado**), salvo que tenga cotizaciones adicionales todavía en curso (ver la tarea de cotizaciones adicionales); se genera el reporte administrativo del servicio y se le envía un enlace para descargar su copia en PDF. Quien creó el acta y los funcionarios configurados reciben aviso por correo y WhatsApp. El enlace de firma vence a los 30 días."
+    },
+    {
+      "titulo": "Actas cuando el caso tiene cotizaciones adicionales",
+      "pasos": [
+        "Cada cotización aprobada lleva su propia acta. Abre **Gestionar cotizaciones** y crea el acta desde la cotización cuyo trabajo ya terminó.",
+        "Lee el aviso de arriba del formulario: dice si al firmarse el acta **cerrará el caso** o si **no cerrará el caso, porque tiene otras cotizaciones en curso; se cerrará con la última acta**.",
+        "Completa y genera el acta como siempre. El firmante ve el botón **Firmar acta** (no cierra el caso) o **Firmar acta y cerrar caso** (es la última).",
+        "Cuando firman un acta que no es la última, el caso sigue abierto y el historial dice qué cotizaciones siguen en curso. Repite con la siguiente cotización cuando su trabajo termine."
+      ],
+      "nota": "Una cotización está «en curso» mientras no esté desaprobada y no tenga su acta firmada. Si una cotización adicional ya no se va a hacer, desapruébala para que no impida el cierre. Una misma cotización no puede tener dos actas vigentes, y el acta de solución del caso (sin cotización) no se combina con otras. Archivar, anular o eliminar un acta no devuelve el caso a su estado anterior mientras quede otra acta vigente."
     },
     {
       "titulo": "Cerrar un caso (incluido el cierre con acta pendiente)",
@@ -299,7 +309,7 @@
         "Da clic en **Responder caso**.",
         "Si el caso tiene un acta pendiente de firma, aparece **¿Seguro que deseas cerrar el caso?** Lee el aviso y elige **Sí, cerrar caso** o **No, volver**."
       ],
-      "nota": "Al cerrar, el caso queda en estado **Cerrado** y el cliente recibe el correo con asunto de caso cerrado. Si confirmas el cierre con acta pendiente, el acta sigue vigente: si el destinatario la firma después, el caso quedará cerrado con el acta; en el historial queda que se cerró manualmente con el acta pendiente. Los casos con acta también se cierran solos cuando el destinatario firma. Un caso cerrado se reabre con **Activar caso**."
+      "nota": "Al cerrar, el caso queda en estado **Cerrado** y el cliente recibe el correo con asunto de caso cerrado. Si confirmas el cierre con acta pendiente, el acta sigue vigente: si el destinatario la firma después, el caso quedará cerrado con el acta; en el historial queda que se cerró manualmente con el acta pendiente. Los casos con acta también se cierran solos cuando el destinatario firma (con cotizaciones adicionales, al firmar la última). Un caso cerrado se reabre con **Activar caso**."
     },
     {
       "titulo": "Casos de revisión preventiva: constancia por no autorización de acceso",
@@ -331,6 +341,32 @@
         "Contesta con la pestaña **Responder caso**."
       ],
       "nota": "La respuesta del cliente solo se registra en el historial: no cambia el estado ni el estado administrativo. El cliente puede adjuntar hasta 5 fotos (JPG, PNG o WebP) y 3 PDF, de máximo 10 MB cada uno y 20 MB en total, y su texto puede tener hasta 3000 caracteres. Si el caso está cerrado, ya no puede responder y ve el aviso **Este caso está cerrado.**"
+    }
+  ],
+  "preguntas": [
+    {
+      "pregunta": "¿Por qué no veo un botón que sí aparece en este manual (Trasladar, Postergar, Añadir cotización…)?",
+      "respuesta": "Cada botón depende de los permisos de tu cargo y del caso. Si tu cargo no tiene la acción, el botón no aparece o sale un aviso como **No tienes permiso para trasladar casos.** o **No tienes permiso para postergar casos.**; pídele el ajuste a quien administra los permisos por cargo. Otros botones dependen del caso: en un caso cerrado casi todos desaparecen, y **Añadir cotización** solo sale en casos de mantenimiento con revisión correctiva o en preventivas cuya revisión encontró daños."
+    },
+    {
+      "pregunta": "El cliente dice que no le llegó mi respuesta. ¿Qué reviso?",
+      "respuesta": "Primero mira en el historial a quién se notificó: si marcaste **Ninguno** o no marcaste al propietario, no se le envió nada. Luego abre **Ver datos** del arrendatario o del propietario y confirma su correo y celular; el WhatsApp solo sale si tiene celular registrado, y los **Correos adicionales (CC)** reciben solo correo. Ten en cuenta que los envíos se programan en cola: «programado» no quiere decir «entregado». Si el enlace tiene más de 30 días y al cliente le sale **Caso no disponible**, respóndele de nuevo para que reciba un enlace vigente."
+    },
+    {
+      "pregunta": "Firmaron el acta pero el caso sigue abierto. ¿Es un error?",
+      "respuesta": "No, si el caso tiene cotizaciones adicionales. Cada cotización lleva su propia acta y el caso se cierra cuando se firma la última. Mientras quede alguna cotización en curso (sin desaprobar y sin su acta firmada, incluida una que aún espera respuesta), la firma no cierra el caso y el historial dice qué cotizaciones siguen en curso. Crea el acta de esas cotizaciones o, si alguna no se va a hacer, desapruébala."
+    },
+    {
+      "pregunta": "Me sale «El caso ya fue cerrado con un acta firmada. Actívalo expresamente antes de registrar nuevas respuestas». ¿Qué hago?",
+      "respuesta": "El caso se cerró con la firma de un acta. Si de verdad hay que seguir trabajándolo, da clic en **Activar caso** en la columna lateral, escribe el motivo y da clic en **Activar**. Después ya puedes responder. Activar no envía correos."
+    },
+    {
+      "pregunta": "No me deja postergar el caso porque tiene un acta pendiente de firma.",
+      "respuesta": "Es a propósito: un caso con acta pendiente solo se cierra cuando firma el destinatario. Si el proceso cambió, abre el acta, escribe el **Motivo de anulación** y da clic en **Anular acta pendiente**; después podrás postergar. Si solo quieres cerrar el caso, márcalo en **Cerrar caso al responder** y confirma con **Sí, cerrar caso**."
+    },
+    {
+      "pregunta": "Al agendar una cita no aparece la categoría que necesito, o me sale «Eventos vencidos pendientes».",
+      "respuesta": "En **Agendar cita** solo se ofrecen las categorías del calendario marcadas para el panel **Inmobiliario** o **Ambos**. Si falta una, quien tenga permiso la ajusta en **Configuración › Categorías del calendario**, en el campo **Panel**. El aviso **Eventos vencidos pendientes** significa que el funcionario tiene eventos sin realizar: puedes dar clic en **Crear de todas formas** (queda registrado) o en **Cancelar** y pedirle que los cierre primero."
     }
   ],
   "consejos": [

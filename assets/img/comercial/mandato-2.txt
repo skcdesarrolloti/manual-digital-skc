@@ -1,1 +1,1 @@
-Pestaña Contrato completo: el texto que se enviará a firma digital (datos ocultos).
+Ventana del contrato de mandato, pestaña Revisión (dirección y enlace del propietario ocultos).

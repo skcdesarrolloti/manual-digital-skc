@@ -55,6 +55,20 @@
       ]
     }
   ],
+  "preguntas": [
+    {
+      "pregunta": "¿Por qué el número de la campana no baja después de revisar las tareas?",
+      "respuesta": "Porque no cuenta tareas sin leer: indica cuántas tareas trae la lista de las más recientes (máximo 12). Abrirlas no lo cambia."
+    },
+    {
+      "pregunta": "¿Por qué yo solo veo mis tareas y mi coordinador ve las de todo el equipo?",
+      "respuesta": "La campana sigue el alcance de Inicio de tu cargo. Con «Indicadores de todo el equipo» muestra las últimas del equipo («Últimas gestiones del equipo comercial»); con «Solo sus tareas e indicadores» muestra solo las asignadas a ti («Tus gestiones comerciales asignadas»)."
+    },
+    {
+      "pregunta": "Di clic en una tarea de la campana y salió «No tienes permiso para ver esta tarea». ¿Qué pasa?",
+      "respuesta": "Tu cargo no tiene la acción «Ver detalle de la tarea», que es la que permite abrir tareas. Pídele a un administrador que la revise en Configuración › Permisos del panel."
+    }
+  ],
   "consejos": [
     "Revisa la campana al empezar la jornada y después del almuerzo: es la forma más rápida de saber si te llegó algo nuevo.",
     "El numerito indica cuántas tareas trae la lista, no cuántas te faltan por leer: no baja al abrirlas.",

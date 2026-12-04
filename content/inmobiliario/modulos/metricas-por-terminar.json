@@ -51,6 +51,20 @@
       ]
     }
   ],
+  "preguntas": [
+    {
+      "pregunta": "¿Por qué no aparece un contrato que termina este mes?",
+      "respuesta": "Esta vista solo muestra contratos con un caso de recibo abierto que todavía no figuran como recibidos, y los ordena por la fecha de terminación registrada en ese caso. Si el contrato no tiene caso de recibo, no aparece aquí: búscalo en **Actividades contractuales › Contratos por terminar**, que lista los contratos por su fecha fin."
+    },
+    {
+      "pregunta": "¿Qué diferencia hay con Contratos por terminar de Actividades contractuales?",
+      "respuesta": "Esta vista es de consulta para cartera: muestra cuánto canon y administración dejan de facturarse. La de Actividades contractuales sirve para gestionar: registrar la probabilidad de renovación, reportar no salida y crear retenciones."
+    },
+    {
+      "pregunta": "Un contrato ya se recibió pero sigue saliendo. ¿Por qué?",
+      "respuesta": "Sale mientras el caso de recibo siga abierto y el contrato no figure como recibido. Cuando se cierre el caso o el contrato quede Recibido, deja de aparecer y pasa a **Desocupaciones**. Da clic en **Actualizar** para traer los datos al día."
+    }
+  ],
   "consejos": [
     "Revísala a comienzo de mes para saber qué contratos no deben facturarse el mes siguiente.",
     "Quita el mes (dejando solo el año) para ver todo lo que termina en el año."

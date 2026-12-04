@@ -4,7 +4,7 @@
   "ruta": "Menú › Calendario › Mi calendario",
   "url": "?tab=calendario&subtab=mine",
   "resumen": "Es tu agenda personal dentro del Dashboard Comercial: aquí ves, creas y cierras tus eventos (visitas, citas, captaciones, reuniones) y tus recordatorios. Puedes verla por mes, semana o día, repetir eventos, trasladarlos a otra fecha y dejar constancia de lo que se hizo.",
-  "quien": "Cualquier funcionario que tenga habilitada la pestaña Calendario con la vista Mi calendario. Para relacionar un evento con una tarea necesitas además el permiso «Agendar citas de la tarea en el calendario comercial». Si no ves la pestaña, pide a un administrador que te la active.",
+  "quien": "Cualquier funcionario que tenga habilitada la pestaña Calendario con la vista Mi calendario. Para relacionar un evento con una tarea necesitas además el permiso «Agendar eventos de la tarea en el calendario comercial». Para registrar eventos en horas o días que ya pasaron necesitas el permiso opcional «Calendario: crear eventos en horas o días ya pasados». Si no ves la pestaña, pide a un administrador que te la active.",
   "pantalla": [
     {
       "titulo": "Encabezado y botones principales",
@@ -20,11 +20,11 @@
     },
     {
       "titulo": "Vista Mes",
-      "texto": "Cada casilla es un día. Hoy aparece con el número resaltado en azul y los festivos muestran su nombre en rojo. En cada día se ven hasta tres elementos (con un punto del color de su categoría y la hora) y, si hay más, el texto «N más». Lo realizado se ve tachado y en gris. Un clic en el día lo selecciona y muestra su detalle a la derecha; al pasar el cursor aparece un **+** («Nuevo evento este día») y con doble clic también se abre el formulario para ese día. En días que ya pasaron no se puede crear."
+      "texto": "Cada casilla es un día. Hoy aparece con el número resaltado en azul y los festivos muestran su nombre en rojo. En cada día se ven hasta tres elementos (con un punto del color de su categoría y la hora) y, si hay más, el texto «N más». Lo realizado se ve tachado y en gris. Un clic en el día lo selecciona y muestra su detalle a la derecha; al pasar el cursor aparece un **+** («Nuevo evento este día») y con doble clic también se abre el formulario para ese día. En días que ya pasaron no se puede crear, salvo que tengas el permiso «Calendario: crear eventos en horas o días ya pasados»."
     },
     {
       "titulo": "Vistas Semana y Día",
-      "texto": "Muestran una cuadrícula por horas con una franja superior «Todo el día». Los eventos se dibujan como bloques en su horario. Si das clic en un espacio libre, o arrastras para marcar un rango de tiempo, se abre una ventana rápida para crear un evento o recordatorio en ese horario exacto."
+      "texto": "Muestran una cuadrícula por horas con una franja superior «Todo el día». Los eventos se dibujan como bloques en su horario y las horas que ya pasaron se ven en gris. Si das clic en un espacio libre, o arrastras para marcar un rango de tiempo, se abre una ventana rápida para crear un evento o recordatorio en ese horario exacto. Mientras arrastras, un recuadro junto al final de la selección te muestra la hora de **Inicio**, la de **Fin**, el día y la duración (por ejemplo «1 h 30 min»), y el bloque marcado muestra «inicio - fin». Al soltar, ese recuadro se queda a la vista hasta que cierres la ventana rápida."
     },
     {
       "titulo": "Panel del día seleccionado",
@@ -40,7 +40,7 @@
     },
     {
       "titulo": "Categorías",
-      "texto": "Cada evento lleva una categoría (por ejemplo cita con cliente, captación o precaptación en campo) que define su color en el calendario. Las categorías disponibles las eligen los administradores en Configuración › Calendario comercial; los eventos que ya existían conservan su categoría aunque después se quite de la lista."
+      "texto": "Cada evento lleva una categoría (por ejemplo cita con cliente, captación o precaptación en campo) que define su color en el calendario. Las categorías disponibles las eligen los administradores en Configuración › Actividades comerciales › Calendario; los eventos que ya existían conservan su categoría aunque después se quite de la lista."
     }
   ],
   "tareas": [
@@ -65,18 +65,18 @@
         "Si quieres, abre **Más opciones** para añadir una **Descripción**.",
         "Da clic en **Crear evento**. Verás un mensaje de confirmación con el número del evento y el calendario se actualiza."
       ],
-      "nota": "Solo se puede crear desde una hora antes de la hora actual: no es posible agendar en el pasado. El evento debe terminar el mismo día en que empieza."
+      "nota": "Solo se puede crear desde una hora antes de la hora actual: no es posible agendar en el pasado. Quien tiene el permiso «Calendario: crear eventos en horas o días ya pasados» sí puede elegir una fecha u hora anterior para dejar registrado algo que ya se hizo; en ese caso al cliente no se le avisa. El evento debe terminar el mismo día en que empieza."
     },
     {
       "titulo": "Cómo crear un evento rápido desde la vista Semana o Día",
       "pasos": [
         "Cambia a la vista **Semana** o **Día**.",
-        "Da clic en la hora deseada, o arrastra hacia abajo para marcar desde qué hora hasta qué hora.",
+        "Da clic en la hora deseada, o arrastra hacia abajo para marcar desde qué hora hasta qué hora. Mientras arrastras verás el inicio, el fin, el día y la duración de lo que estás marcando.",
         "En la ventana que aparece escribe el título y elige **Evento** o **Recordatorio**.",
         "Para un evento añade la ubicación (o usa **Oficina Manga** / **Oficina Corredor**) y selecciona la categoría.",
         "Da clic en **Guardar**. Si necesitas más campos (repetir, descripción, tarea relacionada), usa **Más opciones** y se abrirá el formulario completo con el horario ya puesto."
       ],
-      "nota": "Si marcas un horario que ya pasó, el sistema avisa «Solo se puede crear desde una hora antes de la hora actual» y no abre la ventana."
+      "nota": "Si marcas un horario que ya pasó (la franja gris), el sistema muestra el aviso «Horario no disponible» con el texto «Solo se puede crear desde una hora antes de la hora actual» y no abre la ventana. Con el permiso «Calendario: crear eventos en horas o días ya pasados» sí se abre y puedes registrar un evento; un recordatorio en hora pasada no se puede crear ni con ese permiso."
     },
     {
       "titulo": "Cómo crear un recordatorio",
@@ -110,17 +110,17 @@
         "En **Más opciones** puedes cambiar el **Estado comercial de la tarea** si tienes permiso para cambiar estados.",
         "Guarda con **Crear evento**. Después, desde el calendario podrás abrir la tarea con **Ver tarea**."
       ],
-      "nota": "El campo solo aparece si tienes el permiso para agendar citas de las tareas. Un evento creado así desde el calendario no le avisa al cliente: si quieres que el cliente reciba el aviso de la cita, agéndala desde la propia tarea (mira la tarea siguiente)."
+      "nota": "El campo solo aparece si tienes el permiso para agendar eventos de las tareas. Un evento creado así desde el calendario no le avisa al cliente: si quieres que el cliente reciba el aviso de la cita, agéndala desde la propia tarea (mira la tarea siguiente)."
     },
     {
       "titulo": "Cómo agendar la cita de una tarea (con aviso al cliente)",
       "pasos": [
         "Abre la tarea y busca la tarjeta **Agenda comercial**.",
-        "Da clic en **Agendar cita de la tarea**. La cita queda siempre en la agenda del funcionario asignado a la tarea.",
-        "Elige la categoría: Cita con cliente, Precaptación en campo o Captación le avisan al cliente; Elaboración de contrato y Búsqueda de llaves son eventos internos y no le avisan.",
+        "Da clic en **Agendar evento de la tarea**. El evento queda siempre en la agenda del funcionario asignado a la tarea.",
+        "Elige la categoría: Cita con cliente, Precaptación en campo o Captación le avisan al cliente; las demás (por ejemplo Elaboración de contrato o Búsqueda de llaves) son eventos internos que no le avisan y quedan en el historial de la tarea.",
         "Indica fecha, **Hora de la cita**, duración y, si debes salir antes, el **Tiempo de transporte**: el evento ocupa tu agenda desde la hora de salida, pero al cliente se le informa la hora de la cita.",
         "Confirma con **Agendar cita** (o **Crear evento** si es interno).",
-        "Usa **Ver agenda** para revisar la semana y **Pendientes** para ver los eventos vencidos del asignado."
+        "Usa **Ver agenda** para revisar la semana y **Pendientes** para ver los eventos vencidos del asignado: desde ahí mismo puedes verlos, marcarlos **Realizado** (con su reporte comercial si lo pide) o cancelarlos con **Cancelar**."
       ],
       "nota": "Para una cita con cliente la tarea debe tener cotización, y para una captación debe tener el inmueble ingresado; si falta, el sistema explica qué hacer antes de agendar. Con la categoría de llaves, el formulario trae dónde están las llaves del inmueble. El detalle completo está en el módulo de la tarea."
     },
@@ -185,7 +185,7 @@
         "En cada uno usa **Marcar realizado**, **Reprogramar** (lo traslada), **Cancelar**, **Gestionar evento** (abre el detalle) o **Ver caso** (abre la tarea).",
         "Si cierras una de esas ventanas sin guardar, vuelves a la lista de pendientes para seguir con el siguiente."
       ],
-      "nota": "Mientras tengas eventos vencidos, al crear uno nuevo el sistema te avisa cuántos tienes y te pide finalizarlos primero. Puedes crear de todas formas, pero queda registrado."
+      "nota": "Mientras tengas eventos vencidos, al crear uno nuevo el sistema te avisa cuántos tienes y te pide finalizarlos primero. En tu propia agenda puedes crearlo de todas formas confirmando la pregunta «¿Deseas crearlo de todas formas? Quedará registrado el bloqueo.»."
     },
     {
       "titulo": "Cómo marcar o cancelar un recordatorio",
@@ -216,6 +216,32 @@
       ]
     }
   ],
+  "preguntas": [
+    {
+      "pregunta": "¿Por qué no me deja crear un evento en una hora o un día que ya pasó?",
+      "respuesta": "Por regla general solo se puede crear desde una hora antes de la hora actual; por eso sale el mensaje «Solo se puede crear desde una hora antes de la hora actual» y en las vistas Semana y Día esas horas se ven en gris. Si necesitas registrar algo que ya hiciste sin haberlo agendado, pide a un administrador el permiso opcional «Calendario: crear eventos en horas o días ya pasados» (se marca en Configuración › Permisos del panel › Acciones, bloque Calendario). Ese permiso sirve solo para eventos: los recordatorios siguen sin poder crearse en el pasado."
+    },
+    {
+      "pregunta": "Si registro una cita con fecha pasada, ¿le llega el aviso al cliente?",
+      "respuesta": "No. Un evento creado en una hora que ya pasó queda en el calendario (y, si está ligado a una tarea, en su historial), pero al cliente no se le envía ningún aviso de la cita."
+    },
+    {
+      "pregunta": "Me sale «Tienes N evento/s vencidos sin realizar. Finalízalos antes de crear otro.» ¿Qué hago?",
+      "respuesta": "Tienes eventos que terminaron hace más de dos días y siguen sin marcar. Lo recomendable es entrar a **Sin cerrar** y marcarlos realizados, reprogramarlos o cancelarlos. Si necesitas crear el evento ya, el sistema pregunta «¿Deseas crearlo de todas formas? Quedará registrado el bloqueo.»: al aceptar se crea, pero queda constancia de que lo creaste teniendo vencidos."
+    },
+    {
+      "pregunta": "¿Por qué no veo el campo Tarea relacionada en el formulario?",
+      "respuesta": "Ese campo solo aparece si tu cargo tiene el permiso «Agendar eventos de la tarea en el calendario comercial». Pídeselo a un administrador. Mientras tanto puedes crear el evento sin relacionarlo con la tarea."
+    },
+    {
+      "pregunta": "¿Cómo le cambio la fecha o la hora a un evento? En Editar no aparece.",
+      "respuesta": "La fecha y la hora no se cambian con **Editar**: usa **Trasladar** (el ícono del reloj). Allí escribes la nueva fecha, la hora de inicio y de fin y el motivo. No se permite una fecha pasada («No puedes seleccionar una fecha pasada.») y el horario debe estar entre las 8:00 a. m. y las 9:00 p. m."
+    },
+    {
+      "pregunta": "¿Por qué me dice «No tienes permiso para modificar este evento»?",
+      "respuesta": "Solo puedes cambiar los eventos que están a tu nombre o que tú creaste. Para modificar los eventos de otros funcionarios tu cargo necesita la vista **Calendario del equipo**; si debes hacerlo, pídesela a un administrador o pídele el cambio al responsable del evento."
+    }
+  ],
   "consejos": [
     "Cierra tus eventos el mismo día: así no se acumulan en **Sin cerrar** ni te frenan al crear nuevos.",
     "Usa la vista **Semana** para planear: arrastrar sobre la cuadrícula es la forma más rápida de reservar un horario.",
@@ -229,8 +255,9 @@
     "Los recordatorios avisan por WhatsApp al responsable con la anticipación elegida. Si el sistema no logra programarlo, muestra «El recordatorio se guardó, pero no se pudo programar el aviso».",
     "Una cita agendada desde la tarea avisa por WhatsApp al funcionario y al cliente, y al cliente también por correo. Verás el mensaje «notificación(es) WhatsApp encolada(s)».",
     "Al cerrar con reporte comercial llega un correo al funcionario con el reporte y, si el inmueble tiene correo del propietario, también a él.",
-    "Mensaje «Solo se puede crear desde una hora antes de la hora actual»: estás intentando agendar en el pasado.",
-    "Mensaje «Tienes N evento/s vencidos sin realizar. Finalízalos antes de crear otro»: resuelve tus pendientes en **Sin cerrar**.",
+    "Mensaje «Solo se puede crear desde una hora antes de la hora actual»: estás intentando agendar en el pasado. Solo con el permiso «Calendario: crear eventos en horas o días ya pasados» se puede crear un evento (no un recordatorio) en ese horario.",
+    "Un evento registrado en una hora que ya pasó no le avisa al cliente.",
+    "Mensaje «Tienes N evento/s vencidos sin realizar. Finalízalos antes de crear otro»: resuelve tus pendientes en **Sin cerrar**. Si lo creas de todas formas, queda registrado el bloqueo.",
     "Mensaje «No hay categorías habilitadas para el calendario comercial»: pide a un administrador que las active en Configuración.",
     "Mensaje «No tienes permiso para modificar este evento»: solo puedes cambiar los eventos que son tuyos o que tú creaste, salvo que tengas el Calendario del equipo."
   ],

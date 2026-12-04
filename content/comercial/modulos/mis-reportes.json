@@ -91,6 +91,32 @@
       ]
     }
   ],
+  "preguntas": [
+    {
+      "pregunta": "¿Por qué no veo el menú Reportes o la opción Mis reportes?",
+      "respuesta": "El menú Reportes no viene activo por defecto para ningún cargo. Pide a un administrador que, en Configuración, le dé a tu cargo acceso a **Reportes** y a la sección **Mis reportes**."
+    },
+    {
+      "pregunta": "Ya creé la cuenta y un valor está mal, ¿lo puedo corregir?",
+      "respuesta": "No. Cuando el reporte entra en una cuenta de cobro ya no se le puede cambiar el valor ni sacarlo de la cuenta. El valor solo se corrige mientras el reporte está en **Sin exportar**, y lo hace desde el Consolidado quien tiene el permiso «Reportes comerciales: corregir el valor de reportes sin exportar». Por eso conviene revisar antes de crear la cuenta."
+    },
+    {
+      "pregunta": "Al crear la cuenta sale «Algunos reportes ya están en otra cuenta de cobro o no te pertenecen. Recarga la lista e intenta de nuevo.», ¿qué hago?",
+      "respuesta": "Alguno de los reportes que marcaste ya quedó en otra cuenta (por ejemplo, si creaste la cuenta en otra pestaña). No se creó nada: recarga la página, vuelve a **Sin exportar**, marca de nuevo lo que falte por cobrar y crea la cuenta."
+    },
+    {
+      "pregunta": "¿Qué pasa si incluyo reportes que dicen Fuera de plazo?",
+      "respuesta": "Sí los puedes cobrar. La confirmación te avisa cuántos están fuera de plazo y, al crearla, el mensaje dice «Quedó marcada fuera de plazo.». Quien paga verá la cuenta con la etiqueta roja **Fuera de plazo**. El día límite de cada reporte es el sábado de la semana en que se hizo."
+    },
+    {
+      "pregunta": "En Arriendos por cobrar pulsé Cobrar y salió «La comisión de este inmueble ya se cobró o está marcada como pagada.», ¿por qué?",
+      "respuesta": "Ese arriendo ya tiene su reporte (por ejemplo, si pulsaste **Cobrar** dos veces) o gerencia lo marcó como ya pagado en Comisiones de arriendo. Si ves «Este arriendo no está en tu lista para cobrar. Recarga la página.», recarga: la lista cambió. Busca el reporte en **Sin exportar** antes de volver a intentarlo."
+    },
+    {
+      "pregunta": "¿Por qué el número de la tarea o el código del inmueble no se pueden abrir?",
+      "respuesta": "Solo se abren si tu cargo tiene el permiso «Ver detalle de la tarea (sin esto no puede abrirla ni hacer nada en ella)» para las tareas y acceso al menú Inmuebles para la ficha. Sin eso se ven como texto."
+    }
+  ],
   "consejos": [
     "Crea tu cuenta cada semana, antes del día límite que muestra la pantalla, para que no quede marcada fuera de plazo.",
     "Antes de crear la cuenta revisa uno por uno los valores: después ya no se pueden corregir.",

@@ -4,7 +4,7 @@
   "ruta": "Menú › Actividades contractuales › Solicitudes de no prórroga de contrato",
   "url": "?tab=contract_non_renewal",
   "resumen": "Reúne los avisos en los que una de las partes informa que no quiere prorrogar el contrato cuando llegue su vencimiento. Funciona igual que las solicitudes de terminación: clasificas si llegó dentro o fuera de término, decides si se crea un caso de retención y respondes con un acta que se envía y cierra el caso.",
-  "quien": "La ve quien tenga marcada la pestaña Solicitudes de no prórroga en Permisos por cargo. Eliminar una solicitud y volver a poner en proceso una contestada dependen de permisos adicionales.",
+  "quien": "La ve quien tenga marcada la pestaña Solicitudes de no prórroga en Permisos por cargo. Responder, eliminar una solicitud y volver a poner en proceso una contestada requieren además el permiso de acción Responder caso.",
   "pantalla": [
     {
       "titulo": "Encabezado",
@@ -74,6 +74,24 @@
         "Para reabrir: da clic en **Ver contestadas**, luego en **Poner en proceso** y confirma. Vuelve a pendientes con estado Nuevo y conserva las respuestas y actas anteriores.",
         "Para eliminar: da clic en **Eliminar caso** y confirma con **Sí, eliminar caso y solicitud**. Es permanente; solo queda un registro de auditoría."
       ]
+    }
+  ],
+  "preguntas": [
+    {
+      "pregunta": "¿Por qué no veo el botón para responder, Eliminar caso o Poner en proceso?",
+      "respuesta": "Esas acciones requieren el permiso **Responder caso** en Permisos por cargo. **Eliminar caso** solo aparece en las pendientes y **Poner en proceso** solo en las contestadas."
+    },
+    {
+      "pregunta": "No me deja eliminar una solicitud que ya respondí. ¿Por qué?",
+      "respuesta": "El sistema responde «Las solicitudes contestadas deben ponerse en proceso antes de eliminarlas». Abre **Ver contestadas**, da clic en **Poner en proceso**, confirma y después elimínala desde pendientes."
+    },
+    {
+      "pregunta": "¿Qué diferencia hay con una solicitud de terminación?",
+      "respuesta": "Se responden igual (mismos cuatro pasos, acta y retención opcional). Cambia lo que pidió el cliente y los funcionarios internos que reciben el aviso: los de Notificaciones internas › Contratos › Solicitudes de no prórroga de contrato."
+    },
+    {
+      "pregunta": "Al responder sale «Selecciona a quién notificar o marca No notificar». ¿Qué significa?",
+      "respuesta": "En el paso **4 Notificar** desmarcaste a todos los destinatarios. Marca al menos uno con su canal (**Correo** o **WhatsApp**) o marca **No notificar la respuesta** si de verdad no quieres avisar a nadie."
     }
   ],
   "consejos": [

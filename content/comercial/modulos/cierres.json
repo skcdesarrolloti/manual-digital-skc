@@ -32,7 +32,7 @@
     },
     {
       "titulo": "Ventana de la hoja",
-      "texto": "Todas las acciones abren la hoja del panel inmobiliario dentro de una ventana de este panel, sin volver a iniciar sesión. Arriba tiene el título (por ejemplo “Hoja de cierre #N · Mandato #M”), el botón **Abrir en otra pestaña** y la X para cerrar. Al cerrar, si guardaste algo dentro, el listado se actualiza solo."
+      "texto": "Todas las acciones abren la hoja del panel inmobiliario dentro de una ventana de este panel, sin volver a iniciar sesión. Arriba tiene el título (por ejemplo “Hoja de cierre #N · Mandato #M”) y la X para cerrar (también se cierra con Esc). Todo se hace dentro de esa ventana, sin abrir otra pestaña. Al cerrar, si guardaste algo dentro, el listado se actualiza solo."
     },
     {
       "titulo": "Paginación",
@@ -107,10 +107,32 @@
     {
       "titulo": "Cómo crear una hoja de cierre nueva",
       "pasos": [
-        "Las hojas se crean desde el mandato: entra a Mandatos (o Mis mandatos), o abre la tarea del cliente.",
-        "Da clic en **Crear hoja de cierre** en el mandato.",
+        "Las hojas se crean desde el mandato: entra a Mandatos (o Mis mandatos), o abre la tarea del cliente y da clic en **Cierre del negocio** (Gestión operativa).",
+        "Da clic en **Crear hoja de cierre**: en la fila del mandato, o en el paso **Hoja de cierre** de la ruta de la tarea.",
         "Sigue los pasos del módulo “Hoja de cierre (abrir y crear)”."
       ]
+    }
+  ],
+  "preguntas": [
+    {
+      "pregunta": "¿Por qué no hay un botón para crear una hoja de cierre en este listado?",
+      "respuesta": "Porque la hoja siempre nace de un contrato de mandato. Créala desde Mandatos (o Mis mandatos) con **Crear hoja de cierre**, o desde la tarea en **Cierre del negocio**, paso **Hoja de cierre**."
+    },
+    {
+      "pregunta": "¿Por qué a una hoja no le aparecen Editar ni Desistir?",
+      "respuesta": "Esos botones solo salen mientras la hoja está En verificación de servicios, Esperando respuesta, No aprobada o Aprobada. Una hoja **Realizada** o **Desistida** ya no se edita: si lo intentas, sale “La hoja de cierre #… está \"…\": ya no se puede editar.”"
+    },
+    {
+      "pregunta": "Di clic en Desistir y salió que no se puede desistir desde aquí. ¿Por qué?",
+      "respuesta": "El mensaje “Esta hoja no se puede desistir desde aquí: tu cargo no tiene ese permiso en el panel inmobiliario o la hoja ya no lo admite.” significa que dentro de la hoja no apareció la opción de desistir. Pide el permiso a un administrador del panel inmobiliario, o revisa si la hoja ya cambió de estado."
+    },
+    {
+      "pregunta": "Al abrir una hoja sale “Tu cargo no tiene permiso para abrir esta hoja de cierre.”",
+      "respuesta": "La hoja la hizo otra persona y tu cargo solo ve sus propias hojas (alcance “Solo sus hojas de cierre”). Si necesitas ver las del equipo, pide a un administrador el alcance “Hojas de cierre de todo el equipo”."
+    },
+    {
+      "pregunta": "Aprobaron la hoja. ¿Qué sigue?",
+      "respuesta": "Enviar el contrato de mandato a firma digital. En el listado de Mandatos el mandato ya dice **Listo para enviar a firma**, y en la tarea, dentro de **Cierre del negocio**, el paso **Firma digital** queda resaltado con **Sigue aquí**. Da clic en **Enviar a firma** y confirma."
     }
   ],
   "consejos": [

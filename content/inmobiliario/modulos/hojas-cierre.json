@@ -72,6 +72,28 @@
       "nota": "Una hoja No aprobada sigue mostrando el botón Responder: la respuesta se puede cambiar mientras no esté aprobada."
     }
   ],
+  "preguntas": [
+    {
+      "pregunta": "¿Por qué no veo el botón **Revisar servicios** o **Responder**?",
+      "respuesta": "Hay dos razones posibles. Tu cargo no tiene ese permiso: responder (aprobar o no aprobar) es, por defecto, solo para los cargos administradores. O la hoja ya no está en un estado que lo permita: **Revisar servicios** desaparece cuando la hoja queda Aprobada, Realizada o Desistida, y **Responder** solo aparece en Esperando respuesta y No aprobada."
+    },
+    {
+      "pregunta": "Al responder sale «todavía no tiene la revisión de servicios públicos», ¿qué hago?",
+      "respuesta": "La hoja sigue En verificacion de servicios. Primero alguien tiene que registrar la revisión de servicios con **Revisar servicios**; cuando la hoja pase a **Esperando respuesta** ya se puede aprobar o no aprobar."
+    },
+    {
+      "pregunta": "Aprobé una hoja por error, ¿cómo lo deshago?",
+      "respuesta": "Una hoja Aprobada no admite otra respuesta: si lo intentas sale el mensaje de que la hoja «ya está \"Aprobada\"». La única forma de que vuelva a responderse es editarla con **Editar hoja**: al guardar los cambios vuelve a **Esperando respuesta** y se avisa de nuevo a quienes la aprueban."
+    },
+    {
+      "pregunta": "¿Quién se entera cuando apruebo o no apruebo una hoja?",
+      "respuesta": "Los funcionarios configurados en Notificaciones internas › Hoja de cierre respondida y quien hizo la hoja, por correo y WhatsApp. Si no la apruebas, quien la hizo recibe tu observación y un botón **Corregir hoja de cierre**; al corregirla, vuelve a quedar por responder."
+    },
+    {
+      "pregunta": "No encuentro una hoja en la lista, ¿dónde está?",
+      "respuesta": "Revisa las otras pestañas de estado: pudo pasar a Realizada al crearse el contrato o a Desistida si el contrato o el estudio se desistieron. Cada pestaña muestra solo las 100 hojas más recientes; para una más antigua, escribe su número, la dirección o el nombre del arrendatario en el buscador."
+    }
+  ],
   "consejos": [
     "Empieza el día por las pestañas **En verificacion de servicios** y **Esperando respuesta**: son las que tienen trabajo pendiente.",
     "La columna **Funcionarios** te dice de un vistazo a quién preguntarle por una hoja: quién la hizo, quién revisó y quién respondió.",

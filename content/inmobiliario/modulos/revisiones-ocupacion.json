@@ -1,7 +1,7 @@
 {
   "titulo": "Revisiones antes de la Ocupación",
   "icono": "key",
-  "ruta": "Menú › Actividades Administrativas › Revisiones antes de la Ocupación",
+  "ruta": "Menú › Actividades Administrativas › Proceso de Entrega › Revisiones antes de la Ocupación",
   "url": "?tab=revisiones_ocupacion",
   "resumen": "Es el listado de todas las revisiones del inmueble que se hacen antes de entregarlo al arrendatario, en los casos de entrega. Desde aquí puedes buscar una revisión, ver su informe, copiar un vínculo para compartirla o editarla sin tener que abrir el caso.",
   "quien": "Funcionarios que tienen activa la pestaña **Revisiones antes de la Ocupación** en los permisos de su cargo (grupo Proceso de Entrega). Para que aparezca el botón **Editar** necesitas además el permiso **Gestionar revisión antes de la ocupación (casos de entrega)**; sin él solo puedes ver el informe y copiar el vínculo.",
@@ -78,6 +78,28 @@
         "Elige en **Registros por página** cuántas filas quieres ver (25, 50 o 100) y da clic en **Filtrar**.",
         "Usa **Anterior** y **Siguiente**, debajo de la tabla, para pasar de página."
       ]
+    }
+  ],
+  "preguntas": [
+    {
+      "pregunta": "¿Por qué no veo el botón Editar?",
+      "respuesta": "Por una de dos razones: tu cargo no tiene el permiso **Gestionar revisión antes de la ocupación (casos de entrega)**, o la revisión no está ligada a ningún caso (en la columna Caso dice \"Sin caso\"). Sin el permiso solo puedes usar **Ver** y **Copiar vínculo**."
+    },
+    {
+      "pregunta": "¿Cómo creo o elimino una revisión?",
+      "respuesta": "Desde este listado no se puede. Abre el caso de entrega y entra a **Acciones del caso › Complementarias › Crear / Gestionar revisión antes de la ocupación**. Ahí la creas y, si ya existe, la eliminas con **Eliminar** escribiendo la palabra ELIMINAR para confirmar."
+    },
+    {
+      "pregunta": "Busco por número de contrato y no aparece. ¿Qué pasa?",
+      "respuesta": "Los campos **Contrato**, **Inmueble SIMI** y **Caso** solo encuentran el número completo y exacto. Revisa que no tenga espacios ni letras de más. Si solo tienes parte del dato, o una dirección o un nombre, escríbelo en **Buscar**."
+    },
+    {
+      "pregunta": "¿El propietario o el arrendatario reciben la revisión automáticamente?",
+      "respuesta": "No. Al registrar o editar una revisión solo se avisa por correo a funcionarios: quien la registró y los configurados en Notificaciones internas, grupo Entregas de inmuebles. Si un cliente necesita verla, usa **Copiar vínculo** y envíale el enlace; lo abre sin usuario ni contraseña."
+    },
+    {
+      "pregunta": "El enlace que compartí ya no abre. ¿Qué hago?",
+      "respuesta": "El vínculo vence unos seis meses después de generado. Carga de nuevo el listado (da clic en **Filtrar**) y vuelve a dar clic en **Copiar vínculo** en la fila de la revisión: obtienes un enlace nuevo con otros seis meses de vigencia."
     }
   ],
   "consejos": [

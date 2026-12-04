@@ -99,6 +99,28 @@
       "nota": "El informe cuenta los eventos por la fecha en que se crearon, no por la fecha para la que quedaron programados."
     }
   ],
+  "preguntas": [
+    {
+      "pregunta": "¿Por qué de algunos compañeros solo veo franjas que dicen «Ocupado»?",
+      "respuesta": "Porque tu cargo no tiene la opción **Calendario equipo**. Sin ella solo ves el detalle de lo tuyo (lo que tienes asignado o lo que creaste); de los demás ves solo las fechas y horas como **Ocupado**, para que sepas cuándo no están disponibles."
+    },
+    {
+      "pregunta": "Me sale «No tienes permiso para agendar en el calendario de otro funcionario.». ¿Qué hago?",
+      "respuesta": "Agendar o modificar la agenda de otra persona requiere la opción **Calendario equipo** (o un cargo administrador). Sin ella, a otro funcionario solo se le agenda desde su caso, como cita del caso. Si tu trabajo requiere agendar al equipo, pide el permiso a quien administra los permisos."
+    },
+    {
+      "pregunta": "¿A quién le llega el aviso cuando agendo un evento a un compañero?",
+      "respuesta": "Sale un solo correo: el funcionario responsable es el destinatario y en copia van quien creó el evento y las personas de **Notificar a** de la categoría. Si agendas varias fechas a la vez, cada funcionario recibe un solo correo con todas sus fechas. Si el evento es una cita de un caso, también se avisa al solicitante del caso."
+    },
+    {
+      "pregunta": "Me equivoqué de fecha al agendar. ¿Cómo lo corrijo?",
+      "respuesta": "Usa **Trasladar evento**, pon la fecha y horas correctas y escribe el **Motivo del traslado**. **Editar** no cambia la fecha ni la hora, solo título, ubicación, categoría y descripción. Ten en cuenta que al trasladar se envía el correo de «Evento trasladado» a las mismas personas."
+    },
+    {
+      "pregunta": "¿Por qué al agendarle a alguien me sale un aviso de eventos vencidos?",
+      "respuesta": "Porque esa persona tiene eventos que terminaron hace más de 2 días sin marcarse como realizados. Lo ideal es cerrarlos o trasladarlos desde **Eventos pendientes**; si de verdad necesitas agendar, usa **Crear de todas formas** y el intento queda registrado."
+    }
+  ],
   "consejos": [
     "Antes de asignar una visita, mira la disponibilidad del funcionario: evita cruces y desplazamientos imposibles.",
     "Revisa periódicamente **Eventos pendientes** de cada persona del equipo; los vencidos generan bloqueos al agendar.",
@@ -110,7 +132,8 @@
     "También se envía correo a esas mismas personas cuando un evento se traslada o se marca como realizado.",
     "Si el evento es una cita ligada a un caso, además se avisa al solicitante del caso.",
     "Sin el permiso de Calendario equipo no se puede agendar a otros («No tienes permiso para agendar en el calendario de otro funcionario.») ni modificar sus eventos («No tienes permiso para modificar este evento.»).",
-    "Las categorías que aparecen como opción son las marcadas como visibles en Configuración › Categorías del calendario; una categoría exclusiva del panel comercial no se puede usar aquí."
+    "Al crear un evento solo se ofrecen las categorías marcadas con panel **Inmobiliario** o **Ambos** en Configuración › Categorías del calendario; una categoría del panel comercial no se puede usar aquí.",
+    "Las tareas del panel comercial no se agendan desde este panel: si intentas ligar un evento a una de ellas verás «La tarea #… es del panel comercial: agéndala desde ese panel.»."
   ],
   "relacionados": ["mine", "due", "ini", "detalle-caso", "configuracion"]
 }

@@ -65,6 +65,20 @@
       ]
     }
   ],
+  "preguntas": [
+    {
+      "pregunta": "¿Por qué la pantalla no muestra nada?",
+      "respuesta": "Hasta que elijas un **Funcionario** solo verás «Selecciona un funcionario para ver sus presupuestos y ejecuciones». Si ya lo elegiste y dice que no tiene presupuestos cargados para el año, a esa persona no le han registrado metas."
+    },
+    {
+      "pregunta": "¿Por qué no aparece Cumplimiento casos al día?",
+      "respuesta": "Ese indicador solo sale en la vista **Mes** y para los funcionarios a los que se les mide. En **Acumulado** no aparece porque es una foto del momento del corte."
+    },
+    {
+      "pregunta": "El funcionario dice que ve otra cifra, ¿quién tiene la razón?",
+      "respuesta": "Las dos pantallas usan la misma información. Revisa que los dos tengan la misma **Vista**, el mismo **Año** y el mismo **Mes**, y den clic en **Actualizar**: los datos pueden haber cambiado entre una consulta y otra."
+    }
+  ],
   "consejos": [
     "Usa esta pantalla en las reuniones de seguimiento: con **Mes** ves el resultado puntual y con **Acumulado** si la persona se está recuperando o atrasando.",
     "Si un funcionario dice que ve otra cifra, pídele abrir **Mis presupuestos y ejecuciones** con el mismo año y mes: deben coincidir.",

@@ -85,6 +85,24 @@
       "nota": "No es obligatorio cambiarlos: puedes dejar al consultor retirado como histórico de quien arrendó el inmueble, o asignar al consultor activo que hoy atiende el contrato."
     }
   ],
+  "preguntas": [
+    {
+      "pregunta": "¿Por qué veo los contratos pero no puedo cambiar el funcionario?",
+      "respuesta": "Tu cargo no tiene el permiso **Cambiar funcionario responsable del contrato** (Permisos por cargo, grupo Contratos de arrendamiento). Por eso aparece el aviso «Puedes consultar los contratos, pero tu cargo no tiene permiso para cambiar el funcionario». Pídeselo a tu jefe si lo necesitas."
+    },
+    {
+      "pregunta": "¿Por qué no aparece un administrativo en la lista de funcionarios?",
+      "respuesta": "Aquí solo se pueden asignar consultores, activos o retirados. Si intentas otro cargo, el sistema responde «Solo puedes asignar consultores (activos o retirados)»."
+    },
+    {
+      "pregunta": "Asigné el consultor equivocado. ¿Cómo lo deshago?",
+      "respuesta": "No hay un botón para deshacer, pero puedes corregirlo igual que lo cambiaste: abre el detalle del contrato, elige el consultor correcto en **Funcionario responsable** y da clic en **Guardar cambio**. Este cambio no deja registro en el historial del inmueble."
+    },
+    {
+      "pregunta": "¿Cuántos contratos puedo cambiar de una vez?",
+      "respuesta": "Hasta 500 contratos por vez. Si seleccionas más, el sistema lo rechaza: hazlo por partes."
+    }
+  ],
   "consejos": [
     "Empieza por **Sin funcionario** y **Difieren de la sugerencia** con confianza Alta: son las correcciones más seguras.",
     "Con confianza Media o Baja, abre el detalle y revisa la evidencia antes de aplicar.",

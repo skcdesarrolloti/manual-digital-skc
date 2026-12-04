@@ -24,7 +24,7 @@
     },
     {
       "titulo": "Las guías dentro de una tarea",
-      "texto": "Además de este botón del encabezado, dentro de cada tarea hay guías más completas: junto a cada lista de estado comercial aparece el significado del estado elegido y el botón **Guía de estados**, y el botón **Guías** (o **Ver respuestas guía** al responder) abre una ventana donde, al elegir un estado, ves qué significa y las respuestas guía sugeridas para escribirle al cliente, con buscador y el botón **Usar esta respuesta**. Eso se explica en el detalle de la tarea."
+      "texto": "Además de este botón del encabezado, dentro de cada tarea hay guías más completas: junto a cada lista de estado comercial aparece el significado del estado elegido y el botón **Guía de estados**, y el botón **Guías** (o **Ver respuestas guía** al responder) abre una ventana donde, al elegir un estado, ves qué significa y las respuestas guía sugeridas para escribirle al cliente, con buscador y el botón **Usar**, que lleva el texto a Responder para que lo ajustes antes de enviar. Eso se explica en el detalle de la tarea."
     }
   ],
   "tareas": [
@@ -45,7 +45,7 @@
         "Si la gestión sigue viva, usa un estado de **Abiertos**; si hay que pausarla, se posterga; si terminó, se cierra con el resultado que corresponda (Captado, Vendido, Desistido, Duplicado…).",
         "Vuelve a la tarea y aplica el estado desde sus botones de gestión."
       ],
-      "nota": "Postergar y cerrar una tarea tienen su propio botón dentro de la tarea; al responder solo puedes mantener el estado o pasarlo a otro estado abierto."
+      "nota": "Postergar y cerrar una tarea tienen su propio botón dentro de la tarea. Al responder puedes mantener el estado o pasarlo a otro estado abierto; si tu cargo puede cerrar tareas, en esa misma lista también salen los estados de cierre (Desistido, Vendido…): al elegir uno se abre **Cerrar tarea** con ese resultado y lo que ya habías escrito."
     },
     {
       "titulo": "Cómo saber en qué bandeja queda una tarea según su estado",
@@ -54,6 +54,20 @@
         "Mira en cuál de los tres bloques aparece el estado.",
         "Las tareas con estados del bloque Abiertos salen en **Tareas Abiertas**, las del bloque Postergados en **Tareas Postergadas** y las del bloque Cerrados en **Tareas Cerradas**."
       ]
+    }
+  ],
+  "preguntas": [
+    {
+      "pregunta": "¿Puedo cambiar el estado de una tarea desde Ver guías?",
+      "respuesta": "No. La guía es solo de consulta. El estado se cambia dentro de la tarea, con sus botones de gestión (Responder, Postergar, Cerrar tarea…)."
+    },
+    {
+      "pregunta": "Quiero marcar una tarea como Desistido o Vendido. ¿Dónde lo hago?",
+      "respuesta": "Esos son estados de cierre. Usa **Cerrar tarea** dentro de la tarea y elige el resultado. Si tu cargo puede cerrar tareas, también puedes elegirlos en la lista de estado de **Responder**: se abre Cerrar tarea con ese resultado y el texto que ya habías escrito. Si no ves esas opciones, tu cargo no tiene el permiso «Cerrar tareas»."
+    },
+    {
+      "pregunta": "¿Por qué no veo el botón Usar en las respuestas guía de la tarea?",
+      "respuesta": "**Usar** solo aparece si tu cargo puede responder al cliente desde la tarea (permiso «Responder al cliente desde la tarea (le llega por correo y WhatsApp)»). Sin ese permiso las guías se ven solo para consulta."
     }
   ],
   "consejos": [

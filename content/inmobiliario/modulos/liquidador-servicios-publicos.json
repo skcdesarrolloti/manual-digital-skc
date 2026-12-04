@@ -109,6 +109,28 @@
       ]
     }
   ],
+  "preguntas": [
+    {
+      "pregunta": "¿Por qué no encuentro el contrato en la búsqueda?",
+      "respuesta": "El liquidador solo busca contratos en estado entregado y muestra máximo 30 resultados. Si sale «No encontramos contratos entregados con ese criterio de búsqueda.», escribe el número exacto del contrato o el código del inmueble, y confirma en Contratos de arrendamiento que el contrato esté entregado."
+    },
+    {
+      "pregunta": "La validación técnica dice REVISAR, ¿qué tengo que corregir?",
+      "respuesta": "Revisa que la lectura de entrega esté entre la lectura anterior y la actual, que la fecha de entrega quede dentro del ciclo de la factura, que entre la lectura anterior y la entrega no haya más de 30 días (los cargos fijos se reparten por días) y que la **Diferencia factura** sea cero. Corrige el dato y vuelve a dar **Calcular Liquidación**."
+    },
+    {
+      "pregunta": "Generé las órdenes con un valor equivocado, ¿cómo lo corrijo?",
+      "respuesta": "Una orden generada no se puede editar ni retirar, y los avisos ya quedaron en cola. Corrige los datos, vuelve a dar **Generar Órdenes & Notificar** para crear órdenes nuevas y avísales al propietario y al inquilino cuál es la orden válida. Por eso conviene calcular y revisar antes de generar."
+    },
+    {
+      "pregunta": "El propietario o el inquilino no recibió la orden, ¿por qué?",
+      "respuesta": "El sistema toma el correo y el celular registrados en el contrato. Si el correo está vacío o mal escrito, no se envía y no cuenta en **Notificaciones en cola**; WhatsApp solo sale si marcaste ese canal y hay celular. Revisa los datos del contrato y, mientras tanto, abre el enlace de **Órdenes Generadas (PDF)** y compártelo por otro medio."
+    },
+    {
+      "pregunta": "No veo el Liquidador de Servicios en el menú, o sale «No tienes permiso para usar el liquidador de servicios publicos.»",
+      "respuesta": "Tu cargo no tiene activa la pestaña Liquidador de Servicios en Permisos por cargo. Pídele a quien administra los permisos que la active."
+    }
+  ],
   "consejos": [
     "Usa primero **Calcular Liquidación** y revisa todo; deja **Generar Órdenes & Notificar** para cuando los valores estén correctos, porque ese botón sí envía avisos.",
     "Ten a la mano la factura y el acta de entrega con la lectura del medidor: son las dos fuentes de todos los datos.",
@@ -116,7 +138,7 @@
     "Si la entrega fue más de 30 días después de la lectura anterior, la validación de cargos fijos pedirá revisar: confirma las fechas."
   ],
   "avisos": [
-    "Al generar, el propietario y/o el inquilino marcados reciben un correo con el detalle del inmueble y botones para abrir cada orden de reembolso en PDF.",
+    "Al generar, el propietario y/o el inquilino marcados reciben un correo con el detalle del inmueble, las órdenes de reembolso en PDF adjuntas y botones para abrir cada una.",
     "Si marcaste **WhatsApp**, se les envía además un mensaje con el PDF adjunto.",
     "Los envíos no salen al instante: quedan en cola y el sistema los despacha en los minutos siguientes.",
     "Queda registrado en el historial del inmueble quién generó la liquidación, los servicios y cuántas órdenes se crearon.",

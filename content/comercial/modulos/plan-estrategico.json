@@ -138,6 +138,24 @@
       ]
     }
   ],
+  "preguntas": [
+    {
+      "pregunta": "Abro la Bitácora y no aparece el formulario para registrar, ¿por qué?",
+      "respuesta": "Solo pueden registrar los responsables de esa tarea o campaña, o quien tiene el permiso «Plan estratégico: crear, editar y eliminar objetivos, metas, tareas y campañas». Los demás solo ven el historial. Si crees que deberías ser responsable, pídele a quien edita el plan que te agregue."
+    },
+    {
+      "pregunta": "Registré un avance y la tarea cambió sola a En Proceso, ¿es normal?",
+      "respuesta": "Sí. Al registrar el primer avance en una tarea **Pendiente**, pasa a **En Proceso**. Solo pasa a **Completado** si activas **Marcar la tarea como completada** al registrar."
+    },
+    {
+      "pregunta": "Al eliminar sale «No se puede eliminar: tiene … asociadas…», ¿qué hago?",
+      "respuesta": "Un objetivo con metas, una meta con tareas o una tarea con campañas no se puede borrar. Primero elimina esos elementos hijos o edítalos para asignarlos a otro objetivo, meta o tarea, y luego elimina."
+    },
+    {
+      "pregunta": "Al guardar una tarea sale «La fecha de fin no puede ser anterior a la de inicio.»",
+      "respuesta": "Revisa las fechas: la **Fecha de fin** debe ser igual o posterior a la **Fecha de inicio**. Corrígela y pulsa **Guardar**."
+    }
+  ],
   "consejos": [
     "Registra avances cortos y frecuentes: la bitácora es la evidencia de tu trabajo en cada tarea.",
     "Revisa las metas con fecha límite en rojo: están vencidas y sin realizar.",

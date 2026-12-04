@@ -4,7 +4,7 @@
   "ruta": "Ventana de la tarea › Gestión operativa › Cotizar inmuebles",
   "url": "",
   "resumen": "Aquí armas y envías una cotización de inmuebles al cliente de una tarea. Revisas sus datos, buscas inmuebles con filtros y fotos, eliges hasta 20 y la envías: al cliente le llega por correo y WhatsApp, con un enlace para ver fotos y una comparación entre los inmuebles, y con el PDF. La tarea pasa sola al estado **Mostrando**.",
-  "quien": "Consultores comerciales con el permiso “Crear y enviar cotizaciones de inmuebles desde una tarea” y permiso para abrir tareas. El botón **Cotizar inmuebles** solo aparece en tareas de los temas Arriendo, Venta o Arriendo o venta.",
+  "quien": "Consultores comerciales con el permiso “Crear y enviar cotizaciones de inmuebles desde una tarea” y permiso para abrir tareas. El botón **Cotizar inmuebles** (en Gestión operativa, grupo **Avanzar el negocio**) solo aparece en tareas de los temas Arriendo, Venta o Arriendo o venta, y deja de salir cuando la tarea ya tiene el estudio de aseguradora aprobado o su contrato de mandato: desde ahí el negocio sigue en **Cierre del negocio**. Si el negocio del estudio se desiste (y la tarea no tiene mandato), vuelve a salir.",
   "pantalla": [
     {
       "titulo": "Encabezado de la cotización",
@@ -126,6 +126,28 @@
         "Da clic en **Ver** en la que quieras revisar."
       ],
       "nota": "Puedes enviar varias cotizaciones en la misma tarea; todas quedan también en Mis cotizaciones."
+    }
+  ],
+  "preguntas": [
+    {
+      "pregunta": "¿Por qué no aparece el botón Cotizar inmuebles en la tarea?",
+      "respuesta": "Puede ser por tres razones: la tarea no es de tema Arriendo, Venta o Arriendo o venta; a tu cargo le falta el permiso “Crear y enviar cotizaciones de inmuebles desde una tarea”; o la tarea ya tiene el estudio de aseguradora aprobado (o su contrato de mandato), y en ese caso el negocio sigue en **Cierre del negocio** y ya no se cotiza."
+    },
+    {
+      "pregunta": "El cliente desistió del negocio aprobado y quiere ver otras opciones. ¿Puedo volver a cotizar?",
+      "respuesta": "Sí. Cuando el negocio del estudio aprobado se desiste, el estudio deja de contar como aprobado y **Cotizar inmuebles** vuelve a salir en la tarea (siempre que la tarea no tenga contrato de mandato)."
+    },
+    {
+      "pregunta": "¿Por qué un inmueble no tiene el botón Agregar?",
+      "respuesta": "Porque tiene la actualización vencida: aparece con el aviso **Actualización vencida** y “No se puede cotizar hasta actualizarlo”. Da clic en **Ir a actualizar**, haz la actualización y vuelve a dar clic en **Buscar**. Si ya tienes 20 inmuebles en la bandeja, el sistema avisa “Puedes cotizar hasta 20 inmuebles a la vez.”"
+    },
+    {
+      "pregunta": "La confirmación dice “Correo sin enviar” o “WhatsApp sin enviar”. ¿Se creó la cotización?",
+      "respuesta": "Sí, la cotización quedó creada. Ese canal falló porque el cliente no tiene ese dato, lo tiene mal o lo tiene bloqueado en su ficha. Da clic en **Copiar enlace** y envíaselo tú mismo, y corrige su correo o celular en la tarea para los próximos envíos."
+    },
+    {
+      "pregunta": "Al crear la cotización salió “El inmueble … tiene la actualización vencida: actualízalo antes de cotizarlo.” ¿Qué pasó?",
+      "respuesta": "El inmueble se venció (o dejó de estar público) mientras armabas la cotización. Quítalo de la bandeja con la X, o actualízalo con **Ir a actualizar**, y vuelve a dar clic en **Crear y enviar cotización**."
     }
   ],
   "consejos": [

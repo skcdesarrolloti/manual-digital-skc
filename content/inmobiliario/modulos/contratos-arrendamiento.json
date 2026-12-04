@@ -132,7 +132,8 @@
       "titulo": "Qué hacer si el envío de anexos no deja continuar",
       "pasos": [
         "Lee el mensaje rojo del formulario: nombra exactamente lo que falta.",
-        "Si dice que no se pueden enviar los anexos hasta registrar el acta de entrega o el inventario, primero hay que hacer ese documento; el botón de enviar queda apagado mientras falte.",
+        "Si dice «Revisa el campo …: es obligatorio» o «… no tiene un formato válido», el mensaje te dice la sección y el nombre del campo (por ejemplo, el correo de un codeudor) y el valor que escribiste. El cursor queda en ese campo: corrígelo y vuelve a enviar.",
+        "Si dice que no se pueden enviar los anexos hasta registrar el acta de entrega o el inventario, primero hay que hacer ese documento; el botón de enviar queda apagado mientras falte. Solo cuentan el acta de entrega y el inventario principal: los inventarios adicionales no bloquean el envío.",
         "Si dice «Indica la fecha de inicio y la fecha final» o «La fecha final debe ser posterior a la fecha de inicio», corrige las fechas.",
         "Si dice «El registro fotográfico debe ser un enlace válido», pega el enlace completo de la carpeta.",
         "Si dice «Adjunta el contrato de arrendamiento», «debe ser PDF o Word» o «supera 10 MB», cambia el archivo.",
@@ -188,7 +189,7 @@
         "Marca la casilla **Confirmo que el contrato no continuará y debe quedar como Desistido**.",
         "Da clic en **Marcar como desistido**."
       ],
-      "nota": "El cambio queda en el historial del contrato y del inmueble con el motivo y tu usuario, y se avisa a los funcionarios configurados. Si el contrato tiene hoja de cierre, la hoja también queda Desistida. A un contrato desistido no se le pueden enviar anexos."
+      "nota": "El cambio queda en el historial del contrato y del inmueble con el motivo y tu usuario, y se avisa a los funcionarios configurados. Si el contrato tiene hoja de cierre, la hoja también queda Desistida. A un contrato desistido no se le pueden enviar anexos. La opción no aparece en contratos Recibidos ni en los que ya están Desistidos."
     },
     {
       "titulo": "Cómo crear un caso desde un contrato",
@@ -197,6 +198,32 @@
         "Se abre la ventana de nuevo caso con el contrato ya seleccionado.",
         "Completa el resto del caso como de costumbre y guárdalo."
       ]
+    }
+  ],
+  "preguntas": [
+    {
+      "pregunta": "¿Por qué no veo los botones Crear contrato, Enviar anexos o Marcar desistido?",
+      "respuesta": "Cada uno es un permiso aparte en **Configuración › Permisos por cargo**, grupo Contratos de arrendamiento: «Crear contrato de arrendamiento», «Enviar anexos del contrato de arrendamiento» (también habilita reenviar las actas de copropiedad) y «Marcar contrato de arrendamiento como desistido». Si tu cargo no lo tiene, el botón no aparece. Además, cada botón sale solo en el estado que corresponde: por ejemplo, Crear contrato solo en registros No asignado."
+    },
+    {
+      "pregunta": "El formulario dice «No se pueden enviar los anexos hasta registrar el acta de entrega» pero el contrato sí tiene inventario. ¿Qué pasa?",
+      "respuesta": "El envío exige dos documentos: el acta de entrega y el inventario principal del inmueble. Si falta cualquiera de los dos, el botón **Generar actas y enviar anexos** queda apagado. Haz primero el documento que falta (el mensaje lo nombra) y vuelve a abrir **Enviar anexos**. Los inventarios adicionales no cuentan para este requisito."
+    },
+    {
+      "pregunta": "¿Qué significa «No hay un funcionario activo con el cargo… representante legal… para firmar las actas»?",
+      "respuesta": "Las actas de bienvenida las firma el representante legal. Si no hay un funcionario activo con ese cargo, el sistema no genera las actas y no envía nada. En el formulario lo ves antes de enviar: en la lista de funcionarios aparece **Sin funcionario activo** en rojo. Avísale a tu jefe o a quien administre los funcionarios para que quede asignado."
+    },
+    {
+      "pregunta": "El arrendatario dice que no le llegaron los anexos. ¿Qué hago?",
+      "respuesta": "Revisa en **Ver › Documentación**, en **Vista de anexos por actor**, que sus anexos estén generados, y confirma su correo y celular. Si estaban mal, usa **Más › Reenviar anexos**, corrige el dato y da clic en **Generar actas y enviar anexos**. Ten en cuenta que el reenvío genera actas nuevas y notifica otra vez a todos los actores, no solo al que no recibió."
+    },
+    {
+      "pregunta": "¿Puedo deshacer un contrato marcado como desistido?",
+      "respuesta": "No desde esta pantalla: no hay un botón para quitar el estado Desistido, y a un contrato desistido no se le pueden enviar anexos. Por eso el formulario pide marcar la casilla de confirmación. Si te equivocaste, avísale de inmediato a tu jefe."
+    },
+    {
+      "pregunta": "¿Por qué dice «Ya existe otro contrato con el número…» al crear el contrato?",
+      "respuesta": "El **# Contrato** que escribiste ya lo tiene otro contrato. Revisa el número; solo se aceptan números, letras y guiones. Si dice «El contrato cambió mientras lo creabas. Actualiza el listado», otra persona lo modificó al mismo tiempo: recarga la lista y vuelve a abrirlo."
     }
   ],
   "consejos": [

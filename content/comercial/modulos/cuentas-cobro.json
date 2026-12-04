@@ -71,6 +71,28 @@
       ]
     }
   ],
+  "preguntas": [
+    {
+      "pregunta": "¿Por qué no veo las casillas ni el botón Marcar cuentas como pagadas?",
+      "respuesta": "Necesitas el permiso «Reportes comerciales: marcar reportes y cuentas de cobro como pagados». Con él, solo las cuentas **Pendiente** tienen casilla; las **Pagada** no, porque no se pueden volver a pagar."
+    },
+    {
+      "pregunta": "¿Qué pasa con los reportes cuando pago una cuenta?",
+      "respuesta": "Todos los reportes de esa cuenta quedan pagados al mismo tiempo. El mensaje confirma cuántas cuentas se pagaron y cuántos reportes se actualizaron, y el funcionario ve la cuenta como **Pagada** en Mis reportes."
+    },
+    {
+      "pregunta": "¿Por qué una cuenta tiene la etiqueta Fuera de plazo?",
+      "respuesta": "Porque el funcionario la creó después del día límite de su reporte más antiguo, que es el sábado de la semana en que se hizo ese reporte."
+    },
+    {
+      "pregunta": "¿Cómo busco por funcionario o por número de cuenta?",
+      "respuesta": "En **Funcionario** y **N° cuenta** basta con escribir una parte del nombre o del número, sin importar mayúsculas, y pulsar **Filtrar**."
+    },
+    {
+      "pregunta": "¿El funcionario ve esta pantalla?",
+      "respuesta": "No, salvo que su cargo tenga acceso a la sección Cuentas de cobro. Cada funcionario ve y descarga solo sus propias cuentas en Mis reportes › **Mis cuentas**; esta pantalla muestra las de todo el equipo."
+    }
+  ],
   "consejos": [
     "Revisa primero las cuentas con la etiqueta **Fuera de plazo**: se crearon después del día límite de la semana.",
     "Antes de pagar, abre la cuenta con **Ver** y confirma que los valores coinciden con el documento que te entregó el funcionario.",

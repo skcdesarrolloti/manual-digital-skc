@@ -96,6 +96,24 @@
       ]
     }
   ],
+  "preguntas": [
+    {
+      "pregunta": "¿Por qué no veo las pestañas Rutas x barrio y Rutas x ruta?",
+      "respuesta": "Solo aparecen si tu cargo ve los avisos con el alcance «Avisos de todo el equipo» y entras al control completo. Con «Solo sus avisos», o si entras por Mi portafolio › Avisos pendientes, verás solo **Retoque de avisos** y **Avisos nuevos**."
+    },
+    {
+      "pregunta": "Ya retoqué el aviso pero aquí sigue vencido, ¿qué pasó?",
+      "respuesta": "Esta pantalla es solo de consulta: el retoque cuenta cuando lo registras en **Añadir aviso** › **Retoque de aviso** con sus fotos y ubicación. Al guardarlo, los días se reinician y el inmueble pasa a estar al día."
+    },
+    {
+      "pregunta": "¿Por qué un inmueble no aparece en este control?",
+      "respuesta": "Solo salen los inmuebles en estado Público que tienen **¿Desea aviso?** en «Sí». Si el inmueble está en borrador, arrendado o vendido, o no desea aviso, no aparece. Ten en cuenta que si registras un retoque con **¿Pegó aviso?** en «No», el inmueble queda sin desear aviso y sale del control."
+    },
+    {
+      "pregunta": "En el Detalle no sale Ver en Google Maps, ¿por qué?",
+      "respuesta": "El enlace solo aparece cuando el inmueble tiene una ubicación guardada. Esa ubicación se guarda al registrar un aviso o un retoque con el GPS en **Añadir aviso**."
+    }
+  ],
   "consejos": [
     "Agrupa los retoques por ruta o por barrio para hacerlos en un solo recorrido.",
     "Atiende primero los «Nuevo atrasado»: son inmuebles publicados que pidieron aviso y siguen sin él.",

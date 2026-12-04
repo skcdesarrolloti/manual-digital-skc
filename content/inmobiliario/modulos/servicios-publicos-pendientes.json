@@ -1,7 +1,7 @@
 {
     "titulo": "Revisiones de Servicios Públicos",
     "icono": "receipt_long",
-    "ruta": "Menú › Actividades Administrativas › Revisiones de Servicios Públicos",
+    "ruta": "Menú › Actividades Administrativas › Servicios Públicos › Revisiones de Servicios Públicos",
     "url": "?tab=servicios_publicos_pendientes",
     "resumen": "Es el tablero para controlar la revisión trimestral de los servicios públicos (energía, agua y gas) de los contratos entregados. Muestra qué contratos tienen la revisión pendiente, las revisiones ya realizadas con sus actas, los casos de servicios en estado crítico y las plantillas de las actas.",
     "quien": "Funcionarios que tienen activa la pestaña **Revisiones de Servicios Públicos** en los permisos de su cargo. Algunas acciones son solo para cargos administradores: **Ajustar fecha**, **Programar para otro mes** y la configuración del seguimiento crítico.",
@@ -47,7 +47,7 @@
         {
             "titulo": "Cómo encontrar los contratos con revisión pendiente",
             "pasos": [
-                "Entra por el menú a **Actividades Administrativas** y elige **Revisiones de Servicios Públicos**. Se abre la pestaña **Pendientes**.",
+                "Entra por el menú a **Actividades Administrativas › Servicios Públicos** y elige **Revisiones de Servicios Públicos**. Se abre la pestaña **Pendientes**.",
                 "Elige el **Mes de vencimiento** y el **Año de vencimiento**, o escribe el contrato, el inmueble, el propietario o el arrendatario.",
                 "Da clic en **Filtrar contratos**.",
                 "Si quieres ver solo lo urgente, toca el filtro rápido **Vencidos** o **Esta semana**.",
@@ -125,6 +125,32 @@
                 "Da clic en **Guardar plantilla**."
             ],
             "nota": "Los cambios se aplican solo a las próximas revisiones. Las actas ya emitidas conservan su contenido original. Si otra persona cambió la plantilla mientras la editabas, el sistema no te deja guardar encima."
+        }
+    ],
+    "preguntas": [
+        {
+            "pregunta": "¿Por qué no veo los botones **Ajustar fecha** ni **Programar para otro mes**?",
+            "respuesta": "Son solo para cargos administradores. El sistema revisa tu cargo en tu ficha de funcionario al mostrar la pantalla y otra vez al guardar; si no eres administrador, verás el mensaje «Solo los administradores pueden ajustar la fecha de última revisión» o «Solo los administradores pueden reprogramar revisiones». Pídele el cambio a un administrador."
+        },
+        {
+            "pregunta": "Un contrato no aparece en Pendientes, ¿dónde está?",
+            "respuesta": "Revisa tres cosas: que el filtro de mes y año no lo esté dejando por fuera (da clic en **Limpiar filtros**), que no esté en el grupo **Sin servicios configurados / por verificar**, que no cuenta como pendiente, y que el contrato siga entregado. Los contratos marcados como recibidos salen del listado."
+        },
+        {
+            "pregunta": "Al marcar **Contrato recibido** sale un error, ¿qué significa?",
+            "respuesta": "«El inmueble aún no se ha entregado al arrendatario; no se puede marcar como recibido» quiere decir que el contrato nunca llegó a entregarse; si el negocio no sigue, debe marcarse como desistido. «El contrato está desistido; no se puede marcar como recibido» indica que ya está cerrado por desistimiento. «El contrato ya estaba recibido; no se modificó nuevamente» significa que alguien ya lo había marcado."
+        },
+        {
+            "pregunta": "Sale «La revisión o programación de este contrato cambió. Recarga el listado antes de continuar». ¿Qué hago?",
+            "respuesta": "Otra persona registró una revisión, ajustó la fecha o reprogramó ese contrato mientras tenías la pantalla abierta. Da clic en **Sincronizar revisiones** o recarga la página y vuelve a intentarlo con los datos actualizados. Al reprogramar varios contratos, si uno falla no se guarda ninguno."
+        },
+        {
+            "pregunta": "¿Puedo deshacer una reprogramación o un ajuste de fecha?",
+            "respuesta": "No hay botón para deshacer, pero puedes corregirlo: un administrador vuelve a usar **Ajustar fecha** o **Programar para otro mes** con la fecha correcta y un motivo. Cada cambio queda en el historial con quién lo hizo y por qué. Además, al registrar una revisión real se borra cualquier reprogramación y el ciclo vuelve a contar tres meses desde esa revisión."
+        },
+        {
+            "pregunta": "El propietario o el arrendatario dicen que no les llegó el correo de la revisión, ¿qué hago?",
+            "respuesta": "El número de correos que muestra el sistema son correos puestos en cola, no entregados. Verifica que el correo del propietario y del arrendatario esté bien escrito en el contrato. Mientras tanto, en **Revisiones realizadas** da clic en **Copiar enlace** y compártele la revisión con sus actas por otro medio; el enlace funciona sin iniciar sesión durante unos seis meses."
         }
     ],
     "consejos": [

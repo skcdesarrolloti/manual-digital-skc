@@ -68,6 +68,20 @@
       "nota": "El salario es un valor compartido con otras partes del sistema (actas, reportes administrativos y revisiones): cámbialo con cuidado."
     }
   ],
+  "preguntas": [
+    {
+      "pregunta": "¿Por qué no veo los costos, la utilidad ni los PDF internos?",
+      "respuesta": "Solo se muestran a los cargos con la **vista interna**; en ese caso verás la etiqueta **Vista interna: costos y utilidades**. Sin ella ves lo que ve el cliente y solo puedes descargar el **PDF cliente**."
+    },
+    {
+      "pregunta": "Me sale un aviso rojo al elegir el grado de dificultad. ¿Qué significa?",
+      "respuesta": "Los grados 4, 5 y 6 requieren visita técnica previa o registro fotográfico detallado antes de confirmar el servicio. Puedes calcular, pero no confirmes el servicio al cliente sin esa verificación."
+    },
+    {
+      "pregunta": "Me sale «El margen de la inmobiliaria debe ser menor al 100 %…» o «No hay tramos de m² configurados.». ¿Qué hago?",
+      "respuesta": "Son errores de la configuración de la calculadora, no de tus datos. Avisa a quien tiene el permiso de **Configuración › Calculadora de aseo** para que corrija el margen o agregue los tramos."
+    }
+  ],
   "consejos": [
     "Los metros cuadrados aceptan decimales con coma o con punto (por ejemplo 60,5).",
     "Con contratista el transporte que se cobra es el auxilio de transporte; con funcionario de planta se cobra la tarifa por distancia de ida y regreso.",

@@ -4,7 +4,7 @@
   "ruta": "Actividades comerciales › Registros › Precaptaciones",
   "url": "?tab=precaptacion&subtab=listado",
   "resumen": "Es el control completo de las precaptaciones de todo el equipo. Sirve para hacer seguimiento a las llamadas de cada funcionario, depurar registros duplicados o sin información, reasignar responsables, cerrar o reabrir registros y crear la tarea cuando la oportunidad lo merece.",
-  "quien": "Solo aparece en el menú para los cargos que ven las precaptaciones de todo el equipo (coordinación y administración). Quien solo ve lo suyo usa Mi portafolio › Mis precaptaciones. Las acciones de administrar el proceso, marcar duplicadas y normalizar datos son de administradores.",
+  "quien": "Solo aparece en el menú para los cargos que tienen la subpestaña Precaptaciones y el alcance «Precaptaciones de todo el equipo». Quien solo ve lo suyo usa Mi portafolio › Mis precaptaciones. Las acciones de administrar el proceso, marcar duplicadas y normalizar datos son de administradores.",
   "pantalla": [
     {
       "titulo": "Encabezado",
@@ -118,6 +118,28 @@
         "Aplica los filtros (por ejemplo un funcionario y un rango de fechas).",
         "Pulsa **↓ Exportar CSV**. Se descarga el archivo con las precaptaciones filtradas."
       ]
+    }
+  ],
+  "preguntas": [
+    {
+      "pregunta": "¿Por qué no veo Precaptaciones en Registros?",
+      "respuesta": "Ese listado solo aparece si tu cargo tiene la subpestaña Precaptaciones y el alcance «Precaptaciones de todo el equipo». Si solo ves lo tuyo, trabaja desde Mi portafolio › **Mis precaptaciones**."
+    },
+    {
+      "pregunta": "¿Por qué no veo los botones Duplicada, Sin información ni la sección Administrar proceso?",
+      "respuesta": "Son acciones de los cargos administradores. Además no aparecen cuando la precaptación ya tiene una tarea, y Duplicada y Sin información tampoco salen si el registro ya está cerrado. Si lo intentas sin ser administrador, verás «Esta acción requiere acceso administrativo»."
+    },
+    {
+      "pregunta": "Marqué una precaptación como Duplicada o Sin información por error. ¿Cómo lo deshago?",
+      "respuesta": "Marcarla la deja **Cerrada**. Ábrela en **Detalles**, ve a **Administrar proceso**, escribe el motivo y pulsa **Reabrir e iniciar nuevo ciclo**: vuelve a «Por llamar» y el historial anterior se conserva."
+    },
+    {
+      "pregunta": "Al reasignar me salió «Ese cargo no tiene permisos para gestionar precaptaciones». ¿Por qué?",
+      "respuesta": "La persona que elegiste no tiene en su cargo la vista Precaptación o el permiso «Editar resultados de precaptación», así que no podría registrar las llamadas. Elige a otra persona activa o pide a un administrador que ajuste los permisos de ese cargo. Si la persona está inactiva, verás «Selecciona un funcionario activo»."
+    },
+    {
+      "pregunta": "Me sale «Gestiona el registro desde su tarea vinculada». ¿Qué significa?",
+      "respuesta": "La precaptación ya se convirtió en tarea, así que no se puede reasignar, cerrar ni reabrir aquí. Abre la tarea (columna **Tarea**) y continúa la gestión desde ella."
     }
   ],
   "consejos": [

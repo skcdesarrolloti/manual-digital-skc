@@ -74,6 +74,20 @@
       ]
     }
   ],
+  "preguntas": [
+    {
+      "pregunta": "¿Por qué no aparece un contrato que se entregó este mes?",
+      "respuesta": "Revisa tres cosas: que no tengas filtros puestos (mira las etiquetas de filtros aplicados), que el contrato tenga fecha de entrega o de inicio (si no tiene ninguna, la nota al pie lo lista y no se cuenta) y que los datos estén al día: da clic en **Actualizar**."
+    },
+    {
+      "pregunta": "¿Por qué en la fecha de entrega de algunos contratos dice «inicio del contrato»?",
+      "respuesta": "Ese contrato no tiene fecha de entrega registrada, así que se contó con la fecha de inicio del contrato. Si la fecha real de entrega es otra, corrígela en el contrato para que caiga en el mes correcto."
+    },
+    {
+      "pregunta": "Si corrijo una condición en la auditoría SIMI, ¿qué cambia?",
+      "respuesta": "El valor corregido queda guardado en el contrato y la auditoría se registra en el historial del inmueble y del contrato, con el valor anterior de cada corrección. Si no cambiaste nada verás «No hubo cambios en la auditoría.». La auditoría no modifica SIMI: lo que se deba corregir allá, escríbelo en **Observaciones**."
+    }
+  ],
   "consejos": [
     "Si un contrato no aparece, revisa la nota al pie: puede no tener fecha de entrega ni de inicio.",
     "Usa las etiquetas de filtros aplicados para quitar un filtro sin borrar los demás.",

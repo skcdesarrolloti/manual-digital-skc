@@ -136,6 +136,20 @@
       "nota": "Solo lo pueden usar los cargos con ese permiso. Si no lo tienes verás el aviso «Tu cargo no tiene permiso para calcular la magnitud del daño.»"
     }
   ],
+  "preguntas": [
+    {
+      "pregunta": "Sé que un caso está abierto, pero no lo encuentro en esta lista. ¿Dónde está?",
+      "respuesta": "Revisa tres cosas: que estés en la pestaña de su tema (cada caso sale en una sola), que no te haya quedado un filtro puesto (da clic en **Limpiar filtros**) y su estado administrativo. Los casos con estado administrativo **Postergado** o **En espera de respuesta** no salen aquí sino en **Casos Postergados**, aunque sigan abiertos. Los cerrados están en **Casos Cerrados**."
+    },
+    {
+      "pregunta": "¿Por qué no veo los botones Exportar Excel o Calcular magnitud daño?",
+      "respuesta": "Dependen de permisos aparte del cargo. **Exportar Excel** solo existe en la pestaña Mantenimiento y **Calcular magnitud daño** en Mantenimiento y Preventiva. Si estás en esa pestaña y no lo ves, tu cargo no tiene el permiso; al intentar calcular sin permiso verás **Tu cargo no tiene permiso para calcular la magnitud del daño.**"
+    },
+    {
+      "pregunta": "¿Qué hago para que un caso deje de salir como «Atrasado»?",
+      "respuesta": "**Atrasado** significa que el caso de mantenimiento o preventiva superó el límite de días hábiles sin actualizar (por defecto 7 en mantenimiento y 5 en preventiva). El conteo se toma desde la última actualización o seguimiento: abre el caso con **Ver Detalle** y registra la gestión que hiciste."
+    }
+  ],
   "consejos": [
     "Empieza el día ordenando por **Más tiempo sin actualizar**: así atiendes primero lo más olvidado.",
     "Si una pestaña parece vacía, revisa que no te haya quedado un filtro puesto y da clic en **Limpiar filtros**.",

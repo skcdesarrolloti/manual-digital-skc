@@ -1,42 +1,50 @@
 {
   "titulo": "Detalle de la tarea",
   "icono": "assignment",
-  "ruta": "Se abre al dar clic en cualquier tarea (Mis tareas, Abiertas, Postergadas, Cerradas o el botón Ver tarea de un WhatsApp de aviso)",
+  "ruta": "Se abre al dar clic en cualquier tarea (Mis tareas, Abiertas, Postergadas, Cerradas, Todas las tareas o el botón Ver tarea de un WhatsApp de aviso)",
   "url": "",
-  "resumen": "Es la ventana donde se trabaja una tarea comercial de principio a fin: ves quién es el cliente, qué pidió y todo lo que se ha hecho, y desde ahí le respondes, dejas notas, la postergas, la trasladas o la cierras. También reúne las herramientas del negocio (cotizar, ingresar el inmueble, aviso nuevo, estudio, mandato, hoja de cierre), la agenda de citas y un asistente de IA que resume la tarea. Es la pantalla más importante del panel: casi todo el trabajo diario pasa por aquí.",
-  "quien": "Cualquier funcionario que pueda ver la tarea: normalmente el responsable asignado y quienes tienen permiso para ver las tareas de todo el equipo. Cada botón depende de un permiso; si no ves un botón que necesitas (por ejemplo Trasladar, Editar datos, el asistente de IA o editar la cronología), pide a un administrador que te lo habilite. Otros botones solo salen según el tema de la tarea o cuando ya se cumplió el paso anterior.",
+  "resumen": "Es la ventana donde se trabaja una tarea comercial de principio a fin: ves quién es el cliente, qué pidió y todo lo que se ha hecho, y desde ahí le respondes, dejas notas, la postergas, la trasladas o la cierras. También reúne las herramientas del negocio (aviso nuevo, ingresar el inmueble, cotizar, estudio de aseguradora y cierre del negocio), la agenda de la tarea y un asistente con IA que resume la tarea. Es la pantalla más importante del panel: casi todo el trabajo diario pasa por aquí.",
+  "quien": "Cualquier funcionario que pueda ver la tarea: normalmente el responsable asignado y quienes tienen permiso para ver las tareas de todo el equipo. Para abrirla necesitas el permiso «Ver detalle de la tarea». Cada botón depende de un permiso; si no ves un botón que necesitas (por ejemplo Trasladar, Editar datos, el asistente con IA o editar la cronología), pide a un administrador que te lo habilite. Otros botones solo salen según el tema de la tarea o cuando ya se cumplió el paso anterior.",
   "pantalla": [
     {
       "titulo": "Encabezado de la ventana",
-      "texto": "Arriba ves la ruta Tareas / tema / **Tarea #número**, y las etiquetas con el número de la tarea, el estado comercial actual, la prioridad y el tema. Debajo está el asunto, la descripción de lo que pidió el cliente y, si la tarea tiene inmueble, su código. Si hay inmueble aparece el botón **Ficha del inmueble**, que abre la ficha interna sin salir del panel. La franja inferior muestra el cliente con su celular, la fecha de **Creación**, la **Última actividad**, el **Tiempo transcurrido** en días y la **Fase** (el tema). A la derecha hay dos botones redondos: la flecha circular (**Actualizar tarea**) recarga la información y la X cierra la ventana."
+      "texto": "Arriba ves la ruta Tareas / tema / **Tarea #número**, y las etiquetas con el número de la tarea, el estado comercial actual, la prioridad y el tema. Debajo está el asunto, la descripción de lo que pidió el cliente y, si la tarea tiene inmueble, su código. Si la tarea se creó con fotos o documentos, justo bajo la descripción aparecen en **Adjuntos de la tarea** (y el botón **Registro fotográfico** cuando tiene una carpeta de fotos). Si hay inmueble aparece el botón **Ficha del inmueble**, que abre la ficha interna sin salir del panel. La franja inferior muestra el cliente con su celular, la fecha de **Creación**, la **Última actividad**, el **Tiempo transcurrido** en días y la **Fase** (el tema). A la derecha hay dos botones redondos: la flecha circular (**Actualizar tarea**) recarga la información y la X cierra la ventana."
     },
     {
-      "titulo": "Detalles & Contacto",
-      "texto": "Tarjeta de la izquierda con el **Solicitante** (nombre y canal por el que llegó), su correo y su celular. El ícono de copiar que está al lado de cada dato lo copia al portapapeles. El botón verde **WhatsApp** abre el chat con el cliente en el mismo número al que el sistema le envía los avisos. Si la tarea tiene inmueble, se muestra un recuadro con el código, el canon o valor, el tipo, el barrio, la ciudad y la dirección, y el enlace **Abrir ficha técnica detallada**. Al final aparece el **Responsable asignado**."
+      "titulo": "Cliente e inmueble",
+      "texto": "Tarjeta de la izquierda con el **Cliente** (nombre y canal por el que llegó), su correo y su celular. El ícono de copiar que está al lado de cada dato lo copia al portapapeles. El botón verde **WhatsApp** abre el chat con el cliente en el mismo número al que el sistema le envía los avisos. Si la tarea tiene inmueble, se muestra un recuadro con el código, el canon o valor, el tipo, el barrio, la ciudad y la dirección, y el enlace **Abrir ficha técnica detallada**. Al final aparece el **Consultor/a responsable**."
     },
     {
-      "titulo": "Tiempo de atención (SLA)",
-      "texto": "Al pie de Detalles & Contacto hay una barra que indica cómo va la tarea frente al plazo de su tema, contado en días hábiles. Verde y **Al día**: vas dentro del plazo (por ejemplo «Día 2 de 5 hábiles para atenderla»). Amarilla y **Por vencer**: se acerca el límite. Roja y **Atrasada**: ya se pasó el plazo y te dice cuántos días hábiles lleva sin atender. Si la tarea está **Postergada**, el plazo no corre; si está **Cerrada**, ya no cuenta plazo."
-    },
-    {
-      "titulo": "Asistente Inteligente SuCasa (IA)",
-      "texto": "Tarjeta amarilla con el botón **Generar Resumen Ejecutivo con IA**. El asistente de IA lee el historial completo, el cliente, el inmueble y los compromisos, y abre la ventana **Diagnóstico Estratégico Comercial** con: resumen ejecutivo, cliente, estado comercial, riesgos detectados, oportunidades comerciales, recomendaciones de acción, próximos pasos sugeridos, datos faltantes y un mensaje sugerido que puedes copiar. Cada análisis queda guardado más abajo, en **Análisis Guardados**, con un contador de 0/3 a 3/3. Solo lo ve quien tiene el permiso para analizar tareas."
+      "titulo": "¿Va a tiempo? · Plazo para atenderla",
+      "texto": "Al pie de Cliente e inmueble hay una barra que indica cómo va la tarea frente al plazo de su tema, contado en días hábiles. Verde y **A tiempo**: vas dentro del plazo (por ejemplo «Va en el día 2 de 5 hábiles que tiene para atenderla»). Amarilla y **Por vencer**: se acerca el límite. Roja y **Fuera de plazo**: ya se pasó el plazo y te dice cuántos días hábiles lleva sin atender y cuál era el plazo. Si la tarea está **Postergada**, dice que el plazo no corre mientras esté postergada; si está **Cerrada**, que ya no cuenta plazo."
     },
     {
       "titulo": "Gestión Operativa",
-      "texto": "Es la tarjeta con todos los botones de acción. Los generales salen en todos los temas: **Responder**, **Guías**, **Nota interna**, **Seguimiento**, **Postergar**, **Trasladar**, **Editar datos**, **Activar** (solo si la tarea está postergada o cerrada) y **Cerrar Tarea** (solo si aún no está cerrada). Encima de ellos aparecen las herramientas del negocio según el tema: **Aviso nuevo**, **Ingresar inmueble**, **Multimedia del inmueble**, **Cotizar inmuebles**, **Estudio de aseguradora**, **Contrato de mandato** y **Hoja de cierre**. Al dar clic en un botón general, su formulario se abre a la derecha, encima de la cronología; se cierra con **Cancelar** o con la X. El contador de la esquina dice cuántos eventos tiene registrados la tarea."
+      "texto": "Es la tarjeta con todos los botones de acción, agrupados según lo que quieres hacer. **Atender al cliente** (responder y dejar registro): **Responder**, **Seguimiento**, **Nota interna** y **Guías**. **Avanzar el negocio** (inmueble, cotización, estudio y cierre): las herramientas que correspondan al tema, como **Aviso nuevo**, **Ingresar inmueble**, **Multimedia del inmueble**, **Cotizar inmuebles**, **Estudio de aseguradora** y **Cierre del negocio**; si la tarea no tiene ninguna, este grupo no aparece. **Estado de la tarea** (postergar, trasladar o cerrar): **Postergar**, **Trasladar**, **Editar datos**, **Activar** (solo si la tarea está postergada o cerrada) y **Cerrar Tarea** (solo si aún no está cerrada). Al dar clic en un botón de formulario, este se abre a la derecha, encima de la cronología, y la ventana sube sola hasta él aunque hayas bajado por el historial; se cierra con **Cancelar** o con la X. El contador de la esquina dice cuántos eventos tiene registrados la tarea."
+    },
+    {
+      "titulo": "Tarea postergada: fecha para retomar",
+      "texto": "En una tarea postergada, el grupo **Estado de la tarea** muestra arriba un recuadro: **Postergada hasta el** (fecha): ese día vuelve sola a Nuevo; o, en amarillo, **Sin fecha para retomar**: no volverá sola a Nuevo hasta que le pongas una. Con el permiso para postergar, el recuadro trae el botón **Cambiar fecha** o **Poner fecha**."
     },
     {
       "titulo": "Qué botones salen según el tema",
-      "texto": "**Aviso nuevo**: tareas de Captación, Recaptación, Retoque y Ruta; si la tarea ya tiene su aviso, el botón cambia a **Ver aviso nuevo** (una tarea lleva un solo aviso nuevo). **Ingresar inmueble**: Captación y Recaptación; si la tarea ya tiene un código en borrador, el botón dice **Completar inmueble #código** y, cuando ya tiene su información, **Editar inmueble #código**. **Multimedia del inmueble**: tareas de Actualización que tienen inmueble (en Captación y Recaptación las fotos y el video van dentro de Ingresar inmueble). **Cotizar inmuebles**: Arriendo, Venta y Arriendo o venta. **Estudio de aseguradora**: Arriendo y Arriendo o venta, cuando la tarea ya tiene al menos una cotización (o ya tiene estudios; el botón muestra cuántos). **Contrato de mandato**: cuando la tarea tiene un estudio aprobado (o ya tiene mandatos). **Hoja de cierre**: cuando la tarea ya tiene contrato de mandato; muestra el número y el estado de la hoja. Los temas Avalúo y Retención de contrato solo tienen los botones generales. Además del tema, cada herramienta necesita su permiso."
+      "texto": "**Aviso nuevo**: tareas de Captación, Recaptación, Retoque y Ruta; si la tarea ya tiene su aviso, el botón cambia a **Ver aviso nuevo** (una tarea lleva un solo aviso nuevo). **Ingresar inmueble**: Captación y Recaptación; si la tarea ya tiene un código en borrador, el botón dice **Completar inmueble #código** y, cuando ya tiene su información, **Editar inmueble #código**. **Multimedia del inmueble**: tareas de Actualización que tienen inmueble (en Captación y Recaptación las fotos y el video van dentro de Ingresar inmueble). **Cotizar inmuebles**: Arriendo, Venta y Arriendo o venta, mientras el negocio no tenga un estudio aprobado; con el estudio aprobado (o el mandato) deja de salir y vuelve si el estudio se desiste. **Estudio de aseguradora**: Arriendo y Arriendo o venta, cuando la tarea ya tiene al menos una cotización (o ya tiene estudios; el botón muestra cuántos). **Cierre del negocio**: reemplaza a los antiguos botones Contrato de mandato y Hoja de cierre; aparece cuando la tarea tiene un estudio de aseguradora (o su mandato). Mientras no haya estudio aprobado sale apagado con el texto «Se habilita con el estudio aprobado». Ya habilitado, muestra la etapa en que va el negocio, de 1/4 a 4/4 (estudio aprobado, mandato, hoja de cierre aprobada y firmado); al pasar el cursor dice qué sigue, y en 4/4 se pone verde. Los temas Avalúo y Retención de contrato solo tienen los botones generales. Además del tema, cada herramienta necesita su permiso (Cierre del negocio necesita la vista Contratos de mandato)."
+    },
+    {
+      "titulo": "Ventana Cierre del negocio",
+      "texto": "Se abre dentro de la tarea con **Cierre del negocio** y lleva del estudio aprobado a la firma del contrato de mandato, por etapas en orden; la que sigue queda resaltada y cada una dice qué hacer. 1. **Estudio de aseguradora aprobado** (con **Ver estudio**). 2. **Contrato de mandato creado**: si aún no existe, se crea con **Nuevo mandato**; después se revisa con **Ver contrato** y se corrige con **Editar datos** hasta que se firme. Una tarea tiene un solo mandato. 3. **Enviar mandato para revisión** (Opcional): **Enviar al propietario** le manda un enlace para leerlo y aprobarlo o dejar observaciones; también puedes **Ver revisión**, **Ver como el propietario** o **Copiar enlace del propietario** para mandárselo por tu chat o correo. 4. **Hoja de cierre**: tiene que quedar aprobada para poder enviar a firma. 5. **Firma digital**: cada propietario lo firma desde su correo y celular; al firmar todos queda **Firmado** con su PDF (**Ver PDF firmado**). **Volver a la tarea** te regresa con la información actualizada."
     },
     {
       "titulo": "Agenda comercial",
-      "texto": "Tarjeta que trabaja siempre con el calendario del responsable de la tarea. **Agendar cita de la tarea** crea una cita ligada a esta tarea en su agenda. **Ver agenda** abre la semana de tu calendario (con flechas y botón Hoy) y, si tienes acceso al calendario del equipo, otra pestaña con el del responsable. **Pendientes** muestra los eventos vencidos del responsable, con un contador rojo cuando hay alguno. Debajo se listan las citas ya agendadas para esta tarea. La tarjeta solo aparece si tienes acceso al Calendario."
+      "texto": "Tarjeta que trabaja siempre con el calendario del responsable de la tarea. **Agendar evento de la tarea** crea en su agenda un evento ligado a esta tarea, de cualquier categoría del calendario comercial. **Ver agenda** abre la semana de tu calendario (con flechas y botón Hoy) y, si tienes acceso al calendario del equipo, otra pestaña con el del responsable. **Pendientes** abre los eventos vencidos sin cerrar del responsable, con un contador rojo cuando hay alguno; ahí cada uno tiene **Ver**, **Realizado** y **Cancelar**. Debajo se listan las citas y eventos pendientes de esta tarea, también con **Realizado** y **Cancelar**. La tarjeta solo aparece si tienes acceso al Calendario, y el botón para agendar, si además tienes el permiso para agendar eventos de la tarea."
+    },
+    {
+      "titulo": "Asistente SuCasa (IA)",
+      "texto": "Tarjeta de la columna izquierda, justo encima de **Análisis Guardados**, con el botón **Generar Resumen Ejecutivo con IA**. Si la tarea ya tiene un análisis, muestra el comienzo del último resumen. El asistente lee el historial completo, el cliente, el inmueble y los compromisos, y abre la ventana **Diagnóstico Estratégico Comercial** con: resumen ejecutivo, cliente, estado comercial, riesgos detectados, oportunidades comerciales, recomendaciones de acción, próximos pasos sugeridos, datos faltantes y un mensaje sugerido que puedes copiar. Cada análisis queda guardado en **Análisis Guardados**, con un contador de 0/3 a 3/3. Solo lo ve quien tiene el permiso para analizar tareas con IA."
     },
     {
       "titulo": "Trazabilidad y Cronología",
-      "texto": "Columna derecha con el historial completo de la tarea, y arriba los contadores de registros, respuestas, seguimientos y notas. Cada tarjeta indica el tipo (**Respuesta al cliente**, **Seguimiento comercial**, **Nota interna privada** o **Mensaje del cliente**), quién la escribió, la fecha y la hora, el texto y sus adjuntos: las imágenes se ven en miniatura y los documentos como botones para abrirlos. Los enlaces de inmuebles se convierten en el botón **Ficha Inmueble #código**, que abre la ficha interna; los demás enlaces abren la página en otra pestaña. Si la entrada viene de un aviso registrado, trae el botón **Ver aviso**. En las entradas que escribiste tú (o en todas, si eres administrador) y con el permiso correspondiente, aparecen el lápiz para **Editar** y la caneca para **Eliminar**; una entrada corregida queda con la marca **Editada**. Los mensajes del cliente no se pueden editar ni eliminar."
+      "texto": "Columna derecha con el historial completo de la tarea, y arriba los contadores de registros, respuestas, seguimientos y notas. Cada acción (por ejemplo cerrar, postergar, activar o un seguimiento) aparece una sola vez. Cada tarjeta indica el tipo (**Respuesta al cliente**, **Seguimiento comercial**, **Nota interna privada** o **Mensaje del cliente**), quién la escribió, la fecha y la hora, el texto y sus adjuntos: las imágenes se ven en miniatura y los documentos como botones para abrirlos. Los enlaces de inmuebles se convierten en el botón **Ficha Inmueble #código**, que abre la ficha interna; los demás enlaces abren la página en otra pestaña. Si la entrada viene de un aviso registrado, trae el botón **Ver aviso**. En las entradas que escribiste tú (o en todas, si eres administrador) y con el permiso correspondiente, aparecen el lápiz para **Editar** y la caneca para **Eliminar**; una entrada corregida queda con la marca **Editada**. Los mensajes del cliente no se pueden editar ni eliminar."
     },
     {
       "titulo": "Ventana de Guías",
@@ -48,7 +56,7 @@
     },
     {
       "titulo": "A quién le avisa cada acción",
-      "texto": "**Responder**: al cliente, por correo y WhatsApp. **Nota interna**: a nadie. **Seguimiento**: al responsable de la tarea (si lo registró otra persona) por correo y WhatsApp; el cliente no lo recibe ni lo ve. **Postergar**: al cliente, con el motivo y la fecha en que se retoma, por correo y WhatsApp; cuando la tarea vuelve sola a Nuevo, le llega un correo al responsable. **Activar**: al cliente, con el motivo, por correo y WhatsApp. **Trasladar**: al nuevo responsable por WhatsApp y correo, y al cliente le llega el contacto y la ficha de su nuevo consultor/a (el motivo no se le envía). **Cerrar Tarea**: al cliente, con la observación, por correo y WhatsApp, excepto en los cierres Duplicado y Trasladado. **Editar datos**: a nadie, salvo que cambies el responsable (avisa igual que un traslado). **Agendar cita**: WhatsApp al funcionario y al cliente. **Mensaje del cliente desde su enlace**: al responsable de la tarea. En respuestas, seguimientos, postergaciones, cierres y reactivaciones también reciben copia los funcionarios marcados en Configuración › Notificaciones internas, y el responsable cuando la acción la hizo otra persona. Quien hace la acción no recibe aviso de lo suyo. Editar o eliminar una entrada de la cronología no le reenvía nada al cliente."
+      "texto": "**Responder**: al cliente, por correo y WhatsApp. **Nota interna**: a nadie. **Seguimiento**: al consultor/a responsable de la tarea (si lo registró otra persona) por correo y WhatsApp; el cliente no lo recibe ni lo ve en su enlace. **Postergar**: al cliente, con el motivo y la fecha en que se retoma, por correo y WhatsApp; cuando la tarea vuelve sola a Nuevo, le llega un correo al responsable. **Activar**: al cliente, con el motivo, por correo y WhatsApp. **Trasladar**: al nuevo responsable por WhatsApp y correo, y al cliente le llega el contacto y la ficha de su nuevo consultor/a (el motivo no se le envía). **Cerrar Tarea**: al cliente, con la observación, por correo y WhatsApp, excepto en los cierres Duplicado y Trasladado. **Editar datos**: a nadie, salvo que cambies el responsable (avisa igual que un traslado). **Agendar evento de la tarea**: si es una cita con el cliente (cita con cliente, precaptación o captación), se le avisa al cliente por WhatsApp y correo; los demás eventos son internos y no se le avisan. **Mensaje del cliente desde su enlace**: al responsable de la tarea. En respuestas, seguimientos, postergaciones, cierres y reactivaciones también reciben copia los funcionarios marcados en Configuración › Notificaciones internas, y el responsable cuando la acción la hizo otra persona. Quien hace la acción no recibe aviso de lo suyo. Editar o eliminar una entrada de la cronología no le reenvía nada al cliente."
     },
     {
       "titulo": "Vista pública del cliente",
@@ -63,9 +71,9 @@
     {
       "titulo": "Cómo abrir una tarea y ubicarte",
       "pasos": [
-        "Entra a **Mis tareas** (o a Abiertas, Postergadas o Cerradas) y da clic en la tarea. También se abre con el botón **Ver tarea** del WhatsApp de aviso que te llegó.",
+        "Entra a **Mis tareas** (o a Abiertas, Postergadas, Cerradas o Todas las tareas) y da clic en la tarea. También se abre con el botón **Ver tarea** del WhatsApp de aviso que te llegó.",
         "Lee el encabezado: asunto, descripción, estado, prioridad y tema.",
-        "Revisa en **Detalles & Contacto** quién es el cliente y cómo va el **Tiempo de atención (SLA)**.",
+        "Revisa en **Cliente e inmueble** quién es el cliente y, en la barra **¿Va a tiempo? · Plazo para atenderla**, cuánto plazo le queda.",
         "Lee la **Trazabilidad y Cronología** para saber qué se ha hecho y quién lo hizo.",
         "Elige la acción que necesitas en **Gestión Operativa**.",
         "Si alguien más pudo haber trabajado la tarea mientras la tenías abierta, usa la flecha circular **Actualizar tarea**."
@@ -76,14 +84,14 @@
       "titulo": "Cómo responderle al cliente",
       "pasos": [
         "En **Gestión Operativa** da clic en **Responder**. Se abre el formulario **Responder al solicitante**.",
-        "En **Estado comercial tras la respuesta** deja **Mantener estado actual** o elige otro estado de gestión activa (por ejemplo Contactado o Mostrando). Debajo verás qué significa el estado elegido.",
+        "En **Estado comercial tras la respuesta** deja **Mantener estado actual** o elige otro estado de **Gestión activa** (por ejemplo Contactado o Mostrando). Debajo verás qué significa el estado elegido. Si lo que pasó es un cierre (Desistido, Vendido…), elígelo en el grupo **Cerrar tarea (abre el formulario de cierre)**: se abre Cerrar tarea con ese resultado y con lo que ya escribiste.",
         "Si no sabes qué escribir, da clic en **Ver respuestas guía**, busca la situación y da clic en **Usar**: el texto pasa al mensaje para que lo ajustes.",
         "Escribe el **Mensaje de respuesta** (es obligatorio).",
         "Para agregar enlaces usa los botones de encima del mensaje: **Inmueble #código** inserta el enlace del inmueble de la tarea; **Otro inmueble** te pide el código de otro inmueble; **Enlace web** te pide una dirección que empiece por https://. En los dos últimos confirma con **Insertar enlace**.",
         "Si necesitas adjuntar algo, usa **Soportes y Evidencias Opcionales**: **Subir archivo** para imágenes, **Pegar captura (Ctrl+V)** para pegar un pantallazo, o **Agregar documento adicional** para un PDF, Word o Excel con su título.",
         "Da clic en **Enviar respuesta** y espera a que termine el mensaje «Enviando la respuesta» sin cerrar la ventana."
       ],
-      "nota": "La respuesta queda en la cronología y le llega al cliente por correo y WhatsApp. Desde Responder no se puede postergar ni cerrar: esas acciones tienen su propio botón porque piden la fecha o el resultado."
+      "nota": "La respuesta queda en la cronología y le llega al cliente por correo y WhatsApp. Responder no posterga ni cierra por sí mismo: para postergar usa su botón (pide la fecha para retomar) y los estados de cierre te llevan al formulario Cerrar tarea. Los estados de cierre solo salen en la lista si tienes el permiso para cerrar tareas."
     },
     {
       "titulo": "Cómo dejar una nota interna",
@@ -102,7 +110,7 @@
         "Si tienes soporte, adjúntalo en **Soportes y Evidencias Opcionales**.",
         "Da clic en **Guardar seguimiento**."
       ],
-      "nota": "El seguimiento es una revisión interna entre la coordinación y el consultor/a. Si lo registra otra persona, le llega al responsable por correo y WhatsApp; el cliente no lo recibe ni lo ve en su enlace."
+      "nota": "El seguimiento es una revisión interna entre la coordinación y el consultor/a. Le llega por correo y WhatsApp al responsable (si lo registró otra persona) y a quienes estén marcados en Notificaciones internas; el cliente no lo recibe ni lo ve en su enlace."
     },
     {
       "titulo": "Cómo postergar una tarea",
@@ -114,6 +122,16 @@
         "Da clic en **Postergar tarea**."
       ],
       "nota": "La tarea pasa a Postergado y sale en el calendario de vencimientos hasta esa fecha. Ese día a las 7:00 a. m. vuelve sola a Nuevo (si es domingo o festivo, el siguiente día hábil) y te llega un correo para retomarla. El cliente recibe el motivo y la fecha por correo y WhatsApp. Mientras está postergada, el tiempo de atención no corre."
+    },
+    {
+      "titulo": "Cómo poner o cambiar la fecha para retomar de una tarea postergada",
+      "pasos": [
+        "Abre la tarea postergada. En **Gestión Operativa › Estado de la tarea** verás **Postergada hasta el** (fecha) o **Sin fecha para retomar**.",
+        "Da clic en **Cambiar fecha** o en **Poner fecha**. Se abre el formulario con el mismo nombre.",
+        "En **Retomar la tarea el** elige el día (desde mañana).",
+        "Da clic en **Guardar fecha**."
+      ],
+      "nota": "La tarea sigue postergada y ese día vuelve sola a Nuevo. Al cliente no se le avisa; en la cronología queda una nota interna con la fecha nueva y la que tenía antes. Necesitas el permiso para postergar tareas."
     },
     {
       "titulo": "Cómo activar (reabrir) una tarea postergada o cerrada",
@@ -141,9 +159,10 @@
         "Da clic en el botón rojo **Cerrar Tarea**.",
         "En **Estado comercial** elige el resultado final: Cerrado, Desistido, Rechazado, Trasladado, Finalizado (viene sugerido), Duplicado, Entregado, Captado, Recaptado o Vendido. Debajo verás qué significa cada uno.",
         "Escribe en **Motivo / Observaciones** cómo terminó la gestión. El cliente recibe ese texto.",
+        "Si tienes soportes (por ejemplo la carta de desistimiento o un pantallazo), adjúntalos en **Soportes y Evidencias Opcionales**: imágenes con **Subir archivo** o **Pegar captura (Ctrl+V)**, y documentos con **Agregar documento adicional**.",
         "Da clic en **Confirmar cierre de tarea**."
       ],
-      "nota": "El cliente recibe la observación por correo y WhatsApp, excepto en los cierres Duplicado y Trasladado, porque en esos casos la gestión sigue en otra tarea. Con la tarea cerrada el cliente ya no puede escribir desde su enlace. Si la cerraste por error, usa Activar."
+      "nota": "También llegas a este formulario eligiendo un estado de cierre en Responder. El cliente recibe la observación por correo y WhatsApp, excepto en los cierres Duplicado y Trasladado, porque en esos casos la gestión sigue en otra tarea. Con la tarea cerrada el cliente ya no puede escribir desde su enlace. Si la cerraste por error, usa Activar."
     },
     {
       "titulo": "Cómo corregir los datos de la tarea",
@@ -190,22 +209,27 @@
       "nota": "Estos botones solo aparecen si tienes el permiso para editar las respuestas guía. Lo que crees o borres aplica para todo el equipo, y eliminar no se puede deshacer."
     },
     {
-      "titulo": "Cómo agendar una cita de la tarea",
+      "titulo": "Cómo agendar un evento de la tarea",
       "pasos": [
-        "En **Agenda comercial** da clic en **Agendar cita de la tarea**.",
+        "En **Agenda comercial** da clic en **Agendar evento de la tarea**.",
         "Si la tarea es de Arriendo, Venta o Arriendo o venta y aún no tiene cotización, el panel avisa «La tarea no tiene cotización»: da clic en **Cotizar inmuebles**, haz la cotización y vuelve a agendar.",
-        "Elige la categoría de la cita, la fecha, la hora y completa los demás datos del formulario.",
-        "Guarda. La cita queda en la agenda del responsable de la tarea y se lista en la misma tarjeta."
+        "Elige la categoría. Primero salen las citas con el cliente (**Cita con cliente**, la precaptación en campo y la captación) y después las demás categorías del calendario comercial (elaboración de contrato, **Búsqueda de llaves** y las otras), que son eventos internos de la tarea. Debajo el panel te dice si al cliente se le avisa o no.",
+        "Elige la fecha, la **Hora de la cita**, el **Tiempo de transporte** si debes salir antes, la **Ubicación** y completa los demás datos.",
+        "Da clic en **Agendar cita** (o **Crear evento** si es un evento interno). Queda en la agenda del responsable de la tarea y se lista en la misma tarjeta."
       ],
-      "nota": "La cita siempre queda a nombre del responsable de la tarea y no cambia el estado de la tarea. Se avisa por WhatsApp al funcionario y al cliente. Para agendar una captación, la tarea debe tener el inmueble ingresado o al menos su código adelantado."
+      "nota": "El evento siempre queda a nombre del responsable de la tarea. Las citas con el cliente se le avisan por WhatsApp y correo; los eventos internos no, y quedan anotados en la cronología de la tarea. Con tiempo de transporte, el evento ocupa la agenda desde la hora de salida, pero al cliente se le avisa la hora de la cita. Si eliges Búsqueda de llaves, el panel trae dónde están las llaves del inmueble. Para agendar una captación, la tarea debe tener el inmueble ingresado o al menos su código adelantado."
     },
     {
-      "titulo": "Cómo revisar la agenda y los pendientes del responsable",
+      "titulo": "Cómo revisar la agenda y cerrar los pendientes del responsable",
       "pasos": [
         "En **Agenda comercial** da clic en **Ver agenda** para abrir la semana; muévete con las flechas o vuelve con **Hoy**.",
         "Si tienes acceso al calendario del equipo, cambia a la pestaña del responsable para ver su disponibilidad.",
-        "Da clic en **Pendientes** para ver los eventos vencidos del responsable; el número rojo indica cuántos son."
-      ]
+        "Da clic en **Pendientes** para ver los eventos vencidos sin cerrar del responsable; el número rojo indica cuántos son. Con **Ver** lees el detalle.",
+        "Si el evento se hizo, da clic en **Realizado**. Si pide reporte comercial (inmueble y transporte), lo llenas en ese momento.",
+        "Si no se hizo, da clic en **Cancelar** y escribe por qué: no cuenta como realizado ni como pendiente, y queda en la cronología de la tarea.",
+        "Los eventos de esta tarea que aún no se cierran también tienen **Realizado** y **Cancelar** en la lista de la tarjeta."
+      ],
+      "nota": "Un evento que ya tiene reporte comercial no se puede cancelar: el panel responde «Este evento ya tiene reporte comercial, con lo que se cobró de transporte: no se puede cancelar.»"
     },
     {
       "titulo": "Cómo cotizar inmuebles desde la tarea",
@@ -214,7 +238,7 @@
         "Arma la cotización con los inmuebles que le sirven al cliente y guárdala.",
         "Vuelve a la tarea: con la cotización hecha ya puedes agendar la cita y, en arriendo, aparece **Estudio de aseguradora**."
       ],
-      "nota": "El cliente recibe la cotización. El paso a paso completo está en el módulo Cotizar inmuebles."
+      "nota": "El cliente recibe la cotización. Cuando el estudio de aseguradora queda aprobado, Cotizar inmuebles deja de salir porque el negocio sigue en Cierre del negocio; vuelve a salir si el estudio se desiste. El paso a paso completo está en el módulo Cotizar inmuebles."
     },
     {
       "titulo": "Cómo ingresar el inmueble o reservar un código adelantado",
@@ -238,19 +262,23 @@
       "nota": "Una tarea lleva un solo aviso nuevo. El detalle del registro está en el módulo Añadir aviso."
     },
     {
-      "titulo": "Cómo seguir con el estudio, el mandato y la hoja de cierre",
+      "titulo": "Cómo llevar el estudio y el cierre del negocio",
       "pasos": [
         "Con la tarea de arriendo ya cotizada, da clic en **Estudio de aseguradora** para registrar el estudio y, después, su respuesta. El número amarillo del botón indica cuántos estudios tiene la tarea.",
-        "Cuando un estudio queda aprobado aparece **Contrato de mandato**: da clic para elaborarlo.",
-        "Cuando la tarea ya tiene mandato aparece **Hoja de cierre** (con su número y estado): da clic para diligenciarla.",
-        "Al cerrar cada ventana vuelves a la tarea con la información actualizada."
+        "Desde que la tarea tiene un estudio aparece **Cierre del negocio**, apagado («Se habilita con el estudio aprobado»). Cuando el estudio queda aprobado, se habilita.",
+        "Da clic en **Cierre del negocio**. La ventana empieza con la etapa del estudio aprobado y resalta la que sigue.",
+        "Crea el contrato con **Nuevo mandato** y revísalo con **Ver contrato**.",
+        "Si quieres, envíaselo al propietario con **Enviar al propietario** para que lo revise (es opcional).",
+        "Haz la **Hoja de cierre** y espera a que quede aprobada.",
+        "Envía el mandato a **Firma digital**. Cuando firmen todos los propietarios, queda **Firmado** y el botón de la tarea marca 4/4.",
+        "Con **Volver a la tarea** regresas con la información actualizada."
       ],
-      "nota": "Cada botón aparece solo cuando se cumplió el paso anterior. El detalle está en los módulos Estudio de aseguradora, Contrato de mandato y Hoja de cierre."
+      "nota": "El número del botón Cierre del negocio (1/4, 2/4…) cuenta las etapas cumplidas: estudio aprobado, mandato, hoja de cierre aprobada y firmado. Una tarea tiene un solo mandato. El detalle está en los módulos Estudio de aseguradora, Contrato de mandato y Hoja de cierre."
     },
     {
-      "titulo": "Cómo analizar la tarea con el asistente de IA",
+      "titulo": "Cómo analizar la tarea con el asistente con IA",
       "pasos": [
-        "En la tarjeta **Asistente Inteligente SuCasa** da clic en **Generar Resumen Ejecutivo con IA**.",
+        "En la tarjeta **Asistente SuCasa (IA)** da clic en **Generar Resumen Ejecutivo con IA**.",
         "Espera unos segundos. Se abre **Diagnóstico Estratégico Comercial** con el resumen, los riesgos, las oportunidades, las recomendaciones y los próximos pasos.",
         "Si te sirve el mensaje sugerido, cópialo y pégalo en **Responder**, ajustándolo a tu estilo.",
         "Cierra con **Cerrar Ventana**. El análisis queda en **Análisis Guardados**: da clic sobre él para volver a leerlo cuando quieras.",
@@ -261,34 +289,62 @@
     {
       "titulo": "Cómo contactar al cliente por WhatsApp o copiar sus datos",
       "pasos": [
-        "En **Detalles & Contacto** da clic en el botón verde **WhatsApp**: se abre el chat con el cliente en otra pestaña.",
+        "En **Cliente e inmueble** da clic en el botón verde **WhatsApp**: se abre el chat con el cliente en otra pestaña.",
         "Para copiar el correo o el celular, da clic en el ícono de copiar que está al lado de cada dato.",
         "Después de hablar con el cliente, deja constancia en la tarea con **Seguimiento** o con **Nota interna**."
       ],
       "nota": "Lo que escribas directamente en el chat de WhatsApp no queda en la cronología. Si quieres que quede registrado y que el cliente lo vea en su enlace, usa Responder."
     }
   ],
+  "preguntas": [
+    {
+      "pregunta": "¿Por qué no veo el botón Cierre del negocio, o por qué está apagado?",
+      "respuesta": "Solo aparece cuando la tarea ya tiene un estudio de aseguradora (o su contrato de mandato) y tu cargo tiene la vista **Contratos de mandato**. Si sale apagado con el texto «Se habilita con el estudio aprobado», es porque el estudio todavía no está aprobado: registra la respuesta del estudio en **Estudio de aseguradora** y el botón se habilita."
+    },
+    {
+      "pregunta": "¿Por qué desapareció Cotizar inmuebles de la tarea?",
+      "respuesta": "Porque el negocio ya tiene un estudio aprobado (o un mandato): desde ese momento ya no se cotiza y el negocio sigue en **Cierre del negocio**. Si el estudio se desiste, deja de contar y **Cotizar inmuebles** vuelve a salir."
+    },
+    {
+      "pregunta": "Al agendar me sale «La tarea no tiene cotización». ¿Qué hago?",
+      "respuesta": "En tareas de Arriendo, Venta y Arriendo o venta primero hay que cotizar: sin cotización la visita no se puede reportar ni finalizar. Da clic en **Cotizar inmuebles** en el mismo aviso, haz la cotización y vuelve a dar clic en **Agendar evento de la tarea**."
+    },
+    {
+      "pregunta": "Al agendar dice «Tienes N evento/s vencidos sin realizar. Finalízalos antes de crear otro.» ¿Puedo seguir?",
+      "respuesta": "Sí. El panel te pregunta si deseas crearlo de todas formas y, si aceptas, el evento se crea y queda registrado el bloqueo. Lo correcto es ponerse al día: abre **Pendientes** en la Agenda comercial y marca cada evento como **Realizado** o **Cancelar**. El mensaje se refiere a los eventos vencidos del funcionario en cuya agenda estás creando el evento (el responsable de la tarea)."
+    },
+    {
+      "pregunta": "Elegí Desistido en Responder y se abrió Cerrar tarea. ¿Está bien?",
+      "respuesta": "Sí. Los estados de cierre (Desistido, Vendido, Captado…) se guardan con su propio formulario, porque le avisan al cliente el cierre. El panel abre **Cerrar tarea** con ese resultado y copia lo que ya habías escrito; revisa el texto, adjunta soportes si los tienes y da clic en **Confirmar cierre de tarea**. Si no quieres cerrarla, da clic en **Cancelar**."
+    },
+    {
+      "pregunta": "Mi tarea postergada dice «Sin fecha para retomar». ¿Por qué y cómo lo arreglo?",
+      "respuesta": "Son tareas que se postergaron antes de que Postergar pidiera la fecha, y no vuelven solas a Nuevo. Da clic en **Poner fecha**, elige el día en **Retomar la tarea el** y **Guardar fecha**. Si la fecha no es de mañana en adelante, el panel responde «Elige la fecha para retomar la tarea: desde mañana en adelante.» No se le avisa al cliente y queda una nota interna."
+    }
+  ],
   "consejos": [
     "Antes de responder, lee la cronología completa: evita preguntarle al cliente algo que ya contestó.",
     "Usa Responder para todo lo que el cliente deba saber, Seguimiento para contar internamente en qué va la gestión y Nota interna para datos privados.",
-    "Mira la barra de Tiempo de atención cada vez que abras la tarea: si está en Por vencer, haz una gestión hoy.",
+    "Mira la barra ¿Va a tiempo? cada vez que abras la tarea: si está en Por vencer, haz una gestión hoy.",
     "Si no vas a poder avanzar por un tiempo, posterga la tarea con una fecha real en lugar de dejarla quieta: así no se atrasa y vuelve sola el día indicado.",
     "Cuando cierres, elige el resultado que mejor describe lo que pasó (Captado, Vendido, Desistido, Duplicado…): de eso dependen los reportes y si se le avisa o no al cliente.",
     "Escribe los motivos de Postergar, Activar y Cerrar con buena redacción y sin datos internos: el cliente los recibe tal cual.",
     "En el motivo de Trasladar sí puedes ser directo: es interno y no se le envía al cliente.",
     "Revisa bien la respuesta antes de enviarla. Puedes corregirla hasta 2 veces, pero la corrección no se le reenvía al cliente.",
-    "Si te falta un botón de herramienta, revisa primero el tema de la tarea y si ya cumpliste el paso anterior (cotización, estudio aprobado, mandato) antes de pedir un permiso.",
+    "Si te falta un botón de herramienta, revisa primero el tema de la tarea y si ya cumpliste el paso anterior (cotización, estudio, estudio aprobado) antes de pedir un permiso.",
+    "Cierra los eventos de la agenda el mismo día (Realizado o Cancelar) desde la tarjeta Agenda comercial: así no te sale el aviso de eventos vencidos al agendar.",
     "El botón Guía de estados que hay debajo de cada lista de estados te saca de dudas sobre cuál elegir."
   ],
   "avisos": [
     "Responder, Postergar, Activar, Trasladar y Cerrar Tarea avisan siempre al cliente por correo y WhatsApp; no hay casilla para desactivarlo. La única excepción son los cierres Duplicado y Trasladado.",
     "Nota interna y Seguimiento nunca le llegan al cliente ni aparecen en su enlace.",
+    "Los eventos internos agendados desde la tarea (elaboración de contrato, búsqueda de llaves y demás) no se le avisan al cliente; las citas con el cliente sí.",
     "Una tarea postergada vuelve sola a Nuevo a las 7:00 a. m. del día elegido (o el siguiente día hábil si es domingo o festivo) y al responsable le llega un correo.",
     "Cuando el cliente escribe desde su enlace, el mensaje aparece en la cronología como Mensaje del cliente y se le avisa al responsable y a los funcionarios marcados en Notificaciones internas.",
     "Quien hace la acción no recibe aviso de lo suyo; los avisos internos les llegan a los demás.",
     "Cerrar ventana no cierra la tarea: solo cierra la ventana.",
-    "Si intentas agendar una cita en una tarea de arriendo o venta sin cotización, el panel no deja continuar y te ofrece Cotizar inmuebles.",
-    "Si el asistente de IA responde que la tarea ya tiene un análisis guardado hoy o que ya tiene 3 análisis guardados, no es un error: es el límite de uso.",
+    "Si intentas agendar en una tarea de arriendo o venta sin cotización, el panel no deja continuar y te ofrece Cotizar inmuebles.",
+    "Si el asistente con IA responde que la tarea ya tiene un análisis guardado hoy o que ya tiene 3 análisis guardados, no es un error: es el límite de uso.",
     "Si una herramienta no corresponde al tema, el panel la rechaza con un mensaje como «Cotizar inmuebles no aplica a las tareas de Captación».",
     "Eliminar una entrada de la cronología deja siempre una nota interna de constancia que no se puede borrar.",
     "Eliminar una respuesta guía la borra para todo el equipo y no se puede deshacer.",
@@ -300,6 +356,7 @@
     "abiertos",
     "postergados",
     "cerrados",
+    "todas",
     "guias",
     "cotizar-inmuebles",
     "ingresar-inmueble",

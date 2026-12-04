@@ -111,6 +111,28 @@
       ]
     }
   ],
+  "preguntas": [
+    {
+      "pregunta": "¿Puedo crear un evento o un recordatorio desde Vencimientos?",
+      "respuesta": "No. Esta pantalla es solo de consulta: no tiene botones para crear y al dar clic en la cuadrícula no se abre ningún formulario. Para agendar usa **Mi calendario** o **Calendario equipo**."
+    },
+    {
+      "pregunta": "¿Por qué no me aparecen los vencimientos de inmuebles, avisos o precaptación?",
+      "respuesta": "Cada tipo solo aparece si tu cargo tiene la pestaña de donde sale: **Actualizaciones de inmuebles** para las actualizaciones, **Avisos en fachada** para retoques y avisos nuevos, y **Precaptación** para las llamadas. Las tareas y los seguimientos sí los ve todo el que tiene Vencimientos. Pide a un administrador la pestaña que te falte."
+    },
+    {
+      "pregunta": "¿Por qué no veo la lista de funcionarios para ver a otra persona?",
+      "respuesta": "Tu cargo tiene en Calendario el alcance «Solo sus vencimientos». La lista con **Todo el equipo** solo aparece con el alcance «Vencimientos de todo el equipo», que asigna un administrador en Configuración › Permisos del panel."
+    },
+    {
+      "pregunta": "Ya gestioné la tarea y sigue saliendo como atrasada. ¿Qué pasa?",
+      "respuesta": "El plazo se vuelve a contar desde la última gestión registrada en la tarea (respuesta, seguimiento, etc.); solo abrirla no cuenta. Si ya registraste la gestión, da clic en el ícono **Actualizar** para recargar los datos."
+    },
+    {
+      "pregunta": "¿Por qué una tarea nunca aparece como atrasada ni por vencer?",
+      "respuesta": "Esos plazos salen de los tiempos de atención por tema que define un administrador. Si el tema de la tarea no tiene tiempo definido, sus tareas no aparecen en esos dos tipos."
+    }
+  ],
   "consejos": [
     "Revisa esta pantalla al empezar el día: primero «Atrasados de meses anteriores», luego lo rojo y después lo que vence hoy.",
     "Una tarea deja de estar atrasada cuando registras una gestión en ella: el plazo se vuelve a contar desde esa gestión.",

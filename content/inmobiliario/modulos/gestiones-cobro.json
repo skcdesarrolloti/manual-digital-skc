@@ -125,9 +125,9 @@
         "Para enviar el aviso previo, da clic en **Notificar siniestro**. Verás la vista previa del mensaje.",
         "Confirma. El aviso se encola por WhatsApp y email. Esto **no** cambia la etapa del contrato.",
         "Cuando el contrato efectivamente se reporta a la aseguradora, da clic en **Marcar siniestro**.",
-        "Escribe el motivo y confirma en la ventana **Marcar contrato como siniestro**.",
+        "En la ventana **Marcar contrato como siniestro**, escribe el motivo u observación (opcional) y da clic en **Sí, marcar como siniestro**.",
         "El contrato pasa a etapa **Siniestro**, se guarda un reporte en el historial del inmueble y se avisa al funcionario configurado.",
-        "Si fue un error o se normalizó, da clic en **Quitar siniestro**, indica por qué y confirma: vuelve a **Cobro normal** y el cambio queda en la trazabilidad."
+        "Si fue un error o se normalizó, da clic en **Quitar siniestro**, escribe el motivo (opcional) y confirma: vuelve a **Cobro normal** y el cambio queda en la trazabilidad."
       ]
     },
     {
@@ -160,6 +160,32 @@
         "Da clic en el botón de una tarjeta (por ejemplo **Ver contratos** o **Ver pagos**) para abrir la lista de contratos de ese grupo. Dentro puedes buscar por nombre, contrato, inmueble o saldo.",
         "Da clic en **Imprimir / guardar PDF** y, en la ventana de impresión, elige la impresora o guardar como PDF."
       ]
+    }
+  ],
+  "preguntas": [
+    {
+      "pregunta": "Al subir el auxiliar sale «Tu cargo no tiene permiso para importar la cartera». ¿Qué hago?",
+      "respuesta": "Importar la cartera es un permiso aparte de la pestaña: «Importar cartera», en el grupo Actividades de cartera de Permisos por cargo. Lo mismo pasa con registrar gestiones («Registrar gestiones de cobro»): sin ese permiso verás «Tu cargo no tiene permiso para registrar gestiones de cobro». Pídele a tu jefe el permiso o que otra persona haga el cargue."
+    },
+    {
+      "pregunta": "Dice «El auxiliar no contiene la columna requerida» o «No se encontraron cuentas con inmueble, NIT y saldo». ¿Por qué?",
+      "respuesta": "El archivo no tiene la forma del auxiliar 1380 que espera el sistema: probablemente se modificó, se exportó otro informe o se guardó en otro formato. Vuelve a exportarlo completo desde el sistema contable, en .xls o .xlsx, sin cambiarle columnas ni filas, y súbelo de nuevo."
+    },
+    {
+      "pregunta": "¿Por qué una cuenta dice «Cruce pendiente» y no tiene botones?",
+      "respuesta": "Está en el auxiliar pero el sistema no la pudo vincular con un contrato de arrendamiento activo (**Cuenta sin contrato**). Sin contrato no se puede gestionar ni notificar: revisa en Contratos de arrendamiento que el contrato exista, esté activo y tenga bien el inmueble y el documento del arrendatario."
+    },
+    {
+      "pregunta": "¿Por qué no me deja preparar el prejurídico ni notificar el siniestro?",
+      "respuesta": "Solo se puede escalar un contrato que tenga saldo pendiente en el último auxiliar. Si el contrato está al día o con saldo a favor, verás «Sin saldo para escalar» o el mensaje «Solo se puede escalar un contrato que tenga saldo pendiente en el último auxiliar». Si el cliente debe y no aparece así, carga un auxiliar más reciente."
+    },
+    {
+      "pregunta": "El arrendatario dice que no recibió el mensaje. ¿Cómo lo reviso?",
+      "respuesta": "Abre **Cola de notificaciones**, filtra por **Destinatario** y mira el **Estado**: Pendiente o Procesando aún no han salido; Fallida no se entregó. Con **Ver mensaje** ves lo que recibió. Si el dato de contacto estaba mal, corrígelo en el contrato y vuelve a hacer la gestión o la notificación con los canales que necesites."
+    },
+    {
+      "pregunta": "Marqué un contrato como siniestro o prejurídico por error. ¿Cómo lo deshago?",
+      "respuesta": "En la fila del contrato da clic en **Quitar siniestro** o **Quitar prejurídico**, escribe el motivo si quieres (es opcional, pero ayuda a quien revise después) y confirma. El contrato vuelve a **Cobro normal** y el cambio queda en la trazabilidad. Los mensajes que ya salieron no se pueden recoger."
     }
   ],
   "consejos": [

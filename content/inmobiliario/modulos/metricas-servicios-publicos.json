@@ -72,6 +72,24 @@
       ]
     }
   ],
+  "preguntas": [
+    {
+      "pregunta": "Hice una revisión antes de la entrega del inmueble y no me sube el cumplimiento, ¿por qué?",
+      "respuesta": "Para el cumplimiento solo cuentan las revisiones hechas durante la ocupación. Las que se hacen antes, por ejemplo la revisión de servicios de una hoja de cierre, aparecen en **Revisiones realizadas** como «antes», pero no suman a la meta."
+    },
+    {
+      "pregunta": "Hice la revisión, pero el mes sigue diciendo **✕ No cumple**, ¿por qué?",
+      "respuesta": "Cada revisión cuenta en el mes en que vencía y solo suma en ese mes si se hizo a tiempo, antes del cierre del mes. Las que se hacen tarde sí suman en el acumulado del año, pero no arreglan el mes en que vencían. Mientras el mes no ha terminado, la tarjeta dice **◷ Mes en curso** y no incumple todavía."
+    },
+    {
+      "pregunta": "¿Por qué hay revisiones vencidas que no cuentan en el cumplimiento?",
+      "respuesta": "La tarjeta **Revisiones vencidas** separa las de este año de las de años anteriores. Las de años anteriores no cuentan en el cumplimiento, pero siguen siendo revisiones pendientes reales que hay que hacer desde Revisiones de Servicios Públicos."
+    },
+    {
+      "pregunta": "Cambio el periodo y **Situación actual** no cambia, ¿es un error?",
+      "respuesta": "No. El periodo solo aplica a las revisiones, los resultados y los casos creados en esas fechas. **Situación actual · qué hay que atender hoy** siempre muestra cómo están las cosas hoy."
+    }
+  ],
   "consejos": [
     "Las revisiones vencidas de años anteriores no cuentan en el cumplimiento, pero siguen siendo pendientes reales.",
     "Una revisión hecha tarde no suma en el cumplimiento del mes, pero sí en el acumulado.",

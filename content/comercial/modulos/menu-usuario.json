@@ -102,6 +102,28 @@
       ]
     }
   ],
+  "preguntas": [
+    {
+      "pregunta": "Ya confirmé una política y otra vez me aparece por confirmar. ¿Por qué?",
+      "respuesta": "Porque publicaron una versión nueva de esa política. La confirmación queda registrada con la versión que leíste; cuando cambia la versión, debes leerla y confirmar «Leí y entiendo» de nuevo."
+    },
+    {
+      "pregunta": "¿Tengo que confirmar las políticas también en el panel inmobiliario?",
+      "respuesta": "No. La confirmación «Leí y entiendo» es la misma en los dos paneles: si la confirmas aquí, ya queda confirmada allá."
+    },
+    {
+      "pregunta": "Mis datos de Mi perfil están mal. ¿Cómo los corrijo?",
+      "respuesta": "Mi perfil es solo de consulta. Pide la corrección de tu correo, celular, documento o cargo a quien administra los funcionarios."
+    },
+    {
+      "pregunta": "En Mis presupuestos dice «No tienes presupuestos para…». ¿Qué significa?",
+      "respuesta": "Que para ese año y mes no tienes metas asignadas. Revisa que hayas elegido el periodo correcto; si sí, las metas aparecerán cuando te las asignen en Reportes."
+    },
+    {
+      "pregunta": "¿Por qué no me aparece Mis reportes en Accesos rápidos?",
+      "respuesta": "Los accesos rápidos solo muestran las pantallas que tu cargo puede abrir. Si tu cargo no tiene Reportes comerciales con la subpestaña Mis reportes, ese acceso no aparece."
+    }
+  ],
   "consejos": [
     "Revisa de vez en cuando el número junto a **Mis políticas**: indica cuántas te faltan por confirmar.",
     "Lee la política antes de confirmar: «Leí y entiendo» es una constancia a tu nombre.",

@@ -96,6 +96,20 @@
       ]
     }
   ],
+  "preguntas": [
+    {
+      "pregunta": "El caso se cerró solo. ¿Quién lo cerró?",
+      "respuesta": "Los casos con acta se cierran solos cuando el destinatario firma el acta (si el caso tiene cotizaciones adicionales, al firmar la última). Abre el caso con **Ver Detalle** y revisa el historial: ahí queda la firma o, si fue manual, quién marcó **Cerrar caso al responder**."
+    },
+    {
+      "pregunta": "Necesito seguir trabajando un caso cerrado. ¿Lo reabro o creo uno nuevo?",
+      "respuesta": "Si es el mismo asunto, reábrelo con **Activar caso** y escribe el motivo. Si es un problema distinto, crea un caso nuevo con **Nuevo Caso**. Un caso que se cerró con un acta firmada debe activarse antes de poder registrar nuevas respuestas; si no, aparece **El caso ya fue cerrado con un acta firmada. Actívalo expresamente antes de registrar nuevas respuestas.**"
+    },
+    {
+      "pregunta": "¿El cliente todavía puede responder un caso cerrado desde su enlace?",
+      "respuesta": "No. En la página del caso ya no aparece el formulario de respuesta y el cliente ve el aviso **Este caso está cerrado.**, aunque sí puede consultar el historial mientras el enlace esté vigente (30 días). Si necesita volver a escribir, reactiva el caso y respóndele para que reciba un enlace nuevo."
+    }
+  ],
   "consejos": [
     "Antes de crear un caso nuevo por un problema que se repite, busca aquí si ya hubo uno igual para el mismo inmueble.",
     "Reabre un caso solo si se trata del mismo asunto; si es un problema distinto, crea un caso nuevo.",

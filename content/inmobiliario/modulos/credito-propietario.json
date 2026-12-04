@@ -162,11 +162,11 @@
     {
       "titulo": "Cómo anular una solicitud o cerrar un crédito",
       "pasos": [
-        "Para anular una solicitud pendiente desde la lista, da clic en **Anular** en su fila y confirma. Deja de aparecer en el listado y en los totales.",
+        "Para anular una solicitud pendiente desde la lista, da clic en **Anular** en su fila y confirma. Deja de contar en los totales y solo se ve filtrando el **Estado** por **Anulado**.",
         "Para anular desde el liquidador (solicitud pendiente o crédito aprobado), baja hasta los botones, da clic en **Anular**, escribe la **Observación** (mínimo 10 caracteres) y vuelve a dar clic en **Anular**. Confirma con **Sí, continuar**.",
         "Para cerrar un crédito ya pagado antes de tiempo, abre el liquidador, da clic en **Marcar como pagado**, escribe la observación y confirma. El crédito deja de contar como vigente."
       ],
-      "nota": "Los créditos quedan pagados automáticamente cuando vence la última cuota. Toda anulación o cierre queda en el **Historial del crédito** con tu nombre."
+      "nota": "Los créditos quedan pagados automáticamente cuando vence la última cuota. La anulación y el cierre hechos desde el liquidador quedan en el **Historial del crédito** con tu nombre y la observación; la anulación rápida desde la lista solo cambia el estado, sin nota. Si quieres dejar el motivo, anula desde el liquidador."
     },
     {
       "titulo": "Cómo ver y descargar los PDF",
@@ -176,6 +176,32 @@
         "Espera unos segundos mientras dice «Generando PDF…». El documento se muestra dentro de la misma ventana.",
         "Usa el botón de volver (**Volver al crédito** o **Volver al liquidador**) para regresar."
       ]
+    }
+  ],
+  "preguntas": [
+    {
+      "pregunta": "¿Por qué no veo los botones **Aprobar crédito**, **Anular** o **Marcar en contabilidad**, o veo los campos en gris?",
+      "respuesta": "Cada acción tiene su propio permiso en Permisos por cargo: aprobar o rechazar créditos; crear créditos manuales, marcarlos como pagados o anularlos; configurar variables y avisos; y marcar créditos como ingresados a contabilidad. Sin el permiso, el botón no aparece o los campos quedan solo de lectura. Además, **Marcar en contabilidad** solo aparece cuando ya se envió la respuesta al propietario, y **Anular** en la lista solo en solicitudes pendientes."
+    },
+    {
+      "pregunta": "Sale «La usura guardada ya no está vigente. Pulsa \"Actualizar usura\"» o «La tasa supera la usura», ¿qué hago?",
+      "respuesta": "En el primer caso, da clic en **Actualizar usura** para consultar la tasa vigente del periodo y vuelve a aprobar. En el segundo, la tasa final quedó por encima de la usura: bájala, por ejemplo con un **Descuento según política**. Por encima de la usura el crédito no se puede aprobar, ni siquiera con justificación."
+    },
+    {
+      "pregunta": "El pagaré no se envía y sale «Falta el documento o el contacto (correo o celular) de…», ¿por qué?",
+      "respuesta": "A una de las personas que deben firmar le falta el número de documento, el correo o el celular. Complétalo en el mandato o en la hoja de cierre y vuelve a dar **Enviar para firmar**. En los créditos de servicios públicos, administración y reparaciones firman todos los copropietarios, así que a todos les deben estar completos esos datos."
+    },
+    {
+      "pregunta": "El propietario dice que no puede firmar el pagaré, ¿qué reviso?",
+      "respuesta": "El código de verificación vence en 10 minutos y solo sirve el último que pidió: que pida uno nuevo y lo use enseguida. El número de documento que escribe debe ser el mismo del pagaré; si no, sale «El número de documento no coincide con el del pagaré». Si en **Firma de documentos** su estado dice **Enlace vencido**, da clic en **Reenviar enlace para firmar**. Si el pagaré fue anulado, debe firmar el nuevo enlace que se le envíe."
+    },
+    {
+      "pregunta": "Aprobé un crédito por error, ¿lo puedo deshacer?",
+      "respuesta": "Un crédito ya decidido no se puede volver a decidir: sale «Este crédito ya fue aprobado». Lo que sí puedes hacer, con el permiso de anular, es abrir el liquidador, dar clic en **Anular**, escribir la observación (mínimo 10 caracteres) y confirmar. Queda en el historial del crédito con tu nombre."
+    },
+    {
+      "pregunta": "Marqué un crédito como ingresado a contabilidad por error, ¿cómo lo quito?",
+      "respuesta": "Abre **Ver crédito** y en el bloque **Contabilidad** da clic en **Quitar marca**. El crédito vuelve a **Pendiente de contabilidad** y el cambio queda en el historial."
     }
   ],
   "consejos": [

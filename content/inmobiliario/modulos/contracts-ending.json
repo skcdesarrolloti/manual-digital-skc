@@ -123,6 +123,32 @@
       "nota": "La automatización crea un caso de recibo 15 días antes de la fecha fin y envía al arrendatario, al responsable y a los funcionarios configurados una carta de notificación previa para la entrega del inmueble. Por ahora funciona solo para el contrato indicado en la configuración. No crea recibos de contratos vencidos, recibidos, desistidos, con renovación al 100 % o con no salida reportada."
     }
   ],
+  "preguntas": [
+    {
+      "pregunta": "¿Por qué veo los contratos pero no los botones de probabilidad, no salida ni Crear retención?",
+      "respuesta": "Para registrar la gestión tu cargo necesita, además de esta pestaña, la pestaña **Contratos de arrendamiento** o el permiso **Responder caso** en Permisos por cargo. Sin eso solo consultas. **Configurar automatización** solo la ven los cargos administradores, y **Editar descripción** o **Anular movimiento** del historial requieren el permiso «Editar y anular historial contractual»."
+    },
+    {
+      "pregunta": "Dice «Este contrato ya tiene caso de retención #…». ¿Puedo crear otro?",
+      "respuesta": "No. Cada contrato tiene una sola retención por ciclo. Usa **Ver caso #** en la tarjeta para abrir la que ya existe y seguir gestionándola ahí."
+    },
+    {
+      "pregunta": "Al guardar sale «El contrato cambió. Actualiza el listado antes de guardar». ¿Qué hago?",
+      "respuesta": "Otra persona cambió la fecha fin o la gestión de ese contrato mientras tenías la ventana abierta. Cierra la ventana, da clic en **Actualizar** y vuelve a registrar el dato. Así no pisas el cambio del compañero."
+    },
+    {
+      "pregunta": "Al aplicar el Excel dice «La previsualización venció o no es válida». ¿Perdí los cambios?",
+      "respuesta": "No se aplicó nada. La previsualización dura 30 minutos; vuelve a elegir el archivo y da clic en **Previsualizar actualización**. Si dice que un contrato «cambió desde la previsualización», tampoco se aplicó ninguna fila del lote: revisa ese contrato y repite el proceso."
+    },
+    {
+      "pregunta": "¿Por qué no se creó el caso de recibo automático de un contrato?",
+      "respuesta": "Mira su situación en la vista **Recibo automático**. No se crea si la automatización está desactivada, si falta configurar el responsable, si la probabilidad de renovación está al 100 % o si hay un reporte de no salida. Tampoco para contratos vencidos, recibidos o desistidos."
+    },
+    {
+      "pregunta": "¿Quién recibe los recordatorios del reporte de no salida?",
+      "respuesta": "Los funcionarios configurados en **Notificaciones internas › No salida del inmueble**, por correo, en los días que pusiste (por defecto 30, 7 y 0 días antes de la fecha fin). El cliente no recibe nada. Solo se puede reportar en contratos Entregados o Por recibir."
+    }
+  ],
   "consejos": [
     "Registra la probabilidad apenas hables con el cliente: el informe **Probabilidad y valor** depende de ese dato.",
     "Si el arrendatario confirma que se queda, usa el reporte de no salida para que el equipo reciba los recordatorios y no se programe el recibo.",

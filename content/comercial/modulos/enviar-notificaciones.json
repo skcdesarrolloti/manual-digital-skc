@@ -28,7 +28,7 @@
     },
     {
       "titulo": "Botones de cada contacto",
-      "texto": "Cada fila tiene los mismos cuatro botones (**WhatsApp**, **Correo**, **SMS**, **Todos los canales**) para escribirle solo a esa persona, sin tocar tu selección masiva. Si a ese contacto le falta el dato, el botón sale apagado y al pasar el cursor explica por qué: «Sin correo válido», «Sin celular válido» o «No tienes permiso para enviar». Si tienes el permiso, también verás **Editar datos**."
+      "texto": "Cada fila tiene los mismos cuatro botones (**WhatsApp**, **Correo**, **SMS**, **Todos los canales**) para escribirle solo a esa persona, sin tocar tu selección masiva. Si a ese contacto le falta el dato, el botón sale apagado y al pasar el cursor explica por qué: «Sin correo válido», «Sin celular válido», «Sin datos de contacto válidos» (en Todos los canales) o «No tienes permiso para enviar». Si tienes el permiso, también verás **Editar datos**."
     },
     {
       "titulo": "Editor del mensaje (Enviar notificación)",
@@ -52,7 +52,7 @@
     },
     {
       "titulo": "Cola de notificaciones",
-      "texto": "Muestra un resumen por estado y la tabla de mensajes con las columnas **Destinatario**, **Creada por** (nombre, cargo que tenía al crear el mensaje e identificación interna del funcionario; los mensajes antiguos sin ese dato dicen «Sin autor registrado»), **Canal**, **Estado**, **Fecha de creación**, **Detalle** y **Acciones**. Puedes filtrar por estado (Pendientes, Procesando, Enviados, Fallidos, Cancelados) y refrescar con **Actualizar**. Si no eres administrador solo ves tus propios envíos."
+      "texto": "Muestra un resumen por estado y la tabla de mensajes con las columnas **Destinatario**, **Creada por** (nombre, cargo que tenía al crear el mensaje e identificación interna del funcionario; los mensajes antiguos sin ese dato dicen «Sin autor registrado»), **Canal**, **Estado**, **Fecha de creación**, **Detalle** y **Acciones**. Puedes filtrar por estado (Pendientes, Procesando, Enviados, Fallidos, Cancelados), refrescar con el botón **Actualizar cola** (la flecha circular) y pasar de página con **Anterior** y **Siguiente** (20 mensajes por página). Con el alcance «Todos los destinatarios e informes» (o si eres administrador) ves todos los envíos del módulo; si no, solo los tuyos."
     },
     {
       "titulo": "Ver mensaje",
@@ -60,7 +60,7 @@
     },
     {
       "titulo": "Informe por funcionario",
-      "texto": "Una fila por funcionario con las columnas **Funcionario**, **Cargo**, **WhatsApp**, **Correo**, **SMS**, **Total**, **Pendientes**, **Procesando**, **Enviados**, **Fallidos**, **Cancelados**, **Eliminados** y **Última creación**. Filtras con **Desde**, **Hasta** e **ID del funcionario** y das clic en **Consultar informe**. **Descargar CSV** baja el mismo resultado para abrirlo en Excel. Los eliminados cuentan dentro del total. Los administradores ven a todos los autores; los demás, solo su propia fila."
+      "texto": "Una fila por funcionario con las columnas **Funcionario**, **Cargo**, **WhatsApp**, **Correo**, **SMS**, **Total**, **Pendientes**, **Procesando**, **Enviados**, **Fallidos**, **Cancelados**, **Eliminados** y **Última creación**. Filtras con **Desde**, **Hasta** e **ID del funcionario** y das clic en **Consultar informe**. **Descargar CSV** baja el mismo resultado para abrirlo en Excel. Los eliminados cuentan dentro del total. Con el alcance «Todos los destinatarios e informes» (o si eres administrador) ves a todos los autores; los demás, solo su propia fila."
     },
     {
       "titulo": "Editar datos del destinatario",
@@ -129,7 +129,7 @@
         "Da clic en la pestaña **Cola de notificaciones**.",
         "Usa el filtro de estado: Pendientes (aún no sale), Procesando (está saliendo), Enviados, Fallidos o Cancelados.",
         "Da clic en **Ver mensaje** para abrir el contenido, las fechas y, si falló, el último error.",
-        "Usa **Actualizar** para refrescar la lista."
+        "Usa el botón de la flecha circular (**Actualizar cola**) para refrescar la lista."
       ]
     },
     {
@@ -146,7 +146,7 @@
       "pasos": [
         "Da clic en la pestaña **Informe por funcionario**.",
         "Elige las fechas **Desde** y **Hasta** (son fechas de creación del mensaje, en hora de Colombia).",
-        "Si eres administrador y quieres ver a una sola persona, escribe su ID en **ID del funcionario**.",
+        "Si ves a todos los autores y quieres ver a una sola persona, escribe su ID en **ID del funcionario**.",
         "Da clic en **Consultar informe**.",
         "Da clic en **Descargar CSV** para llevarlo a Excel."
       ]
@@ -163,6 +163,32 @@
         "Da clic en **Guardar cambios**."
       ],
       "nota": "El botón Guardar cambios solo aparece después de abrir la comparación. La revisión vale 15 minutos; si pasa ese tiempo o cambias la selección, debes volver a generar la comparación y confirmar de nuevo."
+    }
+  ],
+  "preguntas": [
+    {
+      "pregunta": "¿Por qué el botón Revisar y enviar está apagado?",
+      "respuesta": "Pasa por una de estas razones: tu cargo no tiene el permiso «Enviar notificaciones comerciales» (verás «Tu cargo puede consultar, pero no tiene permiso para enviar notificaciones»), en **Tu firma** dice «Falta registrar tu celular para enviar» (pide a un administrador que registre tu celular), o marcaste SMS y el texto pasa de 160 caracteres con el prefijo."
+    },
+    {
+      "pregunta": "No encuentro a un propietario o arrendatario en la lista. ¿Por qué?",
+      "respuesta": "Si tu etiqueta dice **Solo tus contactos vinculados**, solo ves a las personas relacionadas con tus inmuebles, contratos y registros. Revisa también la categoría: Activos son los que tienen un contrato Entregado y No activos los que tienen un contrato Recibido y ninguno Entregado. Los proveedores no aparecen. Si acabas de cambiar algo, usa **Actualizar destinatarios**."
+    },
+    {
+      "pregunta": "¿Por qué no puedo usar Seleccionar todos los resultados?",
+      "respuesta": "Se apaga cuando la búsqueda trae más de 500 contactos; al pasar el cursor dice «Ajusta los filtros para seleccionar hasta 500 contactos». Agrega filtros (por ejemplo inmueble o estado del contrato) hasta quedar en 500 o menos."
+    },
+    {
+      "pregunta": "En el resultado salieron mensajes en «Sin datos válidos» o «Por preferencias». ¿Qué significa?",
+      "respuesta": "«Sin datos válidos» son contactos sin correo o celular válido para ese canal: corrígelos con **Editar datos** si tienes el permiso. «Por preferencias» son personas que bloquearon ese canal o no autorizaron ese tipo de mensaje: el sistema respeta esa decisión y no les envía por ese canal. Editar datos no cambia esas preferencias."
+    },
+    {
+      "pregunta": "Envié un mensaje por error. ¿Lo puedo cancelar?",
+      "respuesta": "Solo un administrador puede hacerlo, con **Eliminar** en la Cola de notificaciones: si el mensaje sigue en Pendiente, se cancela su envío. Mientras está en Procesando no se puede eliminar, y si ya se envió no se puede retirar del destinatario. Avisa rápido a un administrador."
+    },
+    {
+      "pregunta": "Me salió «Este envío está en proceso. Espera y vuelve a consultar». ¿Lo envío otra vez?",
+      "respuesta": "No. Significa que ese mismo envío ya se está encolando (por ejemplo, si diste clic dos veces). Espera, abre la **Cola de notificaciones** y confirma qué quedó antes de volver a enviar, para no duplicar mensajes."
     }
   ],
   "consejos": [

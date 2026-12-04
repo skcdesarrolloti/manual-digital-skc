@@ -69,6 +69,24 @@
       ]
     }
   ],
+  "preguntas": [
+    {
+      "pregunta": "Cerré el aviso y vuelve a salir cada vez que entro a Inicio. ¿Es un error?",
+      "respuesta": "No. Cerrar solo quita la ventana de la pantalla; no marca nada como atendido. Mientras el pendiente exista, el aviso se abre de nuevo cada vez que entras o recargas Inicio. Para que deje de salir hay que resolver lo pendiente de ese tipo."
+    },
+    {
+      "pregunta": "¿Por qué a mí no me sale el aviso de precaptaciones?",
+      "respuesta": "Ese aviso solo existe si tu cargo tiene la pestaña Precaptación, y se abre solo cuando hay **llamadas vencidas** de precaptación."
+    },
+    {
+      "pregunta": "¿Por qué mis avisos muestran cifras distintas a las de mi coordinador?",
+      "respuesta": "Las cifras dependen del alcance de Inicio de cada cargo: unos ven solo lo suyo y otros ven todo el equipo. Por eso un coordinador puede ver números más altos y, en el aviso de precaptaciones, el **Desglose por responsable**."
+    },
+    {
+      "pregunta": "¿Los avisos emergentes le llegan a alguien por correo o WhatsApp?",
+      "respuesta": "No. Son solo ventanas dentro del panel, en la pantalla Inicio; no envían correos ni mensajes a nadie."
+    }
+  ],
   "consejos": [
     "No cierres los avisos sin leerlos: son el resumen más rápido de lo que tienes vencido.",
     "Si te salen varios, atiende primero el de tareas atrasadas: son clientes esperando respuesta.",

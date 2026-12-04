@@ -1,0 +1,107 @@
+{
+  "titulo": "Todas las tareas",
+  "icono": "select_all",
+  "ruta": "Actividades comerciales › Gestión de tareas › Todas las tareas",
+  "url": "?tab=todas",
+  "resumen": "Reúne en una sola lista todas las tareas comerciales del equipo, en cualquier estado: abiertas, postergadas y cerradas. Sirve para encontrar una tarea cuando no sabes en qué estado quedó, revisar todo lo que tiene un consultor o ver cuántas tareas hay en cada estado sin cambiar de lista.",
+  "quien": "Solo la ve quien tiene el alcance **Tareas de todo el equipo** en las tres vistas **Tareas abiertas**, **Tareas postergadas** y **Tareas cerradas** (o un cargo con acceso total). No se marca en Configuración › Permisos: aparece sola en el menú cuando el cargo cumple esa condición, y desaparece si a alguna de las tres se le pone **Solo sus tareas**. Para abrir las tareas necesitas además el permiso «Ver detalle de la tarea».",
+  "pantalla": [
+    {
+      "titulo": "Entrada en el menú",
+      "texto": "En **Actividades comerciales**, columna **Gestión de tareas**, aparece **Todas las tareas** justo debajo de **Tareas Cerradas**, con el número total de tareas del equipo."
+    },
+    {
+      "titulo": "Encabezado de la página",
+      "texto": "Muestra el título **Todas las Tareas Comerciales** con la descripción «Todas las tareas comerciales del equipo, en cualquier estado: elige un estado o usa los filtros para encontrar la tarea.», la fecha y el botón **Exportar Vista** (si tienes permiso para exportar tareas). Si en el equipo hay tareas abiertas fuera de plazo, también sale el botón rojo **Auditar Atrasados (n)**."
+    },
+    {
+      "titulo": "Embudo de Tareas por Estado",
+      "texto": "Fila de botones con cada estado y su cantidad de tareas: primero los de gestión activa (Nuevo, Contactado, Mostrando…), luego los postergados (Aplazado y Postergado) y al final los resultados de cierre (Cerrado, Desistido, Captado, Vendido…). Solo aparecen los estados que tienen tareas. **Todos** muestra el total con los filtros activos. Da clic en un estado para ver solo esas tareas."
+    },
+    {
+      "titulo": "Filtros Operativos de Tareas",
+      "texto": "**Búsqueda rápida** (título, cliente o dirección), **ID Tarea**, **Responsable**, **Tema de ayuda**, **Tipo Gestión**, **Zona / Barrio** y **¿Va a tiempo?**. Con **Opciones Avanzadas** se despliegan **Solicitante**, **Correo**, **Celular**, **Fecha Desde** y **Fecha Hasta**. **Aplicar Filtros** busca y **Restablecer** limpia. El filtro **¿Va a tiempo?** no tiene efecto en esta lista: solo funciona en Tareas abiertas."
+    },
+    {
+      "titulo": "Tabla y columnas",
+      "texto": "Columnas: **ID / Código**, **Tarea & Solicitante**, **Responsable**, **Inmueble / Zona**, **Estado comercial**, **¿Va a tiempo?** y **Acciones** (WhatsApp al cliente y abrir el detalle). En **¿Va a tiempo?** las cerradas dicen **Cerrado** y las postergadas muestran **Hasta dd/mm/aaaa** con lo que falta (o **Sin fecha para retomar**); el plazo real de las abiertas se ve en Tareas abiertas o dentro de la tarea. Encima de la tabla están **Mostrando X de Y**, **Ordenar**, **Actualizar vista** y **Exportar CSV**; abajo, la paginación de 24 tareas por página."
+    },
+    {
+      "titulo": "Orden de la lista",
+      "texto": "Por defecto salen por **Actividad más reciente**. En **Ordenar** también están **Más tiempo sin actividad**, **Creadas: más recientes primero** y **Creadas: más antiguas primero**."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo encontrar una tarea sin saber en qué estado está",
+      "pasos": [
+        "Entra a **Actividades comerciales › Gestión de tareas › Todas las tareas**.",
+        "Escribe el número en **ID Tarea**, o el nombre del cliente, el título o la dirección en **Búsqueda rápida**. Para buscar por correo o celular, abre **Opciones Avanzadas**.",
+        "Da clic en **Aplicar Filtros**.",
+        "En la columna **Estado comercial** ves si está abierta, postergada o cerrada. Da clic en el asunto para abrirla."
+      ]
+    },
+    {
+      "titulo": "Cómo revisar todo lo que tiene un consultor",
+      "pasos": [
+        "En el filtro **Responsable** elige al consultor y da clic en **Aplicar Filtros**.",
+        "Mira el **Embudo de Tareas por Estado**: te dice cuántas tareas tiene en cada estado, abiertas, postergadas y cerradas.",
+        "Da clic en un estado para ver la lista de esas tareas."
+      ]
+    },
+    {
+      "titulo": "Cómo ver cuántas tareas hay en cada estado",
+      "pasos": [
+        "Aplica los filtros que te interesen, por ejemplo **Tema de ayuda** y un rango de **Fecha Desde** y **Fecha Hasta**.",
+        "Lee el contador de cada botón del embudo y el total en **Todos**.",
+        "Da clic en un estado para ver solo esas tareas; vuelve con **Todos**."
+      ]
+    },
+    {
+      "titulo": "Cómo revisar las tareas atrasadas del equipo",
+      "pasos": [
+        "Si aparece el botón rojo **Auditar Atrasados (n)**, da clic en él.",
+        "En el panel revisa la **Distribución por consultor comercial**.",
+        "Da clic en **Ver cartera** de un consultor o en **Gestionar Todo**: te lleva a **Tareas abiertas** con el filtro de las que están fuera de plazo."
+      ],
+      "nota": "Los plazos solo cuentan para las tareas abiertas; por eso la revisión de atrasadas se hace en Tareas abiertas."
+    },
+    {
+      "titulo": "Cómo exportar la lista",
+      "pasos": [
+        "Aplica los filtros y el orden que necesites.",
+        "Da clic en **Exportar Vista** o en el ícono **Exportar CSV**.",
+        "Abre el archivo descargado en Excel."
+      ],
+      "nota": "Solo se exportan las filas de la página que estás viendo; repite en cada página si necesitas más. Requiere el permiso para exportar tareas."
+    }
+  ],
+  "preguntas": [
+    {
+      "pregunta": "¿Por qué no veo Todas las tareas en el menú?",
+      "respuesta": "Solo sale si tu cargo ve todo el equipo en las tres vistas: **Tareas abiertas**, **Tareas postergadas** y **Tareas cerradas**. Si en alguna de ellas tu cargo tiene **Solo sus tareas**, la entrada no aparece. No hay una casilla para marcarla: un administrador debe darle a tu cargo el alcance **Tareas de todo el equipo** en esas tres vistas, en Configuración › Permisos."
+    },
+    {
+      "pregunta": "¿En qué se diferencia de la pestaña Todas de Mis tareas?",
+      "respuesta": "La pestaña **Todas** de Mis tareas muestra solo tus tareas, en cualquier estado. **Todas las tareas** muestra las de todo el equipo y trae el filtro **Responsable**."
+    },
+    {
+      "pregunta": "Elegí Fuera de plazo en ¿Va a tiempo? y la lista no cambió. ¿Por qué?",
+      "respuesta": "Ese filtro solo funciona en **Tareas abiertas**, que es donde se calcula el plazo. Para ver las atrasadas usa Tareas abiertas o el botón **Auditar Atrasados (n)**."
+    },
+    {
+      "pregunta": "Veo la lista pero no puedo abrir ninguna tarea. ¿Qué falta?",
+      "respuesta": "A tu cargo le falta el permiso «Ver detalle de la tarea»: sin él la lista se ve, pero no se puede abrir ni hacer nada en las tareas. Pídeselo a un administrador."
+    }
+  ],
+  "consejos": [
+    "Usa esta lista cuando un cliente pregunte por su solicitud y no sepas si la tarea sigue abierta, se postergó o ya se cerró.",
+    "Antes de crear una tarea nueva para un cliente, búscalo aquí: puede que ya tenga una abierta o una cerrada que convenga reactivar con **Activar**.",
+    "Para el trabajo del día sigue usando **Tareas abiertas**: ahí están los plazos y el orden **Más urgentes primero**."
+  ],
+  "avisos": [
+    "La lista incluye tareas abiertas, postergadas y cerradas del equipo; no es solo lo pendiente.",
+    "Si le quitan a tu cargo el alcance de todo el equipo en Abiertas, Postergadas o Cerradas, esta entrada desaparece del menú."
+  ],
+  "relacionados": ["detalle-tarea", "abiertos", "postergados", "cerrados", "mis-tickets", "calendario-due", "configuracion"]
+}

@@ -24,7 +24,7 @@
     },
     {
       "titulo": "Ventana Ver aviso",
-      "texto": "El botón **Ver aviso** de cada fila abre la evidencia del aviso: número y tipo de aviso, fecha, funcionario, inmueble, barrio, ruta, punto de referencia, tipo y categoría del inmueble y si se pegó el aviso. Debajo están las fotos (da clic en una para ampliarla y otra vez para reducirla). Si el aviso tiene página pública verás **Abrir página pública** y **Copiar enlace**, y si tiene ubicación, **Ver ubicación en Google Maps**."
+      "texto": "El botón **Ver aviso** de cada fila (si el reporte tiene un aviso asociado; si no, verás una raya) abre la evidencia del aviso: número y tipo de aviso, fecha, funcionario, inmueble, barrio, ruta, punto de referencia, tipo y categoría del inmueble y si se pegó el aviso. Debajo están las fotos (da clic en una para ampliarla y otra vez para reducirla). Si el aviso tiene página pública verás **Abrir página pública** y **Copiar enlace**, y si tiene ubicación, **Ver ubicación en Google Maps**."
     }
   ],
   "tareas": [
@@ -66,6 +66,28 @@
         "Escribe el código en **Inmueble** y pulsa **Filtrar**.",
         "Para ver todo otra vez, pulsa Limpiar filtros."
       ]
+    }
+  ],
+  "preguntas": [
+    {
+      "pregunta": "Registré un aviso y no me aparece ningún reporte, ¿por qué?",
+      "respuesta": "Solo genera reporte el **Retoque de aviso** registrado con **¿Pegó aviso?** en «Sí». Un aviso nuevo, o un retoque en el que respondiste «No», no crea reporte."
+    },
+    {
+      "pregunta": "¿Necesito crear una cuenta de cobro para estos reportes?",
+      "respuesta": "No. Los reportes de avisos no usan cuenta de cobro: los seleccionas, pulsas **Exportar a Excel** y entregas ese archivo a quien paga."
+    },
+    {
+      "pregunta": "Perdí el Excel que exporté, ¿lo puedo descargar otra vez?",
+      "respuesta": "No desde esta pantalla. Al exportar, la ventana avisa que ya no podrás volver a exportarlos: los reportes pasan a **Exportados** y salen de **Sin exportar**. Guarda el archivo apenas se descargue."
+    },
+    {
+      "pregunta": "Al exportar sale «Algunos reportes no son tuyos o ya se exportaron. Recarga la lista.», ¿qué hago?",
+      "respuesta": "Alguno de los reportes marcados ya se había exportado (por ejemplo, desde otra pestaña). No se exportó nada: recarga la página, vuelve a **Sin exportar** y selecciona de nuevo lo que falta."
+    },
+    {
+      "pregunta": "Un reporte desapareció de mi lista, ¿qué pasó?",
+      "respuesta": "Quien tiene el permiso «Reportes de avisos: eliminar reportes no pagados (con motivo)» puede eliminarlo si no estaba pagado. El motivo y quién lo eliminó quedan en el historial del inmueble; consulta con coordinación."
     }
   ],
   "consejos": [

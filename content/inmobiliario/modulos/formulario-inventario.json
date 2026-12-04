@@ -176,6 +176,32 @@
             "nota": "El inventario Anterior no genera cobro ni se envía. Si el contrato ya tiene inventario, el sistema lo indica y ese inventario se edita desde el caso de entrega donde se creó."
         }
     ],
+    "preguntas": [
+        {
+            "pregunta": "¿Puedo empezar el inventario en el celular y terminarlo en el computador?",
+            "respuesta": "Sí. El borrador se guarda con tu usuario mientras trabajas. Al abrir el mismo inventario en el otro equipo con tu usuario, elige **Recuperar** en el aviso \"Tienes un borrador guardado el …\". Si ves \"Este borrador se guardó desde otro dispositivo\", da clic en **Traer el otro borrador** para cargar lo más reciente: mientras no lo hagas, el guardado automático queda en pausa para no borrar lo del otro equipo."
+        },
+        {
+            "pregunta": "Me sale \"Otro funcionario modificó este inventario mientras lo editabas\". ¿Perdí mis cambios?",
+            "respuesta": "No. Tu borrador sigue guardado. Cierra el formulario y vuelve a abrir el inventario para cargar la versión que guardó tu compañero, recupera tu borrador y revisa qué cambios quedan antes de guardar. Pónganse de acuerdo para que solo una persona lo edite a la vez."
+        },
+        {
+            "pregunta": "En un caso de recibo me dice \"El contrato ya tiene inventario #…\". ¿Qué hago?",
+            "respuesta": "En los casos de recibo solo se puede crear un inventario Anterior cuando el contrato no tiene ninguno. Si ya existe, ese es el inventario del contrato: consúltalo desde el listado de Inventarios y, si hay que corregirlo, edítalo desde el caso de entrega donde se creó."
+        },
+        {
+            "pregunta": "Al guardar dice \"No se generó reporte administrativo: el caso ya tiene 2\". ¿Es un error?",
+            "respuesta": "No. Cada caso admite como máximo 2 cobros de inventario en Reportes administrativos. El inventario sí quedó guardado; solo que no se creó un cobro más. Si crees que falta un cobro, revísalo en Reportes administrativos."
+        },
+        {
+            "pregunta": "El dictado por voz no funciona. ¿Qué reviso?",
+            "respuesta": "Lee el mensaje que aparece. Si dice que el navegador bloqueó el micrófono, toca el candado junto a la dirección de la página, permite el micrófono y vuelve a tocar **Dictar**. Si dice que otra aplicación lo está usando, ciérrala. Cada dictado puede durar máximo dos minutos. Si sale \"Se alcanzó el límite de dictados\", espera unos minutos o registra las filas a mano."
+        },
+        {
+            "pregunta": "¿Por qué no veo el botón Eliminar?",
+            "respuesta": "Eliminar exige un permiso aparte, **Eliminar inventarios**, además del de crear y editar. Si lo necesitas, pídelo a un administrador. Ten en cuenta que, si el cobro del inventario ya fue exportado o pagado, ese cobro se conserva aunque elimines el inventario."
+        }
+    ],
     "consejos": [
         "Empieza por **Agregar rápido** y **Todo en Bueno**, y después corrige solo las excepciones: es la forma más rápida de llenar un espacio.",
         "Puedes saltar entre pestañas en cualquier orden; el formulario recuerda lo que llevas.",

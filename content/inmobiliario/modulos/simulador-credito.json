@@ -72,6 +72,24 @@
       "nota": "La simulación no crea ninguna solicitud. Para registrar la solicitud de un propietario usa el botón **Solicitud de crédito** de la barra superior."
     }
   ],
+  "preguntas": [
+    {
+      "pregunta": "Sale «La tasa supera la usura vigente… Bájala para simular», ¿qué hago?",
+      "respuesta": "La tasa que escribiste está por encima del tope legal mensual. Escribe una tasa igual o menor a la usura mensual que aparece debajo del campo, o deja la tasa que trae el simulador."
+    },
+    {
+      "pregunta": "Aparece «El plazo supera el tope de la política de créditos», ¿puedo seguir?",
+      "respuesta": "Sí, se puede simular, pero es una advertencia: un crédito con ese plazo quedaría fuera de la política. En créditos a propietarios el plazo también depende de los meses que le quedan a sus contratos, porque las cuotas se descuentan del canon. Prueba un plazo menor en **Cuota según el plazo**."
+    },
+    {
+      "pregunta": "Simulé para un arrendatario o un codeudor, ¿puede pedir el crédito?",
+      "respuesta": "Por ahora el liquidador solo registra créditos a propietarios. Para un arrendatario, un codeudor u otra persona, el simulador lo avisa y la simulación es solo informativa."
+    },
+    {
+      "pregunta": "No me deja copiar el resumen ni generar el PDF, ¿por qué?",
+      "respuesta": "Esos botones solo se activan después de simular, y se bloquean si cambias algún dato después: verás «Cambiaste los datos: simula de nuevo para copiar el resumen o generar el PDF». Da clic otra vez en **Simular**."
+    }
+  ],
   "consejos": [
     "Aclárale siempre al cliente que es una simulación: la aprobación depende del estudio del crédito.",
     "Si el recuadro avisa que la usura guardada no rige hoy, confirma la tasa antes de dar cifras. Quien tenga permiso puede dar clic en **Actualizar usura** en el liquidador de créditos.",

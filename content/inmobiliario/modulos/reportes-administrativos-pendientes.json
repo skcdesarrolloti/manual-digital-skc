@@ -127,6 +127,28 @@
       ]
     }
   ],
+  "preguntas": [
+    {
+      "pregunta": "¿Por qué no veo algunas pestañas o los botones para crear reportes?",
+      "respuesta": "Cada pestaña (Por aprobar, Mis reportes, Consolidado de pagos, Cuentas de cobro) y los botones **Añadir transporte por visita** y **Crear reporte administrativo** dependen de un permiso de tu cargo. Si no tienes ninguna pestaña verás «Tu cargo no tiene pestañas habilitadas en Reportes administrativos»; pide a un administrador que las active en Permisos."
+    },
+    {
+      "pregunta": "Elegí cerrar el caso y no me deja guardar, ¿por qué?",
+      "respuesta": "Si sale «Este caso tiene un acta pendiente de firma. Solo se cerrará cuando firme el destinatario…», el caso espera la firma de un acta de satisfacción. Guarda el reporte sin cerrar el caso, o anula primero el acta si el proceso cambió. Lo mismo pasa al aprobar en **Por aprobar** un reporte que pedía cerrar el caso."
+    },
+    {
+      "pregunta": "Me equivoqué en el valor de un reporte que ya está en una cuenta de cobro, ¿cómo lo corrijo?",
+      "respuesta": "No se puede desde aquí: sale «El reporte ya está en una cuenta de cobro o pagado; no se pueden cambiar sus valores». Los valores solo se corrigen en **Mis reportes › No exportados**, antes de crear la cuenta de cobro, y lo hace quien tiene el permiso de gestión. Por eso conviene revisar los valores antes de dar clic en **Crear cuenta de cobro**."
+    },
+    {
+      "pregunta": "Marqué un reporte como No aprobado por error, ¿puedo aprobarlo?",
+      "respuesta": "No desde la pestaña Por aprobar: solo se aprueban reportes pendientes y aparece «Este reporte ya no está pendiente». Si la gestión sí debe cobrarse, crea un reporte nuevo desde el caso con **Crear reporte administrativo**."
+    },
+    {
+      "pregunta": "¿Por qué no aparece mi revisión preventiva para cobrarla?",
+      "respuesta": "Las revisiones preventivas guardadas crean solas su reporte con la categoría Revisión preventiva. No tienes que crearlo aquí: búscalo en **Mis reportes**, estado **No exportados**, con el filtro **Tipo** o el número del caso."
+    }
+  ],
   "consejos": [
     "Escribe una evidencia clara y completa: es lo que lee quien aprueba y quien paga.",
     "Antes de crear la cuenta de cobro revisa los valores de cada reporte; después de incluirlo en una cuenta ya no se pueden cambiar.",

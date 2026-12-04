@@ -81,6 +81,28 @@
       "nota": "La pieza archivada sale del banco activo, pero conserva su archivo y sus vínculos."
     }
   ],
+  "preguntas": [
+    {
+      "pregunta": "¿Por qué no veo Subir pieza, Editar ni Vincular publicaciones?",
+      "respuesta": "Esos botones necesitan el permiso «Banco de piezas: subir y editar piezas y vincular publicaciones». Además, una pieza archivada no muestra **Editar** ni **Vincular publicaciones**: primero hay que **Restaurar**la (permiso «Banco de piezas: archivar y restaurar piezas»)."
+    },
+    {
+      "pregunta": "Al guardar los vínculos sale «Una publicación seleccionada ya está vinculada a…». ¿Qué hago?",
+      "respuesta": "Cada publicación solo puede estar vinculada a una pieza. Abre la pieza que dice el mensaje, pulsa **Administrar vínculos**, desmarca esa publicación y guarda; después vincúlala a la pieza correcta."
+    },
+    {
+      "pregunta": "En Vincular publicaciones la lista sale vacía. ¿Por qué?",
+      "respuesta": "Si dice «Sincroniza Facebook o Instagram para cargar publicaciones.», todavía no hay publicaciones guardadas: hay que sincronizar esas redes en Promoción › Redes sociales. Si dice «Prueba con otro texto o cambia la red social.», tu búsqueda o el filtro de **Red social** no encontró coincidencias."
+    },
+    {
+      "pregunta": "Al guardar sale «Ya existe otra pieza con ese código.». ¿Qué significa?",
+      "respuesta": "El **Código interno** debe ser único. Busca ese código en el banco para ver qué pieza lo tiene y usa otro distinto, o deja el campo vacío."
+    },
+    {
+      "pregunta": "No me deja subir el archivo. ¿Qué puede estar pasando?",
+      "respuesta": "Si sale «El archivo pesa más de lo permitido.» o «El archivo debe pesar máximo…», reduce el archivo. Si sale «Formato no permitido. Usa imagen, PDF, video o archivo de diseño compatible.», expórtalo en uno de esos formatos. Si dice «La carga del archivo no se completó. Intenta nuevamente.», vuelve a elegirlo y guarda otra vez."
+    }
+  ],
   "consejos": [
     "Ponle código interno y campaña a cada pieza: después es mucho más fácil encontrarla.",
     "Vincula las publicaciones en lugar de escribir los indicadores a mano: así se actualizan solos.",

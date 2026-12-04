@@ -75,6 +75,20 @@
       "nota": "El botón no aparece cuando el periodo es un solo mes."
     }
   ],
+  "preguntas": [
+    {
+      "pregunta": "¿En qué mes cuenta el ingreso de una cotización?",
+      "respuesta": "En el mes de su fecha de respuesta (cuando se aprobó). Una cotización aprobada sin fecha de respuesta no entra en ningún periodo; la nota bajo **Composición del gasto** lo advierte."
+    },
+    {
+      "pregunta": "¿Qué significa que la Relación beneficio/costo salga en rojo?",
+      "respuesta": "Que es menor que 1: por cada $1 que se pagó en revisiones y mantenimientos ingresó menos de $1 por administración. Mira el detalle por **Correctiva** y **Preventiva** para saber cuál tipo lo explica."
+    },
+    {
+      "pregunta": "¿Por qué los ingresos no coinciden con lo que veo en otra métrica?",
+      "respuesta": "Los ingresos de esta pantalla son la misma administración ganada de **Métricas › Cotizaciones**. Si no coinciden, revisa que el periodo y la pestaña de tipo (**General**, **Correctiva** o **Preventiva**) sean los mismos, y da clic en **Actualizar**."
+    }
+  ],
   "consejos": [
     "Los gastos se cuentan en el mes de la fecha del reporte, esté o no pagado.",
     "Los ingresos son la misma «administración ganada» que ves en Métricas › Cotizaciones.",

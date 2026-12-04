@@ -99,6 +99,32 @@
       ]
     }
   ],
+  "preguntas": [
+    {
+      "pregunta": "¿Por qué no veo el botón Añadir barrio ni puedo agregar una inmobiliaria nueva?",
+      "respuesta": "Esas opciones solo aparecen si tu cargo tiene el permiso «Crear barrios e inmobiliarias». Sin él puedes elegir los barrios e inmobiliarias que ya están en la lista. Pídeselo a un administrador si lo necesitas."
+    },
+    {
+      "pregunta": "Me salió «Ya existe una precaptación con ese teléfono y dirección». ¿Qué hago?",
+      "respuesta": "Esa oportunidad ya está registrada y no se puede crear dos veces. Búscala por el celular en tus precaptaciones o pide a quien ve el listado del equipo que la revise. Si estaba cerrada, solo un administrador puede reabrirla desde **Detalles** › **Administrar proceso**."
+    },
+    {
+      "pregunta": "Me sale «La foto … sigue superando 10 MB». ¿Cómo la subo?",
+      "respuesta": "El sistema comprime las fotos antes de subirlas, pero esa sigue pesando más de 10 MB. Guárdala como JPG, toma una captura de pantalla o elige una imagen más pequeña y vuelve a pulsar **Guardar precaptación**."
+    },
+    {
+      "pregunta": "¿A quién le llega el aviso de la precaptación nueva?",
+      "respuesta": "Se envía un correo a las personas marcadas en Configuración › Notificaciones internas, en «Precaptación registrada». Mientras no se marque a nadie, sigue llegando a los correos de siempre. La precaptación queda a tu cargo para llamar."
+    },
+    {
+      "pregunta": "Me equivoqué en el nombre o el celular del contacto. ¿Cómo lo corrijo?",
+      "respuesta": "Ve a **Mis precaptaciones**, pulsa **Editar** en esa fila y en **Tipo de gestión** elige «Actualizar datos (no consume intento)». Corrige el contacto, el correo o el celular, describe el cambio en **Resultado** y guarda."
+    },
+    {
+      "pregunta": "Me salió «La sesión del formulario venció. Recarga la página». ¿Qué pasó?",
+      "respuesta": "Pasó mucho tiempo desde que abriste el formulario y, por seguridad, ya no se acepta. Recarga la página y vuelve a registrar la precaptación."
+    }
+  ],
   "consejos": [
     "Toma la foto de modo que se lea el aviso y el teléfono: es tu evidencia y te sirve al llamar.",
     "Escribe el celular sin indicativo ni espacios; el país se elige aparte.",
@@ -107,7 +133,7 @@
   ],
   "avisos": [
     "Al guardar, el sistema envía un correo de aviso a las personas marcadas en Configuración › Notificaciones internas para precaptaciones nuevas.",
-    "No se permiten duplicados: si ya hay una precaptación con el mismo teléfono y dirección, verás «Ya existe la precaptación #… con el mismo teléfono y dirección. Gestiona ese registro o solicita su reapertura».",
+    "No se permiten duplicados: si ya hay una precaptación con el mismo teléfono y dirección, verás «Ya existe una precaptación con ese teléfono y dirección. Gestiona el registro existente o solicita su reapertura».",
     "Si falta un dato obligatorio aparece «Revisa el campo: [nombre del campo]».",
     "Otros mensajes: «El celular debe tener entre 7 y 15 dígitos sin indicativo», «Selecciona al menos una inmobiliaria en competencia», «Selecciona un barrio existente o créalo desde el formulario», «Selecciona un aliado PPH válido».",
     "La precaptación nueva queda en estado «Por llamar» y aparece en tus pendientes de Inicio."

@@ -82,6 +82,20 @@
       ]
     }
   ],
+  "preguntas": [
+    {
+      "pregunta": "¿Por qué en unas cuotas se recomienda cobrar la cláusula penal y en otras el interés de mora?",
+      "respuesta": "Por cada cuota la herramienta calcula las dos opciones y recomienda la mayor. El interés de mora crece con los días de atraso, mientras que la cláusula penal es un porcentaje fijo de la cuota; por eso en atrasos cortos suele ganar la cláusula penal y en atrasos largos el interés. La columna **Método** te dice cuál ganó."
+    },
+    {
+      "pregunta": "Cerré la pantalla y perdí el cálculo. ¿Se puede recuperar?",
+      "respuesta": "No. La calculadora no guarda los cálculos. Si necesitas conservarlo, descarga el **PDF cliente** o el **PDF admin** antes de salir."
+    },
+    {
+      "pregunta": "Me sale «La tasa efectiva anual debe ser mayor a cero.». ¿Qué hago?",
+      "respuesta": "El campo de la tasa efectiva anual está vacío o en cero. Da clic en **Actualizar resolución SFC**; si sigue vacía, escribe a mano la tasa de la resolución vigente y vuelve a dar **Calcular cobro**."
+    }
+  ],
   "consejos": [
     "Puedes escribir los valores en formato colombiano: 1.500.000, 1.500.000,50 o $ 80.000. Los porcentajes aceptan coma decimal, por ejemplo 19,06.",
     "Si en **Concepto** escribes palabras como servicio, acueducto, energía, luz o gas, el **Tipo** cambia solo a Servicios públicos. Si eliges el tipo a mano, ya no se cambia.",

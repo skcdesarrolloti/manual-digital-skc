@@ -8,7 +8,7 @@
   "pantalla": [
     {
       "titulo": "Encabezado y botón Nuevo mandato",
-      "texto": "Muestra “Contratos de mandato” (todo el equipo) o “Mis mandatos” (los que tú creaste) y recuerda las dos reglas: enviarle el contrato al propietario para que lo revise es opcional, y para enviarlo a firma la hoja de cierre debe estar aprobada. Si tu cargo puede crear mandatos, a la derecha está **Nuevo mandato**."
+      "texto": "Muestra “Contratos de mandato” (todo el equipo) o “Mis mandatos” (los que tú creaste) y recuerda las reglas: enviarle el contrato al propietario para que lo revise es opcional, para enviarlo a firma la hoja de cierre debe estar aprobada, y los mandatos se crean desde la tarea (Gestión operativa › **Cierre del negocio**) o aquí con **Nuevo mandato**. Ese botón está a la derecha si tu cargo puede crear mandatos."
     },
     {
       "titulo": "Filtros",
@@ -32,7 +32,7 @@
     },
     {
       "titulo": "Acciones de cada fila",
-      "texto": "**Revisión del propietario**: abre la vista del equipo para enviar el contrato al propietario y responder sus observaciones (se resalta cuando hay observaciones). **Ver contrato**: el texto completo, con cláusulas y anexos, tal como irá a firma. **Vista pública**: lo que ve el propietario con su enlace. **Editar**: mientras no esté firmado. **Enviar a firma** o **Reenviar a firma**. **Crear hoja de cierre** o **Hoja de cierre #N**. **PDF firmado**: cuando ya se firmó."
+      "texto": "**Revisión del propietario**: abre la vista del equipo para enviar el contrato al propietario y responder sus observaciones (se resalta cuando hay observaciones). **Ver contrato**: el texto completo, con cláusulas y anexos, tal como irá a firma. **Ver como el propietario**: lo que ve el propietario con su enlace. **Editar**: mientras no esté firmado. **Enviar a firma** o **Reenviar a firma**. **Crear hoja de cierre** o **Hoja de cierre #N**. **PDF firmado**: cuando ya se firmó; se abre en una ventana del panel. Todo se abre en ventanas del panel, sin salir de la pantalla."
     },
     {
       "titulo": "Paginación",
@@ -57,7 +57,7 @@
         "Completa los cinco pasos del formulario y da clic en **Crear mandato**.",
         "El listado se actualiza con el mandato nuevo en estado “No enviado”."
       ],
-      "nota": "Lo habitual es crearlo desde la tarea del cliente (Gestión operativa › Contrato de mandato), porque así queda enlazado a la tarea y al estudio aprobado. El formulario se explica paso a paso en el módulo “Contrato de mandato (crear, revisar y firmar)”."
+      "nota": "Lo habitual es crearlo desde la tarea del cliente (Gestión operativa › **Cierre del negocio** › **Nuevo mandato**), porque así queda enlazado a la tarea y al estudio aprobado, y la tarea te guía por la hoja de cierre y la firma. El formulario se explica paso a paso en el módulo “Contrato de mandato (crear, revisar y firmar)”."
     },
     {
       "titulo": "Cómo saber qué le falta a un mandato para ir a firma",
@@ -71,9 +71,8 @@
     {
       "titulo": "Cómo abrir las tres vistas de un mandato",
       "pasos": [
-        "Da clic en **Revisión del propietario**, **Ver contrato** o **Vista pública**.",
-        "Se abre una ventana con tres pestañas arriba: **Revisión**, **Contrato completo** y **Como el propietario**. Puedes cambiar entre ellas sin cerrar.",
-        "**Abrir** la muestra en una pestaña aparte del navegador.",
+        "Da clic en **Revisión del propietario**, **Ver contrato** o **Ver como el propietario**.",
+        "Se abre una ventana del panel con tres pestañas arriba: **Revisión**, **Contrato completo** y **Como el propietario**. Puedes cambiar entre ellas sin cerrar.",
         "Cierra con la X o con Esc; el listado se actualiza con lo que hayas hecho dentro."
       ],
       "nota": "La pestaña Como el propietario es una vista previa: no marca el contrato como visto ni deja escribir observaciones o aprobar."
@@ -98,11 +97,34 @@
       "nota": "A cada propietario le llega la solicitud de firma por correo y celular."
     },
     {
-      "titulo": "Cómo descargar el contrato firmado",
+      "titulo": "Cómo ver el contrato firmado",
       "pasos": [
         "Abre la pestaña **Firmado**.",
-        "En la fila del mandato, da clic en **PDF firmado**: se abre en otra pestaña del navegador."
+        "En la fila del mandato, da clic en **PDF firmado**: se abre en una ventana del panel, titulada “Mandato #… firmado”.",
+        "Cierra con la X o con Esc."
       ]
+    }
+  ],
+  "preguntas": [
+    {
+      "pregunta": "¿Por qué veo Mis mandatos pero no Registros › Mandatos?",
+      "respuesta": "Porque tu cargo tiene la vista “Contratos de mandato” con el alcance “Solo sus mandatos”: ves únicamente los que tú creaste. Para ver los de todo el equipo (con el filtro **Consultor/a**), un administrador debe darle a tu cargo el alcance “Mandatos de todo el equipo”."
+    },
+    {
+      "pregunta": "¿Por qué un mandato no tiene el botón Editar?",
+      "respuesta": "Porque ya está **Firmado** (un mandato firmado queda cerrado: “Este mandato ya está firmado: no se puede editar.”) o porque a tu cargo le falta el permiso “Mandatos: crear y editar el contrato de mandato”."
+    },
+    {
+      "pregunta": "Le di clic a Enviar a firma y salió “Todavía no se puede enviar a firma”. ¿Qué hago?",
+      "respuesta": "La ventana dice el motivo: “Falta la hoja de cierre del negocio, y debe estar aprobada.” (créala con **Crear hoja de cierre**) o “La hoja de cierre #… está \"…\": debe estar aprobada.” (espera la aprobación o corrígela si quedó No aprobada). La revisión del propietario no bloquea el envío: solo sale como nota. Si no ves el botón **Enviar a firma**, a tu cargo le falta el permiso “Mandatos: enviar el contrato a firma digital”."
+    },
+    {
+      "pregunta": "¿Qué significa “Cambió después de aprobar” y qué hago?",
+      "respuesta": "Que el propietario ya había aprobado el contrato y después alguien editó los datos. Envíaselo de nuevo desde **Revisión del propietario** (botón **Enviar de nuevo al propietario**) para que apruebe la versión actual. No impide enviar a firma, pero evita sorpresas al firmar."
+    },
+    {
+      "pregunta": "Un mandato que estaba Enviado a firma volvió a No enviado. ¿Por qué?",
+      "respuesta": "Porque el contrato se anuló o fue rechazado en la plataforma de firma digital: el mandato vuelve solo a **No enviado** para que lo corrijas y lo envíes otra vez con **Enviar a firma**."
     }
   ],
   "consejos": [

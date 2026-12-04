@@ -76,6 +76,24 @@
       "nota": "El simulador no envía nada por sí solo ni registra una solicitud. Para pedir el crédito usa el botón **Solicitud de crédito** de la barra superior."
     }
   ],
+  "preguntas": [
+    {
+      "pregunta": "Busco la cédula del propietario y sale «No encontramos a este propietario…», ¿qué hago?",
+      "respuesta": "El propietario no tiene contratos Entregado o Por entregar ni está registrado. Da clic en **Aún no registrado**, escribe sus datos y agrega el inmueble a mano con **Agregar inmueble**."
+    },
+    {
+      "pregunta": "Un inmueble dice «Sin póliza de servicios públicos: este contrato no cumple las condiciones para la aprobación del crédito», ¿qué significa?",
+      "respuesta": "El inmueble tiene canon, pero desactivaste **Incluir seguro de servicios públicos**. Sin esa póliza el contrato no cumple las condiciones para el crédito. Si el inmueble sí la tiene, actívala; si no, el preaprobado de ese inmueble es solo una referencia."
+    },
+    {
+      "pregunta": "¿Por qué sale «El crédito exige un contrato de mínimo… meses»?",
+      "respuesta": "La **Duración del contrato** que elegiste en esa tarjeta es menor al mínimo que exige la política de créditos. Revisa que la duración sea la real del contrato."
+    },
+    {
+      "pregunta": "El simulador dice que el propietario ya tiene créditos aprobados vigentes, ¿cambia algo?",
+      "respuesta": "Sí. El valor preaprobado que muestra el simulador no descuenta esos créditos, pero el analista sí descuenta su saldo al estudiar la solicitud. Avísale al propietario que el crédito disponible real será menor."
+    }
+  ],
   "consejos": [
     "Recuérdale al propietario que el crédito preaprobado es un valor de referencia: queda sujeto a estudio, verificación y aprobación.",
     "El **Plazo máximo estimado** depende de la duración del contrato: revisa que esté bien en cada inmueble.",

@@ -20,7 +20,7 @@
     },
     {
       "titulo": "Filtros Operativos de Tareas",
-      "texto": "Sirven para encontrar tareas: **Búsqueda rápida** (título, cliente o dirección), **ID Tarea** (el número de la tarea), **Tema de ayuda** (Arriendo, Venta, Captación…), **Tipo Gestión** (el medio por el que llegó), **Zona / Barrio** y **Semáforo SLA** (Atrasados o Al día; aplica a las tareas abiertas). Al dar clic en **Opciones Avanzadas** se despliegan más filtros: **Solicitante**, **Correo**, **Celular**, **Fecha Desde** y **Fecha Hasta**. Presiona **Aplicar Filtros** para buscar y **Restablecer** para limpiarlos. Cuando hay filtros puestos aparece la etiqueta **Filtros Activos** con la cantidad. En Mis tareas no aparece el filtro de Responsable porque siempre son las tuyas."
+      "texto": "Sirven para encontrar tareas: **Búsqueda rápida** (título, cliente o dirección), **ID Tarea** (el número de la tarea), **Tema de ayuda** (Arriendo, Venta, Captación…), **Tipo Gestión** (el medio por el que llegó), **Zona / Barrio** y **¿Va a tiempo?** (**Todas**, **Fuera de plazo (atrasadas)** o **A tiempo**; aplica a la pestaña Abiertas). Al dar clic en **Opciones Avanzadas** se despliegan más filtros: **Solicitante**, **Correo**, **Celular**, **Fecha Desde** y **Fecha Hasta**. Presiona **Aplicar Filtros** para buscar y **Restablecer** para limpiarlos. Cuando hay filtros puestos aparece la etiqueta **Filtros Activos** con la cantidad. En Mis tareas no aparece el filtro de Responsable porque siempre son las tuyas."
     },
     {
       "titulo": "Barra de la tabla: Ordenar, actualizar y exportar",
@@ -28,11 +28,11 @@
     },
     {
       "titulo": "Columnas de la tabla",
-      "texto": "**ID / Código**: el número de la tarea y, si la tiene, su prioridad (Prioridad Alta en rojo, Prioridad Media). **Tarea & Solicitante**: el asunto (da clic en él para abrir la tarea), el nombre del cliente y su celular. **Responsable**: el funcionario asignado y su cargo. **Inmueble / Zona**: el inmueble relacionado, el barrio y la dirección. **Estado comercial**: la etapa en la que va. **Semáforo de Tiempo**: cuántos días hábiles lleva frente al plazo. **Acciones**: el ícono de teléfono abre WhatsApp con el cliente (**Contactar por WhatsApp**), el ojo (**Ver ficha completa**) y los tres puntos (**Más opciones**) abren la ventana de detalle de la tarea."
+      "texto": "**ID / Código**: el número de la tarea y, si la tiene, su prioridad (Prioridad Alta en rojo, Prioridad Media). **Tarea & Solicitante**: el asunto (da clic en él para abrir la tarea), el nombre del cliente y su celular. **Responsable**: el funcionario asignado y su cargo. **Inmueble / Zona**: el inmueble relacionado, el barrio y la dirección. **Estado comercial**: la etapa en la que va. **¿Va a tiempo?**: cuántos días hábiles lleva frente al plazo que tiene para atenderla. **Acciones**: el ícono de teléfono abre WhatsApp con el cliente (**Contactar por WhatsApp**), el ojo (**Ver ficha completa**) y los tres puntos (**Más opciones**) abren la ventana de detalle de la tarea."
     },
     {
-      "titulo": "Semáforo de Tiempo (SLA)",
-      "texto": "Muestra, por ejemplo, «3 / 7 días»: los días hábiles que lleva la tarea sin movimiento frente al plazo de su tema, con una barra que se va llenando. La etiqueta dice **OK** (va a tiempo), **Por Vencer** (ya consumió cerca del 80 % del plazo), **Vencido** (pasó el plazo; cuenta como atrasada) o **Cerrado**. En las postergadas no se cuentan días: dice hasta cuándo está en pausa (**Hasta dd/mm/aaaa**) y cuánto falta (**Faltan N días**, **Mañana** u **Hoy**), o **Sin fecha para retomar** si es una postergada antigua sin fecha. El plazo de cada tema lo define un administrador en Configuración › Actividades comerciales › Tiempos de atención; los temas de respuesta rápida, como Arriendo y Venta, tienen plazos cortos y Captación, Recaptación o Retoque tienen plazos más largos."
+      "titulo": "Columna ¿Va a tiempo?",
+      "texto": "Muestra, por ejemplo, «3 / 7 días»: los días hábiles que lleva la tarea sin movimiento frente al plazo de su tema, con una barra que se va llenando. La etiqueta dice **OK** (va a tiempo), **Por Vencer** (ya consumió cerca del 80 % del plazo), **Vencido** (pasó el plazo; cuenta como atrasada) o **Cerrado**. En las postergadas no se cuentan días: dice hasta cuándo está en pausa (**Hasta dd/mm/aaaa**) y cuánto falta (**Faltan N días**, **Mañana** u **Hoy**), o **Sin fecha para retomar** si es una postergada antigua sin fecha. El plazo de cada tema lo define un administrador en Configuración › Actividades comerciales › Tiempos de atención; los temas de respuesta rápida, como Arriendo y Venta, tienen plazos cortos y Captación, Recaptación o Retoque tienen plazos más largos. El plazo de las tareas abiertas se calcula en la pestaña **Abiertas**; en **Todas**, mira el plazo real en Abiertas o dentro de la tarea."
     },
     {
       "titulo": "Paginación",
@@ -45,7 +45,7 @@
       "pasos": [
         "Entra por **Actividades comerciales › Mi portafolio › Mis tareas**. El número junto al nombre del menú es la cantidad de tareas que tienes.",
         "Quédate en la pestaña **Abiertas**: ya vienen ordenadas con las más urgentes primero.",
-        "Revisa la columna **Semáforo de Tiempo**: empieza por las que dicen **Vencido** y sigue con las **Por Vencer**.",
+        "Revisa la columna **¿Va a tiempo?**: empieza por las que dicen **Vencido** y sigue con las **Por Vencer**.",
         "Da clic en el asunto de la tarea (o en el ícono del ojo) para abrir su ventana de detalle y gestionarla."
       ],
       "nota": "El plazo deja de contar en rojo cuando registras movimiento en la tarea (por ejemplo una respuesta al cliente o un seguimiento)."
@@ -54,7 +54,7 @@
       "titulo": "Cómo ver solo tus tareas atrasadas",
       "pasos": [
         "Si tienes atrasadas, en el encabezado aparece el botón rojo **Ver mis atrasadas (n)**. Da clic en él.",
-        "También puedes elegir **Atrasados** en el filtro **Semáforo SLA** y dar clic en **Aplicar Filtros**.",
+        "También puedes elegir **Fuera de plazo (atrasadas)** en el filtro **¿Va a tiempo?** y dar clic en **Aplicar Filtros**.",
         "Para volver a ver todo, da clic en **Restablecer**."
       ]
     },
@@ -89,8 +89,8 @@
       "pasos": [
         "Da clic en la pestaña **Postergadas**.",
         "En **Ordenar** elige **Próximas a retomar**.",
-        "En el semáforo de cada fila lee **Hasta dd/mm/aaaa** y cuántos días faltan.",
-        "Si quieres retomarla antes, abre la tarea y usa el botón **Activar**."
+        "En la columna **¿Va a tiempo?** de cada fila lee **Hasta dd/mm/aaaa** y cuántos días faltan.",
+        "Si quieres retomarla antes, abre la tarea y usa el botón **Activar**. Si dice **Sin fecha para retomar**, ábrela y dale **Poner fecha**."
       ],
       "nota": "El día programado, a las 7:00 a. m. (si cae domingo o festivo, el siguiente día hábil), la tarea vuelve sola al estado Nuevo y te llega un correo para retomarla."
     },
@@ -114,6 +114,28 @@
       "nota": "Lo que escribas por WhatsApp directo no queda en el historial de la tarea. Para que quede registrado, usa **Responder** dentro de la tarea."
     }
   ],
+  "preguntas": [
+    {
+      "pregunta": "Mi cargo ve todo el equipo, ¿por qué en Mis tareas solo salen las mías?",
+      "respuesta": "Porque Mis tareas es siempre personal, también para administradores. Las tareas del equipo están en **Gestión de tareas** (Tareas Abiertas, Postergadas, Cerradas y, si ves las tres de todo el equipo, **Todas las tareas**)."
+    },
+    {
+      "pregunta": "Veo mis tareas pero no puedo abrirlas. ¿Qué pasa?",
+      "respuesta": "A tu cargo le falta el permiso «Ver detalle de la tarea». Sin él ves la lista, pero no puedes abrir las tareas ni hacer nada en ellas. Pídeselo a un administrador."
+    },
+    {
+      "pregunta": "¿Por qué no me aparece el botón Ver mis atrasadas?",
+      "respuesta": "Solo aparece cuando tienes tareas abiertas fuera de plazo. Si no sale, vas al día. Para revisarlo tú mismo, usa el filtro **¿Va a tiempo?** con **Fuera de plazo (atrasadas)** en la pestaña **Abiertas**."
+    },
+    {
+      "pregunta": "¿Por qué no veo Exportar Vista ni Exportar CSV?",
+      "respuesta": "Tu cargo no tiene el permiso «Exportar a CSV las tareas de la vista». Pídeselo a un administrador. Recuerda que el archivo solo trae las filas de la página que estás viendo."
+    },
+    {
+      "pregunta": "Una tarea postergada dice «Sin fecha para retomar». ¿Qué hago?",
+      "respuesta": "Es una tarea que se postergó antes de que Postergar pidiera la fecha, y no vuelve sola a Nuevo. Ábrela y, en **Estado de la tarea**, da clic en **Poner fecha**, elige el día y **Guardar fecha**. Al cliente no se le avisa."
+    }
+  ],
   "consejos": [
     "Empieza cada día por **Ver mis atrasadas**: son los clientes que más tiempo llevan esperando.",
     "Usa la pestaña **Todas** cuando no recuerdes si una tarea está abierta, postergada o cerrada.",
@@ -127,5 +149,5 @@
     "Si ves la lista pero no puedes abrir las tareas, a tu cargo le falta el permiso para ver el detalle de la tarea.",
     "Exportar solo incluye las filas visibles en la página actual, no todo el resultado de la búsqueda."
   ],
-  "relacionados": ["detalle-tarea", "abiertos", "postergados", "cerrados", "calendario-due", "inicio", "llamadas"]
+  "relacionados": ["detalle-tarea", "abiertos", "postergados", "cerrados", "todas", "calendario-due", "inicio", "llamadas"]
 }

@@ -63,6 +63,20 @@
       ]
     }
   ],
+  "preguntas": [
+    {
+      "pregunta": "¿Por qué un contrato entregado no suma ingreso?",
+      "respuesta": "Cada contrato suma un mes de comisión más sus derechos, calculados con su % de administración y su % de derechos. Si el contrato no tiene esos porcentajes, no suma ingreso; la nota bajo **Composición del gasto** dice cuántos están así. Tampoco entra si no tiene fecha de entrega."
+    },
+    {
+      "pregunta": "¿Un gasto que todavía no se ha pagado cuenta en el mes?",
+      "respuesta": "Sí. Los gastos se cuentan en el mes de la fecha del reporte, estén pagados o no. En **Composición del gasto** ves cuánto está **Pagado**, **En cuenta de cobro** y **Sin cobrar**."
+    },
+    {
+      "pregunta": "No veo la gráfica ni la tabla mes a mes. ¿Por qué?",
+      "respuesta": "Solo aparecen cuando el periodo tiene varios meses: elige **Anual** o **Acumulado**. Lo mismo pasa con el botón **Exportar mes a mes**."
+    }
+  ],
   "consejos": [
     "Los gastos se cuentan en el mes de la fecha del reporte, esté o no pagado.",
     "Mira periodos largos (**Anual**) para evitar conclusiones por un solo mes atípico.",

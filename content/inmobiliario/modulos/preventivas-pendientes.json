@@ -4,7 +4,7 @@
   "ruta": "Menú › Actividades Administrativas › Mantenimiento › Revisión Preventiva",
   "url": "?tab=preventivas_pendientes",
   "resumen": "Centro de control de la revisión preventiva anual de los inmuebles arrendados. Muestra los contratos entregados que todavía no tienen revisión este año y permite crear el caso preventivo, seguir las citas, consultar las revisiones ya hechas y enviar el informe al propietario y al arrendatario.",
-  "quien": "Los funcionarios cuyo cargo tiene activo el permiso de la pestaña Revisión Preventiva (normalmente mantenimiento y coordinación contractual). Para diligenciar la revisión dentro del caso se necesita además el permiso de gestionar revisión preventiva, y para enviarla al cliente el permiso de enviar revisión preventiva, que se asigna aparte.",
+  "quien": "Los funcionarios cuyo cargo tiene activo el permiso de la pestaña Revisión Preventiva (normalmente mantenimiento y coordinación contractual). Para diligenciar la revisión dentro del caso se necesita además el permiso de gestionar revisión preventiva, y para enviarla al cliente el permiso de enviar revisión preventiva, que se asigna aparte. El botón **Crear caso** exige el permiso **Crear caso administrativo o preventivo (contratos y vencimientos)**. Qué contratos ves en Pendientes depende del permiso **Cotizaciones, órdenes, actas y preventivas: qué registros ve**: sin él solo ves los de tu portafolio.",
   "pantalla": [
     {
       "titulo": "Encabezado",
@@ -20,7 +20,7 @@
     },
     {
       "titulo": "Filtros de Pendientes",
-      "texto": "**Mes de vencimiento** (Todos o un mes), **Inmueble**, **Propietario**, **Arrendatario**, **Contrato** y **Caso**. Según tu cargo puede aparecer además el selector **Ver**. Botones **Filtrar contratos** y **Limpiar filtros**. A la derecha se indica cuántos contratos se encontraron."
+      "texto": "**Mes de vencimiento** (Todos o un mes), **Inmueble**, **Propietario**, **Arrendatario**, **Contrato** y **Caso**. El selector **Ver** permite elegir **Todos los funcionarios** o **Mi portafolio** (contratos cuyo caso preventivo está a tu cargo); si tu cargo no puede ver los registros de todos, aparece fijo en Mi portafolio. Botones **Filtrar contratos** y **Limpiar filtros**. A la derecha se indica cuántos contratos se encontraron."
     },
     {
       "titulo": "Listado de contratos pendientes",
@@ -28,7 +28,7 @@
     },
     {
       "titulo": "Acciones de cada contrato",
-      "texto": "**Crear caso** (si el contrato aún no tiene caso preventivo activo) o **Ver caso** (si ya lo tiene); **Ver casos (n)** abre la lista de todos los casos preventivos del contrato con su estado, estado administrativo, fecha y asunto; **Contrato recibido** marca el contrato como recibido y lo saca de la lista; **Pasar a próximo año** registra una fecha de última preventiva para que el contrato vuelva a aparecer el año siguiente."
+      "texto": "**Crear caso** (si el contrato aún no tiene caso preventivo activo) o **Ver caso** (si ya lo tiene); **Ver casos (n)** abre la lista de todos los casos preventivos del contrato con su estado, estado administrativo, fecha y asunto (al abrir un caso desde esa lista, la lista se cierra para que veas el caso completo); **Contrato recibido** marca el contrato como recibido y lo saca de la lista; **Pasar a próximo año** registra una fecha de última preventiva para que el contrato vuelva a aparecer el año siguiente."
     },
     {
       "titulo": "Revisiones realizadas",
@@ -127,6 +127,32 @@
         "Da clic en **Guardar fecha**."
       ],
       "nota": "Úsalo solo cuando realmente no corresponde hacer la revisión este año: la siguiente revisión se contará un año después de la fecha que guardes."
+    }
+  ],
+  "preguntas": [
+    {
+      "pregunta": "¿Por qué en Pendientes veo muy pocos contratos, o ninguno sin caso?",
+      "respuesta": "Mira el selector **Ver**. Si está fijo en **Mi portafolio**, tu cargo no tiene el permiso **Cotizaciones, órdenes, actas y preventivas: qué registros ve** y solo te muestra los contratos cuyo caso preventivo está asignado a ti; los contratos que todavía no tienen caso no te aparecen. Si necesitas ver todos, pide a un administrador que active ese permiso para tu cargo. Si tienes el permiso, revisa que **Ver** esté en **Todos los funcionarios** y da clic en **Limpiar filtros**."
+    },
+    {
+      "pregunta": "¿Por qué no me aparece el botón Crear caso?",
+      "respuesta": "Hay dos razones posibles. Si el contrato ya tiene un caso preventivo activo, en su lugar ves **Ver caso**: no hace falta crear otro. Si no lo tiene, tu cargo no tiene el permiso **Crear caso administrativo o preventivo (contratos y vencimientos)**; si intentas crearlo sin él verás \"Tu cargo no tiene permiso para crear casos administrativos o preventivos.\""
+    },
+    {
+      "pregunta": "¿Qué hago si el arrendatario no permite hacer la revisión o no responde?",
+      "respuesta": "Abre el caso preventivo. Mientras el caso no tenga revisión, verás el recuadro **Constancias preventivas por no autorización** con el número de comunicaciones registradas y el botón **Generar constancia #…**. También puedes marcar la casilla de la comunicación por no autorización al responder el caso. El sistema genera la constancia en PDF con membrete, la anexa a los documentos del caso y la envía por correo al arrendatario. Los funcionarios configurados en **Comunicación por no autorización** (Notificaciones internas, grupo Preventivas) reciben copia; si el arrendatario no tiene correo, el aviso queda solo interno."
+    },
+    {
+      "pregunta": "¿Por qué no veo el botón Enviar en una revisión?",
+      "respuesta": "El botón solo aparece si la revisión todavía no se ha enviado y tu cargo tiene el permiso **Enviar revisión preventiva al propietario y arrendatario**. Ese permiso no viene incluido con el de hacer la revisión: hay que asignarlo aparte. Si ves \"La revisión preventiva #… ya fue enviada.\", ya salió y no se puede enviar otra vez."
+    },
+    {
+      "pregunta": "El propietario dice que no le llegó el informe o que el enlace no abre. ¿Qué hago?",
+      "respuesta": "Busca la revisión en **Revisiones realizadas** y da clic en **Copiar enlace**: te da un enlace nuevo, válido por unos seis meses, que puedes enviarle por el medio que uses con él. Una revisión no se puede volver a enviar desde el panel. Al enviarla, el mensaje de confirmación te dice cuántos correos y WhatsApp quedaron en cola, y si algún contacto quedó \"Sin celular válido\"; si ese fue el caso, actualiza el dato de contacto."
+    },
+    {
+      "pregunta": "Abrí un caso desde Ver casos y la lista desapareció. ¿Es normal?",
+      "respuesta": "Sí. Al abrir un caso desde la lista **Casos preventivos del contrato**, la lista se cierra para no tapar el caso y sus acciones. Cuando termines, cierra el caso y vuelve a dar clic en **Ver casos (n)** si necesitas otro."
     }
   ],
   "consejos": [

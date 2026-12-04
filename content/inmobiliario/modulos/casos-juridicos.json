@@ -161,6 +161,32 @@
       "nota": "Los tipos no se borran: al desactivarlos dejan de ofrecerse en casos nuevos, pero los casos existentes conservan el suyo. De inicio vienen Siniestro, Reclamación, PQR, Jurídico, No prórroga y Otro."
     }
   ],
+  "preguntas": [
+    {
+      "pregunta": "¿Por qué no veo **Nuevo caso**, **Nueva comunicación** o **Exportar PDF**?",
+      "respuesta": "Cada botón depende de un permiso de acción distinto en Permisos por cargo, grupo Casos jurídicos: «Crear y gestionar casos jurídicos», «Enviar comunicaciones a terceros desde un caso jurídico» y «Exportar a PDF casos y comunicaciones». Nacen apagados: con solo la pestaña puedes consultar. Pídele a tu jefe el permiso que necesites."
+    },
+    {
+      "pregunta": "Al enviar sale «Tu ficha de funcionario no tiene un correo válido para recibir las respuestas». ¿Qué hago?",
+      "respuesta": "Las respuestas por correo llegan al buzón de quien envía, así que tu ficha de funcionario necesita un correo válido. Pide que lo corrijan (en el Gestor organizacional, por quien tenga permiso de editar funcionarios) y vuelve a intentar. Si dice «Tu usuario no está asociado a un funcionario activo», el problema es tu usuario: avisa a tu jefe."
+    },
+    {
+      "pregunta": "Una comunicación quedó en **Fallido**. ¿Cómo la reenvío?",
+      "respuesta": "Abre la comunicación y lee el motivo debajo del estado. No hay botón para reintentar: corrige el dato que falló (por ejemplo, el correo o el celular de la parte) y envía una **Nueva comunicación** con el mismo contenido. Si el fallo es solo de WhatsApp, puede ser que el aviso aún no esté aprobado por el proveedor; el correo no se afecta."
+    },
+    {
+      "pregunta": "Me equivoqué en el texto de una comunicación ya enviada. ¿Puedo borrarla o editarla?",
+      "respuesta": "No. Las comunicaciones enviadas, las notas y los demás registros de la línea de tiempo no se editan ni se borran, porque son la constancia del expediente. Si hace falta, envía una nueva comunicación aclarando el error y deja una **Nota interna** explicando lo que pasó."
+    },
+    {
+      "pregunta": "El tercero dice que no le llegó nada. ¿Qué reviso?",
+      "respuesta": "En **Comunicaciones enviadas**, abre la comunicación y mira su fila en **Destinatarios y estado**. **En cola** significa que aún no ha salido; **Fallido** trae el motivo. **Aceptado por el servidor** solo confirma que el servicio recibió el mensaje, no que llegó ni que se leyó: pídele al tercero que revise su correo no deseado. Por WhatsApp solo recibe un aviso con enlace, que sirve 180 días."
+    },
+    {
+      "pregunta": "Dice «Este caso no tiene contrato: quita la variable…». ¿Qué significa?",
+      "respuesta": "Usaste en el mensaje el dato automático del número de contrato o de la dirección del inmueble, pero el caso no tiene contrato o inmueble asociado. Quita ese dato del texto, o da clic en **Editar** y asocia el contrato al caso antes de enviar."
+    }
+  ],
   "consejos": [
     "Registra el correo y el celular de cada parte desde el principio: sin esos datos no podrás incluirla en una comunicación.",
     "Antes de enviar, lee con calma la vista previa: lo enviado no se puede corregir ni borrar.",

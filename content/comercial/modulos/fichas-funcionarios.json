@@ -24,7 +24,7 @@
         "En su tarjeta, en **Subir imagen**, elige el archivo de tu computador.",
         "Pulsa **Guardar** y espera el mensaje «Ficha guardada.» sin cerrar la ventana."
       ],
-      "nota": "Usa una imagen vertical u horizontal en JPG o PNG."
+      "nota": "Usa una imagen vertical u horizontal en JPG, PNG o WebP."
     },
     {
       "titulo": "Cómo reemplazar una ficha",
@@ -41,6 +41,24 @@
         "Confirma en la ventana «Quitar ficha» con el botón **Quitar**."
       ],
       "nota": "Desde ese momento sus clientes reciben el banner de los correos hasta que subas otra ficha."
+    }
+  ],
+  "preguntas": [
+    {
+      "pregunta": "¿En qué momento le llega la ficha al cliente?",
+      "respuesta": "Va como imagen del WhatsApp que recibe el cliente cuando se registra su tarea y se le asigna un consultor/a, y también cuando su tarea pasa a un nuevo consultor/a. Sale la ficha del funcionario asignado en ese momento; si no tiene, sale el banner de los correos."
+    },
+    {
+      "pregunta": "¿Por qué no veo Subir imagen, Guardar ni Quitar?",
+      "respuesta": "Necesitas el permiso «Fichas de funcionarios: subir, reemplazar y quitar la imagen que llega a los clientes». Sin él solo ves las fichas."
+    },
+    {
+      "pregunta": "Un funcionario no aparece en la lista. ¿Por qué?",
+      "respuesta": "Solo se muestran los funcionarios activos. Si el funcionario está inactivo, primero debe activarse; mientras tanto no se le puede subir ficha (el sistema responde «Selecciona un funcionario activo.»)."
+    },
+    {
+      "pregunta": "Pulsé Guardar y sale «Elige la imagen de la ficha (JPG, PNG o WebP).». ¿Qué hago?",
+      "respuesta": "No elegiste archivo o no es una imagen válida. Elige una imagen JPG, PNG o WebP en **Subir imagen** (o **Reemplazar imagen**) y pulsa **Guardar** otra vez."
     }
   ],
   "consejos": [

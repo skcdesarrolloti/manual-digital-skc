@@ -121,6 +121,32 @@
       ]
     }
   ],
+  "preguntas": [
+    {
+      "pregunta": "¿Por qué no veo el botón Editar en una precaptación?",
+      "respuesta": "Editar solo aparece si tu cargo tiene el permiso «Editar resultados de precaptación» y si la precaptación no está **Cerrada** ni tiene una tarea. Si ya tiene tarea, su gestión sigue desde la tarea; si está cerrada, un administrador debe reabrirla."
+    },
+    {
+      "pregunta": "¿Por qué en «¿Merece tarea o seguir llamando?» no me aparece la opción Si?",
+      "respuesta": "La opción Si solo la ve quien tiene el permiso «Crear tarea desde precaptación». Sin él puedes elegir No o Seguir llamando. Pide el permiso a un administrador o avisa a quien pueda crear la tarea."
+    },
+    {
+      "pregunta": "Me salió «Confirma el contacto antes de crear una tarea». ¿Qué hice mal?",
+      "respuesta": "Elegiste Si en ¿Merece tarea…? pero el resultado del contacto no es **Contestó**. Solo se puede crear la tarea cuando la persona contestó. Si no contestó, programa la **Próxima llamada** y vuelve a intentarlo."
+    },
+    {
+      "pregunta": "Cerré la ventana de crear la tarea con Continuar después. ¿Se perdió?",
+      "respuesta": "No. La precaptación queda en «Pendiente de crear tarea» y en su fila aparece el botón **Crear tarea** para terminarla cuando quieras."
+    },
+    {
+      "pregunta": "Una precaptación se cerró (por error o por los 3 intentos sin respuesta). ¿Puedo reabrirla?",
+      "respuesta": "Tú no puedes: si intentas registrar una llamada verás «El registro está cerrado. Un administrador debe reabrirlo antes de registrar llamadas». Pídele a un administrador que la reabra desde **Detalles** › **Administrar proceso**; vuelve a «Por llamar» con los contadores en cero."
+    },
+    {
+      "pregunta": "Me salió «Otra gestión se guardó mientras editabas». ¿Qué hago?",
+      "respuesta": "Alguien más registró una gestión en la misma precaptación mientras tenías abierto el formulario. Recarga el listado, revisa lo que quedó guardado en **Detalles** y registra de nuevo tu gestión si todavía aplica."
+    }
+  ],
   "consejos": [
     "Trabaja en orden: Por llamar, No contestó (con llamada vencida) y En seguimiento.",
     "Programa siempre la próxima llamada con una hora realista: el sistema te la recordará en Inicio y en el calendario.",

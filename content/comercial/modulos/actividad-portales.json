@@ -55,6 +55,24 @@
       ]
     }
   ],
+  "preguntas": [
+    {
+      "pregunta": "Filtré por Portal o por Menú y las sesiones no cambian. ¿Por qué?",
+      "respuesta": "Los portales guardan las sesiones por usuario, no por portal ni por menú, así que esos filtros no las afectan. La pantalla te lo recuerda con la nota «Las sesiones no se filtran por portal ni por menú…». Los accesos a menús sí se filtran."
+    },
+    {
+      "pregunta": "Busco a una persona en «Usuario o nombre» y no aparece. ¿Qué hago?",
+      "respuesta": "La búsqueda compara el documento completo y exacto, o el comienzo del nombre. Escribir una parte del medio del nombre o del documento no la encuentra. Revisa también que el rango de fechas incluya cuando ingresó."
+    },
+    {
+      "pregunta": "¿Qué diferencia hay entre «Usuarios únicos» y «Usuarios con ingreso»?",
+      "respuesta": "**Usuarios únicos** cuenta a quienes abrieron al menos un menú en el rango. **Usuarios con ingreso** cuenta a quienes tienen su último ingreso al portal dentro del rango. **Sesiones acumuladas** es el total histórico de ingresos de esos usuarios, no solo del rango."
+    },
+    {
+      "pregunta": "¿Por qué no veo la IP ni el navegador de los accesos?",
+      "respuesta": "Esas columnas solo aparecen con el permiso «Promoción: ver IP y navegador en logs y actividad de portales». Pídelo a un administrador si lo necesitas."
+    }
+  ],
   "consejos": [
     "«Accesos» cuenta cada menú abierto; «Sesiones» cuenta ingresos al portal. Una persona puede tener una sesión y muchos accesos.",
     "Si un propietario dice que no puede ver algo en su portal, búscalo aquí para confirmar si ha ingresado y a qué menú."

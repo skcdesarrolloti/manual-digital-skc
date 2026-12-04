@@ -82,6 +82,24 @@
       "nota": "No compartas con el cliente los PDF internos ni los datos de costos y utilidades."
     }
   ],
+  "preguntas": [
+    {
+      "pregunta": "¿Por qué los botones de PDF están apagados?",
+      "respuesta": "Se activan solo después de pulsar **Calcular costo**. Si cambias cualquier dato después de calcular, se vuelven a apagar y aparece «Cambiaste los datos: calcula de nuevo para generar los PDF.»; calcula otra vez."
+    },
+    {
+      "pregunta": "Al calcular sale «Ingresa los metros cuadrados del inmueble.», ¿qué hago?",
+      "respuesta": "El campo **Metros cuadrados** está vacío o en cero. Escribe el área del inmueble y vuelve a pulsar **Calcular costo**."
+    },
+    {
+      "pregunta": "La lista de Distancia está vacía o sale «Selecciona la distancia.», ¿por qué?",
+      "respuesta": "Los rangos de distancia y sus tarifas los define un administrador en Configuración › Calculadora de aseo. Si no hay rangos, la calculadora no puede cotizar: pídele que los configure."
+    },
+    {
+      "pregunta": "¿Por qué no veo los costos, la utilidad ni los PDF inmobiliaria y funcionario?",
+      "respuesta": "Son de la vista interna. Necesitas el permiso «Calculadora de aseo: costos, márgenes, utilidades y PDF internos»; con él, el encabezado muestra la etiqueta **Vista interna: costos y utilidades**."
+    }
+  ],
   "consejos": [
     "Mide o confirma el área real: los metros cuadrados son el dato que más pesa en el valor.",
     "Sé honesto con el grado de dificultad; subestimarlo genera reclamos el día del servicio.",

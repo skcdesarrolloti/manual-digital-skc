@@ -89,6 +89,28 @@
       ]
     }
   ],
+  "preguntas": [
+    {
+      "pregunta": "La página dice “Tu cargo no puede registrar aliados.”. ¿Qué necesito?",
+      "respuesta": "Tu cargo necesita la sección “Registrar aliado” del Club PPH y el permiso «Club PPH: registrar aliados nuevos». Pídeselos a un administrador."
+    },
+    {
+      "pregunta": "¿Por qué no veo la lista Consultor/a para asignar el aliado a otra persona?",
+      "respuesta": "Esa lista solo aparece si tu cargo tiene el alcance “Aliados de todo el equipo”. Si no, el aliado queda siempre a tu cargo."
+    },
+    {
+      "pregunta": "Escribí la tarjeta de quien lo refirió y sale “Escribe la tarjeta de un aliado activo que lo refirió.”. ¿Por qué?",
+      "respuesta": "El número no corresponde a ningún aliado o ese aliado está inactivo. Verifica el número (solo dígitos) en el listado de aliados. Si el aliado está inactivo, quien pueda editarlo debe activarlo primero, o responde No en **¿Lo refirió otro aliado?**."
+    },
+    {
+      "pregunta": "¿A quién le llega el aviso del aliado nuevo?",
+      "respuesta": "Al consultor/a a quien quedó asignado, por correo y WhatsApp, solo si lo registró otra persona. También a quienes estén marcados en Configuración › Notificaciones internas en “Aliado registrado en el Club PPH”, por el canal elegido allí. A ti no te llega aviso de lo que registras tú mismo, y al aliado no se le envía nada."
+    },
+    {
+      "pregunta": "Ya lo registré y me equivoqué en un dato. ¿Cómo lo corrijo?",
+      "respuesta": "Búscalo en el listado de aliados y pulsa **Editar**. Necesitas el permiso «Club PPH: editar aliados, activarlos o desactivarlos y agregarlos al fondo». El número de tarjeta de bienvenida no se cambia."
+    }
+  ],
   "consejos": [
     "Pide el número de celular con WhatsApp: desde el listado de aliados, el teléfono abre directamente una conversación de WhatsApp.",
     "Pregunta siempre si lo refirió otro aliado y pide el número de tarjeta: así quien lo refirió recibe sus puntos.",

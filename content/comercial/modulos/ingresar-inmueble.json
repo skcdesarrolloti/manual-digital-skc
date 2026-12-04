@@ -4,7 +4,7 @@
   "ruta": "Se abre desde el detalle de una tarea de Captación o Recaptación (Gestión Operativa › Ingresar inmueble). El mismo formulario se abre con Editar, Publicar o Actualizar desde la tarjeta del inmueble (Menú › Inmuebles)",
   "url": "",
   "resumen": "Es el formulario de seis pasos con el que registras un inmueble: datos, detalles, ubicación, características, título y descripción, y fotos y video. Al guardarlo, el inmueble queda En borrador y la tarea pasa a Por publicar. Ese mismo formulario, con todo lo guardado, sirve después para Editar, Publicar o Actualizar el inmueble.",
-  "quien": "Lo usa quien capta inmuebles. Para ingresar necesitas poder ver el detalle de la tarea y el permiso «Ingresar inmuebles desde una tarea»; el botón solo sale en tareas de Captación y Recaptación, y si tu cargo solo ve lo suyo, únicamente en tus tareas. Editar un borrador viene con ese mismo permiso. Actualizar un inmueble público y Publicar un inmueble en borrador tienen cada uno su propio permiso: pídelos a un administrador en Configurar permisos.",
+  "quien": "Lo usa quien capta inmuebles. Para ingresar necesitas poder ver el detalle de la tarea y el permiso «Ingresar inmuebles desde una tarea»; el botón solo sale en tareas de Captación y Recaptación, y si tu cargo solo ve lo suyo, únicamente en tus tareas. Editar un borrador viene con ese mismo permiso. Actualizar un inmueble público y Publicar un inmueble en borrador tienen cada uno su propio permiso: pídelos a un administrador en Configuración › Permisos del panel.",
   "pantalla": [
     {
       "titulo": "Primera pregunta: ¿código adelantado o desde cero?",
@@ -271,6 +271,32 @@
         "En el último paso da clic en **Actualizar inmueble**."
       ],
       "nota": "La actualización queda en el historial del inmueble, suma una actualización y reinicia su plazo. Si venía de una solicitud del propietario, la solicitud queda atendida."
+    }
+  ],
+  "preguntas": [
+    {
+      "pregunta": "¿Por qué no me sale el botón Ingresar inmueble en la tarea?",
+      "respuesta": "El botón solo aparece en tareas de Captación y Recaptación, y tu cargo necesita el permiso «Ingresar inmuebles desde una tarea» además de poder ver el detalle de la tarea. Si tu cargo solo ve lo suyo, únicamente sale en tus tareas. En tareas de otro tipo (por ejemplo Actualización) no se ingresan inmuebles."
+    },
+    {
+      "pregunta": "Al guardar sale «Esta tarea tiene vinculado el código adelantado #…: completa la información con ese código.», ¿qué hago?",
+      "respuesta": "La tarea ya tiene un código reservado y no puedes crear otro inmueble para ella. Cierra el formulario y entra por el botón **Completar inmueble #código** de la tarea, o en **¿Cómo deseas ingresar el inmueble?** elige «Completar un código adelantado» y escribe ese mismo código."
+    },
+    {
+      "pregunta": "Escribí un código adelantado y sale «El inmueble ya está gestionado…» o «El código adelantado está asignado a otro funcionario.», ¿por qué?",
+      "respuesta": "Solo se pueden completar códigos adelantados o inmuebles en borrador: si ese código ya está público, arrendado u otro estado, sale el primer mensaje. El segundo aparece cuando el código está a nombre de otra persona. Revisa que el código sea el correcto o pide a quien lo tiene que te lo transfiera."
+    },
+    {
+      "pregunta": "Volví al formulario y recuperó lo que llevaba, pero no están las fotos, ¿se perdieron?",
+      "respuesta": "El autoguardado solo guarda los datos escritos, no las fotos. Cuando veas «Recuperamos lo que llevabas», vuelve a agregar la portada y la galería en **Fotos y video** antes de guardar."
+    },
+    {
+      "pregunta": "Al publicar me dice «Agrega el enlace del video de YouTube del inmueble para publicarlo.», ¿qué falta?",
+      "respuesta": "Para publicar, el video es obligatorio. Sube el video a YouTube, pega el enlace (que empiece por https://) en **Video del inmueble**, en el paso Fotos y video, y da clic de nuevo en **Publicar inmueble**. Al ingresar o editar el video sigue siendo opcional."
+    },
+    {
+      "pregunta": "El guardado falló a la mitad, ¿si lo intento de nuevo se crea otro inmueble?",
+      "respuesta": "No. Si el mensaje rojo dice que los datos ya quedaron guardados, corrige la foto o el video que falló y da clic en **Reintentar multimedia** (o **Reintentar publicación**). El reintento usa el mismo código."
     }
   ],
   "consejos": [

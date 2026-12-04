@@ -38,6 +38,20 @@
       ]
     }
   ],
+  "preguntas": [
+    {
+      "pregunta": "Al guardar sale «… debe ser una dirección https válida.». ¿Qué hago?",
+      "respuesta": "La **Dirección de la imagen** y el **Enlace** de la revista deben ser direcciones completas que empiecen por https://. Copia la dirección completa desde el navegador (no solo una parte) y vuelve a pulsar **Guardar**."
+    },
+    {
+      "pregunta": "¿Por qué no veo Subir imagen nueva ni el botón Guardar?",
+      "respuesta": "Te falta el permiso «Banner y revista: cambiar el banner de los correos y el link de la revista». Sin él la pantalla muestra «Solo puedes ver este diseño. Para cambiarlo pide el permiso en Permisos del panel.»."
+    },
+    {
+      "pregunta": "Si borro la Dirección de la imagen y guardo, ¿los correos quedan sin banner?",
+      "respuesta": "No. Si ese campo queda vacío, el banner actual se conserva. Para cambiarlo, sube una imagen nueva o pega otra dirección y pulsa **Guardar**."
+    }
+  ],
   "consejos": [
     "Revisa la vista previa antes de guardar: el banner es lo primero que ve el cliente al abrir el correo.",
     "Cambia el banner y el enlace de la revista el mismo día para que los correos salgan coherentes."

@@ -93,9 +93,9 @@
         "Escribe las **Recomendaciones y/o sugerencias**.",
         "En **¿Cerrar el caso?** elige **Sí, cerrar el caso** o **No, dejarlo activo**. Si la revisión registró daños, lo normal es dejarlo activo para gestionar la cotización.",
         "En **Notificar** marca **Correo** y/o **WhatsApp** para el propietario y para el arrendatario. Si un contacto no tiene correo o celular registrado, su casilla aparece desactivada.",
-        "Da clic en **Enviar revisión preventiva** y confirma en la ventana **¿Enviar la revisión preventiva?**, que te recuerda a quién se enviará y si el caso quedará cerrado."
+        "Da clic en **Enviar revisión preventiva** y confirma en la ventana **¿Enviar la revisión preventiva #…?**, que te recuerda a quién se enviará y si el caso quedará cerrado."
       ],
-      "nota": "Una revisión solo se puede enviar una vez. Después del envío verás **Revisión preventiva enviada** con los botones **Ver informe** y **Descargar PDF**."
+      "nota": "Una revisión solo se puede enviar una vez. Después del envío, la tarjeta de la revisión dice que fue enviada y la fecha, y ya no muestra **Enviar**. Si tu cargo puede enviar pero no editar revisiones, verás **Revisión preventiva enviada** con los botones **Ver informe** y **Descargar PDF**."
     },
     {
       "titulo": "Cómo editar o eliminar una revisión",
@@ -127,6 +127,28 @@
         "Si el enlace ya venció, verá el mensaje \"Enlace no válido o vencido\" y deberá pedir uno nuevo a la inmobiliaria."
       ],
       "nota": "Para darle un enlace nuevo, usa **Copiar enlace** en la lista de revisiones realizadas."
+    }
+  ],
+  "preguntas": [
+    {
+      "pregunta": "¿Por qué no me aparece Crear / Gestionar revisión preventiva en el caso?",
+      "respuesta": "La opción solo sale en los casos preventivos (en los de mantenimiento está la revisión correctiva) y solo si tu cargo tiene el permiso **Gestionar revisión preventiva (casos preventivos)**. Si te aparece pero al abrirla ves \"No tienes permiso para gestionar la revisión preventiva de este caso.\", tu cargo solo trabaja con **Mis casos** y ese caso no está asignado a ti: pide que te lo asignen o que activen para tu cargo Casos abiertos o Postergados."
+    },
+    {
+      "pregunta": "Me salió \"No está configurada la tarifa de revisión…\". ¿Qué hago?",
+      "respuesta": "La revisión no se puede crear hasta que un administrador configure la tarifa en la configuración del sistema: salario, días de trabajo y porcentaje. Avísale. Lo que llevabas diligenciado queda guardado como borrador en tu navegador, así que no lo pierdes."
+    },
+    {
+      "pregunta": "Ya envié la revisión y tenía un error. ¿Puedo corregirla o reenviarla?",
+      "respuesta": "Puedes corregirla con **Editar** aunque ya se haya enviado: el informe en línea muestra los datos actualizados. Pero no se puede volver a enviar: el PDF que ya recibió el cliente no cambia. Si necesitas que vea la versión corregida, copia el enlace desde **Revisiones realizadas** con **Copiar enlace** y envíaselo."
+    },
+    {
+      "pregunta": "El cliente no recibió el WhatsApp del informe. ¿Por qué?",
+      "respuesta": "Lee el mensaje que salió al enviar. Si dice \"Sin celular válido\", ese contacto no tiene un celular correcto en la revisión ni en el contrato. Si dice \"No se pudo generar el PDF: los correos llevan solo el enlace y el WhatsApp no se envió\", el WhatsApp no salió porque necesita el PDF; los correos sí salieron, con el enlace. En los dos casos, envíale el enlace con **Copiar enlace**."
+    },
+    {
+      "pregunta": "Me equivoqué de revisión. ¿Puedo borrarla?",
+      "respuesta": "Sí, con **Eliminar** en la tarjeta de la revisión, siempre que su cobro en Reportes administrativos no se haya exportado ni pagado. Si ya lo fue, verás \"No se puede eliminar: el cobro administrativo de esta revisión ya fue exportado o pagado.\"; en ese caso corrígela con **Editar**."
     }
   ],
   "consejos": [

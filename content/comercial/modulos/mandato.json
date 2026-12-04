@@ -1,22 +1,30 @@
 {
   "titulo": "Contrato de mandato (crear, revisar y firmar)",
   "icono": "contract_edit",
-  "ruta": "Ventana de la tarea › Gestión operativa › Contrato de mandato · o Actividades comerciales › Registros › Mandatos › Nuevo mandato",
+  "ruta": "Ventana de la tarea › Gestión operativa › Cierre del negocio · o Actividades comerciales › Registros › Mandatos › Nuevo mandato",
   "url": "",
-  "resumen": "Aquí creas y editas el contrato de mandato con el propietario del inmueble, en un formulario de cinco pasos que calcula solo la comisión, las garantías y las primas. Después puedes enviárselo al propietario para que lo revise y deje observaciones (opcional), responderle, y enviarlo a firma digital cuando la hoja de cierre esté aprobada.",
-  "quien": "Consultores comerciales con la vista “Contratos de mandato”. Cada acción tiene su permiso: “Mandatos: crear y editar el contrato de mandato”, “Mandatos: enviar el contrato al propietario para que lo revise antes de la firma”, “Mandatos: responder y marcar resueltas las observaciones del propietario”, “Mandatos: enviar el contrato a firma digital” y “Mandatos: abrir y crear la hoja de cierre”. La plantilla del contrato solo la editan los administradores.",
+  "resumen": "Aquí creas y editas el contrato de mandato con el propietario del inmueble, en un formulario de cinco pasos que calcula solo la comisión, las garantías y las primas. Desde la tarea, el botón **Cierre del negocio** te lleva por una ruta guiada: contrato de mandato, revisión del propietario (opcional), hoja de cierre y firma digital. Cada paso dice en qué va y qué sigue, y todo se hace sin salir del panel.",
+  "quien": "Consultores comerciales con la vista “Contratos de mandato” (sin ella no aparece el botón **Cierre del negocio** en la tarea). Cada acción tiene su permiso: “Mandatos: crear y editar el contrato de mandato”, “Mandatos: enviar el contrato al propietario para que lo revise antes de la firma”, “Mandatos: responder y marcar resueltas las observaciones del propietario”, “Mandatos: enviar el contrato a firma digital” y “Mandatos: abrir y crear la hoja de cierre”. La plantilla del contrato solo la editan los administradores.",
   "pantalla": [
     {
       "titulo": "Dónde está en el flujo del negocio",
-      "texto": "Orden completo: 1) **Tarea** del cliente. 2) **Cotización** de inmuebles. 3) **Estudio de aseguradora** aprobado (crea el caso de entrega y el contrato por entregar). 4) **Contrato de mandato** con el propietario (esta pantalla), con revisión opcional del propietario. 5) **Hoja de cierre**, que debe quedar aprobada. 6) **Enviar a firma** digital; cuando todos firman, el mandato queda Firmado con su PDF."
+      "texto": "Orden completo: 1) **Tarea** del cliente. 2) **Cotización** de inmuebles. 3) **Estudio de aseguradora** aprobado (crea el caso de entrega y el contrato por entregar). 4) **Contrato de mandato** con el propietario (esta pantalla), con revisión opcional del propietario. 5) **Hoja de cierre**, que debe quedar aprobada. 6) **Enviar a firma** digital; cuando todos firman, el mandato queda Firmado con su PDF. En la tarea, los pasos 3 a 6 se siguen desde un solo botón: **Cierre del negocio**."
     },
     {
-      "titulo": "Ventana Contrato de mandato en la tarea",
-      "texto": "El botón **Contrato de mandato** aparece en Gestión operativa cuando la tarea tiene un estudio aprobado (o ya tiene mandatos). La ventana lista los mandatos de la tarea: los creados desde ella, los de sus estudios y los de su inmueble. Cada tarjeta muestra el número, las etiquetas de estado (mandato, revisión del propietario y hoja de cierre), propietarios, inmueble y canon, lo que falta para firmar y los botones de acción. Arriba está **Nuevo mandato**; **Volver a la tarea** regresa al detalle."
+      "titulo": "Botón Cierre del negocio en la tarea",
+      "texto": "Está en Gestión operativa, en el grupo **Avanzar el negocio**, y reemplazó a los antiguos botones Contrato de mandato y Hoja de cierre. Aparece cuando la tarea tiene un estudio de aseguradora (o ya tiene su mandato). Mientras el estudio no esté aprobado sale apagado con el texto “Se habilita con el estudio aprobado”. Ya habilitado, muestra la etapa en que va el negocio, de 1/4 a 4/4: estudio aprobado, mandato creado, hoja de cierre aprobada y firmado (en verde cuando llega a 4/4). Al pasar el mouse dice qué sigue, por ejemplo “Etapa 2 de 4: sigue hoja de cierre aprobada.”"
+    },
+    {
+      "titulo": "Ventana Cierre del negocio: la ruta guiada",
+      "texto": "Se titula **Cierre del negocio** y muestra los pasos en orden: **1. Estudio de aseguradora aprobado** (con **Ver estudio**), **2. Contrato de mandato creado** (con **Editar datos** y **Ver contrato**), **3. Enviar mandato para revisión** (marcado “Opcional” con el estado de la revisión), **4. Hoja de cierre** y **5. Firma digital**. Cada paso dice en qué va y qué hacer, tiene sus propios botones, y el que sigue queda resaltado con la etiqueta **Sigue aquí**. Si la tarea aún no tiene mandato, la ventana explica el proceso completo y ofrece **Nuevo mandato**. **Volver a la tarea** regresa al detalle."
+    },
+    {
+      "titulo": "Un solo mandato por tarea",
+      "texto": "Cada tarea tiene un solo contrato de mandato: el creado desde ella o desde sus estudios, o uno sin firmar de su inmueble que se haya creado después de la tarea. Cuando ya lo tiene, **Nuevo mandato** deja de salir y lo que haces es editar ese. Un mandato viejo del mismo inmueble (de otro negocio, o de otra tarea) no aparece en una tarea nueva."
     },
     {
       "titulo": "Formulario por pasos",
-      "texto": "Tiene cinco pasos numerados arriba: **1. Contrato y propietarios**, **2. Inmueble**, **3. Valores y comisión**, **4. Garantías y seguros** y **5. Condiciones**. Avanzas con **Siguiente** y regresas con **Atrás**; también puedes dar clic en el número de un paso. El sistema no deja avanzar si falta un dato obligatorio (marcado con asterisco) y te dice cuál: “Completa: …”. En el último paso el botón es **Crear mandato** (o **Guardar cambios** al editar). Los campos en gris se calculan solos."
+      "texto": "Tiene cinco pasos numerados arriba: **1. Contrato y propietarios**, **2. Inmueble**, **3. Valores y comisión**, **4. Garantías y seguros** y **5. Condiciones**. Avanzas con **Siguiente** y regresas con **Atrás**; también puedes dar clic en el número de un paso. El sistema no deja avanzar si falta un dato obligatorio (marcado con asterisco) y te dice cuál: “Completa: …”. En el último paso el botón es **Crear mandato** (o **Guardar cambios** al editar). Si al guardar falta algo, el formulario salta al paso donde está el dato y una ventana “Falta un dato para guardar” dice cuál; si el servidor rechaza el guardado, la ventana “No se guardó el mandato” muestra el motivo. Los campos en gris se calculan solos."
     },
     {
       "titulo": "Paso 1 · Contrato y propietarios",
@@ -28,7 +36,7 @@
     },
     {
       "titulo": "Paso 2 · Inmueble",
-      "texto": "Datos jurídicos y físicos: si existe en el sistema anterior y su código, escritura pública y fecha, círculo notarial, matrícula inmobiliaria, referencia catastral, barrio, dirección y dirección física, áreas, estrato, parqueadero, depósito, vigilancia y observaciones. Si pertenece a propiedad horizontal aparece el bloque **Copropiedad**, con la pregunta **¿La copropiedad ya está registrada?** y sus datos (responsable de la administración, nombre, administrador/a, NIT, dirección, teléfono, correo y cuenta). Al final, **Servicios del inmueble**: casillas de Energía, Agua y Gas, y los números de cuenta de cada servicio."
+      "texto": "Datos jurídicos y físicos: si existe en el sistema anterior y su código, escritura pública y fecha, círculo notarial, matrícula inmobiliaria, referencia catastral, barrio, dirección y dirección física, áreas, estrato, parqueadero, depósito, vigilancia y observaciones. Si pertenece a propiedad horizontal aparece el bloque **Copropiedad**, con la pregunta **¿La copropiedad ya está registrada?** y sus datos (responsable de la administración, nombre, administrador/a, NIT, dirección, teléfono, correo y cuenta). Al final, **Servicios del inmueble**: casillas de Energía, Agua, Gas y **No tiene servicios**, y los números de cuenta de cada servicio. Es obligatorio marcar algún servicio o **No tiene servicios** (no se pueden marcar las dos cosas: al elegir una, la otra se desmarca). Las casillas se marcan solas con los servicios del inmueble (también si tiene número de cuenta de energía, agua o gas) cuando el formulario se abre o cuando escribes el código del inmueble."
     },
     {
       "titulo": "Paso 3 · Valores y comisión",
@@ -44,7 +52,7 @@
     },
     {
       "titulo": "Vista Revisión del propietario (equipo)",
-      "texto": "Se abre con el botón **Revisión del propietario**. Muestra el estado de la revisión explicado, el avance en cuatro puntos (Revisión del contrato, Observaciones, Aprobación del propietario, Firma digital) y el recuadro **Datos internos** que solo ve el equipo: estado del mandato, cuántas veces se envió y quién, cuándo lo abrió por primera vez el propietario y el estado de la hoja de cierre. Ahí están el **Enlace para el propietario** con **Copiar**, el botón **Enviar al propietario por correo y WhatsApp** (o **Enviar de nuevo al propietario**), **Editar o enviar a firma en el panel** y **Ver PDF firmado**. Debajo, el contrato completo y las observaciones con su formulario de respuesta."
+      "texto": "Se abre con **Revisión del propietario** (en el listado de Mandatos) o con **Ver revisión** (en la ruta del Cierre del negocio). Es una ventana del panel con tres pestañas arriba: **Revisión**, **Contrato completo** y **Como el propietario**. La revisión muestra el estado explicado, el avance en cuatro puntos (Revisión del contrato, Observaciones, Aprobación del propietario, Firma digital) y el recuadro **Datos internos** que solo ve el equipo: estado del mandato, cuántos envíos al propietario y quién hizo el último, cuándo lo abrió por primera vez y el estado de la hoja de cierre. Ahí están el **Enlace para el propietario** con **Copiar**, el botón **Enviar al propietario por correo y WhatsApp** (o **Enviar de nuevo al propietario**) y, si ya se firmó, **Ver PDF firmado**, que se abre en la misma ventana. Debajo, el contrato completo y las observaciones con su formulario de respuesta."
     },
     {
       "titulo": "Página pública del propietario",
@@ -56,13 +64,13 @@
       "titulo": "Cómo crear el mandato desde la tarea",
       "pasos": [
         "Abre la tarea del cliente que ya tiene el estudio aprobado.",
-        "En Gestión operativa, da clic en **Contrato de mandato** y luego en **Nuevo mandato**.",
+        "En Gestión operativa, da clic en **Cierre del negocio** y luego en **Nuevo mandato**.",
         "El formulario trae el inmueble de la tarea o del estudio aprobado, su propietario y el estudio enlazado. Revísalos.",
         "Completa los cinco pasos con **Siguiente**.",
         "En el último paso da clic en **Crear mandato** y espera el mensaje “Guardando el mandato”.",
-        "El sistema confirma “Se creó el mandato #… Envíaselo al propietario para que lo revise antes de la firma” y vuelves a la lista de mandatos de la tarea."
+        "El sistema confirma “Se creó el mandato #…” y te deja en la ruta del Cierre del negocio, con el siguiente paso resaltado: si quieres, envíaselo al propietario para que lo revise; haz la hoja de cierre y, cuando esté aprobada, envíalo a firma."
       ],
-      "nota": "Al crear el mandato queda una anotación en el historial del inmueble y, si aplica, se registra el crédito de la garantía."
+      "nota": "Al crear el mandato queda una anotación en el historial del inmueble y, si aplica, se registra el crédito de la garantía. Si la tarea ya tiene mandato, **Nuevo mandato** no aparece: usa **Editar datos** en el paso **Contrato de mandato creado**."
     },
     {
       "titulo": "Cómo indicar un propietario que ya está registrado",
@@ -95,28 +103,28 @@
     {
       "titulo": "Cómo retomar un mandato que dejaste a medias",
       "pasos": [
-        "Vuelve a abrir **Nuevo mandato** en la misma tarea (o **Editar** en el mismo mandato).",
-        "Si hay un borrador, verás “Tienes un borrador sin guardar del …”.",
+        "Abre la tarea y da clic en **Cierre del negocio**. Si la tarea tiene un borrador guardado del mandato, el formulario se abre solo para que lo continúes (si no, da clic en **Nuevo mandato**, o en **Editar** / **Editar datos** si es un mandato ya creado).",
+        "Verás “Tienes un borrador sin guardar del …”.",
         "Da clic en **Continuar con el borrador** para recuperar lo que llevabas, o en **Descartar** para empezar de cero."
       ],
-      "nota": "El borrador se guarda solo mientras escribes y se recupera aunque cambies de equipo. Se borra cuando guardas el mandato."
+      "nota": "El borrador se guarda solo mientras escribes (incluidas las casillas de servicios) y se recupera aunque cambies de equipo. Se borra cuando guardas el mandato. El formulario se abre solo una vez por tarea: si regresas con **Volver a los mandatos**, no se vuelve a abrir."
     },
     {
       "titulo": "Cómo enviar el contrato a revisión del propietario",
       "pasos": [
-        "En la tarjeta o fila del mandato, da clic en **Revisión del propietario**.",
-        "En Datos internos, da clic en **Enviar al propietario por correo y WhatsApp**.",
+        "Desde la tarea: en **Cierre del negocio**, ve al paso **Enviar mandato para revisión** y da clic en **Enviar al propietario** (o **Enviar de nuevo**). Desde el listado de Mandatos: da clic en **Revisión del propietario** y, en Datos internos, en **Enviar al propietario por correo y WhatsApp**.",
+        "Confirma en la ventana “¿Enviar al propietario?” con **Sí, enviar** y espera el mensaje “Enviando al propietario”.",
         "El sistema confirma “Se envió el mandato a revisión del propietario.” y el estado pasa a **Enviado al propietario**.",
-        "Si prefieres enviarlo tú mismo, da clic en **Copiar** junto al enlace y pégalo en tu conversación con el propietario."
+        "Si prefieres enviarlo tú mismo por tu chat o correo, da clic en **Copiar enlace del propietario** (en el paso de la tarea) o en **Copiar** junto al enlace (en la vista de revisión) y pégalo en tu conversación con el propietario."
       ],
-      "nota": "Este paso es opcional, pero evita devoluciones en la firma. Si el sistema dice que no pudo avisar a ningún propietario, revisa sus correos y celulares en el mandato y compárteles el enlace copiado."
+      "nota": "Este paso es opcional, pero evita devoluciones en la firma. En el mismo paso tienes **Ver mandato** y **Ver como el propietario** para revisarlo antes de enviarlo. Si el sistema dice que no pudo avisar a ningún propietario, revisa sus correos y celulares en el mandato y compárteles el enlace copiado."
     },
     {
       "titulo": "Cómo responder las observaciones del propietario",
       "pasos": [
-        "Cuando el mandato esté **Con observaciones**, da clic en **Revisión del propietario** (el botón aparece resaltado).",
+        "Cuando el mandato esté **Con observaciones**, da clic en **Ver revisión** (en el paso **Enviar mandato para revisión** de la tarea) o en **Revisión del propietario** (en el listado, donde aparece resaltado).",
         "Lee cada observación: indica la sección, quién la escribió y cuándo.",
-        "Si pide un cambio, cierra la ventana, da clic en **Editar**, corrige el dato y guarda.",
+        "Si pide un cambio, cierra la ventana, da clic en **Editar datos** (en la tarea) o **Editar** (en el listado), corrige el dato y guarda.",
         "Vuelve a la revisión, escribe la **Respuesta para el propietario** (qué se corrigió o por qué se deja igual), deja marcada **Marcar como resuelta** y da clic en **Guardar respuesta**.",
         "Repite con cada observación pendiente."
       ],
@@ -125,7 +133,7 @@
     {
       "titulo": "Cómo editar un mandato",
       "pasos": [
-        "En la tarjeta o fila del mandato, da clic en **Editar** (disponible mientras no esté firmado).",
+        "En la tarea, en **Cierre del negocio**, da clic en **Editar datos** (paso **Contrato de mandato creado**); en el listado de Mandatos, en **Editar**. Está disponible mientras no esté firmado.",
         "Corrige lo necesario en los pasos del formulario. El inmueble del mandato no se cambia al editar.",
         "En el último paso da clic en **Guardar cambios**.",
         "Lee el mensaje de confirmación: te dice si el contrato en firma se actualizó o si debes usar **Reenviar a firma**."
@@ -135,8 +143,8 @@
     {
       "titulo": "Cómo enviar el mandato a firma digital",
       "pasos": [
-        "Asegúrate de que la hoja de cierre esté aprobada: el mandato debe decir **Listo para enviar a firma**.",
-        "Da clic en **Enviar a firma**.",
+        "Asegúrate de que la hoja de cierre esté aprobada: en la tarea, el paso **Hoja de cierre** debe decir “Aprobada”; en el listado, el mandato debe decir **Listo para enviar a firma**.",
+        "Da clic en **Enviar a firma** (en la tarea está en el paso **Firma digital**).",
         "Confirma en la ventana “¿Enviar a firma?” con **Sí, enviar**.",
         "Espera el mensaje “Enviando a firma digital”. El sistema confirma “El mandato #… se envió a firma digital.”"
       ],
@@ -145,7 +153,7 @@
     {
       "titulo": "Cómo corregir un mandato que ya está en firma",
       "pasos": [
-        "Da clic en **Editar**, corrige y guarda.",
+        "Da clic en **Editar datos** (en la tarea) o **Editar** (en el listado), corrige y guarda.",
         "Si la hoja de cierre sigue aprobada, el contrato que está en firma se actualiza solo: los firmantes conservan su enlace y solo se les reenvía si cambió su correo o celular.",
         "Si la hoja de cierre ya no está aprobada, el contrato en firma no se actualiza: cuando esté lista, da clic en **Reenviar a firma** y confirma."
       ],
@@ -154,9 +162,9 @@
     {
       "titulo": "Cómo revisar el contrato completo antes de enviarlo",
       "pasos": [
-        "Da clic en **Ver contrato**: se abre el texto con todas las cláusulas y anexos llenos con los datos del mandato.",
+        "Da clic en **Ver contrato** (o **Ver mandato** en el paso de revisión de la tarea): se abre una ventana del panel con el texto, todas las cláusulas y anexos llenos con los datos del mandato.",
         "Da clic en la pestaña **Como el propietario** para ver exactamente lo que verá él con su enlace.",
-        "Si encuentras un error, cierra y usa **Editar**."
+        "Si encuentras un error, cierra y usa **Editar datos** (en la tarea) o **Editar** (en el listado)."
       ],
       "nota": "La fecha del encabezado del contrato será la del día en que se envíe a firma."
     },
@@ -169,6 +177,32 @@
         "Marca que entiendes que el cambio aplica a todos los contratos nuevos y da clic en **Guardar plantilla**."
       ],
       "nota": "Los contratos ya enviados a firma no cambian. El sistema rechaza campos que no sabe llenar y pide confirmar si quitas campos de datos. Queda un historial de versiones anteriores que se puede volver a cargar."
+    }
+  ],
+  "preguntas": [
+    {
+      "pregunta": "¿Por qué no veo el botón Cierre del negocio en la tarea, o lo veo apagado?",
+      "respuesta": "El botón solo aparece cuando la tarea tiene un estudio de aseguradora (o ya tiene su mandato) y tu cargo tiene la vista “Contratos de mandato”. Si lo ves apagado con el texto “Se habilita con el estudio aprobado”, el estudio todavía no está aprobado o su negocio se desistió: registra la respuesta de la aseguradora en **Estudio de aseguradora**."
+    },
+    {
+      "pregunta": "¿Por qué no me aparece Nuevo mandato?",
+      "respuesta": "Una tarea tiene un solo mandato: si ya tiene el suyo, **Nuevo mandato** no sale y lo que haces es corregir ese con **Editar datos**. Si intentas crear otro, el sistema responde “Esta tarea ya tiene el mandato #…: edítalo en vez de crear otro.” Si la tarea no tiene mandato y aun así no ves el botón, a tu cargo le falta el permiso “Mandatos: crear y editar el contrato de mandato”."
+    },
+    {
+      "pregunta": "Di clic en Crear mandato y salió “Falta un dato para guardar”. ¿Qué hago?",
+      "respuesta": "El formulario ya saltó al paso donde está el dato que falta y la ventana te dice cuál. Da clic en **Revisar**, complétalo y vuelve a guardar. Un caso frecuente es “Marca los servicios del inmueble (Energía, Agua, Gas) o «No tiene servicios».”: en el paso 2 marca los servicios que tiene el inmueble o, si no tiene ninguno, **No tiene servicios**. Si sale “No se guardó el mandato”, la ventana muestra el motivo que dio el servidor."
+    },
+    {
+      "pregunta": "¿Es obligatorio enviarle el mandato al propietario para que lo revise?",
+      "respuesta": "No. El paso **Enviar mandato para revisión** dice “Opcional”: sirve para que el propietario corrija datos antes de firmar. Lo único obligatorio para enviar a firma es la hoja de cierre aprobada; si no lo está, al dar clic en **Enviar a firma** sale “Todavía no se puede enviar a firma” con lo que falta."
+    },
+    {
+      "pregunta": "El propietario dice que no le llegó el enlace de revisión. ¿Cómo se lo mando?",
+      "respuesta": "En el paso **Enviar mandato para revisión** de la tarea da clic en **Copiar enlace del propietario** y pégalo en tu chat o correo con él. Si al enviar viste “No se le pudo avisar a ningún propietario: revisa sus correos y celulares en el mandato. Copia el enlace y envíaselo.”, corrige su correo o celular con **Editar datos**. También puede pasar que el propietario tenga bloqueado ese canal en su ficha."
+    },
+    {
+      "pregunta": "El inmueble ya tenía un mandato de antes. ¿Por qué no aparece en la tarea nueva?",
+      "respuesta": "Porque es de otro negocio. En la tarea solo cuentan el mandato creado desde ella o desde sus estudios, y los del inmueble creados después de la tarea que no estén ligados a otra tarea. Un mandato viejo del mismo inmueble lo encuentras en Actividades comerciales › Registros › Mandatos, buscando por el código del inmueble."
     }
   ],
   "consejos": [

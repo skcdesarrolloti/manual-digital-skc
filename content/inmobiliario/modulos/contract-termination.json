@@ -4,7 +4,7 @@
   "ruta": "Menú › Actividades contractuales › Solicitudes de terminación de contrato",
   "url": "?tab=contract_termination",
   "resumen": "Reúne los avisos de terminación de contrato que envían los clientes. Aquí lees la carta, clasificas si la solicitud llegó dentro o fuera del término, decides si se crea un caso comercial de retención y respondes: el sistema genera el acta de respuesta, la envía y cierra el caso.",
-  "quien": "La ve quien tenga marcada la pestaña Solicitudes de terminación en Permisos por cargo. Eliminar una solicitud y volver a poner en proceso una ya contestada dependen de permisos adicionales: si no ves esos botones, tu cargo no los tiene.",
+  "quien": "La ve quien tenga marcada la pestaña Solicitudes de terminación en Permisos por cargo. Responder, eliminar una solicitud y volver a poner en proceso una ya contestada requieren además el permiso de acción Responder caso: si no ves esos botones, tu cargo no lo tiene.",
   "pantalla": [
     {
       "titulo": "Encabezado",
@@ -112,6 +112,28 @@
         "Da clic en **Sí, eliminar caso y solicitud**."
       ],
       "nota": "Se eliminan de forma permanente el caso y su solicitud. No se puede deshacer; solo queda un registro de auditoría. Úsalo únicamente para solicitudes creadas por error."
+    }
+  ],
+  "preguntas": [
+    {
+      "pregunta": "¿Por qué no veo el botón para responder, Eliminar caso o Poner en proceso?",
+      "respuesta": "Esas tres acciones requieren el permiso **Responder caso** en Permisos por cargo. Además, **Eliminar caso** solo aparece en las pendientes y **Poner en proceso** solo en las contestadas (**Ver contestadas**)."
+    },
+    {
+      "pregunta": "Quiero eliminar una solicitud que ya respondí y dice «Las solicitudes contestadas deben ponerse en proceso antes de eliminarlas». ¿Qué hago?",
+      "respuesta": "Una solicitud contestada no se elimina directamente. Primero da clic en **Ver contestadas**, luego en **Poner en proceso** y confirma. Cuando vuelva a pendientes, ya puedes usar **Eliminar caso**. Recuerda que eliminar es permanente."
+    },
+    {
+      "pregunta": "Respondí con la clasificación equivocada. ¿Cómo lo corrijo?",
+      "respuesta": "Usa **Ver contestadas › Poner en proceso**: la solicitud vuelve a pendientes y la respondes otra vez con la clasificación correcta. Las respuestas y actas anteriores se conservan. Ten en cuenta que si antes respondiste «Dentro de término», la probabilidad de renovación ya quedó en 0 % en Contratos por terminar; revísala allá."
+    },
+    {
+      "pregunta": "El cliente dice que no le llegó el acta de respuesta. ¿Qué reviso?",
+      "respuesta": "El aviso solo sale por los canales marcados en el paso **4 Notificar** y a los datos del contrato; un canal sin dato aparece apagado. Que el sistema diga «en cola» no confirma la entrega. Revisa el correo y el celular del cliente en el contrato y, si estaban mal, corrígelos y vuelve a responder poniendo la solicitud en proceso."
+    },
+    {
+      "pregunta": "¿Por qué la solicitud dice «Sin cálculo de término»?",
+      "respuesta": "Falta la fecha de la solicitud o el contrato no tiene una fecha fin válida. Escribe la fecha fin correcta en el paso **2 Clasificación**: el cálculo se actualiza y la fecha se guarda en el contrato al responder."
     }
   ],
   "consejos": [

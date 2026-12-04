@@ -24,7 +24,7 @@
     },
     {
       "titulo": "Menú Actividades comerciales",
-      "texto": "Es el menú más grande y está organizado en columnas. **Mi portafolio** reúne solo lo tuyo: Mis tareas, Mis inmuebles, Mis precaptaciones, Mis cotizaciones, Mis estudios, Mis mandatos, Mis cierres, Mis Club PPH y, bajo el subtítulo Pendientes, Inmuebles por vencer y Avisos pendientes. **Registrar** sirve para crear: Llamadas, Añadir precaptación, Club PPH y Añadir aviso. **Registros** son los listados de todo el equipo (Precaptaciones, Cotizaciones, Estudios, Mandatos, Hojas de cierre, Club PPH) y solo le aparece a quien puede ver al equipo. **Gestión de tareas** tiene Tareas Abiertas, Tareas Postergadas, Tareas Cerradas (cada una con su contador), Calendario de vencimientos y el desglose **Por Tema de Ayuda**: al dar clic en un tema ves sus tareas, y con la flecha de la derecha se abren los estados comerciales de ese tema con su cantidad."
+      "texto": "Es el menú más grande y está organizado en columnas. **Mi portafolio** reúne solo lo tuyo: Mis tareas, Mis inmuebles, Mis precaptaciones, Mis cotizaciones, Mis estudios, Mis mandatos, Mis cierres, Mis Club PPH y, bajo el subtítulo Pendientes, Inmuebles por vencer y Avisos pendientes. **Registrar** sirve para crear: Llamadas, Añadir precaptación, Club PPH y Añadir aviso. **Registros** son los listados de todo el equipo (Precaptaciones, Cotizaciones, Estudios, Mandatos, Hojas de cierre, Club PPH) y solo le aparece a quien puede ver al equipo. También hay accesos a **Actualizaciones de inmuebles** (Al Día, En Alerta, Vencidos) y a **Avisos en fachada** (Retoques Vencidos, Avisos por Vencer, Nuevos sin Colocar, Rutas Operativas). **Gestión de tareas** tiene Tareas Abiertas, Tareas Postergadas, Tareas Cerradas (cada una con su contador), **Todas las tareas** (solo para quien ve las tareas de todo el equipo en las tres bandejas), Calendario de vencimientos y el desglose **Por Tema de Ayuda**: al dar clic en un tema ves sus tareas, y con la flecha de la derecha se abren los estados comerciales de ese tema con su cantidad."
     },
     {
       "titulo": "Menú en el celular",
@@ -108,6 +108,24 @@
         "Si algo sigue viéndose raro, presiona Ctrl + F5 (recarga completa) o cierra la pestaña y vuelve a entrar."
       ],
       "nota": "Recarga también cuando te cambien permisos, cuando un botón no responda o cuando la pantalla de ingreso muestre «Token de seguridad inválido. Recarga la página»."
+    }
+  ],
+  "preguntas": [
+    {
+      "pregunta": "Me sale «Demasiados intentos fallidos. Intenta nuevamente en N minutos». ¿Qué hago?",
+      "respuesta": "Escribiste mal el usuario o la contraseña varias veces y el ingreso quedó bloqueado por un rato. Espera los minutos que indica el mensaje y vuelve a intentar con cuidado (revisa mayúsculas)."
+    },
+    {
+      "pregunta": "Al ingresar me sale «Token de seguridad inválido. Recarga la página». ¿Por qué?",
+      "respuesta": "El formulario de ingreso que tienes en pantalla ya no es válido para el sistema. Recarga la página (F5) y vuelve a escribir tu usuario y contraseña."
+    },
+    {
+      "pregunta": "Abrí el enlace de una tarea y me pidió usuario y contraseña. ¿Perdí la tarea?",
+      "respuesta": "No. Si ves «El enlace de la tarea venció. Ingresa y se abrirá la tarea.», solo debes ingresar con tu usuario y contraseña: al entrar, la tarea se abre sola. Si el mensaje dice que tu usuario no aparece activo en Funcionarios, ingresa igual con tus datos y avisa a un administrador."
+    },
+    {
+      "pregunta": "¿Por qué un compañero ve en el menú secciones que yo no tengo?",
+      "respuesta": "El menú muestra solo las secciones que el administrador habilitó para tu cargo. Si necesitas una sección para tu trabajo, pídele a un administrador que se la habilite a tu cargo y luego recarga el panel."
     }
   ],
   "consejos": [

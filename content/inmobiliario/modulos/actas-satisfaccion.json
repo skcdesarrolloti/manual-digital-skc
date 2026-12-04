@@ -144,6 +144,32 @@
       ]
     }
   ],
+  "preguntas": [
+    {
+      "pregunta": "El cliente firmó el acta pero el caso sigue abierto, ¿por qué?",
+      "respuesta": "Pasa cuando el caso tiene cotizaciones adicionales. Cada cotización lleva su propia acta y el caso se cierra solo con la firma de la última que sigue en curso (incluida una adicional que aún espera respuesta). En ese caso el mensaje dice «Acta firmada. El caso sigue abierto por otras cotizaciones en curso» y el historial del caso nombra las cotizaciones pendientes. Antes de generar el acta, el formulario y la casilla de confirmación ya te avisan si la firma cerrará el caso o no."
+    },
+    {
+      "pregunta": "¿Por qué no me deja generar el acta?",
+      "respuesta": "Revisa el mensaje. «La cotización #… ya tiene el acta #… activa»: esa cotización ya tiene un acta sin firmar o firmada; consúltala o anúlala antes de generar otra. «Este caso ya tiene un acta activa»: el caso ya tiene un acta de solución (sin cotización), que no puede convivir con otras. «El caso está cerrado. No se pueden generar nuevas actas»: el caso ya se cerró. Varias actas a la vez solo se permiten si cada una es de una cotización aprobada distinta."
+    },
+    {
+      "pregunta": "El cliente no recibió la invitación para firmar, ¿qué hago?",
+      "respuesta": "Abre el caso y mira, debajo del acta, el estado de cada canal: «enviado al proveedor», «pendiente de reintento o confirmación» o «no se pudo registrar el envío; reintenta». Si el contacto está bien, da clic en **Reenviar invitación** (espera un minuto entre reenvíos). Si el correo o el celular estaban errados, da clic en **Editar**, corrígelos y guarda: se envía una invitación nueva con otro enlace y el anterior deja de servir."
+    },
+    {
+      "pregunta": "Al cliente no le llega el código o le sale «Código incorrecto», ¿qué le digo?",
+      "respuesta": "El código llega solo al correo o WhatsApp guardado en el acta, vence a los 10 minutos y solo sirve el último que pidió. Debe esperar un minuto entre solicitudes. Después de 5 solicitudes o 5 intentos fallidos en una hora aparece «Alcanzaste el límite…» y tiene que esperar una hora. Si el WhatsApp de códigos no está habilitado, el código siempre se envía por correo. Si el contacto del acta está mal, corrígelo con **Editar**."
+    },
+    {
+      "pregunta": "¿Qué significa «Escribe el nombre del firmante exactamente como aparece en el acta»?",
+      "respuesta": "El nombre que la persona escribe al firmar debe coincidir con el **Nombre completo de la persona que firma** que pusiste al generar el acta. Si va a firmar otra persona (por ejemplo, el representante de una empresa), edita el acta y cambia ese nombre."
+    },
+    {
+      "pregunta": "¿A quién le llegan los avisos del acta?",
+      "respuesta": "Al firmante: la invitación con su enlace personal y, cuando firma, la copia firmada, por los canales que elegiste. Al equipo: cuando se envía o reenvía un acta, un correo a los funcionarios elegidos en Notificaciones internas › Mantenimiento › Acta enviada o reenviada a firma; y cuando se firma, un correo y un WhatsApp al funcionario que creó el acta y a los elegidos en Acta firmada. Si la persona no recibió su copia firmada, usa **Reenviar copia firmada** en el caso."
+    }
+  ],
   "consejos": [
     "Hay dos tipos de acta: la de una cotización aprobada (queda ligada a esa cotización) y la de solución sin cotización (cuando el trabajo lo hizo el propietario, el arrendatario o la copropiedad).",
     "Si un caso tiene varias cotizaciones, cada una lleva su propia acta. El caso se cierra con la firma de la última; mientras quede otra cotización en curso, la firma no lo cierra.",

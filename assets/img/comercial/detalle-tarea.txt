@@ -1,0 +1,1 @@
+Ventana de la tarea: Cliente e inmueble, ¿Va a tiempo? y la cronología (datos y mensajes ocultos).

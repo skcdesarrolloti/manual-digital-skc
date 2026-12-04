@@ -15,6 +15,7 @@ $next = $pos !== false && $pos < count($orden) - 1 ? $manual->module($app, $orde
 $secciones = [];
 if ($m['imagenes'] || $m['pantalla']) $secciones['pantalla'] = 'La pantalla';
 if ($m['tareas']) $secciones['paso-a-paso'] = 'Paso a paso';
+if ($m['preguntas']) $secciones['preguntas'] = 'Preguntas frecuentes';
 if ($m['consejos']) $secciones['consejos'] = 'Consejos';
 if ($m['avisos']) $secciones['avisos'] = 'Avisos y notificaciones';
 if ($cambios) $secciones['cambios'] = 'Últimos cambios';
@@ -85,6 +86,18 @@ if ($cambios) $secciones['cambios'] = 'Últimos cambios';
       </details>
     <?php endforeach; ?>
     <p class="expandir"><button type="button" data-expand-all>Abrir todas</button> · <button type="button" data-collapse-all>Cerrar todas</button></p>
+  </section>
+  <?php endif; ?>
+
+  <?php if ($m['preguntas']): ?>
+  <section id="preguntas" class="bloque">
+    <h2><?= icon('help') ?> Preguntas frecuentes</h2>
+    <?php foreach ($m['preguntas'] as $i => $q): ?>
+      <details class="faq" id="pregunta-<?= $i + 1 ?>">
+        <summary><?= txt((string) ($q['pregunta'] ?? '')) ?><?= icon('expand_more', 'flecha') ?></summary>
+        <p><?= txt((string) ($q['respuesta'] ?? '')) ?></p>
+      </details>
+    <?php endforeach; ?>
   </section>
   <?php endif; ?>
 

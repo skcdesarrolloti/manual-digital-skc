@@ -58,6 +58,7 @@ Esquema de una guía:
   "quien": "Quién la usa y qué permiso necesita.",
   "pantalla": [{ "titulo": "Filtros", "texto": "Qué hace cada parte." }],
   "tareas": [{ "titulo": "Cómo…", "pasos": ["Paso 1", "Paso 2"], "nota": "opcional" }],
+  "preguntas": [{ "pregunta": "¿Por qué no veo…?", "respuesta": "…" }],
   "consejos": ["…"],
   "avisos": ["…"],
   "relacionados": ["otro-slug"]

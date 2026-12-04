@@ -72,7 +72,7 @@
   // Abrir / cerrar todas las gestiones e imprimir
   $('[data-expand-all]')?.addEventListener('click', () => $$('details.tarea').forEach((d) => (d.open = true)));
   $('[data-collapse-all]')?.addEventListener('click', () => $$('details.tarea').forEach((d) => (d.open = false)));
-  $('[data-print]')?.addEventListener('click', () => { $$('details.tarea').forEach((d) => (d.open = true)); window.print(); });
+  $('[data-print]')?.addEventListener('click', () => { $$('details.tarea, details.faq').forEach((d) => (d.open = true)); window.print(); });
   // Un enlace a #paso-N abre esa gestión
   const abrirHash = () => { const d = location.hash && document.getElementById(location.hash.slice(1)); if (d?.tagName === 'DETAILS') d.open = true; };
   window.addEventListener('hashchange', abrirHash); abrirHash();

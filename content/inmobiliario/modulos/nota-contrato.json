@@ -82,6 +82,20 @@
       ]
     }
   ],
+  "preguntas": [
+    {
+      "pregunta": "¿La nota le llega al propietario o al arrendatario?",
+      "respuesta": "No. La nota no envía correos ni WhatsApp a nadie: solo queda registrada, con tu nombre y la fecha, en el historial del contrato y en el historial del inmueble. Si el cliente debe enterarse de algo, usa un caso y respóndele desde ahí."
+    },
+    {
+      "pregunta": "Me sale «No tienes permiso para añadir notas a contratos». ¿Qué hago?",
+      "respuesta": "Tu cargo no tiene habilitado ese permiso. Pídelo a quien administra los permisos por cargo, o pídele a un compañero que sí lo tenga que registre la nota."
+    },
+    {
+      "pregunta": "Apareció «No se pudieron guardar todos los adjuntos. Intenta nuevamente». ¿Quedó guardada la nota?",
+      "respuesta": "No: cuando falla un adjunto, la nota no se guarda. Revisa que los archivos respeten los límites (hasta 10 imágenes JPG, PNG o WebP, hasta 5 documentos, máximo 10 MB por archivo y 25 MB en total) y vuelve a dar clic en **Guardar nota**."
+    }
+  ],
   "consejos": [
     "Escribe la observación para alguien que no estuvo presente: quién llamó, qué pidió, qué se acordó y la fecha del próximo paso.",
     "Usa siempre el mismo tipo de reporte para gestiones parecidas; así el historial se lee más fácil.",

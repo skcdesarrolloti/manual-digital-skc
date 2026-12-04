@@ -80,6 +80,24 @@
       ]
     }
   ],
+  "preguntas": [
+    {
+      "pregunta": "Pulso Generar estadística y sale «Selecciona al menos un estado del inmueble.», ¿qué hago?",
+      "respuesta": "Desmarcaste todas las casillas de **Estado del inmueble**. Marca al menos una (las que venían marcadas al abrir son un buen punto de partida) y vuelve a pulsar **Generar estadística**."
+    },
+    {
+      "pregunta": "¿Por qué sale la advertencia de muestra pequeña?",
+      "respuesta": "Porque esa categoría tiene menos de 5 inmuebles con precio y área: con tan pocos datos el promedio es poco confiable. Quita filtros, usa la ruta en vez del barrio o marca más estados."
+    },
+    {
+      "pregunta": "¿Por qué no veo la tabla de inmuebles ni los botones Excluir atípicos y Exportar CSV?",
+      "respuesta": "Son de la vista completa. Necesitas el permiso «Calculadora de mercado: estadística completa y tabla de inmuebles»; cuando lo tienes, el encabezado muestra la etiqueta **Vista completa de estadística**."
+    },
+    {
+      "pregunta": "¿Qué hace exactamente Excluir atípicos y se guarda lo que excluyo?",
+      "respuesta": "Saca del cálculo los valores por m² que quedan muy por fuera del rango central (más de 1,5 veces el rango entre el percentil 25 y el 75), por separado en venta y en arriendo, y solo si hay al menos 4 inmuebles. No se guarda: al volver a pulsar **Generar estadística** todos quedan incluidos otra vez."
+    }
+  ],
   "consejos": [
     "La mediana suele ser mejor referencia que el promedio cuando hay inmuebles muy caros o muy baratos en la zona.",
     "Compara siempre inmuebles del mismo tipo y categoría: mezclar casas con apartamentos distorsiona el resultado.",

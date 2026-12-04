@@ -90,6 +90,28 @@
       ]
     }
   ],
+  "preguntas": [
+    {
+      "pregunta": "Veo la pestaña, pero al generar sale «Tu cargo no tiene permiso para generar cartas de aumento», ¿por qué?",
+      "respuesta": "Ver las cartas y generarlas son permisos distintos. Tu cargo tiene la pestaña, pero no la acción **Generar cartas de aumento** en Permisos por cargo. Pídele a quien administra los permisos que la active, o que un compañero con ese permiso genere la carta."
+    },
+    {
+      "pregunta": "Generé la carta, pero el canon del contrato sigue igual, ¿es un error?",
+      "respuesta": "No. La carta no cambia el valor del canon ni de la administración del contrato, porque esos son los valores oficiales que se revisan contra SIMI. La carta deja guardados el valor anterior, el nuevo y el porcentaje, y el contrato solo queda con la carta enlazada y la fecha del incremento."
+    },
+    {
+      "pregunta": "Me equivoqué en una carta que ya envié, ¿cómo la corrijo?",
+      "respuesta": "No hay opción para editar ni borrar una carta generada, y los avisos ya quedaron en cola. Genera una carta nueva con los valores correctos desde **Contratos activos** y avísale al arrendatario y al propietario que esa es la válida. Las vistas de aumentos muestran la última carta enlazada al contrato."
+    },
+    {
+      "pregunta": "El contrato no aparece en **Contratos activos**, o sale «Solo se pueden crear cartas para contratos activos/entregados.»",
+      "respuesta": "Solo se pueden hacer cartas a contratos en estado entregado. Si el contrato está recibido, desistido o todavía no se entrega, no aparece. Revisa su estado en Contratos de arrendamiento."
+    },
+    {
+      "pregunta": "El arrendatario o el propietario dicen que no les llegó la carta, ¿qué hago?",
+      "respuesta": "Revisa el mensaje que salió al generar: «Correos», «WhatsApp» e «internos» dicen cuántos avisos quedaron en cola. Si un contacto no tiene correo o celular válido en el contrato, ese aviso no se programa. Corrige el dato en el contrato y comparte la carta abriéndola con **Ver carta** en la vista de aumentos."
+    }
+  ],
   "consejos": [
     "Antes de generar, confirma el porcentaje y el valor final: al dar **Generar carta y notificar** la carta se envía de una vez.",
     "Generar la carta no cambia el valor del canon ni de la administración que figura en el contrato; la carta deja registrados el valor anterior y el nuevo. La actualización del valor oficial del contrato se hace por su proceso normal.",

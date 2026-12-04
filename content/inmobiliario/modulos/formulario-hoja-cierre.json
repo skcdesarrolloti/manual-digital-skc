@@ -168,6 +168,32 @@
       "nota": "La firma de cada funcionario aparece solo si tiene su imagen de firma cargada en su ficha."
     }
   ],
+  "preguntas": [
+    {
+      "pregunta": "Al guardar sale «Ya se guardó una hoja de cierre para este mandato y arrendatario hace un momento», ¿se duplicó?",
+      "respuesta": "No. El sistema detectó que esa misma hoja acaba de guardarse (por ejemplo, si diste clic dos veces) y no creó otra. Búscala en **Hojas de Cierre**, pestaña **En verificacion de servicios**, antes de intentar crearla de nuevo."
+    },
+    {
+      "pregunta": "Sale «No se encontró el contrato de mandato… Abre la hoja desde el botón \"Añadir cierre\" del mandato», ¿qué significa?",
+      "respuesta": "La hoja se abrió sin el mandato del inmueble, por ejemplo desde un enlace incompleto. Ciérrala y ábrela otra vez con el botón **Añadir cierre** de la tarjeta del mandato."
+    },
+    {
+      "pregunta": "Puedo ver los documentos, pero no me deja subir ni eliminar archivos, ¿por qué?",
+      "respuesta": "Si la carpeta dice «Documentos del negocio. Tu cargo puede verlos, pero no subir ni eliminar.», tu cargo solo tiene permiso de consulta. Pídele a quien administra los Permisos por cargo que te dé el permiso de editar la hoja de cierre, o pídele a un compañero con ese permiso que suba el archivo."
+    },
+    {
+      "pregunta": "Un archivo no sube, ¿qué reviso?",
+      "respuesta": "Solo se aceptan PDF, JPG, PNG, Word o Excel de hasta 10 MB. Si el mensaje dice que el archivo «no es un formato permitido», cámbialo a uno de esos formatos; si dice que «ya está cargado en este documento», ese mismo archivo ya está en la casilla. Si dice que revises que no esté dañado, ábrelo en tu equipo y vuelve a guardarlo antes de subirlo."
+    },
+    {
+      "pregunta": "No aprobaron mi hoja, ¿cómo la corrijo?",
+      "respuesta": "Te llega un correo con la observación de quien respondió y el botón **Corregir hoja de cierre**, que pide iniciar sesión en el panel. Corrige lo que te indicaron y guarda: la hoja vuelve a quedar por responder y se avisa de nuevo a quienes la aprueban."
+    },
+    {
+      "pregunta": "Desistí un negocio por error, ¿lo puedo reversar?",
+      "respuesta": "No desde el panel: la confirmación lo advierte con «No se puede deshacer desde el panel». Una hoja desistida tampoco admite cambios. Por eso revisa bien antes de confirmar: si lo que cambió fue el inmueble, el motivo correcto es **Cambio de inmueble**, que deja el estudio en Esperando respuesta para usarlo en otro inmueble."
+    }
+  ],
   "consejos": [
     "Antes de pasar a la lista de chequeo, verifica en el paso 1 los servicios, la propiedad horizontal y el tipo de persona: de ahí salen muchas sugerencias de la lista.",
     "Si vuelves al paso 1 y cambias un dato, las sugerencias que no tocaste se recalculan solas.",

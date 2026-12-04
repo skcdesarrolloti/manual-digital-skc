@@ -80,6 +80,20 @@
       ]
     }
   ],
+  "preguntas": [
+    {
+      "pregunta": "¿Por qué las pendientes del cumplimiento no coinciden con los contratos pendientes de Revisión Preventiva?",
+      "respuesta": "Porque se cuentan distinto. El cumplimiento solo toma como pendientes las revisiones que vencen hasta el cierre del mes de corte y no cuenta los contratos entregados este año. La pestaña Revisión Preventiva, en cambio, lista todos los contratos entregados que aún no tienen revisión en el año."
+    },
+    {
+      "pregunta": "Hice una revisión tarde. ¿Por qué no suma en el mes?",
+      "respuesta": "En la vista del mes una revisión cuenta en el mes en que vencía y solo suma si se hizo a tiempo. Las hechas tarde sí suman en el acumulado del año y aparecen en la columna **Tarde** de la tabla mes a mes."
+    },
+    {
+      "pregunta": "Aparece «Reportes no entregó este cumplimiento.». ¿Qué significa?",
+      "respuesta": "Las tarjetas de cumplimiento no se pudieron calcular en ese momento, pero el resto de la pantalla sí está al día. Da clic en **Actualizar** más tarde; si sigue igual, avísale al administrador del panel."
+    }
+  ],
   "consejos": [
     "En la vista del mes, una revisión cuenta en el mes en que vencía y solo suma si se hizo a tiempo; las hechas tarde suman en el acumulado.",
     "Los contratos entregados este año no cuentan en el cumplimiento de preventivas.",

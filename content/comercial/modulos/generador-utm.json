@@ -32,7 +32,7 @@
       "titulo": "Cómo crear un enlace de campaña",
       "pasos": [
         "Entra por el menú Herramientas › Generador UTM.",
-        "Pega en **URL de destino** la dirección completa de la página (debe empezar por https://).",
+        "Pega en **URL de destino** la dirección completa de la página (si no escribes https://, el generador lo agrega).",
         "Elige el **Medio** por donde vas a compartir el enlace.",
         "Escribe la **Campaña** o toca una de las campañas de la derecha.",
         "Si quieres, completa **Contenido** y **Término**.",
@@ -71,6 +71,24 @@
         "Aparece «Cambiaste los datos: vuelve a generar el enlace.» y el enlace anterior se borra.",
         "Pulsa otra vez **Generar y copiar**."
       ]
+    }
+  ],
+  "preguntas": [
+    {
+      "pregunta": "¿Tengo que escribir https:// al inicio de la URL?",
+      "respuesta": "No es obligatorio: si la dirección no lo trae, el generador le agrega https://. Lo que sí revisa es que sea una página web válida y sin espacios; si no, verás «La URL de destino no es válida: debe ser una página web (https://…).» o «La URL de destino no puede tener espacios.»."
+    },
+    {
+      "pregunta": "¿Por qué mi campaña quedó escrita distinto a como la puse?",
+      "respuesta": "El generador pasa el texto a minúsculas, quita las tildes y cambia los espacios y símbolos por guion bajo, para que la misma campaña no quede partida en variantes. Debajo del campo, «En el enlace: …» muestra cómo quedará. Las campañas que eliges de **Registradas en el tracker** se envían tal cual."
+    },
+    {
+      "pregunta": "Sale que el nombre de campaña «lo usa el tracker para las visitas sin campaña», ¿qué hago?",
+      "respuesta": "Hay nombres reservados, como «general», que la analítica usa para las visitas que llegan sin campaña. Escribe otro nombre de campaña o elige uno del catálogo."
+    },
+    {
+      "pregunta": "Sale «Enlace generado. Cópialo desde el campo.», ¿por qué no se copió?",
+      "respuesta": "El navegador no dejó copiar automáticamente. El enlace sí se generó: selecciónalo en el recuadro **Enlace generado** y cópialo a mano, o pulsa **Copiar**."
     }
   ],
   "consejos": [

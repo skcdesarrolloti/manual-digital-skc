@@ -108,6 +108,28 @@
       "nota": "La pantalla también se pone al día con el Club PPH cada vez que la abres y muestra una nota con lo que trajo."
     }
   ],
+  "preguntas": [
+    {
+      "pregunta": "¿Por qué no veo los botones Agregar producto, Nueva entrega ni Sincronizar PPH?",
+      "respuesta": "Solo aparecen con el permiso «Material POP: crear y editar productos, ajustar existencias y registrar entregas». Sin él puedes consultar existencias, entregas y movimientos, pero no hacer cambios."
+    },
+    {
+      "pregunta": "El botón Nueva entrega está gris y no se puede pulsar. ¿Por qué?",
+      "respuesta": "No hay ningún producto activo con unidades disponibles (al pasar el mouse dice «No hay productos con existencias»). Registra una entrada con **Ajustar** o reactiva un producto y el botón se habilita."
+    },
+    {
+      "pregunta": "En la tarjeta de un producto no salen Editar ni Ajustar. ¿Qué pasa?",
+      "respuesta": "El producto está archivado: un producto archivado no se edita ni se ajusta. Quien tenga el permiso «Material POP: anular entregas y archivar o reactivar productos» debe pulsar **Reactivar** primero. Si el producto está activo y aun así no ves los botones, te falta el permiso de gestionar."
+    },
+    {
+      "pregunta": "Registré mal una entrega. ¿Cómo la corrijo?",
+      "respuesta": "Las entregas no se editan. Anúlala con **Anular** (los productos vuelven a las existencias y queda el motivo) y registra una nueva con los datos correctos. Las entregas que vienen del Club PPH no se anulan aquí: verás «Las entregas importadas de recompensas PPH no se anulan desde aquí.»."
+    },
+    {
+      "pregunta": "Al registrar la entrega sale «La fecha de la entrega no puede ser futura.». ¿Qué hago?",
+      "respuesta": "En **Fecha y hora** pon el momento real en que se entregó el material, que no puede ser posterior a la hora actual. Luego pulsa de nuevo **Registrar y descontar**."
+    }
+  ],
   "consejos": [
     "Pon un **Stock mínimo** a los productos importantes: así aparecen como «Stock bajo» y llega la alerta a tiempo.",
     "Adjunta siempre foto de la entrega: es la evidencia de que el material se entregó.",

@@ -93,6 +93,20 @@
       ]
     }
   ],
+  "preguntas": [
+    {
+      "pregunta": "¿Por qué no me aparecen Mis políticas, Mis funciones o Mis actividades?",
+      "respuesta": "Dependen de los permisos de tu cargo: **Mis políticas** y **Mis funciones** salen si tu cargo ve el Gestor organizacional, **Mis actividades** si ve Vencimientos y **Mis presupuestos** si ve Mis presupuestos y ejecuciones. **Mis Casos Asignados** y **Cerrar sesión** aparecen siempre."
+    },
+    {
+      "pregunta": "Ya había confirmado una política y otra vez me aparece por confirmar. ¿Por qué?",
+      "respuesta": "Porque la política cambió de versión. Cada versión nueva se debe leer y confirmar de nuevo con **Leí y entiendo**; la confirmación queda registrada a tu nombre."
+    },
+    {
+      "pregunta": "¿Qué son las Tareas del cargo sin responsable en Mis actividades?",
+      "respuesta": "Son tareas con vencimiento que no están asignadas a ninguna persona y que atiende quien tenga tu cargo. No aparecen en tu lista principal porque no son tuyas, pero cualquiera del cargo puede tomarlas."
+    }
+  ],
   "consejos": [
     "**Mis políticas**, **Mis funciones** y **Mis actividades** se abren encima de la pantalla donde estás: al cerrarlas sigues en el mismo lugar.",
     "Revisa **Mis actividades** al empezar y al terminar el día; es la forma más rápida de saber qué tienes atrasado.",

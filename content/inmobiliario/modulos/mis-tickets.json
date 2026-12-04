@@ -87,6 +87,20 @@
       ]
     }
   ],
+  "preguntas": [
+    {
+      "pregunta": "Me asignaron un caso y no me aparece en Mis Casos.",
+      "respuesta": "Mira primero en las otras categorías y en las pestañas **Postergados** y **Cerrados**: cada vez que cambias de categoría la lista vuelve a **Abiertos**. Ten en cuenta que los casos del departamento Servicio al cliente no se muestran en esta vista aunque estén a tu nombre. Si aun así no aparece, búscalo por número en **Casos Abiertos** y revisa en el caso quién es el **Responsable Asignado**."
+    },
+    {
+      "pregunta": "¿Por qué no veo la categoría Mantenimiento (u otra)?",
+      "respuesta": "Aquí solo aparecen las categorías en las que tienes casos asignados. Si no tienes ninguno de ese tema, la pestaña queda oculta. No es un error."
+    },
+    {
+      "pregunta": "Al dar Activar caso me sale un error. ¿Qué significa?",
+      "respuesta": "**No tienes permiso para activar casos.** quiere decir que tu cargo no tiene esa acción; pídesela a quien administra los permisos. **El mensaje es obligatorio.** aparece si dejaste vacío el motivo. Si el caso tiene un acta pendiente de firma, el sistema tampoco deja cambiar su proceso hasta que se firme o se anule."
+    }
+  ],
   "consejos": [
     "Si una categoría no aparece, es porque no tienes casos asignados en ella; no es un error.",
     "Revisa Mis Casos al empezar y al terminar el día: es la forma más rápida de saber qué depende de ti.",

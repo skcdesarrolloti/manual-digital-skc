@@ -126,6 +126,28 @@
       ]
     }
   ],
+  "preguntas": [
+    {
+      "pregunta": "¿Por qué no veo el botón Nuevo envío ni los botones de acción del envío?",
+      "respuesta": "Necesitas el permiso «Envíos masivos: crear, enviar, pausar, reanudar, reintentar y cancelar». Sin él solo puedes consultar los indicadores y los informes. Pídeselo a un administrador."
+    },
+    {
+      "pregunta": "Programé el envío y todavía no sale. ¿Qué pasa?",
+      "respuesta": "Los mensajes salen por lotes y solo de lunes a sábado, de 7:00 a 19:00 (hora de Colombia). Si lo programaste de noche o un domingo, empieza en el siguiente horario hábil. Abre **Ver envío** y revisa **Próximo lote** y **En cola**; si está **En pausa**, pulsa **Reanudar**."
+    },
+    {
+      "pregunta": "¿A dónde llega la prueba de Enviarme una prueba?",
+      "respuesta": "Al correo registrado en tu ficha de funcionario, con «[Prueba]» al inicio del asunto y los datos del primer destinatario. Llega en unos minutos. Si tu ficha no tiene un correo válido verás «Tu funcionario no tiene un correo válido para recibir la prueba». Solo existe para correo; en SMS y WhatsApp revisa «Así lo recibe…»."
+    },
+    {
+      "pregunta": "¿Por qué no me aparece Reintentar fallidos, Pausar o Eliminar?",
+      "respuesta": "Cada botón sale solo cuando aplica: **Pausar** y **Cancelar lo pendiente**, si hay mensajes en cola; **Reintentar fallidos**, si hay fallidos y el envío no está cancelado; **Eliminar**, si tienes el permiso de eliminar envíos y ya no quedan mensajes en cola. Para eliminar uno que aún tiene mensajes por salir, primero usa **Cancelar lo pendiente**."
+    },
+    {
+      "pregunta": "Si edito la plantilla de correo después de programar, ¿cambian los mensajes que faltan?",
+      "respuesta": "No. Los mensajes se arman al programar el envío, así que los que están en cola salen como estaban. Si necesitas el cambio, cancela lo pendiente y programa un envío nuevo en la misma campaña y por el mismo canal: quienes ya la recibieron se saltan y los cancelados vuelven a recibirla."
+    }
+  ],
   "consejos": [
     "Una campaña nueva creada aquí también queda disponible en el Generador UTM, así los enlaces y los envíos suman al mismo informe.",
     "Para un contacto puntual o un grupo pequeño usa Enviar notificaciones; Envíos masivos es para listas completas.",

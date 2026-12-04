@@ -117,6 +117,28 @@
       "nota": "Si tu cargo no tiene permiso para la sección de una tarjeta, verás la página «No tienes permiso para entrar a esta página»."
     }
   ],
+  "preguntas": [
+    {
+      "pregunta": "¿Por qué mis cifras no coinciden con las de un compañero?",
+      "respuesta": "Inicio tiene dos alcances que el administrador asigna por cargo: «Solo sus tareas e indicadores» o «Indicadores de todo el equipo». Si uno de los dos ve todo el equipo y el otro solo lo suyo, los números serán distintos. En la pantalla no hay un interruptor para cambiarlo."
+    },
+    {
+      "pregunta": "¿Por qué no me aparece el bloque de precaptaciones?",
+      "respuesta": "El bloque «Llamadas y oportunidades pendientes» solo se muestra si tu cargo tiene la pestaña Precaptación. Si la necesitas, pídesela a un administrador."
+    },
+    {
+      "pregunta": "¿Por qué no veo el botón Aviso de Pendientes?",
+      "respuesta": "Ese botón solo aparece cuando hay algo pendiente: tareas atrasadas, inmuebles por actualizar o avisos en fachada pendientes. Si todo está al día, no se muestra."
+    },
+    {
+      "pregunta": "Ya gestioné las tareas atrasadas y el número no baja. ¿Qué hago?",
+      "respuesta": "Las cifras se calculan al cargar la página: recarga la pestaña. Recuerda que una tarea deja de estar atrasada cuando le registras una gestión (respuesta, seguimiento, postergación o cierre); solo abrirla no cuenta."
+    },
+    {
+      "pregunta": "Di clic en una tarjeta y salió «No tienes permiso para entrar a esta página». ¿Por qué?",
+      "respuesta": "La tarjeta lleva a una sección que tu cargo no tiene habilitada (por ejemplo Actualizaciones o Avisos en fachada). Usa **Ir al inicio** para volver y, si necesitas esa sección, pide el permiso a un administrador."
+    }
+  ],
   "consejos": [
     "El círculo de cada tarjeta es la parte que va bien (al día, vigentes, óptimos): entre más lleno, mejor.",
     "Atiende primero lo **vencido** y después lo que está **en alerta**: lo que está en alerta todavía se puede resolver a tiempo.",

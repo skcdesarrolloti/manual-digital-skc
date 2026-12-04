@@ -28,7 +28,7 @@
     },
     {
       "titulo": "Categorías del calendario",
-      "texto": "Lista de categorías de los eventos del calendario. Cada una tiene **Nombre**, color, **Descripción (opcional)**, **Panel** (**Inmobiliario**, **Comercial** o **Ambos**, según dónde se usa) y **Notificar a** (funcionarios que reciben aviso). Tiene **Buscar categoría**, **Agregar categoría** y **Guardar categorías**. El nombre, el color y la descripción son compartidos con el panel comercial."
+      "texto": "Lista de categorías de los eventos del calendario. Cada una tiene **Nombre**, color, **Descripción (opcional)**, **Panel** (**Inmobiliario**, **Comercial** o **Ambos**, según dónde se usa) y **Notificar a** (funcionarios que reciben aviso), además de cuántos eventos tiene. Tiene **Buscar categoría**, **Agregar categoría** y **Guardar categorías**. Las categorías son las mismas del panel comercial: lo que cambies aquí (nombre, color, descripción y panel) también se ve allá. Cada panel ofrece al crear eventos solo sus categorías y las de **Ambos**."
     },
     {
       "titulo": "Notificaciones Internas",
@@ -140,7 +140,7 @@
         "Da clic en **Configuración** y luego en **Categorías del calendario**.",
         "Da clic en **Agregar categoría** o busca una existente con **Buscar categoría**.",
         "Escribe el **Nombre**, elige el color y, si quieres, una descripción.",
-        "En **Panel** elige dónde se usa: **Inmobiliario**, **Comercial** o **Ambos**.",
+        "En **Panel** elige dónde se usa: **Inmobiliario** (solo aquí), **Comercial** (solo en el panel comercial) o **Ambos**. Una categoría nueva viene en **Inmobiliario**.",
         "En **Notificar a** busca y marca los funcionarios que deben recibir aviso de los eventos de esa categoría.",
         "Da clic en **Guardar categorías** y recarga el calendario para ver los cambios."
       ],
@@ -230,6 +230,32 @@
         "Para la guía de actas y enlaces, entra por **Configuración › Tipos de Actas** y usa el botón de copiar junto a cada enlace."
       ],
       "nota": "En **Tipos de Actas**, la pestaña **Generar enlace** crea un enlace con ingreso automático para un funcionario; solo pueden usarla quienes administran los permisos."
+    }
+  ],
+  "preguntas": [
+    {
+      "pregunta": "¿Por qué no veo algunas opciones del menú Configuración?",
+      "respuesta": "Cada opción depende del permiso de tu cargo. **Popups y avisos** solo aparece para los cargos que administran los permisos del panel. **Categorías del calendario** necesita su propio permiso (por defecto lo tienen solo los cargos administradores), y lo mismo pasa con **Créditos a propietarios**, **Casos jurídicos**, **Calculadora de aseo**, **Configuración hoja de cierre** y **Honorarios de cotización**. Si necesitas alguna, pídela a quien administra los permisos."
+    },
+    {
+      "pregunta": "Cambié los permisos de un cargo, pero la persona sigue viendo lo mismo. ¿Qué pasó?",
+      "respuesta": "Los cambios se aplican al dar **Guardar permisos**, pero la persona los ve cuando recarga el panel. Pídele que recargue la página. Recuerda que el cambio aplica a todas las personas que tienen ese cargo."
+    },
+    {
+      "pregunta": "Después de una actualización del panel, un cargo dejó de ver un botón o un popup. ¿Es un error?",
+      "respuesta": "Puede ser normal. Las acciones nuevas que se consideran sensibles solo las conservan los cargos administradores, los popups nuevos nacen apagados y un tipo de vencimiento nuevo nace apagado para los cargos que ya se habían guardado. Abre **Permisos del Panel**, elige el cargo y marca a mano lo que necesite."
+    },
+    {
+      "pregunta": "¿Qué pasa si marco una categoría del calendario como Comercial?",
+      "respuesta": "Deja de ofrecerse al crear eventos en este panel y solo se usa en el panel comercial. Si alguien intenta usarla aquí verá «Esa categoría es del panel comercial: elige una de inmobiliario o de ambos.». Como las categorías son compartidas, el cambio también se ve en el panel comercial. Debe quedar al menos una categoría de Inmobiliario o de Ambos; si no, al guardar verás «Deja al menos una categoría de Inmobiliario o de Ambos.»."
+    },
+    {
+      "pregunta": "¿Por qué no puedo eliminar una categoría del calendario?",
+      "respuesta": "Una categoría que ya tiene eventos no se puede eliminar: por eso no le aparece la papelera y, si se intenta, sale «La categoría \"…\" tiene eventos y no se puede eliminar.». Si ya no la quieres usar aquí, cámbiale el **Panel** a **Comercial** o cámbiale el nombre. Ten en cuenta que eliminar una categoría también la quita del panel comercial."
+    },
+    {
+      "pregunta": "Un funcionario dice que no le llega la copia de los correos de una acción. ¿Qué reviso?",
+      "respuesta": "Abre **Notificaciones Internas**, filtra por ese **Funcionario** y revisa si está seleccionado en la acción. Las copias salen solo a quienes están elegidos en cada acción: quien hace la acción no se agrega solo y una acción sin funcionarios no envía copias. Estas copias son solo del correo; WhatsApp y calendario tienen sus propios destinatarios."
     }
   ],
   "consejos": [

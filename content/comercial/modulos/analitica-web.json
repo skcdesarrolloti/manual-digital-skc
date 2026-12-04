@@ -69,6 +69,28 @@
       ]
     }
   ],
+  "preguntas": [
+    {
+      "pregunta": "¿Por qué los indicadores se ven atenuados y arriba dice «Actualizando datos…»?",
+      "respuesta": "El sistema todavía está procesando visitas de ese rango, así que las cifras pueden estar incompletas. Espera un momento y pulsa **Volver a cargar**. La línea «Datos procesados hasta el…» te dice hasta dónde están al día."
+    },
+    {
+      "pregunta": "Elegí más de un año y la pantalla muestra menos fechas. ¿Por qué?",
+      "respuesta": "El rango máximo es de 12 meses. Si eliges más, la pantalla lo recorta y te avisa con «El rango máximo es de 12 meses: se muestran desde el…»."
+    },
+    {
+      "pregunta": "En Registros las visitas empiezan en una fecha posterior a la que elegí. ¿Es un error?",
+      "respuesta": "No. El detalle visita por visita abarca como máximo 90 días; si tu rango es más largo verás «Los registros abarcan como máximo 90 días: se muestran desde el…». Los indicadores y las tablas sí usan el rango completo."
+    },
+    {
+      "pregunta": "¿Por qué no veo las columnas IP y Navegador en Registros?",
+      "respuesta": "Solo salen a quien tiene el permiso «Promoción: ver IP y navegador en logs y actividad de portales». Sin él, la sección lo indica y muestra las demás columnas."
+    },
+    {
+      "pregunta": "Compartí un enlace y mi campaña no aparece en el filtro Campaña. ¿Qué pasó?",
+      "respuesta": "Las visitas solo se asignan a una campaña cuando el enlace lleva sus datos de campaña. Crea los enlaces con el **Generador UTM**; los que se comparten sin esos datos cuentan como visitas normales del sitio."
+    }
+  ],
   "consejos": [
     "Si los indicadores se ven atenuados, espera un momento y pulsa **Volver a cargar**: el sistema aún está procesando visitas.",
     "Compara siempre rangos del mismo tamaño (por ejemplo, 30 días contra 30 días).",

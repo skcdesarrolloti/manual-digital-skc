@@ -124,6 +124,32 @@
       ]
     }
   ],
+  "preguntas": [
+    {
+      "pregunta": "¿Por qué no aparece la cotización cuando voy a crear la orden?",
+      "respuesta": "Solo se listan cotizaciones **Aprobadas** que todavía tienen saldo en alguna categoría. Si la cotización está sin enviar o esperando respuesta, primero debe aprobarse; si ya no tiene saldo, verás el aviso **Saldo agotado** en su tarjeta."
+    },
+    {
+      "pregunta": "¿Qué significa «El valor supera el saldo disponible para…»?",
+      "respuesta": "El valor de la orden es mayor que lo que queda en la categoría elegida (mano de obra, materiales, maquinarias u otros costos). Baja el valor o elige otra categoría con saldo. Puedes consultar los saldos con **Ver saldos** en la tarjeta de la cotización."
+    },
+    {
+      "pregunta": "Desaprobé una orden, ¿por qué no volvió el saldo?",
+      "respuesta": "Las órdenes desaprobadas siguen contando como comprometidas. Para liberar ese valor tienes dos caminos: editar la orden (vuelve a **Esperando respuesta** con el valor nuevo) o eliminarla, si tu cargo tiene ese permiso; al eliminarla su valor vuelve al saldo de la cotización."
+    },
+    {
+      "pregunta": "Me sale «La orden fue modificada» o «La orden cambió mientras la editabas», ¿qué hago?",
+      "respuesta": "Alguien editó o respondió la orden mientras la tenías abierta. El sistema no deja guardar para que no apruebes datos viejos. Cierra la ventana, actualiza la lista, vuelve a abrir la orden y revisa los datos antes de responder."
+    },
+    {
+      "pregunta": "¿A quién le llegan los avisos de las órdenes?",
+      "respuesta": "Al crear o editar una orden, el aviso con el enlace para responderla les llega a los funcionarios elegidos en Notificaciones internas › Orden de mantenimiento creada. Al aprobarla o desaprobarla, llega un correo al creador de la orden y a los funcionarios elegidos en Notificaciones internas › Respuesta de orden de mantenimiento."
+    },
+    {
+      "pregunta": "¿Puedo crear órdenes después de que firmaron el acta?",
+      "respuesta": "Sí. El acta no bloquea las órdenes: mientras la cotización esté aprobada y tenga saldo en alguna categoría, puedes seguir añadiendo órdenes."
+    }
+  ],
   "consejos": [
     "Revisa a diario la pestaña **Órdenes por responder**: mientras una orden no se apruebe, no se debe pagar al proveedor.",
     "Si una cotización no aparece al crear la orden, es porque no está aprobada o ya no tiene saldo en ninguna categoría.",

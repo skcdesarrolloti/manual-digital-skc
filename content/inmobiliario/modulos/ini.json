@@ -72,6 +72,24 @@
       ]
     }
   ],
+  "preguntas": [
+    {
+      "pregunta": "¿Por qué no veo la tarjeta Mi agenda ni los contadores del día?",
+      "respuesta": "Solo aparecen si tu cargo tiene la opción **Mi calendario** en los permisos. Si la tienes y ves «Tu usuario no tiene un funcionario asociado; no hay agenda para mostrar.», pide al administrador que asocie tu usuario a un funcionario."
+    },
+    {
+      "pregunta": "Acabo de cerrar un caso y la tarjeta Estado general no cambió. ¿Está mal?",
+      "respuesta": "No. Esos números no son en tiempo real: se recalculan cada cierto tiempo. Mira la hora de **Actualizado** en la esquina de la tarjeta. Para ver el dato al momento entra a **Métricas › Casos** y da clic en **Actualizar**."
+    },
+    {
+      "pregunta": "¿Cómo hago para que no me salgan tantos popups al entrar?",
+      "respuesta": "La frecuencia de los popups la define la configuración de tu cargo en **Configuración › Popups y avisos** (cada 1, 2 o 4 horas, solo al entrar a Inicio o una vez al día, y si solo salen en horario laboral). Si tu cargo lo permite, el popup trae el botón **No mostrar más hoy**, que se recuerda solo en ese navegador. Para cambiar la frecuencia habla con quien administra los permisos."
+    },
+    {
+      "pregunta": "¿Por qué en Accesos rápidos no aparece un módulo que usa mi compañero?",
+      "respuesta": "Accesos rápidos muestra solo los módulos que tu cargo tiene habilitados en **Permisos por cargo**. Si tu compañero tiene otro cargo, puede ver opciones distintas. Pide el acceso a quien administra los permisos si lo necesitas."
+    }
+  ],
   "consejos": [
     "Empieza cada jornada por Inicio: en un vistazo ves lo de hoy y lo que dejaste sin cerrar.",
     "Los colores de los contadores te orientan: rojo es urgente, amarillo es para revisar y verde significa que estás al día.",

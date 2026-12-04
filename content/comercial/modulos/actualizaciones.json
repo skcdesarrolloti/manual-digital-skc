@@ -89,6 +89,24 @@
       "nota": "El inmueble sale del sitio web, los portales lo retiran en su próxima sincronización y desaparece de este control, que solo muestra inmuebles públicos."
     }
   ],
+  "preguntas": [
+    {
+      "pregunta": "¿Por qué no veo los botones Actualizar o Despublicar en la tabla?",
+      "respuesta": "Cada uno tiene su permiso: **Actualizar** necesita «Inmuebles: actualizar un inmueble público (avisa al propietario)» y **Despublicar** necesita «Inmuebles: despublicar un inmueble público (arrendado, vendido, desistido, ocupado o vetado) con su motivo y evidencia». Sin ellos solo verás **Ficha**. Pídelos a un administrador en Configuración › Permisos del panel."
+    },
+    {
+      "pregunta": "Al cotizar me sale «El inmueble … tiene la actualización vencida: actualízalo antes de cotizarlo.», ¿qué hago?",
+      "respuesta": "Búscalo aquí con el filtro **Código**, da clic en **Actualizar**, confirma con el propietario que sigue disponible y guarda la actualización. Al guardarla el inmueble vuelve a estar al día y ya lo puedes cotizar."
+    },
+    {
+      "pregunta": "No encuentro un inmueble mío en Inmuebles por vencer, ¿por qué?",
+      "respuesta": "Esa entrada abre con el estado **Pendientes** (solo vencidos y en alerta) y solo muestra inmuebles en estado Público. Si el inmueble está al día, cambia **Estado** a Todos y da clic en **Filtrar**; si está en borrador, arrendado u otro estado, no sale en este control."
+    },
+    {
+      "pregunta": "¿Por qué no puedo elegir un funcionario en los filtros?",
+      "respuesta": "El filtro **Funcionario** y la columna del mismo nombre solo aparecen si tu cargo ve las actualizaciones con el alcance «Inmuebles de todo el equipo». Con «Solo sus inmuebles» ves únicamente los tuyos. Desde Mi portafolio siempre ves solo lo tuyo."
+    }
+  ],
   "consejos": [
     "Revisa este control al comenzar la semana y atiende primero lo vencido y después lo que está en alerta.",
     "No esperes al último día: cuando el inmueble entra en alerta ya puedes actualizarlo.",

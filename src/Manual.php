@@ -132,7 +132,7 @@ final class Manual
             }
             $m['slug'] = $slug;
             $m['app'] = $app;
-            foreach (['pantalla', 'tareas', 'consejos', 'avisos', 'relacionados'] as $k) {
+            foreach (['pantalla', 'tareas', 'preguntas', 'consejos', 'avisos', 'relacionados'] as $k) {
                 $m[$k] = is_array($m[$k] ?? null) ? $m[$k] : [];
             }
             $m['imagenes'] = $this->images($app, $slug);
@@ -290,7 +290,13 @@ final class Manual
                 foreach ($m['tareas'] as $t) {
                     $parts[] = ($t['titulo'] ?? '') . ' ' . implode(' ', (array) ($t['pasos'] ?? []));
                 }
+                foreach ($m['preguntas'] as $q) {
+                    $parts[] = ($q['pregunta'] ?? '') . ' ' . ($q['respuesta'] ?? '');
+                }
                 $tasks = array_map(fn ($t) => (string) ($t['titulo'] ?? ''), $m['tareas']);
+                foreach ($m['preguntas'] as $q) {
+                    $tasks[] = (string) ($q['pregunta'] ?? '');
+                }
                 $index[] = [
                     'app' => $app,
                     'appNombre' => $appName,

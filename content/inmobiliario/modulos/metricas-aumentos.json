@@ -50,6 +50,20 @@
       ]
     }
   ],
+  "preguntas": [
+    {
+      "pregunta": "¿Por qué no aparece el aumento de un contrato?",
+      "respuesta": "La información sale de las cartas de aumento. Si la carta no se generó en **Cartas de aumento**, el aumento no aparece. Revisa también el periodo: se lista por la fecha de la carta, así que quita el **Mes** o elige otro año si no lo encuentras."
+    },
+    {
+      "pregunta": "¿Por qué el valor anterior dice «calculado» o Sin dato?",
+      "respuesta": "Las cartas antiguas no guardaban el valor anterior. El sistema lo toma de la carta previa o lo calcula con el porcentaje del aumento, y lo marca como «calculado». Si no hay cómo saberlo, dice **Sin dato**. Confírmalo antes de usarlo para facturar."
+    },
+    {
+      "pregunta": "¿El canon del contrato cambia solo con la carta?",
+      "respuesta": "No. La carta de aumento no cambia el canon guardado en el contrato; por eso esta vista toma los valores de la carta. Para facturar, usa el **Valor nuevo** y la fecha de **Rige desde**."
+    }
+  ],
   "consejos": [
     "La información sale de las cartas de aumento: si un aumento no aparece, revisa que la carta esté generada en **Cartas de aumento**.",
     "Usa **Canon adicional al mes** y **Administración adicional al mes** para estimar el ingreso nuevo del periodo.",

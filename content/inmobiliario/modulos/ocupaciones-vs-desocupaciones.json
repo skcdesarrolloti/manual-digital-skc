@@ -55,6 +55,20 @@
       ]
     }
   ],
+  "preguntas": [
+    {
+      "pregunta": "¿Cómo leo el Índice de reposición?",
+      "respuesta": "Dice cuántas ocupaciones hubo por cada 100 desocupaciones. Por encima de 100 % entran más inmuebles de los que salen; por debajo, la cartera arrendada se reduce. Si en el periodo no hubo desocupaciones, la tarjeta muestra «Sin desocupaciones en el periodo»."
+    },
+    {
+      "pregunta": "¿Por qué el Inventario arrendado del año en curso no coincide con el de diciembre?",
+      "respuesta": "Para el año en curso el inventario se calcula a la fecha de hoy, no al 31 de diciembre. Para años pasados es el de su cierre y, si eliges un mes, el del último día de ese mes."
+    },
+    {
+      "pregunta": "Un mes tiene cifras raras. ¿Cómo veo el detalle?",
+      "respuesta": "Entra a **Ocupaciones** y a **Desocupaciones** con el mismo año y mes para ver contrato por contrato. Revisa también sus notas al pie: los contratos sin fechas no se cuentan."
+    }
+  ],
   "consejos": [
     "Filtra por **Destinación** para comparar vivienda y comercio por separado.",
     "Si un mes se ve raro, entra a **Ocupaciones** o **Desocupaciones** con el mismo periodo para ver contrato por contrato.",

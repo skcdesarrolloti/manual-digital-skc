@@ -88,7 +88,7 @@
       "titulo": "Cómo abrir la ficha del inmueble o la tarea del estudio",
       "pasos": [
         "En la columna **Inmueble**, da clic en el código (con el ícono de casa) para abrir la ficha interna del inmueble.",
-        "En la columna **Tarea**, da clic en el número para abrir la ventana de la tarea y seguir la gestión desde allí (editar el estudio, crear el mandato, etc.)."
+        "En la columna **Tarea**, da clic en el número para abrir la ventana de la tarea y seguir la gestión desde allí: editar el estudio con **Estudio de aseguradora** o, si ya está aprobado, seguir con el mandato, la hoja de cierre y la firma en **Cierre del negocio**."
       ]
     },
     {
@@ -100,6 +100,28 @@
         "Da clic en **Desistir negocio**. La tabla se recarga."
       ],
       "nota": "El botón solo aparece si el estudio está aprobado, tiene caso de entrega y el inmueble aún no se ha entregado."
+    }
+  ],
+  "preguntas": [
+    {
+      "pregunta": "¿Cómo creo un estudio nuevo desde aquí?",
+      "respuesta": "No se puede: los estudios se crean desde la ventana de la tarea del cliente, con el botón **Estudio de aseguradora** (sale en tareas de Arriendo o Arriendo o venta que ya tienen una cotización). Abre la tarea dando clic en su número en la columna **Tarea**, o desde Mis tareas."
+    },
+    {
+      "pregunta": "¿Por qué no veo el botón Responder en un estudio?",
+      "respuesta": "**Responder** solo sale en estudios en “Esperando respuesta” o “Aplazado”, que tengan tarea asociada y si tu cargo puede abrir tareas. Un estudio ya aprobado, rechazado o desistido no se vuelve a responder: el sistema diría “El estudio #… ya fue respondido (…)”."
+    },
+    {
+      "pregunta": "Aprobé un estudio. ¿Dónde se hace el contrato de mandato?",
+      "respuesta": "En la tarea del estudio: da clic en su número en la columna **Tarea** y, en Gestión operativa, en **Cierre del negocio**. Ese botón se habilita con el estudio aprobado y te guía por el mandato, la revisión del propietario (opcional), la hoja de cierre y la firma."
+    },
+    {
+      "pregunta": "¿Por qué un estudio aprobado aparece como Negocio desistido?",
+      "respuesta": "Porque su contrato se desistió, ya sea con **Desistir negocio** (aquí o en la tarea) o desde el panel inmobiliario. El estado cambia solo. En la tarea, el botón **Cierre del negocio** vuelve a quedar apagado (si aún no había mandato) y **Cotizar inmuebles** vuelve a salir para buscarle otras opciones al cliente."
+    },
+    {
+      "pregunta": "Solo veo Mis estudios y no Registros › Estudios. ¿Por qué?",
+      "respuesta": "Tu cargo tiene la vista “Estudios de aseguradora” con el alcance “Solo sus estudios”: ves los que tú registraste. Para ver los de todo el equipo, un administrador debe darle a tu cargo el alcance “Estudios de todo el equipo”."
     }
   ],
   "consejos": [

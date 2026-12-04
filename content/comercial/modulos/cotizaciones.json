@@ -87,6 +87,28 @@
       ]
     }
   ],
+  "preguntas": [
+    {
+      "pregunta": "¿Por qué no hay un botón para crear cotizaciones en este listado?",
+      "respuesta": "Porque las cotizaciones se crean siempre desde la ventana de la tarea del cliente, con **Cotizar inmuebles**. Así quedan ligadas a la tarea, la tarea pasa sola a **Mostrando** y el mensaje queda en su historial."
+    },
+    {
+      "pregunta": "En la tarea ya no aparece Cotizar inmuebles. ¿Qué pasó?",
+      "respuesta": "La tarea ya tiene el estudio de aseguradora aprobado (o su contrato de mandato), así que el negocio sigue en **Cierre del negocio** y ya no se cotiza. Si el negocio del estudio se desiste y la tarea no tiene mandato, el botón vuelve a salir. También puede faltarle a tu cargo el permiso “Crear y enviar cotizaciones de inmuebles desde una tarea”, o la tarea no ser de Arriendo, Venta o Arriendo o venta."
+    },
+    {
+      "pregunta": "¿Por qué el número de la tarea no se puede abrir?",
+      "respuesta": "Porque tu cargo no tiene permiso para abrir tareas: el número se muestra como texto y no como enlace. Pídeselo a un administrador si lo necesitas."
+    },
+    {
+      "pregunta": "El cliente perdió el enlace de la cotización. ¿Cómo se lo vuelvo a mandar?",
+      "respuesta": "Da clic en **Ver** en la fila de la cotización y luego en **Copiar enlace**. Pégalo en tu chat o correo con el cliente. Es el mismo enlace que recibió y no necesita iniciar sesión. Desde este listado no se le envía nada automáticamente."
+    },
+    {
+      "pregunta": "Sale “No tienes permiso para ver esta cotización.” ¿Por qué?",
+      "respuesta": "La cotización la envió otra persona y tu cargo solo ve las suyas (alcance “Solo sus cotizaciones”). Para ver las del equipo, un administrador debe darle a tu cargo el alcance “Cotizaciones de todo el equipo”."
+    }
+  ],
   "consejos": [
     "Usa el contador **este mes** para saber cuántas cotizaciones llevas en el mes.",
     "Para saber si un inmueble ya se le cotizó a alguien, escribe su código en **Buscar**.",

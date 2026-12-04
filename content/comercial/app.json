@@ -6,7 +6,7 @@
     {"titulo": "Primeros pasos", "icono": "flag", "modulos": ["primeros-pasos", "guias", "campana-avisos"]},
     {"titulo": "Inicio", "icono": "home", "modulos": ["inicio", "avisos-emergentes"]},
     {"titulo": "Calendario", "icono": "calendar_month", "modulos": ["calendario-mine", "calendario-team", "calendario-due"]},
-    {"titulo": "Tareas", "icono": "task_alt", "modulos": ["mis-tickets", "abiertos", "postergados", "cerrados", "detalle-tarea"]},
+    {"titulo": "Tareas", "icono": "task_alt", "modulos": ["mis-tickets", "abiertos", "postergados", "cerrados", "todas", "detalle-tarea"]},
     {"titulo": "Actividades comerciales", "icono": "work", "modulos": ["llamadas", "precaptacion-registrar", "precaptacion-mias", "precaptacion-listado", "cotizaciones", "cotizar-inmuebles", "estudios", "estudio-aseguradora", "mandatos", "mandato", "cierres", "hoja-cierre", "club-pph", "club-pph-registrar", "club-pph-aliados"]},
     {"titulo": "Inmuebles", "icono": "domain", "modulos": ["inmuebles", "ficha-inmueble", "ingresar-inmueble", "actualizaciones", "avisos", "anadir-aviso"]},
     {"titulo": "Promoción", "icono": "campaign", "modulos": ["analitica-web", "actividad-portales", "material-pop", "redes-sociales", "banco-piezas", "fichas-funcionarios", "videos-inmuebles", "banner-revista"]},

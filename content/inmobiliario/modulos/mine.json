@@ -154,6 +154,32 @@
       "nota": "Las citas de un caso se agendan desde el propio caso, no desde este formulario. Al agendarla, el caso queda en proceso, su estado administrativo pasa a «Por inspeccionar», se deja registro en el historial del caso y se avisa al solicitante. Un caso cerrado no recibe citas."
     }
   ],
+  "preguntas": [
+    {
+      "pregunta": "¿Cómo borro un evento que creé por error?",
+      "respuesta": "Los eventos no se eliminan desde el calendario. Si la fecha está mal, usa **Trasladar evento**; si los datos están mal, usa **Editar**; y si ya no aplica, márcalo con **Marcar realizado** y explica en la **Observación de cierre** que se creó por error. Los recordatorios sí se pueden anular con **Cancelar** mientras estén pendientes."
+    },
+    {
+      "pregunta": "¿Por qué no puedo agendar a las 7:00 a. m. o para ayer?",
+      "respuesta": "El calendario no deja agendar en el pasado y los eventos deben empezar y terminar el mismo día entre las 8:00 a. m. y las 9:00 p. m. Si lo intentas verás «No puedes agendar en una fecha u hora que ya pasó.» o «El evento debe ser el mismo día, entre las 8:00 a. m. y las 9:00 p. m.». Las mismas reglas aplican al trasladar."
+    },
+    {
+      "pregunta": "No me llegó el WhatsApp de mi recordatorio. ¿Qué pasó?",
+      "respuesta": "El aviso se envía al celular registrado en tu ficha de funcionario. Si al guardar te salió «El recordatorio se guardó, pero no se pudo programar el aviso…», el recordatorio quedó en el calendario pero sin aviso; lo más común es que tu ficha no tenga celular. Pide que lo actualicen y vuelve a guardar el recordatorio con **Editar**."
+    },
+    {
+      "pregunta": "¿Por qué no aparece una categoría al crear un evento?",
+      "respuesta": "Al crear solo se ofrecen las categorías marcadas para el panel **Inmobiliario** o **Ambos** en Configuración › Categorías del calendario. Las del panel comercial no se usan aquí («Esa categoría es del panel comercial: elige una de inmobiliario o de ambos.»). Si necesitas una categoría nueva, pídela a quien administra esa configuración."
+    },
+    {
+      "pregunta": "Intenté marcar un evento como realizado y me dice que complete el reporte comercial. ¿Qué hago?",
+      "respuesta": "Ese evento exige un reporte comercial, así que no se cierra en este panel: verás «Debes completar el reporte comercial antes de finalizar el evento. Ciérralo desde el panel comercial.». Ciérralo desde el panel comercial."
+    },
+    {
+      "pregunta": "¿Puedo ligar una cita a una tarea del panel comercial?",
+      "respuesta": "No. Cada panel agenda sobre lo suyo: si intentas ligar un evento a una tarea comercial verás «La tarea #… es del panel comercial: agéndala desde ese panel.». Tampoco se pueden agendar citas a un caso cerrado («El caso #… está cerrado; no se le pueden agendar citas.»)."
+    }
+  ],
   "consejos": [
     "Antes de guardar, mira siempre el panel **Disponibilidad en vivo** para no cruzar dos compromisos.",
     "Marca tus eventos como realizados el mismo día: así evitas el aviso de eventos vencidos al crear nuevos.",

@@ -86,6 +86,20 @@
       "nota": "Solo está disponible en la pestaña Mantenimiento y para los cargos con permiso de exportar."
     }
   ],
+  "preguntas": [
+    {
+      "pregunta": "Respondí un caso y desapareció de Casos Abiertos. ¿Qué pasó?",
+      "respuesta": "Si al responder cambiaste el estado administrativo a **En espera de respuesta** (también pasa al enviar la constancia de no acceso de una preventiva), el caso sigue abierto pero se muestra aquí, en Casos Postergados. Lo mismo ocurre al usar **Postergar caso**. Cuando el cliente responda o quieras retomarlo, da clic en **Activar caso**."
+    },
+    {
+      "pregunta": "¿La postergación vence sola o avisa en alguna fecha?",
+      "respuesta": "No. Postergar no pide fecha y el caso no vuelve solo a la gestión activa: se queda aquí hasta que alguien lo reactive con **Activar caso**. Por eso conviene revisar esta lista con frecuencia."
+    },
+    {
+      "pregunta": "¿Qué pasa con el caso al activarlo? ¿Se le avisa al cliente?",
+      "respuesta": "El caso vuelve a Casos Abiertos en estado **En proceso** con estado administrativo **Nuevo**, y el motivo queda en el historial como «Caso activado». Activar no envía correos ni WhatsApp; si el cliente debe enterarse, respóndele desde el caso."
+    }
+  ],
   "consejos": [
     "Revisa esta lista con frecuencia: un caso postergado no avisa por sí solo y puede quedarse olvidado.",
     "Escribe un motivo claro al activar; le sirve a quien lea el historial después.",

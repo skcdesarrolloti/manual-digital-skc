@@ -178,6 +178,13 @@ code { background: #eef1f7; padding: 0 .3em; border-radius: 4px; font-size: .9em
 .nota .material-symbols-outlined { color: #a87a00; }
 .expandir { text-align: right; font-size: .82rem; margin: .25rem 0 0; color: var(--suave); }
 .expandir button { background: none; border: 0; color: var(--acento); cursor: pointer; font: inherit; }
+.faq { border-bottom: 1px solid var(--linea); }
+.faq:last-child { border-bottom: 0; }
+.faq summary { list-style: none; cursor: pointer; padding: .8rem 0; font-weight: 600; color: var(--tinta); display: flex; gap: .75rem; align-items: center; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary .flecha { margin-left: auto; color: var(--suave); transition: transform .2s; }
+.faq[open] summary .flecha { transform: rotate(180deg); }
+.faq p { margin: 0 0 .9rem; }
 .bloque--consejos { border-left: 5px solid var(--amarillo-2); }
 .bloque--avisos { border-left: 5px solid var(--azul-2); }
 .bloque ul { margin: 0; padding-left: 1.25rem; }

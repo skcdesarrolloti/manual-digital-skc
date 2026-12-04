@@ -4,7 +4,7 @@
   "ruta": "Actividades comerciales › Registrar › Llamadas",
   "url": "?tab=llamadas",
   "resumen": "Aquí registras cada contacto que llega a la inmobiliaria (por llamada, WhatsApp, redes, Club PPH u otro medio) y decides si merece una tarea comercial. Cada llamada es una solicitud con su propio medio; si la misma persona vuelve por otra cosa o por otro medio, se registra una nueva solicitud y todo queda en el historial del contacto.",
-  "quien": "Lo usa quien tiene habilitada la vista Llamadas. Según tu cargo ves solo tus llamadas (las asignadas a ti y las que registraste) o las de todo el equipo. Registrar, editar y crear la tarea son permisos separados: si no ves el botón, pide a un administrador el permiso para «Registrar llamadas y nuevas solicitudes de un contacto», «Editar llamadas» o «Crear tarea desde una llamada».",
+  "quien": "Lo usa quien tiene habilitada la vista Llamadas. Según tu cargo ves solo tus llamadas (las asignadas a ti y las que registraste) o las de todo el equipo. Registrar, editar y crear la tarea son permisos separados: si no ves el botón, pide a un administrador el permiso para «Registrar llamadas y nuevas solicitudes de un contacto», «Editar llamadas (el medio no se puede cambiar)» o «Crear tarea desde una llamada».",
   "pantalla": [
     {
       "titulo": "Encabezado y botón Registrar llamada",
@@ -24,7 +24,7 @@
     },
     {
       "titulo": "Columna Tarea",
-      "texto": "Si la llamada ya tiene tarea, ves su número (clic para abrirla) y su estado. Si se marcó que no la merece, dice «No merece tarea». Si la merece y aún no la tiene, aparece el botón **Crear tarea** (o la etiqueta «Pendiente» si no tienes permiso para crearla)."
+      "texto": "Si la llamada ya tiene tarea, ves su número (clic para abrirla) y su estado. Si se marcó que no la merece, dice «No merece tarea». Si la merece y aún no la tiene, aparece el botón **Crear tarea**. Si en su lugar ves la etiqueta «Pendiente», es porque tu cargo no tiene los permisos «Crear tarea desde una llamada» y «Editar llamadas (el medio no se puede cambiar)», o porque la llamada no es tuya y no ves las de todo el equipo."
     },
     {
       "titulo": "Acciones de cada fila",
@@ -141,6 +141,32 @@
         "Recorre la lista y pulsa **Crear tarea** en cada una.",
         "Para volver a ver todo, da clic en el contador **Llamadas** o en **Limpiar**."
       ]
+    }
+  ],
+  "preguntas": [
+    {
+      "pregunta": "¿Por qué no veo el botón Registrar llamada?",
+      "respuesta": "Ese botón, y el ícono **Nueva solicitud de este contacto**, necesitan el permiso «Registrar llamadas y nuevas solicitudes de un contacto». Sin él solo puedes consultar el listado. Pídelo a un administrador en Configuración › Permisos del panel."
+    },
+    {
+      "pregunta": "En la columna Tarea me sale «Pendiente» y no el botón Crear tarea, ¿por qué?",
+      "respuesta": "Para crear la tarea desde la tabla tu cargo necesita los permisos «Crear tarea desde una llamada» y «Editar llamadas (el medio no se puede cambiar)», y la llamada debe ser tuya (asignada a ti o registrada por ti), salvo que veas las llamadas de todo el equipo. Si te falta algo, pídele al responsable de la llamada que cree la tarea."
+    },
+    {
+      "pregunta": "Me equivoqué de medio al registrar la llamada, ¿cómo lo corrijo?",
+      "respuesta": "El medio no se puede cambiar después de guardar, ni al editar: aparece con candado. Al editar solo se corrigen los datos personales del contacto. Si el medio, el motivo o el inmueble son otros, registra una **Nueva solicitud** del mismo contacto con los datos correctos. Solo las llamadas antiguas que no tenían medio permiten completarlo una vez."
+    },
+    {
+      "pregunta": "Marqué que la llamada no merecía tarea y ahora sí la necesita, ¿qué hago?",
+      "respuesta": "Abre la llamada con el lápiz, marca **Ahora sí merece tarea** y pulsa **Guardar cambios**: se abre el formulario para crear su tarea. La casilla solo aparece si la llamada no tiene tarea y tu cargo puede crear tareas desde llamadas. Úsala solo si es la misma solicitud; si el cliente pide otra cosa, registra una **Nueva solicitud**."
+    },
+    {
+      "pregunta": "Sale «Esta llamada ya tiene la tarea #…. Si la persona hace otra solicitud, registra una llamada nueva.», ¿por qué?",
+      "respuesta": "Cada llamada lleva una sola tarea y esa ya la tiene. Si el cliente pide algo distinto, usa **Nueva solicitud de este contacto** y crea la tarea desde esa nueva solicitud."
+    },
+    {
+      "pregunta": "Al usar Completar formulario sale «Dicta o escribe un poco más de lo que dijo el cliente, o pega una captura del chat.», ¿qué falta?",
+      "respuesta": "El Llenado inteligente necesita al menos unas 15 letras de texto o una captura del chat. Escribe o dicta más detalle de lo que contó el cliente, o pega una captura de WhatsApp, y pulsa de nuevo **Completar formulario**."
     }
   ],
   "consejos": [

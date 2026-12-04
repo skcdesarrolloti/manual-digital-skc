@@ -115,6 +115,28 @@
       ]
     }
   ],
+  "preguntas": [
+    {
+      "pregunta": "¿Por qué en un aliado dice “Solo consulta” en lugar de Editar?",
+      "respuesta": "Para modificar un aliado necesitas el permiso «Club PPH: editar aliados, activarlos o desactivarlos y agregarlos al fondo». Con el alcance “Solo sus aliados”, ese permiso solo aplica a los aliados que tienes a cargo; para editar los de otros consultores necesitas el alcance “Aliados de todo el equipo”."
+    },
+    {
+      "pregunta": "¿Por qué no puedo cambiar el consultor/a de un aliado?",
+      "respuesta": "La lista Consultor/a de la ventana Editar solo se puede cambiar si ves los aliados de todo el equipo. Además, la persona elegida debe estar activa; si no, verás “Elige un consultor/a activo.”."
+    },
+    {
+      "pregunta": "Agregué un aliado al fondo por error. ¿Cómo lo saco?",
+      "respuesta": "Desde este listado no se puede: no hay un botón para sacar a un aliado del fondo. Avisa a un administrador para que lo revise."
+    },
+    {
+      "pregunta": "¿Puedo corregir los puntos o la membresía de un aliado?",
+      "respuesta": "No desde esta pantalla: la ventana Editar no tiene esos campos. Los puntos se suman con los movimientos del club (por ejemplo, al referir a otro aliado) y los ves en la pestaña **Historial de puntos**. Cuántos puntos da cada motivo y los rangos de membresía los define un administrador en Configuración."
+    },
+    {
+      "pregunta": "¿Qué pasa si desactivo a un aliado?",
+      "respuesta": "Queda con la etiqueta **Inactivo**, aparece en la pestaña **Inactivos** y su tarjeta ya no sirve como referido al registrar aliados nuevos. No se borra nada y lo puedes volver a activar desde **Editar**."
+    }
+  ],
   "consejos": [
     "Revisa cada mes el filtro **Cumpleaños en**: felicitar a los aliados fortalece la relación.",
     "Usa la pestaña **Información incompleta** para saber a qué aliados les faltan datos.",

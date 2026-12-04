@@ -99,6 +99,24 @@
       ]
     }
   ],
+  "preguntas": [
+    {
+      "pregunta": "Al subir un archivo dice «Nombre no válido… Revisa la guía y el periodo seleccionado». ¿Qué está mal?",
+      "respuesta": "El nombre del archivo no sigue la **Guía para nombrar los archivos** o su mes y año no coinciden con el **Periodo auditado** que elegiste. Renombra el archivo exactamente como indica la guía, con el mismo periodo, y vuelve a subirlo."
+    },
+    {
+      "pregunta": "¿Por qué no puedo subir archivos, guardar observaciones ni corregir la Plataforma?",
+      "respuesta": "Son permisos aparte de la pestaña, en el grupo Actividades de cartera de Permisos por cargo: «Importar archivos de auditoría de canon y aseguradoras» para cargar, y «Registrar observaciones, solicitudes y mandatos de auditoría» para observaciones, solicitudes, mandatos y valores de Plataforma. Sin ellos verás mensajes como «Tu cargo no tiene permiso para importar archivos de auditoría»."
+    },
+    {
+      "pregunta": "¿Por qué casi todos los contratos salen en amarillo?",
+      "respuesta": "Normalmente falta alguna de las cuatro fuentes del periodo (SIMI y las tres aseguradoras). Revisa que el resumen diga «4 de 4 fuentes cargadas». El amarillo significa que falta un dato o una fuente: si a la fila le falta el número de solicitud o el mandato, complétalos con **Completar solicitud** y **Vincular mandato**."
+    },
+    {
+      "pregunta": "Corregí la Plataforma con datos equivocados. ¿Cómo lo arreglo?",
+      "respuesta": "Vuelve a dar clic en **Corregir Plataforma** en esa fila, escribe los valores correctos de canon y administración y guarda. La corrección solo cambia el contrato de arrendamiento, no el mandato."
+    }
+  ],
   "consejos": [
     "Sube siempre los cuatro archivos del mismo periodo: con fuentes pendientes, muchos contratos quedarán en amarillo.",
     "Si reemplazas un archivo, vuelve a subirlo con el mismo nombre y periodo; la conciliación se actualiza después de cada carga.",

@@ -191,6 +191,32 @@
       "nota": "Se traslada un tipo de registro a la vez: repite el proceso para cada tipo. El traslado se hace en una sola operación: si algo falla, no se mueve nada. En los tickets solo cambia el funcionario asignado, no su estado."
     }
   ],
+  "preguntas": [
+    {
+      "pregunta": "¿Por qué solo veo las pestañas Mi gestión y Gestión por cargo?",
+      "respuesta": "Las demás pestañas requieren permisos del grupo Gestor organizacional en **Configuración › Permisos por cargo**: ver los registros (Áreas, Cargos, Políticas, Funciones, Funcionarios y Bitácora), crear y editar, eliminar y desactivar, trasladar (pestaña **Traslados**) y exportar políticas a PDF. Es normal que un funcionario solo vea sus dos pestañas."
+    },
+    {
+      "pregunta": "¿Por qué una política que ya había leído aparece otra vez «Por confirmar lectura»?",
+      "respuesta": "Se publicó una nueva versión. La confirmación vale solo para la versión que leíste, así que debes leerla y dar clic en **Leí y entiendo** de nuevo. Las correcciones menores con **Editar** no te piden confirmar otra vez."
+    },
+    {
+      "pregunta": "No me aparece el botón Leí y entiendo en una política. ¿Por qué?",
+      "respuesta": "Solo aparece si la política es de tu cargo, está **Vigente** y aún no la has confirmado en su versión actual. En **Gestión por cargo** nunca aparece: la lectura se confirma desde **Mi gestión** o desde **Mis políticas** en el menú con tu nombre."
+    },
+    {
+      "pregunta": "Al crear un funcionario dice «No hay un usuario de WordPress con ese correo». ¿Qué hago?",
+      "respuesta": "El panel no crea usuarios del sitio web. Pide que creen primero el usuario en el sitio web y luego vuelve a guardar la ficha escribiendo su número de usuario o el mismo correo. Tampoco puedes usar un usuario que ya pertenece a otro funcionario."
+    },
+    {
+      "pregunta": "Trasladé registros al funcionario equivocado. ¿Cómo lo deshago?",
+      "respuesta": "No hay un botón para deshacer. Haz un traslado nuevo: pon como **Origen** al funcionario que los recibió por error y como **Destino** al correcto. Usa **Solo los registros seleccionados** para devolver únicamente los que se movieron; el detalle de **Últimos traslados** te ayuda a identificarlos."
+    },
+    {
+      "pregunta": "Desactivé a un funcionario por error. ¿Se perdió su información?",
+      "respuesta": "No. Desactivar no borra nada. En **Funcionarios** pon el filtro **Estado** en Inactivos, da clic en el lápiz (**Editar**), cambia **Estado** a **Activo** y guarda."
+    }
+  ],
   "consejos": [
     "Revisa **Mis políticas** con frecuencia: el título de la sección te dice cuántas tienes por confirmar.",
     "Antes de usar **Nueva versión**, pregúntate si el cambio obliga a que todos vuelvan a leer la política. Si es solo una corrección de forma, usa **Editar**.",

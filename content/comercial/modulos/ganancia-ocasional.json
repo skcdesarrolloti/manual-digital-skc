@@ -20,7 +20,7 @@
     },
     {
       "titulo": "Panel de resultado (a la derecha)",
-      "texto": "Muestra el **Impuesto estimado** y una etiqueta con la clasificación: **Ganancia ocasional** o **Renta ordinaria**. Debajo: Años de posesión, Utilidad (venta − costos), Exención vivienda, Ganancia ocasional gravable (o Base renta ordinaria) y Tarifa aplicada. Si falta un dato o hay algo que revisar, aparece una alerta. El botón **Limpiar** borra todo para empezar de nuevo."
+      "texto": "Muestra el **Impuesto estimado** y una etiqueta con la clasificación: **Ganancia ocasional** o **Renta ordinaria**. Debajo: Años de posesión, Utilidad (venta − costos), Exención vivienda, Ganancia ocasional gravable (o Base renta ordinaria) y Tarifa aplicada. Si falta un dato o hay algo que revisar, aparece una alerta. El botón **Limpiar** borra los datos para empezar de nuevo: deja Persona natural y conserva el valor de la UVT que tengas escrito."
     },
     {
       "titulo": "Reglas que aplica",
@@ -79,6 +79,24 @@
         "Lee las definiciones y el ejemplo.",
         "Pulsa **Cerrar**."
       ]
+    }
+  ],
+  "preguntas": [
+    {
+      "pregunta": "El vendedor tuvo el inmueble más de 2 años y sale Renta ordinaria, ¿por qué?",
+      "respuesta": "Revisa dos cosas: que estén escritas la fecha de compra y la de venta (sin ellas la calculadora no puede contar los 2 años y lo trata como renta ordinaria) y que no esté activado **Hace parte del giro ordinario o inventario**, que siempre lo vuelve renta ordinaria."
+    },
+    {
+      "pregunta": "Activé la exención y el impuesto no baja, ¿qué falta?",
+      "respuesta": "La exención solo se aplica cuando el caso es ganancia ocasional y están activados los dos interruptores: **Es la vivienda de habitación del vendedor** y **Cumple los requisitos de la exención del art. 311-1 E.T.**. Si solo marcas el segundo, aparece «La exención del art. 311-1 solo aplica a la vivienda de habitación del vendedor.». El tope es 5.000 UVT."
+    },
+    {
+      "pregunta": "¿Qué tasa pongo cuando es renta ordinaria?",
+      "respuesta": "Para persona natural, la tasa efectiva estimada que indique su contador (empieza en 0 y la alerta te pide escribirla). Para persona jurídica la calculadora propone 35 %, que puedes cambiar."
+    },
+    {
+      "pregunta": "¿Limpiar también borra la UVT?",
+      "respuesta": "No. **Limpiar** borra fechas, valores e interruptores y deja Persona natural, pero conserva la UVT que tengas escrita. Al recargar la página vuelve el valor por defecto."
     }
   ],
   "consejos": [

@@ -62,6 +62,20 @@
       ]
     }
   ],
+  "preguntas": [
+    {
+      "pregunta": "¿Por qué la Cartera administrada hoy no cambia cuando elijo otro periodo?",
+      "respuesta": "Porque esas tarjetas siempre muestran los contratos entregados a hoy, con su canon y administración vigentes. El periodo solo aplica a la fecha de las cartas de aumento."
+    },
+    {
+      "pregunta": "Generé cartas de aumento y no aparecen. ¿Qué hago?",
+      "respuesta": "Da clic en **Actualizar** y revisa que el periodo elegido incluya la fecha de las cartas. Si aun así no suman al aumento, lee la nota de **Antes y después de los aumentos**: las cartas sin porcentaje ni carta anterior no se pueden calcular."
+    },
+    {
+      "pregunta": "¿Dónde veo el detalle contrato por contrato de los aumentos?",
+      "respuesta": "En **Actividades de Cartera › Aumentos**. Aquí solo aparecen las 15 cartas que más aumentaron el valor mensual en **Mayores aumentos del periodo**."
+    }
+  ],
   "consejos": [
     "Usa **Acumulado** de enero al mes actual para ver cómo va el año en curso.",
     "Si acabas de generar cartas y no aparecen, da clic en **Actualizar**.",

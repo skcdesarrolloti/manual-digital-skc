@@ -67,6 +67,24 @@
       "nota": "El PDF siempre incluye el historial completo, aunque en pantalla tengas un filtro o una búsqueda activa."
     }
   ],
+  "preguntas": [
+    {
+      "pregunta": "Me dice que el contrato corresponde a otro código. ¿Qué hago?",
+      "respuesta": "Escribiste un número de contrato y un código web que no son del mismo inmueble. El mensaje te dice a qué código pertenece el contrato: corrige uno de los dos o borra uno y consulta solo con el otro."
+    },
+    {
+      "pregunta": "Acabo de registrar algo y no aparece en el historial. ¿Por qué?",
+      "respuesta": "El informe muestra lo que había en el momento en que lo consultaste. Vuelve a dar clic en **Consultar historial** para que incluya lo más reciente."
+    },
+    {
+      "pregunta": "Un propietario me pide el historial de su inmueble. ¿Cómo se lo doy?",
+      "respuesta": "Consulta el inmueble, da clic en **Descargar PDF** y envíale el archivo por el medio que uses con él. El propietario también puede ver este mismo informe por su cuenta desde su portal de propietario, en Inmuebles › Ver historial."
+    },
+    {
+      "pregunta": "No veo Historial inmueble en el menú. ¿Por qué?",
+      "respuesta": "Tu cargo no tiene marcada la pestaña Historial inmueble en Permisos por cargo; pídela a un administrador. Mientras tanto, si tienes Contratos de arrendamiento, puedes abrir el mismo informe con el botón **Historial inmueble** de cada contrato."
+    }
+  ],
   "consejos": [
     "Si no conoces el código del inmueble, busca por el número de contrato: el sistema encuentra el inmueble a partir de él.",
     "Usa el filtro **Casos** junto con la búsqueda por número para ubicar rápido un caso antiguo.",

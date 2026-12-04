@@ -20,11 +20,11 @@
     },
     {
       "titulo": "Permisos del panel · Acceso a pestañas (vistas, subvistas y alcance)",
-      "texto": "Lista las pestañas del panel en el mismo orden del menú, agrupadas en General (Inicio, Calendario comercial), Actividades comerciales (Llamadas, Precaptación, Cotizaciones de inmuebles, Estudios de aseguradora, Contratos de mandato, Hojas de cierre, Club PPH, Añadir aviso, Actualizaciones de inmuebles, Avisos en fachada, Tareas abiertas, Mis tareas, Tareas postergadas, Tareas cerradas, Reportes comerciales), Inventario (Inmuebles), Promoción y Comunicación y herramientas (Notificaciones comerciales, Herramientas). Marca la casilla de cada pestaña que el cargo debe ver. En las pestañas que lo permiten aparece debajo un selector de alcance con dos opciones: solo lo suyo (por ejemplo «Solo sus tareas») o todo el equipo («Tareas de todo el equipo»). Algunas pestañas tienen alcance fijo y lo dicen en un texto gris: por ejemplo Mis tareas muestra siempre las tareas de la persona, también a los administradores. Varias pestañas tienen subpestañas con su propia casilla (las de Inmuebles, Calendario, Herramientas, Precaptación, Club PPH, Reportes comerciales, Promoción y Notificaciones); solo se ven si su pestaña principal está habilitada. Los botones **Marcar todas** y **Desmarcar todas** cambian todas las casillas de la pestaña de una vez. Un cargo que nunca se ha configurado no recibe por defecto Promoción ni Reportes comerciales: hay que marcarlas."
+      "texto": "Lista las pestañas del panel en el mismo orden del menú, agrupadas en General (Inicio, Calendario comercial), Actividades comerciales (Llamadas, Precaptación, Cotizaciones de inmuebles, Estudios de aseguradora, Contratos de mandato, Hojas de cierre, Club PPH, Añadir aviso, Actualizaciones de inmuebles, Avisos en fachada, Tareas abiertas, Mis tareas, Tareas postergadas, Tareas cerradas, Reportes comerciales), Inventario (Inmuebles), Promoción y Comunicación y herramientas (Notificaciones comerciales, Herramientas). Marca la casilla de cada pestaña que el cargo debe ver. En las pestañas que lo permiten aparece debajo un selector de alcance con dos opciones: solo lo suyo (por ejemplo «Solo sus tareas») o todo el equipo («Tareas de todo el equipo»). Algunas pestañas tienen alcance fijo y lo dicen en un texto gris: por ejemplo Mis tareas muestra siempre las tareas de la persona, también a los administradores. En Inmuebles el alcance es «Solo los suyos en destacados y negocio desistido (sin Todos los inmuebles)» o «Todo el equipo: destacados, negocio desistido y Todos los inmuebles»: la subpestaña **Todos los inmuebles** (todo el inventario en cualquier estado) solo la abre quien tiene el alcance de todo el equipo, aunque su casilla esté marcada. **Todas las tareas** no tiene casilla: la ve automáticamente quien tiene «Tareas de todo el equipo» en Tareas abiertas, Tareas postergadas y Tareas cerradas a la vez. Varias pestañas tienen subpestañas con su propia casilla (las de Inmuebles, Calendario, Herramientas, Precaptación, Club PPH, Reportes comerciales, Promoción y Notificaciones); solo se ven si su pestaña principal está habilitada. Los botones **Marcar todas** y **Desmarcar todas** cambian todas las casillas de la pestaña de una vez. Un cargo que nunca se ha configurado no recibe por defecto Promoción ni Reportes comerciales: hay que marcarlas."
     },
     {
       "titulo": "Permisos del panel · Acciones",
-      "texto": "Lista lo que el cargo puede hacer, agrupado por módulo: Reportes comerciales (marcar pagados, corregir valores, pagar y eliminar reportes de avisos), Tareas (ver el detalle, responder al cliente, notas internas, seguimientos, postergar, activar, cerrar, cambiar el estado comercial, trasladar, editar datos, agendar citas, análisis con IA, exportar, respuestas guía y editar su historial), Notificaciones (enviar notificaciones, envíos masivos y plantillas de correo), Llamadas, Cotizaciones, Estudios de aseguradora, Contratos de mandato, Precaptación, Club PPH, Inmuebles y avisos (ingresar, fotos y video, cambiar estado, ver historial, transferir, editar, actualizar, publicar, despublicar, destacados, registrar avisos y editar actores), Herramientas (vista completa de la Calculadora de mercado, vista interna de la Calculadora de aseo y editar el Plan estratégico) y Promoción (ver IP, Material POP, Redes sociales, Banco de piezas, Fichas de funcionarios, Videos de inmuebles y Banner y revista). Cada casilla trae una frase que explica qué permite. «Eliminar notificaciones comerciales» aparece bloqueada: va con el acceso total administrativo y no se delega por separado. Al final está el bloque **Calendario**, con la casilla para que el cargo deba llenar el reporte comercial (transporte e inmueble) al cerrar citas, captaciones y demás eventos; sin marcar, el evento se cierra solo con la observación y no queda reporte. Esta casilla es una obligación del cargo, no un permiso: el acceso total no la marca, y se comparte con el panel inmobiliario."
+      "texto": "Lista lo que el cargo puede hacer, agrupado por módulo: Reportes comerciales (marcar pagados, corregir valores, pagar y eliminar reportes de avisos), Tareas (ver el detalle, responder al cliente, notas internas, seguimientos, postergar, activar, cerrar, cambiar el estado comercial, trasladar, editar datos, agendar eventos de la tarea en el calendario, análisis con IA, exportar, respuestas guía y editar su historial), Calendario («Calendario: crear eventos en horas o días ya pasados», para registrar lo que se hizo sin haberlo agendado; al cliente no se le avisa), Notificaciones (enviar notificaciones, envíos masivos y plantillas de correo), Llamadas, Cotizaciones, Estudios de aseguradora, Contratos de mandato, Precaptación, Club PPH, Inmuebles y avisos (ingresar, fotos y video, cambiar estado, ver historial, transferir, editar, actualizar, publicar, despublicar, destacados, registrar avisos y editar actores), Herramientas (vista completa de la Calculadora de mercado, vista interna de la Calculadora de aseo y editar el Plan estratégico) y Promoción (ver IP, Material POP, Redes sociales, Banco de piezas, Fichas de funcionarios, Videos de inmuebles y Banner y revista). Cada casilla trae una frase que explica qué permite. «Eliminar notificaciones comerciales» aparece bloqueada: va con el acceso total administrativo y no se delega por separado. Al final hay otro bloque **Calendario**, aparte, con la casilla para que el cargo deba llenar el reporte comercial (transporte e inmueble) al cerrar citas, captaciones y demás eventos; sin marcar, el evento se cierra solo con la observación y no queda reporte. Esta casilla es una obligación del cargo, no un permiso: el acceso total no la marca, y se comparte con el panel inmobiliario."
     },
     {
       "titulo": "Permisos del panel · Cargos en filtros y traslados",
@@ -118,7 +118,7 @@
         "Si quieres configurar otro cargo, cámbialo en **Cargo a configurar** sin cerrar la ventana: todo se guarda junto.",
         "Da clic en **Guardar Configuración** y espera el mensaje de confirmación."
       ],
-      "nota": "Muchas acciones necesitan además que el cargo vea la pestaña donde se usan (por ejemplo, agendar citas desde una tarea también pide la pestaña Calendario). Revisa las dos pestañas de la tarjeta."
+      "nota": "Muchas acciones necesitan además que el cargo vea la pestaña donde se usan (por ejemplo, agendar eventos de la tarea en el calendario también pide la pestaña Calendario). Revisa las dos pestañas de la tarjeta."
     },
     {
       "titulo": "Cómo mostrar u ocultar una pestaña o subpestaña a un cargo",
@@ -140,7 +140,7 @@
         "Repite en cada pestaña que quieras cambiar; el alcance se define pestaña por pestaña.",
         "Da clic en **Guardar Configuración**."
       ],
-      "nota": "Por defecto cada cargo ve solo lo suyo. Si un cargo ve las tareas de todo el equipo en Inicio o en alguna lista de tareas, puede abrir cualquier tarea comercial."
+      "nota": "Por defecto cada cargo ve solo lo suyo. Si un cargo ve las tareas de todo el equipo en Inicio o en alguna lista de tareas, puede abrir cualquier tarea comercial. Con «todo el equipo» en Tareas abiertas, Tareas postergadas y Tareas cerradas aparece además **Todas las tareas**, y con «todo el equipo» en Inmuebles se habilita **Todos los inmuebles**."
     },
     {
       "titulo": "Cómo convertir un cargo en administrador (o quitarle el acceso total)",
@@ -319,6 +319,32 @@
       "nota": "Es el texto legal del contrato: lo que guardes aplica a los contratos nuevos. Hazlo solo con la aprobación del área responsable."
     }
   ],
+  "preguntas": [
+    {
+      "pregunta": "¿Por qué no veo el botón Configuración en el encabezado?",
+      "respuesta": "Solo aparece a los cargos que tienen marcado **Acceso total administrativo** en Permisos del panel. Si tu trabajo requiere configurar el panel, pide a un administrador que revise tu cargo."
+    },
+    {
+      "pregunta": "Le habilité una pestaña a un cargo y el funcionario dice que no la ve. ¿Qué reviso?",
+      "respuesta": "Confirma que diste clic en **Guardar Configuración** y que apareció «Permisos y cargos visibles actualizados.». Si es una subpestaña, revisa que su pestaña principal también esté marcada. Después, el funcionario debe recargar el panel: el cambio se aplica la próxima vez que lo carga."
+    },
+    {
+      "pregunta": "Un cargo ve la lista de tareas pero no puede abrir ninguna. ¿Qué le falta?",
+      "respuesta": "Le falta la acción «Ver detalle de la tarea». En la tarjeta del cargo aparece la advertencia amarilla «Este cargo puede ver listas de tareas, pero no podrá abrirlas: falta marcar Ver detalle de la tarea en la pestaña Acciones». Márcala en **Acciones › Tareas** y guarda."
+    },
+    {
+      "pregunta": "¿Cómo dejo que alguien registre en el calendario eventos que ya ocurrieron?",
+      "respuesta": "En **Permisos del panel**, elige el cargo y en la pestaña **Acciones** marca, en el grupo Calendario, «Calendario: crear eventos en horas o días ya pasados». Es un permiso opcional: un cargo que nunca se ha configurado no lo trae. Con él se pueden crear eventos en la franja gris del calendario y con fecha anterior en el formulario, sin aviso al cliente; los recordatorios siguen sin poder crearse en el pasado."
+    },
+    {
+      "pregunta": "¿Por qué un cargo no ve Todas las tareas o Todos los inmuebles?",
+      "respuesta": "**Todas las tareas** no se marca en ninguna casilla: aparece sola cuando el cargo tiene «Tareas de todo el equipo» en Tareas abiertas, Tareas postergadas y Tareas cerradas (las tres). **Todos los inmuebles** necesita su casilla en Inmuebles y, además, el alcance «Todo el equipo: destacados, negocio desistido y Todos los inmuebles»; con «Solo los suyos…» no se muestra."
+    },
+    {
+      "pregunta": "Si le doy acceso total a un cargo, ¿pierdo lo que tenía marcado?",
+      "respuesta": "No. Mientras tenga **Acceso total administrativo** todas las casillas se ven marcadas y bloqueadas, pero lo que el cargo tenía antes se conserva y vuelve a aplicarse si le quitas el acceso total y guardas."
+    }
+  ],
   "consejos": [
     "Guarda antes de cambiar de pestaña: cada pestaña se guarda por separado y la ventana no se cierra al guardar.",
     "Después de cambiar permisos, pide al funcionario que recargue el panel y confirme que ve lo que debe ver.",
@@ -330,7 +356,7 @@
   ],
   "avisos": [
     "Al guardar permisos aparece el aviso «Permisos y cargos visibles actualizados.».",
-    "Un cargo que nunca se ha configurado no tiene por defecto las pestañas Promoción y Reportes comerciales ni varias acciones delicadas (publicar, despublicar o transferir inmuebles, pagar reportes, envíos masivos, editar plantillas, gestionar Material POP, entre otras): hay que marcarlas expresamente.",
+    "Un cargo que nunca se ha configurado no tiene por defecto las pestañas Promoción y Reportes comerciales ni varias acciones delicadas (publicar, despublicar o transferir inmuebles, pagar reportes, envíos masivos, editar plantillas, gestionar Material POP, crear eventos en horas o días ya pasados, entre otras): hay que marcarlas expresamente.",
     "«Eliminar notificaciones comerciales» solo la tienen los administradores; no se puede dar por separado.",
     "En algunos avisos (precaptación registrada, inmueble ingresado, aviso en fachada registrado), mientras no marques a nadie el aviso sigue llegando a los correos que lo recibían antes.",
     "Nadie recibe aviso de lo que hace él mismo: el responsable recibe el aviso de una respuesta, seguimiento, postergación o cierre solo cuando lo hace otra persona.",

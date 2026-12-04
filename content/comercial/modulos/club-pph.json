@@ -90,6 +90,24 @@
       "nota": "“No aplica” en la columna Cuenta de cobro significa que ese aporte no tiene documento."
     }
   ],
+  "preguntas": [
+    {
+      "pregunta": "¿Por qué no veo alguna de las pestañas (Historial de puntos, Premios otorgados o Fondo PPH)?",
+      "respuesta": "Cada sección se habilita por separado para cada cargo. Si tu cargo no la tiene, la pestaña no aparece, y si entras por un enlace verás “No tienes permiso para ver esta sección del Club PPH.”. Pídela a un administrador."
+    },
+    {
+      "pregunta": "¿Por qué no me aparece el filtro Consultor/a ni el total acumulado en el fondo?",
+      "respuesta": "Solo los ve quien tiene el alcance “Aliados de todo el equipo” y entra por Registros › **Club PPH**. Con “Solo sus aliados”, o si entras por **Mis Club PPH**, ves únicamente lo de tus aliados y sin esos datos."
+    },
+    {
+      "pregunta": "En Historial de puntos el número de la tarea no se puede abrir. ¿Por qué?",
+      "respuesta": "El número solo abre la tarea si tu cargo tiene el permiso «Ver detalle de la tarea». Sin él, el número se muestra como texto."
+    },
+    {
+      "pregunta": "¿Puedo registrar un premio o pasar puntos al fondo desde aquí?",
+      "respuesta": "No. Historial de puntos, Premios otorgados y Fondo PPH son solo de consulta: muestran lo que ya está registrado y no tienen botones para crear o cambiar movimientos."
+    }
+  ],
   "consejos": [
     "El número de tarjeta es la forma más rápida y segura de buscar a un aliado en cualquier sección.",
     "Usa **Mis Club PPH** para tu trabajo diario: ahí todas las secciones muestran solo lo de tus aliados.",
