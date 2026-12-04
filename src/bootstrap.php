@@ -146,6 +146,8 @@ function exigir_sesion(Auth $auth): void
     }
     $conEnlace = isset($_GET['id_empleado']) || isset($_GET['token']);
     if ($conEnlace) {
+        // Igual que el panel administrativo: la dirección con el token no se envía a otros sitios.
+        header('Referrer-Policy: no-referrer');
         $destino = url_sin_token();
         if ($auth->isLoggedIn()) {
             redirigir($destino);

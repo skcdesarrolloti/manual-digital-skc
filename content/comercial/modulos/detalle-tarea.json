@@ -52,7 +52,7 @@
     },
     {
       "titulo": "Estados comerciales de una tarea",
-      "texto": "**Gestión activa (abiertos)**: Nuevo, Contactado, Prospectación, Prospectado, En busqueda, Mostrando, En estudio, En cierre, Aprobado, Por publicar, Pendiente colocar aviso, En actividad comercial, En ruta y Retocando. **Postergados**: Aplazado y Postergado. **Cerrados (resultados finales)**: Cerrado, Desistido, Rechazado, Trasladado, Finalizado, Duplicado, Entregado, Captado, Recaptado y Vendido. Debajo de cada lista de estados el panel te muestra el significado del estado que tienes elegido."
+      "texto": "**Gestión activa (abiertos)**: Nuevo, Contactado, Prospectación, Prospectado, En busqueda, Mostrando, En estudio, En cierre, Aprobado, Por publicar, Pendiente colocar aviso, En actividad comercial, En ruta, Retocando y Aplazado. **Postergados**: solo Postergado (la tarea pausada con su fecha para retomar). **Cerrados (resultados finales)**: Cerrado, Desistido, Rechazado, Trasladado, Finalizado, Duplicado, Entregado, Captado, Recaptado y Vendido. Debajo de cada lista de estados el panel te muestra el significado del estado que tienes elegido."
     },
     {
       "titulo": "A quién le avisa cada acción",

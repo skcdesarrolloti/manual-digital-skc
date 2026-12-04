@@ -1,5 +1,17 @@
 [
   {
+    "fecha": "2026-12-04",
+    "cambios": [
+      {"tipo": "nuevo", "modulo": "inmuebles", "titulo": "Destacar y Liberar destacado, ahora en la tarjeta del inmueble", "texto": "Los botones **Destacar** (la estrella) y **Liberar destacado** están en la tarjeta de cada inmueble. La ventana muestra, por portal, tus cupos, los asignados (activos y pendientes) y los que te quedan sin asignar, y te dice por qué un portal no se puede elegir. La ficha del inmueble queda solo para consultar los destacados.", "commit": "4d7ce38bca"},
+      {"tipo": "correccion", "modulo": "inmuebles", "titulo": "Solicitar, cancelar y liberar destacados vuelve a funcionar", "texto": "Estas acciones fallaban. Ahora se guardan en el historial del inmueble, el cupo cuenta para quien pidió el destacado y se avisa al encargado (al liberar, también a quien tenía el cupo).", "commit": "4d7ce38bca"},
+      {"tipo": "mejora", "modulo": "inmuebles", "titulo": "Filtros de destacados y Mis solicitudes por estado", "texto": "En Inmuebles puedes filtrar por producto de cada portal y por **Con solicitud pendiente**. En Mis solicitudes por destacar hay botones Todas, Pendientes y Destacadas con su número, y un filtro por portal.", "commit": "4d7ce38bca"},
+      {"tipo": "nuevo", "modulo": "inicio", "titulo": "Aviso de cupos de destacados sin usar", "texto": "Cada vez que entras a Inicio y te quedan cupos de destacados sin asignar, sale un aviso con cuántos tienes por portal y un botón para ver tus inmuebles sin destacar.", "commit": "4d7ce38bca"},
+      {"tipo": "mejora", "modulo": "inmuebles", "titulo": "Los botones del inmueble dependen solo del permiso", "texto": "Con el permiso de cada acción puedes editar, actualizar, publicar, despublicar, cambiar de estado, ver el historial o transferir cualquier inmueble, no solo los tuyos. Ninguna acción, salvo **Transferir**, cambia el consultor del inmueble.", "commit": "dbcd2407e8"},
+      {"tipo": "nuevo", "modulo": "inmuebles", "titulo": "Volver a publicar inmuebles arrendados, vendidos o no públicos", "texto": "El botón **Publicar** también sale en estos inmuebles. Al publicarlos de nuevo no se vuelve a cerrar la tarea de la captación ni se le repite la bienvenida al cliente.", "commit": "e3ec2cc7cb"},
+      {"tipo": "correccion", "modulo": "abiertos", "titulo": "Las tareas Aplazado se ven en Abiertos", "texto": "Una tarea en estado Aplazado sigue en Tareas abiertas. **Postergados** queda solo para las tareas en estado Postergado, con su fecha para retomar.", "commit": "2bf3375803"}
+    ]
+  },
+  {
     "fecha": "2026-12-03",
     "cambios": [
       {"tipo": "correccion", "modulo": "detalle-tarea", "titulo": "Sin entradas dobles en la cronología", "texto": "Cerrar, postergar, activar y seguimiento ya no salen dos veces en la cronología. El seguimiento, que es interno, ya no aparece en la vista del cliente.", "commit": "70c469be50"},

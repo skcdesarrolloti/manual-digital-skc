@@ -16,7 +16,7 @@
     },
     {
       "titulo": "Embudo de Tareas por Estado",
-      "texto": "Fila de botones con cada estado y su cantidad de tareas: primero los de gestión activa (Nuevo, Contactado, Mostrando…), luego los postergados (Aplazado y Postergado) y al final los resultados de cierre (Cerrado, Desistido, Captado, Vendido…). Solo aparecen los estados que tienen tareas. **Todos** muestra el total con los filtros activos. Da clic en un estado para ver solo esas tareas."
+      "texto": "Fila de botones con cada estado y su cantidad de tareas: primero los de gestión activa (Nuevo, Contactado, Mostrando…), luego los postergados (Postergado) y al final los resultados de cierre (Cerrado, Desistido, Captado, Vendido…). Solo aparecen los estados que tienen tareas. **Todos** muestra el total con los filtros activos. Da clic en un estado para ver solo esas tareas."
     },
     {
       "titulo": "Filtros Operativos de Tareas",

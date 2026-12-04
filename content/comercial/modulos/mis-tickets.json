@@ -16,7 +16,7 @@
     },
     {
       "titulo": "Embudo de Tareas por Estado",
-      "texto": "Es una fila de botones con cada estado comercial y cuántas tareas tienes en él. **Todos** muestra la etapa completa. Solo aparecen los estados que tienen tareas. En Abiertas los estados son: Nuevo, Contactado, Prospectación, Prospectado, En busqueda, Mostrando, En estudio, En cierre, Aprobado, Por publicar, Pendiente colocar aviso, En actividad comercial, En ruta y Retocando. En Postergadas: Aplazado y Postergado. En Cerradas: Cerrado, Desistido, Rechazado, Trasladado, Finalizado, Duplicado, Entregado, Captado, Recaptado y Vendido. Da clic en un estado para ver solo esas tareas; el embudo respeta los filtros que tengas aplicados."
+      "texto": "Es una fila de botones con cada estado comercial y cuántas tareas tienes en él. **Todos** muestra la etapa completa. Solo aparecen los estados que tienen tareas. En Abiertas los estados son: Nuevo, Contactado, Prospectación, Prospectado, En busqueda, Mostrando, En estudio, En cierre, Aprobado, Por publicar, Pendiente colocar aviso, En actividad comercial, En ruta, Retocando y Aplazado. En Postergadas: solo Postergado. En Cerradas: Cerrado, Desistido, Rechazado, Trasladado, Finalizado, Duplicado, Entregado, Captado, Recaptado y Vendido. Da clic en un estado para ver solo esas tareas; el embudo respeta los filtros que tengas aplicados."
     },
     {
       "titulo": "Filtros Operativos de Tareas",

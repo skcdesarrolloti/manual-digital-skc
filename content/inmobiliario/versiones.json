@@ -1,5 +1,11 @@
 [
   {
+    "fecha": "2026-12-04",
+    "cambios": [
+      {"tipo": "nuevo", "modulo": "primeros-pasos", "titulo": "Entrar al panel desde el menú de la página sin escribir la contraseña", "texto": "El acceso **Dashboard administrativo** del menú de funcionarios de la página web abre el panel con tu sesión iniciada. Si ya tenías la sesión abierta, se conserva.", "commit": "1e656b75d2"}
+    ]
+  },
+  {
     "fecha": "2026-12-03",
     "cambios": [
       {"tipo": "nuevo", "modulo": "detalle-caso", "titulo": "Un solo botón «Documentos para entrega»", "texto": "En los casos de entrega, los botones **Ver asegurable** y **Ver documentos**, que mostraban lo mismo, se reemplazan por uno solo: **Documentos para entrega**.", "commit": "1aa71e1993"},

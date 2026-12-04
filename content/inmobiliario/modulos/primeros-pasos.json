@@ -59,6 +59,15 @@
       "nota": "Si ves «Usuario o contraseña incorrectos», revisa mayúsculas y vuelve a escribir. Si ves «Token de seguridad inválido. Recarga la página», recarga la página e intenta de nuevo."
     },
     {
+      "titulo": "Cómo entrar desde el menú de la página web",
+      "pasos": [
+        "Entra a la página web de la inmobiliaria con tu usuario de funcionario.",
+        "En el menú de funcionarios da clic en **Dashboard administrativo**.",
+        "El panel se abre con tu sesión iniciada, sin pedirte usuario ni contraseña. Si ya tenías la sesión abierta, sigues con la misma."
+      ],
+      "nota": "Si el panel te muestra la pantalla de ingreso, entra con tu usuario y contraseña de siempre y avisa al área de desarrollo."
+    },
+    {
       "titulo": "Qué hacer si el panel bloquea el ingreso por muchos intentos",
       "pasos": [
         "Después de varios intentos fallidos seguidos aparece el mensaje «Demasiados intentos fallidos. Intenta nuevamente en X minutos».",

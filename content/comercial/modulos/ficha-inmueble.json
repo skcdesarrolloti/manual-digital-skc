@@ -3,8 +3,8 @@
   "icono": "visibility",
   "ruta": "Se abre con el botón Ficha de la tarjeta del inmueble (Menú › Inmuebles) y desde las tareas, los avisos, el calendario, los estudios y las cotizaciones",
   "url": "",
-  "resumen": "Es la ventana interna con toda la información de un inmueble: fotos, video, valores, ficha técnica, ubicación, contactos, llaves, destacados en portales, características y descripción. Es la ficha de trabajo del equipo; el enlace a la página pública solo está dentro de ella.",
-  "quien": "La abre quien tiene la vista Inmuebles. Sin esa vista también puedes abrirla desde una tarea que puedas ver y que sea de ese inmueble, o si el inmueble está a tu cargo; en ese caso no verás el bloque de destacados y portales. Solicitar, cancelar o liberar destacados necesita además el permiso para gestionar destacados.",
+  "resumen": "Es la ventana interna con toda la información de un inmueble: fotos, video, valores, ficha técnica, ubicación, contactos, llaves, destacados en portales, características y descripción. Es la ficha de trabajo del equipo y es solo de consulta: no cambia nada del inmueble, tampoco sus destacados. El enlace a la página pública solo está dentro de ella.",
+  "quien": "La abre quien tiene la vista Inmuebles. Sin esa vista también puedes abrirla desde una tarea que puedas ver y que sea de ese inmueble, o si el inmueble está a tu cargo; en ese caso no verás el bloque de destacados en portales. Desde la ficha los destacados solo se consultan: para destacar o liberar se usan los botones de la tarjeta del inmueble, en Menú › Inmuebles.",
   "pantalla": [
     {
       "titulo": "Encabezado",
@@ -39,8 +39,8 @@
       "texto": "Recuadro amarillo que aparece cuando hay datos de llaves: **Ubicación**, **Contacto**, **Teléfono** (enlace para llamar) y **Lugar** donde se encuentran. Lo que falte dice «Sin dato»."
     },
     {
-      "titulo": "Gestión de Destacados & Portales",
-      "texto": "Solo se ve con la vista Inmuebles. Indica si es **Inmueble Premium**, lista los **Portales Activos** donde está destacado (cada uno con su botón **Liberar cupo**), trae el formulario **Solicitar Nuevo Destacado** (Portal, Razón, ¿Oportunidad?, ¿Negociable? y el botón **Solicitar**) y, al final, el **Historial de Destacados** con fecha, tipo, observación y funcionario. Los botones **Liberar cupo** y el formulario **Solicitar Nuevo Destacado** solo aparecen si tu cargo tiene el permiso «Inmuebles: solicitar destacados en portales, cancelar sus solicitudes y liberar cupos». Si el inmueble no está en estado Público, en lugar del formulario dice que solo se pueden solicitar destacados para inmuebles públicos. Si no te quedan cupos, un aviso ámbar lo explica y el formulario queda bloqueado."
+      "titulo": "Destacados en portales",
+      "texto": "Solo se ve con la vista Inmuebles y es solo de consulta; debajo del título dice «Para destacar o liberar, usa los botones de la tarjeta del inmueble.». Indica si es **Inmueble Premium**, lista los **Portales Activos** donde está destacado (si no tiene, dice que no tiene productos destacados activos), las **Solicitudes pendientes** (cada portal con el nombre de quien la pidió) y, al final, el **Historial de Destacados** con fecha, tipo, observación y funcionario. Aquí ya no hay formulario para solicitar ni botones para liberar."
     },
     {
       "titulo": "Amenidades y Características",
@@ -82,22 +82,23 @@
       "nota": "Si al inmueble le falta el precio, el botón se ve apagado y te dice qué falta."
     },
     {
-      "titulo": "Cómo solicitar un destacado desde la ficha",
+      "titulo": "Cómo solicitar un destacado (se hace desde la tarjeta, no desde la ficha)",
       "pasos": [
-        "Baja hasta **Gestión de Destacados & Portales**.",
-        "En **Portal** elige uno que diga cuántos cupos libres tienes. Los que dicen (Activo), (Pendiente) o (Sin cupo) no se pueden elegir.",
-        "Elige la **Razón**: Precio, Ubicación, Fotos, Oportunidad o Rotación.",
-        "Responde **¿Oportunidad?** y **¿Negociable?**.",
-        "Da clic en **Solicitar**. La ficha se recarga y el portal queda como pendiente."
+        "Cierra la ficha y ubica el inmueble en Menú › Inmuebles (debe estar en estado Público).",
+        "En su tarjeta da clic en la estrella, **Destacar**.",
+        "En la ventana revisa tus cupos (**Tus cupos**, **Asignados** y **Sin asignar**) y elige el **Portal**; los que no se pueden usar salen apagados con el motivo.",
+        "Elige la **Razón** (Precio, Ubicación, Fotos, Oportunidad o Rotación) y, si aplica, marca **Es una oportunidad** y **El precio es negociable**.",
+        "Da clic en **Solicitar destacado**. Al volver a abrir la ficha, el portal aparece en **Solicitudes pendientes**."
       ],
-      "nota": "Haz seguimiento en Menú › Inmuebles › Solicitudes por destacar."
+      "nota": "El paso a paso completo está en la guía de Inmuebles. Haz seguimiento en Menú › Inmuebles › Solicitudes por destacar."
     },
     {
-      "titulo": "Cómo liberar un cupo desde la ficha",
+      "titulo": "Cómo liberar un destacado (se hace desde la tarjeta, no desde la ficha)",
       "pasos": [
-        "En **Portales Activos** ubica el portal.",
-        "Da clic en **Liberar cupo**.",
-        "Confirma con **Sí, liberar**. La ficha se recarga sin ese portal."
+        "En la ficha, en **Portales Activos**, revisa en qué portales está destacado el inmueble.",
+        "Cierra la ficha y, en la tarjeta del inmueble, da clic en la media estrella, **Liberar destacado**.",
+        "Elige el portal que liberas (o **Todos los portales** si tiene varios) y da clic en **Liberar cupo**.",
+        "Al volver a abrir la ficha, ese portal ya no sale en Portales Activos y en el Historial de Destacados queda el registro."
       ]
     },
     {
@@ -115,27 +116,32 @@
       "respuesta": "Tu cargo no tiene la vista Inmuebles y el inmueble no está a tu cargo ni pertenece a una tarea que puedas ver. Ábrela desde la tarea de ese inmueble o pide a un administrador la vista Inmuebles."
     },
     {
-      "pregunta": "¿Por qué no veo el bloque Gestión de Destacados & Portales?",
+      "pregunta": "¿Por qué no veo el bloque Destacados en portales?",
       "respuesta": "Ese bloque solo aparece si tu cargo tiene la vista Inmuebles. Si abriste la ficha desde una tarea o porque el inmueble está a tu cargo, pero sin esa vista, verás el resto de la información sin los destacados."
     },
     {
-      "pregunta": "En la lista Portal no puedo elegir algunos portales, ¿qué significan (Activo), (Pendiente) y (Sin cupo)?",
-      "respuesta": "**(Activo)**: el inmueble ya está destacado en ese portal. **(Pendiente)**: ya hay una solicitud esperando gestión para ese portal. **(Sin cupo)**: no te quedan cupos libres ahí. Solo puedes elegir los que dicen cuántos cupos libres tienes. Si ningún portal está libre, la lista dice «Sin cupos disponibles» y el botón **Solicitar** queda apagado."
+      "pregunta": "¿Dónde quedó el formulario Solicitar Nuevo Destacado y el botón Liberar cupo de la ficha?",
+      "respuesta": "Se pasaron a la tarjeta del inmueble, en Menú › Inmuebles: la estrella **Destacar** abre la ventana para pedir el destacado y la media estrella **Liberar destacado** abre la ventana para liberar el cupo. La ficha quedó solo para consultar los portales activos, las solicitudes pendientes y el historial de destacados."
     },
     {
-      "pregunta": "¿Por qué no aparece el formulario para solicitar un destacado?",
-      "respuesta": "Si el inmueble no está en estado Público, en su lugar verás «Solo se pueden solicitar destacados para inmuebles en estado Publico». Y si tu cargo no tiene el permiso «Inmuebles: solicitar destacados en portales, cancelar sus solicitudes y liberar cupos», no verás ni el formulario ni los botones **Liberar cupo**."
+      "pregunta": "¿Por qué en la tarjeta no me salen los botones Destacar o Liberar destacado?",
+      "respuesta": "Ambos piden la vista Inmuebles y el permiso «Inmuebles: solicitar destacados en portales, cancelar sus solicitudes y liberar cupos». Además, **Destacar** solo sale en inmuebles en estado Público, y **Liberar destacado** solo cuando el inmueble está destacado en al menos un portal."
+    },
+    {
+      "pregunta": "En Solicitudes pendientes sale el nombre de un compañero, ¿qué significa?",
+      "respuesta": "Que esa persona pidió destacar el inmueble en ese portal y la solicitud espera a que el encargado la active. El cupo se descuenta de quien la pidió, no del consultor/a del inmueble. Solo quien la pidió puede cancelarla, desde Solicitudes por destacar."
     }
   ],
   "consejos": [
     "Antes de una visita revisa el recuadro LLAVES y el punto de referencia.",
     "Usa el **Total arriendo** para decirle al cliente cuánto paga al mes; ya tiene en cuenta la administración.",
     "La ficha es interna: no compartas su pantalla con el cliente porque trae datos del propietario. Para el cliente usa **Ver en la página web** o el texto para WhatsApp.",
-    "Si un dato está mal, corrígelo con **Editar** o **Actualizar** desde la tarjeta del inmueble; la ficha es solo de consulta."
+    "Si un dato está mal, corrígelo con **Editar** o **Actualizar** desde la tarjeta del inmueble; la ficha es solo de consulta.",
+    "Antes de pedir un destacado, abre la ficha y revisa **Portales Activos** y **Solicitudes pendientes**: así no pides un portal donde el inmueble ya está o ya fue pedido."
   ],
   "avisos": [
-    "La ficha no modifica el inmueble; lo único que se gestiona desde ella son los destacados en portales.",
-    "Si abres la ficha sin tener la vista Inmuebles (por ejemplo desde una tarea), no aparece el bloque de destacados y portales.",
+    "La ficha no modifica el inmueble: ni sus datos ni sus destacados. Destacar y liberar se hacen con los botones de la tarjeta del inmueble.",
+    "Si abres la ficha sin tener la vista Inmuebles (por ejemplo desde una tarea), no aparece el bloque de destacados en portales.",
     "El video y la galería solo se muestran si el inmueble los tiene cargados.",
     "Si recibes «No tienes permiso para consultar inmuebles», el inmueble no es tuyo ni pertenece a una tarea que puedas ver."
   ],

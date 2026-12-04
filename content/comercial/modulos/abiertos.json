@@ -16,11 +16,11 @@
     },
     {
       "titulo": "Embudo de Tareas por Estado",
-      "texto": "Fila de botones con cada estado activo y su cantidad de tareas: Nuevo, Contactado, Prospectación, Prospectado, En busqueda, Mostrando, En estudio, En cierre, Aprobado, Por publicar, Pendiente colocar aviso, En actividad comercial, En ruta y Retocando. Solo aparecen los estados que tienen tareas. **Todos** muestra el total de la etapa con los filtros activos. Da clic en un estado para ver solo sus tareas."
+      "texto": "Fila de botones con cada estado activo y su cantidad de tareas: Nuevo, Contactado, Prospectación, Prospectado, En busqueda, Mostrando, En estudio, En cierre, Aprobado, Por publicar, Pendiente colocar aviso, En actividad comercial, En ruta, Retocando y Aplazado. Solo aparecen los estados que tienen tareas. **Todos** muestra el total de la etapa con los filtros activos. Da clic en un estado para ver solo sus tareas."
     },
     {
       "titulo": "Qué significa cada estado abierto",
-      "texto": "**Nuevo**: solicitud recién creada, pendiente de primera gestión. **Contactado**: ya se hizo el primer contacto con el cliente o propietario. **Prospectación**: la oportunidad se está prospectando. **Prospectado**: fue validada como prospecto. **En busqueda**: se buscan inmuebles u opciones para su necesidad. **Mostrando**: etapa de visitas (a este estado pasa sola la tarea cuando envías una cotización). **En estudio**: la documentación o viabilidad se está evaluando. **En cierre**: la negociación está en su fase final. **Aprobado**: la operación o documentación fue aprobada. **Por publicar**: el inmueble está listo y pendiente de publicación (queda así al ingresar el inmueble desde la tarea). **Pendiente colocar aviso**: falta instalar el aviso físico. **En actividad comercial**: gestión activa dentro del proceso. **En ruta**: la visita o gestión de campo está en desplazamiento. **Retocando**: retoque en proceso (queda así al registrar un retoque de aviso)."
+      "texto": "**Nuevo**: solicitud recién creada, pendiente de primera gestión. **Contactado**: ya se hizo el primer contacto con el cliente o propietario. **Prospectación**: la oportunidad se está prospectando. **Prospectado**: fue validada como prospecto. **En busqueda**: se buscan inmuebles u opciones para su necesidad. **Mostrando**: etapa de visitas (a este estado pasa sola la tarea cuando envías una cotización). **En estudio**: la documentación o viabilidad se está evaluando. **En cierre**: la negociación está en su fase final. **Aprobado**: la operación o documentación fue aprobada. **Por publicar**: el inmueble está listo y pendiente de publicación (queda así al ingresar el inmueble desde la tarea). **Pendiente colocar aviso**: falta instalar el aviso físico. **En actividad comercial**: gestión activa dentro del proceso. **En ruta**: la visita o gestión de campo está en desplazamiento. **Retocando**: retoque en proceso (queda así al registrar un retoque de aviso). **Aplazado**: la gestión se movió temporalmente a una fecha posterior; sigue siendo una tarea abierta y cuenta plazo como las demás. No es lo mismo que una tarea postergada: esas tienen el estado Postergado y su fecha para retomar, y están en Tareas Postergadas."
     },
     {
       "titulo": "Filtros Operativos de Tareas",
@@ -123,6 +123,10 @@
     {
       "pregunta": "¿Qué significa Fuera de plazo en el filtro ¿Va a tiempo??",
       "respuesta": "Son las tareas abiertas que llevan más días hábiles sin movimiento que el plazo de su tema; en la columna **¿Va a tiempo?** salen como **Vencido**. **A tiempo** son las demás. Dejan de estar fuera de plazo cuando registras movimiento en la tarea, por ejemplo una respuesta o un seguimiento."
+    },
+    {
+      "pregunta": "Una tarea en Aplazado me sale en Tareas Abiertas y no en Postergadas, ¿es un error?",
+      "respuesta": "No. **Aplazado** es un estado abierto: la gestión sigue viva, por eso está en Tareas Abiertas y cuenta plazo como las demás. En **Tareas Postergadas** solo están las tareas en **Postergado**, que son las que se pausaron con el botón **Postergar** y tienen su fecha para retomar. Si de verdad hay que pausar la tarea hasta una fecha, usa **Postergar** dentro de la tarea."
     }
   ],
   "consejos": [

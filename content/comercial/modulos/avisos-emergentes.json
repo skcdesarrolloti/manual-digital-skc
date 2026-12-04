@@ -3,7 +3,7 @@
   "icono": "notification_important",
   "ruta": "Menú › Inicio › Avisos emergentes",
   "url": "",
-  "resumen": "Son las ventanas que se abren solas al entrar a Inicio cuando tienes algo pendiente: tareas atrasadas, inmuebles por actualizar, avisos en fachada y llamadas de precaptación vencidas. Cada una te dice cuánto hay pendiente y te ofrece un botón para ir directo a resolverlo.",
+  "resumen": "Son las ventanas que se abren solas al entrar a Inicio cuando tienes algo pendiente: tareas atrasadas, inmuebles por actualizar, avisos en fachada y llamadas de precaptación vencidas; también el recordatorio de cupos de destacados sin asignar. Cada una te dice cuánto hay pendiente y te ofrece un botón para ir directo a resolverlo.",
   "quien": "Quien tiene la vista Inicio. Las cifras son tuyas o de todo el equipo según el alcance de tu cargo. El aviso de precaptaciones solo existe si tu cargo puede ver Precaptación.",
   "pantalla": [
     {
@@ -25,6 +25,10 @@
     {
       "titulo": "Aviso «Gestión de precaptaciones»",
       "texto": "Se abre solo cuando hay **llamadas vencidas** de precaptación. Indica si ves el total del equipo o tus registros asignados, y muestra dos cifras: **Llamadas vencidas** y **Registros pendientes**. Debajo lista los registros más urgentes (número y contacto); al dar clic en uno se abre ese registro en Precaptaciones. Si ves al equipo, trae un **Desglose por responsable** que puedes desplegar. Botones: **Cerrar** y **Gestionar precaptaciones →**."
+    },
+    {
+      "titulo": "Recordatorio «Tienes cupos sin asignar»",
+      "texto": "Sale a quien tiene la vista Inmuebles y el permiso para gestionar destacados, cada vez que entra a Inicio mientras le queden cupos de destacados sin usar. Muestra **Tus cupos**, **Asignados** y **Sin asignar**, y los portales donde te quedan cupos. Botones: **Más tarde** y **Ver inmuebles sin destacar**, que abre tus inmuebles públicos sin destacar para usar el botón **Destacar** de la tarjeta. Se vuelve a abrir con el botón **Cupos sin asignar (N)** de Inicio."
     },
     {
       "titulo": "Cuando todo está al día",
@@ -56,7 +60,7 @@
       "pasos": [
         "Cierra el aviso con **Cerrar** para seguir trabajando.",
         "Cuando quieras retomarlo, vuelve a **Inicio**.",
-        "Ábrelo otra vez con **Aviso de Pendientes (N)** (arriba), con **Ver aviso** en la tarjeta correspondiente, con **Ver popup** en Prioridades del Día o con **Ver pendientes (N)** en el bloque de precaptaciones."
+        "Ábrelo otra vez con **Aviso de Pendientes (N)** (arriba), con **Ver aviso** en la tarjeta correspondiente, con **Ver popup** en Prioridades del Día, con **Ver pendientes (N)** en el bloque de precaptaciones o, el de cupos de destacados, con **Cupos sin asignar (N)**."
       ],
       "nota": "Los avisos no tienen un botón para posponerlos por horas o días: cerrar solo los quita de la pantalla. Mientras el pendiente siga existiendo, el aviso vuelve a abrirse cada vez que entres o recargues Inicio."
     },

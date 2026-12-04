@@ -12,7 +12,7 @@
     },
     {
       "titulo": "Embudo de Tareas por Estado",
-      "texto": "Tiene los estados de esta etapa con su contador: **Postergado** (la oportunidad permanece pausada hasta una nueva gestión) y **Aplazado** (la gestión se movió temporalmente a una fecha posterior; es un estado de tareas antiguas). **Todos** muestra el total. Solo aparecen los estados que tienen tareas."
+      "texto": "Esta etapa tiene un solo estado: **Postergado** (la oportunidad permanece pausada hasta una nueva gestión), con su contador; **Todos** muestra el total. Las tareas en **Aplazado** ya no salen aquí: Aplazado es un estado abierto y esas tareas están en Tareas Abiertas."
     },
     {
       "titulo": "Filtros Operativos de Tareas",
@@ -112,6 +112,10 @@
     {
       "pregunta": "¿Por qué no veo el filtro Responsable?",
       "respuesta": "Solo aparece si tu cargo tiene en Tareas postergadas el alcance **Tareas de todo el equipo**. Con **Solo sus tareas** la lista ya muestra únicamente las tuyas."
+    },
+    {
+      "pregunta": "Antes veía aquí tareas en Aplazado y ya no están, ¿dónde quedaron?",
+      "respuesta": "En **Tareas Abiertas**. Aplazado es un estado abierto (la gestión sigue en curso) y cuenta plazo como las demás abiertas. Aquí solo quedan las tareas en **Postergado**, que son las pausadas con su fecha para retomar."
     }
   ],
   "consejos": [

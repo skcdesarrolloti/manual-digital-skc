@@ -32,7 +32,7 @@
     },
     {
       "titulo": "Notificaciones internas",
-      "texto": "Define qué funcionarios reciben COPIA de cada aviso automático y por qué canal. En **Aviso a configurar** eliges el aviso; la lista los agrupa por tema y muestra cuántos funcionarios hay marcados en cada uno: Llamadas y tareas (tarea creada desde una llamada, el cliente respondió, respuesta enviada al cliente, seguimiento registrado, tarea postergada, cerrada y reabierta), Precaptación (precaptación registrada y tarea creada desde una precaptación), Cotizaciones de inmuebles (cotización enviada a un cliente), Estudios de aseguradora (estudio enviado, respuesta de un estudio, estudio aprobado y negocio desistido), Contratos de mandato (enviado a revisión, observación del propietario y mandato aprobado), Inmuebles (inmueble ingresado, aviso en fachada registrado, inmueble actualizado, publicado, despublicado y solicitud de un propietario), Club PPH (aliado registrado) y Promoción (Material POP con stock bajo). La tarjeta de cada aviso explica qué informa y quién lo recibe siempre, sin necesidad de marcarlo (el responsable de la tarea, quien hizo el registro, el consultor/a del inmueble, etc.). En **Las copias llegan por** marcas **Correo**, **WhatsApp** o los dos; cada aviso ofrece solo los canales que tiene (varios son solo de correo). Debajo está el buscador **Buscar funcionario**, los botones **Marcar todos** y **Desmarcar todos** (actúan solo sobre los funcionarios que deja ver la búsqueda) y la lista de funcionarios activos con su correo. **Guardar** guarda todos los avisos de una vez."
+      "texto": "Define qué funcionarios reciben COPIA de cada aviso automático y por qué canal. En **Aviso a configurar** eliges el aviso; la lista los agrupa por tema y muestra cuántos funcionarios hay marcados en cada uno: Llamadas y tareas (tarea creada desde una llamada, el cliente respondió, respuesta enviada al cliente, seguimiento registrado, tarea postergada, cerrada y reabierta), Precaptación (precaptación registrada y tarea creada desde una precaptación), Cotizaciones de inmuebles (cotización enviada a un cliente), Estudios de aseguradora (estudio enviado, respuesta de un estudio, estudio aprobado y negocio desistido), Contratos de mandato (enviado a revisión, observación del propietario y mandato aprobado), Inmuebles (inmueble ingresado, aviso en fachada registrado, inmueble actualizado, publicado, despublicado, solicitud de destacado en un portal, destacado liberado y solicitud de un propietario), Club PPH (aliado registrado) y Promoción (Material POP con stock bajo). La tarjeta de cada aviso explica qué informa y quién lo recibe siempre, sin necesidad de marcarlo (el responsable de la tarea, quien hizo el registro, el consultor/a del inmueble, etc.). En **Las copias llegan por** marcas **Correo**, **WhatsApp** o los dos; cada aviso ofrece solo los canales que tiene (varios son solo de correo). Debajo está el buscador **Buscar funcionario**, los botones **Marcar todos** y **Desmarcar todos** (actúan solo sobre los funcionarios que deja ver la búsqueda) y la lista de funcionarios activos con su correo. **Guardar** guarda todos los avisos de una vez."
     },
     {
       "titulo": "Actividades comerciales · Calendario",
@@ -72,7 +72,7 @@
     },
     {
       "titulo": "Inmuebles · Cupos de destacados",
-      "texto": "Una fila por portal con el número de **Cupos**: el máximo de inmuebles que pueden estar destacados al mismo tiempo en cada portal."
+      "texto": "Una fila por portal con el número de **Cupos**: el máximo de inmuebles que pueden estar destacados al mismo tiempo en cada portal, contando los activos más las solicitudes pendientes de todo el equipo. Al llegar al límite nadie puede pedir otro destacado en ese portal (en la ventana **Destacar** sale «Límite general lleno»). **0** quiere decir sin límite general; cada persona sigue limitada por sus propios cupos."
     },
     {
       "titulo": "Inmuebles · Ubicaciones",
@@ -232,9 +232,10 @@
       "titulo": "Cómo cambiar los cupos de destacados por portal",
       "pasos": [
         "Abre **Configuración › Inmuebles › Cupos de destacados**.",
-        "En la fila de cada portal escribe el máximo de inmuebles destacados al mismo tiempo.",
-        "Da clic en **Guardar**."
-      ]
+        "En la fila de cada portal escribe el máximo de inmuebles destacados al mismo tiempo (0 para no poner límite general).",
+        "Da clic en **Guardar**. Aparece «Cupos de destacados guardados.»."
+      ],
+      "nota": "Este es el límite de todo el equipo por portal. Los cupos de cada persona son aparte: la ventana Destacar solo deja pedir si la persona tiene cupo propio y el portal no ha llegado a este límite."
     },
     {
       "titulo": "Cómo cambiar los plazos y valores de los avisos en fachada",

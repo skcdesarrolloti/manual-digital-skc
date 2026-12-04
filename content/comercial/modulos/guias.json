@@ -12,11 +12,11 @@
     },
     {
       "titulo": "Abiertos: gestiones comerciales activas que requieren seguimiento",
-      "texto": "**Nuevo**: solicitud comercial recién creada y pendiente de primera gestión. **Contactado**: ya se estableció el primer contacto con el cliente o propietario. **Prospectación**: la oportunidad está en proceso de prospectarse comercialmente. **Prospectado**: la oportunidad fue validada como prospecto comercial. **En busqueda**: se están buscando inmuebles u opciones que cumplan la necesidad. **Mostrando**: la oportunidad está en etapa de visitas o demostraciones. **En estudio**: la documentación o viabilidad del negocio está siendo evaluada. **En cierre**: la negociación está en su fase final. **Aprobado**: la operación o documentación recibió aprobación. **Por publicar**: el inmueble está listo y pendiente de publicación. **Pendiente colocar aviso**: está pendiente instalar el aviso físico del inmueble. **En actividad comercial**: la gestión se encuentra activa dentro del proceso comercial. **En ruta**: la visita o gestión de campo está en desplazamiento. **Retocando**: el material del inmueble está en edición o ajuste antes de publicar."
+      "texto": "**Nuevo**: solicitud comercial recién creada y pendiente de primera gestión. **Contactado**: ya se estableció el primer contacto con el cliente o propietario. **Prospectación**: la oportunidad está en proceso de prospectarse comercialmente. **Prospectado**: la oportunidad fue validada como prospecto comercial. **En busqueda**: se están buscando inmuebles u opciones que cumplan la necesidad. **Mostrando**: la oportunidad está en etapa de visitas o demostraciones. **En estudio**: la documentación o viabilidad del negocio está siendo evaluada. **En cierre**: la negociación está en su fase final. **Aprobado**: la operación o documentación recibió aprobación. **Por publicar**: el inmueble está listo y pendiente de publicación. **Pendiente colocar aviso**: está pendiente instalar el aviso físico del inmueble. **En actividad comercial**: la gestión se encuentra activa dentro del proceso comercial. **En ruta**: la visita o gestión de campo está en desplazamiento. **Retocando**: el material del inmueble está en edición o ajuste antes de publicar. **Aplazado**: la gestión se movió temporalmente a una fecha posterior; es una tarea que sigue en gestión, por eso está en Abiertos."
     },
     {
       "titulo": "Postergados: gestiones pausadas que deben retomarse posteriormente",
-      "texto": "**Aplazado**: la gestión se movió temporalmente a una fecha posterior. **Postergado**: la oportunidad permanece pausada hasta una nueva gestión."
+      "texto": "Solo **Postergado**: la oportunidad permanece pausada hasta una nueva gestión. Es el estado que queda al usar **Postergar** en la tarea, con su fecha para retomar."
     },
     {
       "titulo": "Cerrados: gestiones que ya terminaron o fueron trasladadas",
@@ -53,7 +53,8 @@
         "Abre **Ver guías**.",
         "Mira en cuál de los tres bloques aparece el estado.",
         "Las tareas con estados del bloque Abiertos salen en **Tareas Abiertas**, las del bloque Postergados en **Tareas Postergadas** y las del bloque Cerrados en **Tareas Cerradas**."
-      ]
+      ],
+      "nota": "Una tarea en **Aplazado** está en Tareas Abiertas y cuenta plazo como las demás abiertas; en Tareas Postergadas solo están las que tienen el estado **Postergado**."
     }
   ],
   "preguntas": [

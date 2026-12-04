@@ -253,13 +253,13 @@
     {
       "titulo": "Cómo publicar un inmueble",
       "pasos": [
-        "En la tarjeta del inmueble en borrador da clic en **Publicar inmueble** (el mundo).",
+        "En la tarjeta del inmueble en borrador (o arrendado, vendido o no público, si vuelve a estar disponible) da clic en **Publicar inmueble** (el mundo).",
         "Revisa toda la información en los seis pasos.",
         "En **Fotos y video** confirma la portada, la galería completa y el enlace del video de YouTube.",
         "Da clic en **Publicar inmueble** y espera: se guardan los datos, luego las fotos y al final se publica.",
         "Lee el mensaje final: confirma el código publicado y, si tenía tarea, que quedó cerrada."
       ],
-      "nota": "Al publicar, el inmueble queda Público en la página web y los portales lo toman en su próxima sincronización. La tarea de la captación se cierra como Captado (captación nueva) o Recaptado. Si el inmueble llegó por el Club PPH, el aliado suma sus puntos."
+      "nota": "Al publicar, el inmueble queda Público en la página web y los portales lo toman en su próxima sincronización. La tarea de la captación se cierra como Captado (captación nueva) o Recaptado; si el inmueble estaba arrendado, vendido o no público, solo se publica de nuevo, sin cerrar otra vez esa tarea ni repetirle al cliente la bienvenida. Si el inmueble llegó por el Club PPH, el aliado suma sus puntos."
     },
     {
       "titulo": "Cómo actualizar un inmueble público",
