@@ -6,8 +6,10 @@
 
   // Menú lateral en celular
   $$('[data-toggle-sidebar]').forEach((b) => b.addEventListener('click', () => document.body.classList.toggle('menu-abierto')));
-  const activo = $('.lateral a.activo');
-  if (activo) activo.scrollIntoView({ block: 'center' });
+  // Centra la guía activa dentro del menú sin mover la página (scrollIntoView
+  // también desplazaba la ventana y anulaba los enlaces a una sección).
+  const lateral = $('.lateral'), activo = $('.lateral a.activo');
+  if (lateral && activo) lateral.scrollTop = activo.offsetTop - lateral.clientHeight / 2;
 
   // Buscador del encabezado con sugerencias
   const form = $('[data-search-form]');
@@ -20,7 +22,7 @@
       if (!items.length) {
         box.innerHTML = `<div class="nada">Sin resultados para «${esc(q)}».</div>`;
       } else {
-        box.innerHTML = items.map((r) => `<a href="${esc(r.url)}"><span class="material-symbols-outlined">${esc(r.icono)}</span><span><strong>${esc(r.titulo)}</strong><small>${esc(r.app)}${r.tarea ? ' · ' + esc(r.tarea) : ''}</small></span></a>`).join('')
+        box.innerHTML = items.map((r) => `<a href="${esc(r.url)}"><span class="material-symbols-outlined">${esc(r.icono)}</span><span><strong>${esc(r.titulo)}</strong><small>${esc(r.app)}${r.tarea ? ' · ' + (r.pregunta ? 'Pregunta: ' : '') + esc(r.tarea) : ''}</small></span></a>`).join('')
           + `<a class="todo" href="index.php?p=buscar&q=${encodeURIComponent(q)}">Ver todos los resultados</a>`;
       }
       box.hidden = false;
@@ -73,9 +75,77 @@
   $('[data-expand-all]')?.addEventListener('click', () => $$('details.tarea').forEach((d) => (d.open = true)));
   $('[data-collapse-all]')?.addEventListener('click', () => $$('details.tarea').forEach((d) => (d.open = false)));
   $('[data-print]')?.addEventListener('click', () => { $$('details.tarea, details.faq').forEach((d) => (d.open = true)); window.print(); });
-  // Un enlace a #paso-N abre esa gestión
-  const abrirHash = () => { const d = location.hash && document.getElementById(location.hash.slice(1)); if (d?.tagName === 'DETAILS') d.open = true; };
-  window.addEventListener('hashchange', abrirHash); abrirHash();
+  // Navegación dentro de la guía: el destino queda debajo del encabezado y del
+  // índice fijos, se abre si es una gestión o pregunta y se resalta un momento.
+  const toc = $('.toc');
+  const ajustarMargen = () => {
+    const top = $('.top')?.offsetHeight || 0;
+    const alto = top + (toc && getComputedStyle(toc).display !== 'none' ? toc.offsetHeight : 0);
+    document.documentElement.style.setProperty('--top-h', top + 'px');
+    document.documentElement.style.scrollPaddingTop = alto + 16 + 'px';
+  };
+  ajustarMargen();
+  window.addEventListener('resize', ajustarMargen);
+
+  const irA = (id, suave = true) => {
+    const el = id && document.getElementById(id);
+    if (!el) return;
+    if (el.tagName === 'DETAILS') el.open = true;
+    if (toc) $$('details[open]', toc).forEach((d) => (d.open = false));
+    el.scrollIntoView({ behavior: suave ? 'smooth' : 'auto', block: 'start' });
+    el.classList.remove('resaltado'); void el.offsetWidth; el.classList.add('resaltado');
+  };
+  document.addEventListener('click', (e) => {
+    const a = e.target.closest('a[href^="#"]');
+    if (!a || a.getAttribute('href').length < 2 || a.classList.contains('saltar')) return;
+    const id = decodeURIComponent(a.getAttribute('href').slice(1));
+    if (!document.getElementById(id)) return;
+    e.preventDefault();
+    history.pushState(null, '', '#' + id);
+    irA(id);
+  });
+  // Atrás/adelante o un resultado del buscador que apunta a esta misma guía
+  const alCambiarHash = () => {
+    if (box) { box.hidden = true; input?.blur(); }
+    if (location.hash) setTimeout(() => irA(decodeURIComponent(location.hash.slice(1))), 30);
+  };
+  window.addEventListener('hashchange', alCambiarHash);
+  window.addEventListener('popstate', alCambiarHash);
+  if (location.hash) {
+    // Al llegar desde el buscador: ir de inmediato y corregir cuando terminen de
+    // cargar las capturas (cambian la altura de la página).
+    const id = decodeURIComponent(location.hash.slice(1));
+    irA(id, false);
+    window.addEventListener('load', () => irA(id, false), { once: true });
+  }
+
+  // Índice: marca la sección que se está leyendo y cierra «Ir a una gestión» al hacer clic fuera
+  if (toc) {
+    const enlaces = $$(':scope > a', toc);
+    const secciones = enlaces.map((a) => document.getElementById(a.getAttribute('href').slice(1))).filter(Boolean);
+    const marcar = () => {
+      const limite = (parseFloat(document.documentElement.style.scrollPaddingTop) || 140) + 8;
+      let actual = null;
+      secciones.forEach((s) => { if (s.getBoundingClientRect().top <= limite) actual = s; });
+      enlaces.forEach((a) => {
+        const on = actual !== null && a.getAttribute('href') === '#' + actual.id;
+        // En celular el índice es una fila deslizable: mantener visible la sección actual
+        if (on && !a.classList.contains('activo') && toc.scrollWidth > toc.clientWidth) toc.scrollLeft = a.offsetLeft - 16;
+        a.classList.toggle('activo', on);
+      });
+    };
+    window.addEventListener('scroll', marcar, { passive: true });
+    marcar();
+    document.addEventListener('click', (e) => $$('details[open]', toc).forEach((d) => { if (!d.contains(e.target)) d.open = false; }));
+  }
+
+  // Botón para volver arriba
+  const arriba = $('[data-arriba]');
+  if (arriba) {
+    const ver = () => (arriba.hidden = window.scrollY < 900);
+    window.addEventListener('scroll', ver, { passive: true }); ver();
+    arriba.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+  }
 
   // Filtros de novedades (tipo y texto) sin recargar
   const filtros = $('[data-filtros]');

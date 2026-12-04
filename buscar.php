@@ -15,10 +15,11 @@ $q = mb_substr((string) ($_GET['q'] ?? ''), 0, 120);
 $results = (new Search(new Manual(__DIR__)))->run($q, 8);
 
 echo json_encode(array_map(fn ($r) => [
-    'url' => url(['app' => $r['app'], 'm' => $r['slug']]),
+    'url' => url(['app' => $r['app'], 'm' => $r['slug']]) . ($r['ancla'] !== '' ? '#' . $r['ancla'] : ''),
     'titulo' => $r['titulo'],
     'icono' => $r['icono'],
     'app' => $r['appNombre'],
     'ruta' => $r['ruta'],
     'tarea' => $r['tareaCoincide'],
+    'pregunta' => str_starts_with($r['ancla'], 'pregunta-'),
 ], $results), JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);

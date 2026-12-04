@@ -23,12 +23,12 @@ $res = (new Search($manual))->run($q);
   <ul class="resultados">
     <?php foreach ($res as $r): ?>
       <li>
-        <a href="<?= e(url(['app' => $r['app'], 'm' => $r['slug']])) ?>">
+        <a href="<?= e(url(['app' => $r['app'], 'm' => $r['slug']]) . ($r['ancla'] !== '' ? '#' . $r['ancla'] : '')) ?>">
           <span class="resultados__ico"><?= icon($r['icono']) ?></span>
           <span>
             <small class="chip chip--<?= e(Manual::APPS[$r['app']]['color'] ?? 'indigo') ?>"><?= e($r['appNombre']) ?></small>
             <strong><?= e($r['titulo']) ?></strong>
-            <?php if ($r['tareaCoincide'] !== ''): ?><em><?= icon('subdirectory_arrow_right') ?><?= e($r['tareaCoincide']) ?></em><?php endif; ?>
+            <?php if ($r['tareaCoincide'] !== ''): ?><em><?= icon(str_starts_with($r['ancla'], 'pregunta-') ? 'help' : 'subdirectory_arrow_right') ?><?= e($r['tareaCoincide']) ?></em><?php endif; ?>
             <span class="resultados__res"><?= e(mb_strimwidth($r['resumen'], 0, 220, '…')) ?></span>
           </span>
         </a>

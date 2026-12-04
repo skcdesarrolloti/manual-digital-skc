@@ -33,7 +33,7 @@ final class Search
         $results = [];
         foreach ($this->manual->searchIndex() as $row) {
             $titulo = self::norm($row['titulo']);
-            $tareas = self::norm($row['tareas']);
+            $tareas = self::norm(preg_replace('/ #(paso|pregunta)-\d+/', '', $row['tareas']) ?? '');
             $resumen = self::norm($row['resumen'] . ' ' . $row['ruta']);
             $texto = self::norm($row['texto']);
             $score = 0;
@@ -67,7 +67,8 @@ final class Search
             }
             $score *= $hits / count($words);
             $row['score'] = $score;
-            $row['tareaCoincide'] = $this->bestTask($row['tareas'], $words);
+            [$row['tareaCoincide'], $row['ancla']] = $this->bestTask($row['tareas'], $words);
+            unset($row['tareas']);
             unset($row['texto']);
             $results[] = $row;
         }
@@ -76,12 +77,21 @@ final class Search
         return array_slice($results, 0, $limit);
     }
 
-    /** @param list<string> $words */
-    private function bestTask(string $tareas, array $words): string
+    /**
+     * Gestión o pregunta del módulo que más coincide con la búsqueda.
+     *
+     * @param list<string> $words
+     * @return array{0: string, 1: string} [título, ancla sin #]
+     */
+    private function bestTask(string $tareas, array $words): array
     {
-        $best = '';
+        $best = ['', ''];
         $bestN = 0;
-        foreach (explode(' | ', $tareas) as $t) {
+        foreach (explode(' | ', $tareas) as $item) {
+            if (!preg_match('/^(.*) #((?:paso|pregunta)-\d+)$/s', $item, $mm) || $mm[1] === '') {
+                continue;
+            }
+            [, $t, $ancla] = $mm;
             $n = 0;
             $nt = self::norm($t);
             foreach ($words as $w) {
@@ -89,8 +99,9 @@ final class Search
                     $n++;
                 }
             }
+            // A igual coincidencia gana la primera (las gestiones van antes que las preguntas).
             if ($n > $bestN) {
-                $best = $t;
+                $best = [$t, $ancla];
                 $bestN = $n;
             }
         }

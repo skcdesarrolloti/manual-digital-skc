@@ -84,6 +84,8 @@ $apps = $manual->apps();
   <p>¿Algo no coincide con lo que ves en el panel? Avísale al área de desarrollo para actualizar la guía.</p>
 </footer>
 
+<button type="button" class="arriba" data-arriba hidden aria-label="Volver arriba"><?= icon('arrow_upward') ?></button>
+
 <div class="visor" data-lightbox hidden>
   <button type="button" class="visor__cerrar" data-lightbox-close aria-label="Cerrar imagen"><?= icon('close') ?></button>
   <img alt="">

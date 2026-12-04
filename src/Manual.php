@@ -293,9 +293,14 @@ final class Manual
                 foreach ($m['preguntas'] as $q) {
                     $parts[] = ($q['pregunta'] ?? '') . ' ' . ($q['respuesta'] ?? '');
                 }
-                $tasks = array_map(fn ($t) => (string) ($t['titulo'] ?? ''), $m['tareas']);
-                foreach ($m['preguntas'] as $q) {
-                    $tasks[] = (string) ($q['pregunta'] ?? '');
+                // Títulos de gestiones y preguntas, con el ancla (#paso-N / #pregunta-N)
+                // a la que debe saltar el resultado del buscador.
+                $tasks = [];
+                foreach ($m['tareas'] as $i => $t) {
+                    $tasks[] = trim((string) ($t['titulo'] ?? '')) . ' #paso-' . ($i + 1);
+                }
+                foreach ($m['preguntas'] as $i => $q) {
+                    $tasks[] = trim(str_replace('**', '', (string) ($q['pregunta'] ?? ''))) . ' #pregunta-' . ($i + 1);
                 }
                 $index[] = [
                     'app' => $app,
@@ -305,7 +310,7 @@ final class Manual
                     'icono' => (string) ($m['icono'] ?? 'article'),
                     'ruta' => (string) ($m['ruta'] ?? ''),
                     'resumen' => (string) ($m['resumen'] ?? ''),
-                    'tareas' => implode(' | ', array_filter($tasks)),
+                    'tareas' => implode(' | ', $tasks),
                     'texto' => str_replace('**', '', implode(' ', $parts)),
                 ];
             }

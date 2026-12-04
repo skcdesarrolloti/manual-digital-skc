@@ -23,7 +23,7 @@
 .tema-indigo { --acento: #2b3fa8; --acento-suave: #e8ebfb; }
 
 * { box-sizing: border-box; }
-html { scroll-behavior: smooth; scroll-padding-top: 84px; }
+html { scroll-behavior: smooth; scroll-padding-top: 140px; }
 body { margin: 0; font: 15px/1.65 Poppins, system-ui, sans-serif; color: var(--texto); background: var(--fondo); }
 a { color: var(--acento); }
 h1, h2, h3 { color: var(--tinta); line-height: 1.25; margin: 0 0 .5em; }
@@ -143,11 +143,19 @@ code { background: #eef1f7; padding: 0 .3em; border-radius: 4px; font-size: .9em
 .tarjeta__txt strong .material-symbols-outlined { color: var(--acento); }
 
 /* Guía de un módulo */
-.toc { position: sticky; top: 58px; z-index: 5; background: rgba(246,247,251,.94); backdrop-filter: blur(6px); display: flex; gap: .4rem; flex-wrap: wrap; align-items: center; padding: .6rem 0; margin-bottom: 1.25rem; border-bottom: 1px solid var(--linea); }
+.toc { position: sticky; top: var(--top-h, 58px); z-index: 5; background: rgba(246,247,251,.94); backdrop-filter: blur(6px); display: flex; gap: .4rem; flex-wrap: wrap; align-items: center; padding: .6rem 0; margin-bottom: 1.25rem; border-bottom: 1px solid var(--linea); }
 .toc > a { font-size: .82rem; text-decoration: none; padding: .3rem .8rem; border-radius: 999px; background: #fff; border: 1px solid var(--linea); color: var(--tinta); }
 .toc > a:hover { border-color: var(--acento); color: var(--acento); }
+.toc > a.activo { background: var(--acento); border-color: var(--acento); color: #fff; }
+.toc__tareas summary::-webkit-details-marker { display: none; }
+@keyframes resaltar { 0%, 30% { box-shadow: 0 0 0 3px var(--acento); } 100% { box-shadow: 0 0 0 3px transparent; } }
+.resaltado { animation: resaltar 2.2s ease-out; border-radius: 12px; }
+.arriba { position: fixed; right: 1.25rem; bottom: 1.25rem; z-index: 20; width: 46px; height: 46px; border-radius: 50%; border: 0; background: var(--azul); color: #fff; box-shadow: 0 6px 18px rgba(0,0,0,.25); cursor: pointer; display: grid; place-items: center; }
+.arriba[hidden] { display: none; }
+.arriba:hover { background: var(--acento); }
 .toc__tareas { position: relative; font-size: .82rem; }
-.toc__tareas summary { cursor: pointer; padding: .3rem .8rem; border-radius: 999px; background: var(--acento); color: #fff; list-style: none; }
+.toc__tareas summary { cursor: pointer; padding: .3rem .8rem; border-radius: 999px; background: var(--acento-suave); border: 1px dashed var(--acento); color: var(--acento); font-weight: 500; list-style: none; }
+.toc__tareas[open] summary { border-style: solid; }
 .toc__tareas ol { position: absolute; top: calc(100% + 6px); left: 0; background: #fff; border: 1px solid var(--linea); border-radius: 12px; box-shadow: var(--sombra); padding: .6rem 1rem .6rem 2.2rem; width: min(440px, 88vw); max-height: 60vh; overflow: auto; margin: 0; }
 .toc__tareas li { padding: .2rem 0; }
 .bloque { background: #fff; border: 1px solid var(--linea); border-radius: 18px; padding: clamp(1rem, 2.5vw, 1.75rem); margin-bottom: 1.5rem; }
@@ -211,7 +219,7 @@ code { background: #eef1f7; padding: 0 .3em; border-radius: 4px; font-size: .9em
 .pildora.activa { background: var(--azul); color: #fff; border-color: var(--azul); }
 .pildora.activa b { background: var(--amarillo); color: var(--azul); }
 .filtros__q { margin-left: auto; border: 1px solid var(--linea); border-radius: 999px; padding: .4rem .9rem; font: inherit; font-size: .86rem; min-width: 220px; }
-.mes__t { position: sticky; top: 58px; background: var(--fondo); padding: .5rem 0; z-index: 2; margin-top: 1.5rem; }
+.mes__t { position: sticky; top: var(--top-h, 58px); background: var(--fondo); padding: .5rem 0; z-index: 2; margin-top: 1.5rem; }
 .fecha { display: flex; gap: .6rem; align-items: baseline; margin: 1.1rem 0 .5rem; font-size: .95rem; }
 .fecha small { color: var(--suave); font-weight: 400; font-size: .8rem; }
 .cambios { list-style: none; margin: 0; padding: 0; display: grid; gap: .55rem; }
@@ -265,11 +273,19 @@ code { background: #eef1f7; padding: 0 .3em; border-radius: 4px; font-size: .9em
   .cambio { flex-direction: column; gap: .4rem; }
   .filtros__q { margin-left: 0; width: 100%; }
   .anterior-siguiente a { max-width: none; }
+  /* Índice de la guía en una sola fila deslizable para no tapar media pantalla */
+  /* sin backdrop-filter: haría que el menú fijo de gestiones se ubique respecto al índice */
+  .toc { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin-inline: -1rem; padding-inline: 1rem; backdrop-filter: none; background: var(--fondo); }
+  .toc::-webkit-scrollbar { display: none; }
+  .toc > a, .toc__tareas summary { white-space: nowrap; flex-shrink: 0; }
+  .toc__tareas { position: static; }
+  .toc__tareas ol { position: fixed; top: calc(var(--top-h, 58px) + 52px); left: .75rem; right: .75rem; width: auto; }
+  .arriba { right: .9rem; bottom: .9rem; }
 }
 
 /* Impresión: solo la guía */
 @media print {
-  .top, .lateral, .toc, .pie, .cabeza__acc, .expandir, .anterior-siguiente, .captura__zoom, .velo { display: none !important; }
+  .top, .lateral, .toc, .pie, .cabeza__acc, .expandir, .anterior-siguiente, .captura__zoom, .velo, .arriba { display: none !important; }
   .cuerpo { display: block; }
   body { background: #fff; font-size: 11pt; }
   .principal { padding: 0; max-width: none; }
