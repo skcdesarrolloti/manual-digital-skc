@@ -11,6 +11,10 @@
   const lateral = $('.lateral'), activo = $('.lateral a.activo');
   if (lateral && activo) lateral.scrollTop = activo.offsetTop - lateral.clientHeight / 2;
 
+  // Menú de la sesión: se cierra al hacer clic fuera
+  const usuario = $('.usuario');
+  if (usuario) document.addEventListener('click', (e) => { if (!usuario.contains(e.target)) usuario.open = false; });
+
   // Buscador del encabezado con sugerencias
   const form = $('[data-search-form]');
   const input = $('[data-search-input]');
@@ -36,6 +40,7 @@
         ctrl = new AbortController();
         try {
           const res = await fetch('buscar.php?q=' + encodeURIComponent(q), { signal: ctrl.signal });
+          if (res.status === 401) { location.reload(); return; } // la sesión venció: vuelve al login
           render(await res.json(), q);
         } catch (e) { if (e.name !== 'AbortError') close(); }
       }, 160);

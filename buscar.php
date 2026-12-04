@@ -3,13 +3,18 @@
 declare(strict_types=1);
 
 // Resultados del buscador en JSON para el menú desplegable del encabezado.
-require __DIR__ . '/src/helpers.php';
-require __DIR__ . '/src/Manual.php';
+require __DIR__ . '/src/bootstrap.php';
 require __DIR__ . '/src/Search.php';
 
 header('Content-Type: application/json; charset=UTF-8');
 header('X-Content-Type-Options: nosniff');
 header('Cache-Control: no-store');
+
+if (!acceso_libre($auth) && !$auth->isLoggedIn()) {
+    http_response_code(401);
+    echo '[]';
+    exit;
+}
 
 $q = mb_substr((string) ($_GET['q'] ?? ''), 0, 120);
 $results = (new Search(new Manual(__DIR__)))->run($q, 8);

@@ -2,12 +2,16 @@
 
 declare(strict_types=1);
 
-require __DIR__ . '/src/helpers.php';
-require __DIR__ . '/src/Manual.php';
+require __DIR__ . '/src/bootstrap.php';
+
+// Solo funcionarios con sesión (usuario y contraseña o enlace con id_empleado y token).
+exigir_sesion($auth);
 
 header('Content-Type: text/html; charset=UTF-8');
 header('X-Content-Type-Options: nosniff');
 header('Referrer-Policy: same-origin');
+header('X-Frame-Options: SAMEORIGIN');
+header('Cache-Control: private, no-cache');
 
 // Los borradores de novedades (texto técnico sin revisar) solo se ven en el equipo
 // de quien los revisa: php -S 127.0.0.1:8790 y index.php?p=novedades&borradores=1

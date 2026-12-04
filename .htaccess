@@ -1,11 +1,16 @@
 Options -Indexes
 DirectoryIndex index.php
 
+# La configuración (.env) nunca se sirve, aunque mod_rewrite no esté activo.
+<FilesMatch "^\.env">
+  Require all denied
+</FilesMatch>
+
 <IfModule mod_rewrite.c>
   RewriteEngine On
-  # Solo se publican index.php, buscar.php y assets/. El resto es contenido interno.
-  RewriteRule ^(src|views|content|tools|\.git)(/|$) - [F,L]
-  RewriteRule ^(README\.md|\.gitignore|\.editorconfig)$ - [F,L]
+  # Solo se publican index.php, buscar.php, login.php, logout.php y assets/. El resto es interno.
+  RewriteRule ^(src|views|content|tools|storage|\.git)(/|$) - [F,L]
+  RewriteRule ^(README\.md|\.gitignore|\.editorconfig|\.env.*)$ - [F,L]
 </IfModule>
 
 <IfModule mod_headers.c>

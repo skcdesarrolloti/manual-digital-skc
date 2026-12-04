@@ -20,10 +20,23 @@ php -S 127.0.0.1:8790 -t .
 
 y abrir `http://127.0.0.1:8790`.
 
+## Inicio de sesión
+
+El manual pide sesión igual que los paneles:
+
+- **Usuario y contraseña** de los paneles: tabla de funcionarios, solo funcionarios activos, con límite de intentos fallidos (10 por usuario y 30 por IP cada 15 minutos).
+- **Autologin por enlace:** cualquier página del manual acepta `?id_empleado=…&token=…`. El token es el mismo que usa el panel administrativo: `HMAC-SHA256("acta-autologin|<id_empleado>", ACTA_AUTOLOGIN_SECRET)` en hexadecimal. Si es válido, entra y quita el token de la dirección; si no, va al login y, al entrar, vuelve a la misma página. Ejemplo: `index.php?app=comercial&m=mandato&id_empleado=123&token=…`.
+- **Sesión compartida:** usa la cookie `scm_sess` y las mismas claves de sesión; si el manual está en el mismo servidor que los paneles, quien ya entró a un panel no vuelve a escribir la contraseña (y al cerrar sesión en el manual también se cierra en los paneles). Vence tras 8 horas sin uso.
+
+Configuración: copia `.env.example` como `.env` en el hosting y pon los mismos datos de base de datos y `ACTA_AUTOLOGIN_SECRET` del `.env` de los paneles. Sin `.env` el manual queda cerrado en el hosting; solo con el servidor de desarrollo de PHP (`php -S`) se abre sin contraseña, para revisar el manual en el equipo.
+
 ## Estructura
 
 ```text
-index.php              enrutador: inicio, app, guía, novedades y búsqueda
+index.php              enrutador: inicio, app, guía, novedades y búsqueda (exige sesión)
+login.php, logout.php  inicio y cierre de sesión
+src/bootstrap.php      .env, sesión y autologin por enlace
+src/Auth.php           usuario y contraseña de los paneles y token de id_empleado
 buscar.php             resultados del buscador en JSON (menú desplegable)
 src/Manual.php         lee el contenido (JSON) y las capturas
 src/Search.php         buscador sin tildes ni mayúsculas

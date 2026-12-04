@@ -40,6 +40,19 @@ $apps = $manual->apps();
       <kbd>/</kbd>
       <div class="buscar__res" data-search-results hidden></div>
     </form>
+    <?php if (Auth::userName() !== ''): ?>
+      <details class="usuario">
+        <summary aria-label="Tu sesión"><span class="usuario__ini"><?= e(mb_strtoupper(mb_substr(Auth::userName(), 0, 1))) ?></span></summary>
+        <div class="usuario__menu">
+          <p><?= icon('badge') ?><span><small>Sesión iniciada como</small><?= e(Auth::userName()) ?></span></p>
+          <form method="post" action="logout.php">
+            <input type="hidden" name="_csrf" value="<?= e(csrf_token()) ?>">
+            <button type="submit"><?= icon('logout') ?> Cerrar sesión</button>
+          </form>
+          <small class="usuario__nota">También cierra tu sesión en los paneles.</small>
+        </div>
+      </details>
+    <?php endif; ?>
   </div>
 </header>
 
