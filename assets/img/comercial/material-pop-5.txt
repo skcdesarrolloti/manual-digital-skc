@@ -1,0 +1,1 @@
+Pestaña Entregas: filtros por persona, fechas, producto, origen y estado, y cada entrega con fecha, destinatario, productos, origen, evidencias, estado y el botón Anular; las existencias bajan solas.

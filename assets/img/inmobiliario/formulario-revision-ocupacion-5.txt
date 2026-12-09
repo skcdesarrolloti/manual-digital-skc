@@ -1,0 +1,1 @@
+Paso 4 Servicios: se marcan los servicios activos del inmueble (agua, gas, energía) y se diligencian los datos de cada uno.

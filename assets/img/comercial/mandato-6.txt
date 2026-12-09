@@ -1,0 +1,1 @@
+Nuevo contrato de mandato, paso 1 · Contrato y propietarios: tipo de contrato, clasificación, cantidad de propietarios, código del inmueble (carga sus datos) y el estudio; el propietario se busca entre los ya registrados o se escribe como nuevo.

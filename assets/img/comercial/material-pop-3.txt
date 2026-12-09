@@ -1,0 +1,1 @@
+Existencias con un producto: tarjeta con imagen, categoría, estado, existencias, mínimo, SKU, origen, precio y puntos PPH, y los botones Movimientos, Editar, Ajustar y Archivar.

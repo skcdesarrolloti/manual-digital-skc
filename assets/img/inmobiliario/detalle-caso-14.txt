@@ -1,0 +1,1 @@
+Acciones del caso después de guardar la revisión correctiva: estado Inspeccionado, botón Magnitud correctiva y el bloque Cotización con Añadir cotización.

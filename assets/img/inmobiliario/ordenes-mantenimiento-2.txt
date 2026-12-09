@@ -1,0 +1,1 @@
+Añadir orden de mantenimiento desde la cotización #623: saldo disponible de mano de obra, tipo de orden, valor, actividad y concepto.

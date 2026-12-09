@@ -1,0 +1,1 @@
+Pestaña Nota Interna (Privada): solo tiene el texto y el botón Guardar Nota Interna, sin opciones de aviso.

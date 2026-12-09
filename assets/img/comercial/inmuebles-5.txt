@@ -1,0 +1,1 @@
+Cambiar estado del inmueble: muestra el estado actual, el nuevo estado (Público, En cierre, Arrendado, Vendido, No publicar…) y una observación opcional que queda en el historial.

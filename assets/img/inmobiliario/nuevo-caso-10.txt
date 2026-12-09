@@ -1,0 +1,1 @@
+Búsqueda de Inmueble sin contrato por el nombre de la propietaria: cada resultado muestra código web, dirección, propietario y si tiene contrato.

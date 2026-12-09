@@ -1,0 +1,1 @@
+Cotización de inmuebles desde la tarea: 1 · Datos del cliente (tipo de cotización, cliente, correo, celular y observaciones) y 2 · Elige los inmuebles con sus filtros.

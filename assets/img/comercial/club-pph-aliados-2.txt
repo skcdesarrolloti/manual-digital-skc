@@ -1,0 +1,1 @@
+Aliados del Club PPH con un aliado: filtros, pestañas por estado (Activos, Sin tarjeta, Interesados en el fondo…), totales y la fila con tarjeta, aliado, contacto, propiedad horizontal, consultor/a, membresía y los botones Editar y Agregar al fondo.

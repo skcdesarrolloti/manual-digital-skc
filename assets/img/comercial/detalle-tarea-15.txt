@@ -1,0 +1,1 @@
+Después de agendar: la cita queda en Citas y eventos pendientes de esta tarea con los botones Realizado y Cancelar; con la cotización enviada la tarea pasa a Mostrando y aparece Estudio de aseguradora.

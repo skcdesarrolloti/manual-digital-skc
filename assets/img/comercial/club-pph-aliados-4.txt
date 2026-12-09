@@ -1,0 +1,1 @@
+Agregar al fondo: el sistema pregunta «¿Agregar a … al fondo PPH?» con Sí, agregar y Cancelar.

@@ -1,0 +1,1 @@
+Contrato #DEMO-9504 creado: mensajes en cola y accesos al Acta de notificación de ingreso y a la Carta de presentación a la copropiedad.

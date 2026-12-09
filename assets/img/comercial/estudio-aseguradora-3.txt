@@ -1,0 +1,1 @@
+Estudio creado: tarjeta en Esperando respuesta con solicitud, valor, registro y cliente, y los botones Ver estudio, Copiar enlace del cliente, Registrar respuesta y Editar.

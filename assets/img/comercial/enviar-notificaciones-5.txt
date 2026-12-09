@@ -1,0 +1,1 @@
+Mensajes encolados: cuántos quedaron en cola, sin datos válidos, omitidos por preferencias y con error, y el botón Ver cola.

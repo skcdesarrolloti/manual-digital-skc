@@ -1,0 +1,1 @@
+Final del paso 3: la vista previa del correo, la casilla «Entiendo que se programarán…» y los botones Enviarme una prueba, Recalcular y Programar envío.

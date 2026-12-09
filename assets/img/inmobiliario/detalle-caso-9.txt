@@ -1,0 +1,1 @@
+Agendar cita del caso: título, categoría Visita técnica, fecha, horas, ubicación, mensaje autocompletado y la disponibilidad del funcionario asignado.

@@ -1,0 +1,1 @@
+Registrar llamada, sección Solicitud: motivo Arriendo sin código, tipo de inmueble, destinación, uso, barrio, presupuesto, tipo de cliente y la descripción armada sola.

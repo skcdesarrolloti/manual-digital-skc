@@ -1,0 +1,1 @@
+Nuevo envío, paso 3 · Cuándo: mensajes por lote, minutos entre lotes y máximo por día; los destinatarios por lista (cuántos reciben y cuántos se saltan), cuándo empezaría y terminaría, y la vista previa del correo personalizado.

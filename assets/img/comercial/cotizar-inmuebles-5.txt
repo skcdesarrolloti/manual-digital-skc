@@ -1,0 +1,1 @@
+Tres inmuebles agregados: las tarjetas quedan en Agregado y la columna Seleccionados 3/20 activa Crear y enviar cotización.

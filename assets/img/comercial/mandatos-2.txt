@@ -1,0 +1,1 @@
+Contratos de mandato: Nuevo mandato, buscador, pestañas por estado de firma y cada mandato con propietario, inmueble, el estado de revisión y hoja de cierre, lo que falta para enviar a firma y sus botones.

@@ -1,0 +1,1 @@
+Arrendatario registrado y elegido en la hoja de cierre: el recuadro muestra su nombre y documento, y se le envió la bienvenida por correo.

@@ -1,0 +1,1 @@
+Después de guardar la llamada sale «Llamada registrada.» y se abre Crear tarea con el medio bloqueado, el solicitante, la asignación y el asunto y resumen armados.

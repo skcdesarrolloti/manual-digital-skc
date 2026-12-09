@@ -1,0 +1,1 @@
+Paso 2 · Avalúo y referencia catastral: si la referencia ya existe en otro inmueble sale un aviso con su código; abajo Datos comerciales adicionales (estrato y procedencia, que viene de la tarea).

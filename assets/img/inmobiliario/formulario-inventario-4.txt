@@ -1,0 +1,1 @@
+Pestaña de un espacio del inventario (Sala, comedor y hall): agregar rápido elementos, cantidad, material, estado Bueno/Regular/Malo y observaciones.

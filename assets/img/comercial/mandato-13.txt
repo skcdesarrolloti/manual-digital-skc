@@ -1,0 +1,1 @@
+Pestaña Como el propietario: la vista previa de la página que recibe el propietario (saludo, pasos de revisión, observaciones, aprobación y firma, y el texto del contrato); aquí no se puede aprobar ni dejar observaciones.

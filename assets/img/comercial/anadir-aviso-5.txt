@@ -1,0 +1,1 @@
+Retoque de aviso: solo pide el código del inmueble; en Resultado de la visita aparecen ¿Pegó aviso? (si es No, pide el motivo: Arrendado, Vendido o No quiere promoción), el señuelo y la cantidad.

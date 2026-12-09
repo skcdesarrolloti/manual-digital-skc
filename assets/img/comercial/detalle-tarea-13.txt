@@ -1,0 +1,1 @@
+Agendar evento en una tarea de arriendo sin cotización: el aviso «La tarea no tiene cotización» con los botones Cotizar inmuebles y Cancelar.

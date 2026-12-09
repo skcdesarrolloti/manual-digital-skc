@@ -1,0 +1,1 @@
+Caso #11657 después de vincular: el encabezado muestra Contrato #DEMO-9501 e Inmueble SIMI, aparecen arrendatario y propietario y el historial registra la vinculación.

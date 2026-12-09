@@ -1,0 +1,1 @@
+Estudios de aseguradora desde la tarea: formulario Nuevo estudio lleno (aseguradora, número de solicitud, valor del canon y datos del cliente) y el botón Registrar estudio.

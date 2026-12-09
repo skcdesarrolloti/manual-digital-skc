@@ -1,0 +1,1 @@
+Registrar aliado lleno, secciones 1 y 2: nombre, cargo, sexo, cumpleaños, documento, barrio y municipio de residencia; país, teléfono, correo y la propiedad horizontal donde trabaja con su barrio.

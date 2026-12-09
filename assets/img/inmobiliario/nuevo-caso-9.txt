@@ -1,0 +1,1 @@
+Caso general de copropiedad listo para crear: tema, departamento, responsable y aviso solo a la copropiedad (propietario y arrendatario quedan inactivos).

@@ -1,0 +1,1 @@
+Cotización #623 aprobada: aparecen Ver órdenes, Añadir orden y Crear acta de cotización.

@@ -1,0 +1,1 @@
+Revisión antes de la ocupación, paso 1 Inmueble: datos del caso e inmueble, cantidad de pisos, habitaciones y baños.

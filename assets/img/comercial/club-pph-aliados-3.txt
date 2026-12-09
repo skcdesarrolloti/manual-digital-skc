@@ -1,0 +1,1 @@
+Ventana Editar aliado, sección Vinculación: consultor/a, ¿Activo?, ¿Tiene la tarjeta física?, ¿Interesado en el fondo? y observaciones, con Guardar cambios.

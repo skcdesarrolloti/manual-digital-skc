@@ -1,0 +1,1 @@
+Crear arrendatario desde la hoja de cierre: datos de identificación, contacto, dirección, sexo y cumpleaños, con Registrar y usar en la hoja.

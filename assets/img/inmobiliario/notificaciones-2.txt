@@ -1,0 +1,1 @@
+Enviar notificación por Email a una propietaria seleccionada: modo prueba, copia por correo, tipo de mensaje, asunto y mensaje.

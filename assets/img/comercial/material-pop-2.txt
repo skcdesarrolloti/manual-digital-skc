@@ -1,0 +1,1 @@
+Agregar producto de Material POP: nombre, categoría, SKU, unidad, cantidad inicial, stock mínimo, precio, puntos PPH, la imagen del producto, la descripción y la evidencia del ingreso inicial.

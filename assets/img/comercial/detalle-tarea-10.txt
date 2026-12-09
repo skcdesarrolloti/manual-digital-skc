@@ -1,0 +1,1 @@
+Editar datos de la tarea: asunto, descripción y Datos del cliente (nombre, correo, celular y país), que también corrigen la llamada y la ficha del cliente.

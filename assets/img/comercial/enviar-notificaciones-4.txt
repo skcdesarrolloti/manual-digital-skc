@@ -1,0 +1,1 @@
+Confirma el envío: destinatarios y canales antes de encolar, con Volver al mensaje y Confirmar y encolar.

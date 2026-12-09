@@ -1,0 +1,1 @@
+Cerrar un caso: en Responder caso se marca Cerrar caso al responder, se escribe el mensaje de cierre y se elige a quién notificar.

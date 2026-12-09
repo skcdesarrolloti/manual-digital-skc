@@ -1,0 +1,1 @@
+Agregar revisión de servicios públicos del contrato DEMO-9501: datos del contrato y por cada servicio NIC o póliza, medidor, resultado en tiempo y valor reportado.

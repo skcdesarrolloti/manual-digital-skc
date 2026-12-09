@@ -1,0 +1,1 @@
+Datos del proveedor nuevo en la orden: nombre, identificación, contacto, cuenta para el pago, banco (con Agregar banco) y correo de pago.

@@ -1,0 +1,1 @@
+Postergar tarea: fecha para retomarla, el mensaje con el motivo, soportes opcionales y el botón Postergar tarea.

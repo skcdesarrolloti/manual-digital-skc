@@ -1,0 +1,1 @@
+Casos Postergados con el caso #11661 de la copropiedad: tarjeta con tema, asunto, responsable, contadores y los botones Activar caso y Ver Detalle.

@@ -1,0 +1,1 @@
+Envíos masivos con un envío programado: indicadores (campañas, enviados, en cola, correos abiertos), la tabla Campañas con Ver campaña y la tabla Envíos con su estado, enviados, fallidos, en cola, abiertos y Ver informe.

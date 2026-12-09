@@ -1,0 +1,1 @@
+Trasladar evento: la ventana original, la nueva fecha y horas, si es cita presencial y el motivo del traslado (obligatorio; si la cita es de una tarea se envía como actualización).

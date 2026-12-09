@@ -1,0 +1,1 @@
+Inmueble sin contrato seleccionado: datos del inmueble y de la propietaria, con la nota de vincular el contrato desde el caso cuando llegue.

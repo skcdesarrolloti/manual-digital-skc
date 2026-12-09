@@ -1,0 +1,1 @@
+Plantillas de correo con una plantilla guardada: tipo, nombre, asunto, fecha de modificación y tamaño, con los botones Ver, Editar, Duplicar y Archivar.

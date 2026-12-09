@@ -1,0 +1,1 @@
+Postergar caso: motivo de la postergación, imágenes y documentos opcionales y Guardar postergación; el caso sigue abierto con estado administrativo Postergado.

@@ -1,0 +1,1 @@
+Registrar gestión de seguimiento: mensaje interno, soportes opcionales y Guardar seguimiento (el cliente no lo recibe).

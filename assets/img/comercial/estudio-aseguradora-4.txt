@@ -1,0 +1,1 @@
+Registrar respuesta Aprobado: los 4 pasos (Inmueble, Llaves y servicios, Documentos, Confirmar); en el paso 1 salen primero los inmuebles cotizados en la tarea.

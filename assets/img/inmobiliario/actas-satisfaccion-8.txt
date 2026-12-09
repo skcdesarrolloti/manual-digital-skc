@@ -1,0 +1,1 @@
+Página pública de firma del acta: solicitar el código de verificación, nombre completo, código de 6 dígitos, la aceptación y Firmar acta y cerrar caso.

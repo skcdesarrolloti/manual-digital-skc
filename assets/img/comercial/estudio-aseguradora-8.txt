@@ -1,0 +1,1 @@
+Estudio aprobado: mensaje con el caso de entrega y el contrato creados, la tarjeta en Aprobado con sus documentos y los botones Ver estudio, Copiar enlace, Editar y Desistir negocio.

@@ -1,0 +1,1 @@
+Cerrar tarea: estado comercial (aquí Finalizado, con su explicación y la Guía de estados), motivo u observaciones y Confirmar cierre de tarea.

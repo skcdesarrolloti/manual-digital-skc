@@ -1,0 +1,1 @@
+Transferir inmueble: a quién está asignado ahora y ¿Transferir a?; quien lo reciba queda como responsable en el inmueble, en la web y en su historial.

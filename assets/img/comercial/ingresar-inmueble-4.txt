@@ -1,0 +1,1 @@
+Paso 1 · Datos lleno: tipo de captación Nueva, la tarea, el propietario elegido y la oferta (Arriendo) y el tipo de inmueble (Apartamento) en tarjetas.

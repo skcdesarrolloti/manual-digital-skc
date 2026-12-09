@@ -1,0 +1,1 @@
+Añadir hoja de cierre desde el mandato #655, paso 1 Datos del negocio: ticket, tipo de inmueble, destinación, canon, administración, comisión, incremento y días de gracia.

@@ -1,0 +1,1 @@
+Crear caso preventivo: datos fijos de la preventiva tomados del contrato, funcionario responsable y a quién notificar por correo.

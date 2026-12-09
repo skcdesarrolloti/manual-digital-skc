@@ -1,0 +1,1 @@
+Caso postergado: el estado administrativo queda Postergado y en la columna lateral aparece Activar caso para reanudar la gestión.

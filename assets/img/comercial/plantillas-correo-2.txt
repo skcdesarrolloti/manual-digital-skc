@@ -1,0 +1,1 @@
+Nueva plantilla de correo: nombre, asunto y el HTML del correo con variables como {{nombre}} y {{mensaje}}, y a la derecha la vista previa en vivo; termina con Guardar plantilla.

@@ -1,0 +1,1 @@
+Estudios de aseguradora del equipo: filtros, pestañas por estado (Esperando respuesta, Aprobado, Desistido…) y cada estudio con cliente, aseguradora y solicitud, inmueble, tarea, consultor/a y los botones Ver, Enlace y Desistir negocio.

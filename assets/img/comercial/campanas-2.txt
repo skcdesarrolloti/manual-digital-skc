@@ -1,0 +1,1 @@
+Nuevo envío, paso 1 · A quién: la campaña (o + Campaña nueva con su nombre), el canal, el tipo de mensaje y las listas de destinatarios, cada una con un filtro opcional.

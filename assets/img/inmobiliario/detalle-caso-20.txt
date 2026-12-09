@@ -1,0 +1,1 @@
+Caso cerrado al responder: la etiqueta cambia a Cerrado y la respuesta queda en el historial; abajo a la derecha está el bloque Inmueble y contrato.

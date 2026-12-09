@@ -1,0 +1,1 @@
+Vista previa por canal del correo, con el saludo automático al destinatario, y el botón Encolar notificación.

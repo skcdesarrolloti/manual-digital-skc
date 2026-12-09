@@ -1,0 +1,1 @@
+Orden #679 aprobada: la tarjeta queda con Ver orden, Generar documento para pago y Editar orden.

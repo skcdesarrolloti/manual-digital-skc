@@ -1,0 +1,1 @@
+Crear contrato de arrendamiento con los datos cargados de la hoja de cierre #446 aprobada: número de contrato, inmueble SIMI, registro fotográfico y condiciones.

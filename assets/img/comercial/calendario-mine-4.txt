@@ -1,0 +1,1 @@
+Nuevo recordatorio (aviso por WhatsApp a la persona responsable): título, categoría, fecha, hora, cuánto antes avisar, descripción y si se repite.

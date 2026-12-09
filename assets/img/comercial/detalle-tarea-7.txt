@@ -1,0 +1,1 @@
+Agregar nota interna privada: el mensaje solo lo ve el equipo interno; se guarda con Guardar nota interna.

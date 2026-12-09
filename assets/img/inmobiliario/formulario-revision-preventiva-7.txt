@@ -1,0 +1,1 @@
+Caso preventivo después de crear la revisión #305: estado Inspeccionado, botones Ver revisión preventiva, Magnitud preventiva, Gestionar y Enviar revisión preventiva, y Añadir cotización.

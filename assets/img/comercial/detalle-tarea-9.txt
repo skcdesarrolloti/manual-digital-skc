@@ -1,0 +1,1 @@
+Trasladar tarea: nuevo responsable, motivo del traslado y el botón Trasladar y notificar.

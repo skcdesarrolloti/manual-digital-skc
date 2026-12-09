@@ -1,0 +1,1 @@
+Inventario del inmueble, pestaña Datos: tipo Nuevo o Anterior, categoría, enlace del registro fotográfico y datos del inmueble; arriba, una pestaña por espacio.

@@ -1,0 +1,1 @@
+Registrar entrega de Material POP: fecha y hora, tipo de destinatario, quién recibe y su documento o tarjeta, los productos y cantidades (+ Otro producto), fotos de la entrega y observaciones; termina con Registrar y descontar.

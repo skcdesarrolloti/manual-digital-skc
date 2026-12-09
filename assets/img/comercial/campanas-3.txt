@@ -1,0 +1,1 @@
+Nuevo envío, paso 2 · Qué mensaje: el contenido del correo (mensaje general o una plantilla), el asunto y el mensaje, con variables como {{nombre}} o {{ciudad}}.

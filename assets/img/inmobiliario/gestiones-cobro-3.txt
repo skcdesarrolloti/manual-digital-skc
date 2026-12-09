@@ -1,0 +1,1 @@
+Cartera actual con un contrato con deuda y otro al día: filtros, acciones en lote y por fila Hacer gestión, Trazabilidad, Anexar saldo, Notificar pago, Preparar prejurídico, Notificar y Marcar siniestro.

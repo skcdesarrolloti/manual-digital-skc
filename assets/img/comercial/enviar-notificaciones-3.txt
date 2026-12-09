@@ -1,0 +1,1 @@
+Ventana Enviar notificación: canales de envío, plantilla de WhatsApp, el mensaje con su contador, tu firma y a la derecha la vista previa con el saludo y la firma que se agregan solos; termina con Revisar y enviar.

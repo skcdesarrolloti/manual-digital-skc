@@ -1,0 +1,1 @@
+Pendientes por publicar: el inmueble recién ingresado En borrador, con su portada, código, título, dirección, precio, habitaciones, baños, área, parqueaderos y estrato, los botones de acciones y Ficha.

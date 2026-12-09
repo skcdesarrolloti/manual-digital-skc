@@ -1,0 +1,1 @@
+Después de enviar la carta prejurídica: la etapa cambia a Prejurídico, la última acción es Carta prejurídica enviada y aparece Quitar prejurídico.

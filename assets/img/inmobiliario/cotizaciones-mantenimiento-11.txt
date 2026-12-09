@@ -1,0 +1,1 @@
+Enviar cotización #623: subtotal, % de administración sugerido, IVA, total a enviar y los datos del destinatario para correo y WhatsApp.

@@ -1,0 +1,1 @@
+Al pulsar Crear tarea sale «Tarea #… creada.» y se abre la tarea nueva en estado Nuevo con el cliente, el inmueble y el responsable.

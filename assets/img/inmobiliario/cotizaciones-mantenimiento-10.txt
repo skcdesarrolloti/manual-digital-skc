@@ -1,0 +1,1 @@
+Ventana Cotizaciones del caso con la cotización #623 sin enviar y sus botones: Ver saldos, Ver totales, Ver, Editar, Enviar, Marcar como aprobada y Desaprobar o anular.

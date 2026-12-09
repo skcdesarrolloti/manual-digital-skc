@@ -1,0 +1,1 @@
+Hoja de cierre #446 creada: queda En verificación de servicios, se avisa al equipo y se actualiza el mandato; botones Ver hoja de cierre, Editar e Ir al panel.

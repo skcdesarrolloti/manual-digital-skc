@@ -1,0 +1,1 @@
+Mandato creado: «Se creó el mandato #…» y la ruta con cada etapa y sus botones (Ver estudio, Editar datos, Ver contrato, Enviar al propietario, Ver como el propietario, Copiar enlace, Crear hoja de cierre y Enviar a firma); la hoja de cierre queda marcada «Sigue aquí».

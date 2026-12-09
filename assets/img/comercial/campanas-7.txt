@@ -1,0 +1,1 @@
+Informe de un envío: enviados, fallidos, en cola, correos abiertos, visitas al sitio con la campaña UTM y el próximo lote, con los botones Pausar, Cancelar lo pendiente, Cambiar campaña y Renombrar.

@@ -1,0 +1,1 @@
+Aviso al guardar: lista de documentos en «Cumple» sin archivo, con Revisar o Guardar sin esos archivos.

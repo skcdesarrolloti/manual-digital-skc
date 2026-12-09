@@ -1,0 +1,1 @@
+Paso 2 Estructura: preguntas Sí/No con Todo sin novedad; la respuesta con hallazgo (pintura dañada) queda resaltada en rojo.

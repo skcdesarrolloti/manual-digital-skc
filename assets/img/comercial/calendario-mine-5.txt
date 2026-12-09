@@ -1,0 +1,1 @@
+Mi calendario en vista Semana: cada evento en su franja horaria con el color de su categoría; los cancelados salen tachados y a la derecha la agenda del día y los próximos.

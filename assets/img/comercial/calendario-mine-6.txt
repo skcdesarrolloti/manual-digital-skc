@@ -1,0 +1,1 @@
+Detalle de un evento: fecha y hora, categoría, funcionario, tarea, ubicación y descripción, con los botones Marcar realizado, Trasladar, Editar, Cancelar y Ver tarea.

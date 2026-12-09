@@ -1,0 +1,1 @@
+Aviso nuevo, paso 1 · Tarea e inmueble: con la tarea y el código, Consultar inmueble llena barrio, ruta, tipo, categoría y punto de referencia; abajo empieza el paso 2 · Resultado de la visita.

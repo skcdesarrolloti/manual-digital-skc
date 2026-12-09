@@ -1,0 +1,1 @@
+Cola de notificaciones: filtros, totales por estado y el correo recién encolado a la propietaria en estado Pendiente.

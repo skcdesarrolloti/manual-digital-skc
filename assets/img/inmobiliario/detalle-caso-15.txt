@@ -1,0 +1,1 @@
+Caso con cotización creada: estado administrativo Cotizado, botón Ver perturbación y en Cotización los botones Gestionar cotizaciones y Añadir nueva cotización.

@@ -1,0 +1,1 @@
+Editar datos del caso: asunto, tema de ayuda, prioridad y departamento; los cambios quedan como nota interna.

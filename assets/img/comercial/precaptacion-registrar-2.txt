@@ -1,0 +1,1 @@
+Añadir precaptación lleno: categoría, Ubicación (barrio, dirección y punto de referencia) y Contacto (de quién es el contacto en burbujas, nombre, país e indicativo y celular).

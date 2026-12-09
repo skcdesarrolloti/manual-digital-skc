@@ -1,0 +1,1 @@
+Al guardar sale «Aviso #… registrado correctamente.» con el botón Registrar otro aviso.

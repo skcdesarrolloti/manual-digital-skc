@@ -1,0 +1,1 @@
+Servicio de agua diligenciado: número de póliza, medidor, si es igual al de la factura y observaciones.

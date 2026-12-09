@@ -1,0 +1,1 @@
+Cola de notificaciones: totales por estado (Pendiente, Procesando, Enviado, Fallido, Cancelado) y cada envío con destinatario, quién lo creó, canal, estado, fecha, intentos y los botones Ver mensaje y Eliminar.

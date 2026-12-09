@@ -1,0 +1,1 @@
+Trasladar caso a otro funcionario: funcionario actual, nuevo responsable, avisos por correo y el motivo del traslado.

@@ -1,0 +1,1 @@
+Agendar evento de la tarea (Nueva cita con cliente): título, categoría, fecha, hora, duración, transporte, la revisión «Horario disponible», ubicación (solo barrio y ciudad) y la tarea relacionada.

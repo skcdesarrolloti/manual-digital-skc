@@ -1,0 +1,1 @@
+Editar resultado de una precaptación: tipo de gestión, datos del contacto, razones, el resultado de la llamada, el resultado del contacto, la próxima llamada y si merece tarea o seguir llamando.

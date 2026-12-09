@@ -1,0 +1,1 @@
+Responder la hoja de cierre: firmas de quien elaboró y verificó, aviso de excepciones, observación y los botones No aprobar y Aprobar.

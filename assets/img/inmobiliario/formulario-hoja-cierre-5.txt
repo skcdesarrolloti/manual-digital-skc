@@ -1,0 +1,1 @@
+Paso 2 Lista de chequeo: documentos por actor con su conteo de archivos y cada documento con estado Cumple/No cumple/No aplica, observación y Adjuntar.

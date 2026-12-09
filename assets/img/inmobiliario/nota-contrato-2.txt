@@ -1,0 +1,1 @@
+Añadir nota al contrato DEMO-9503: tipo de reporte Llamada, observación de la gestión y soportes opcionales, con Guardar nota.
