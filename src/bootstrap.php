@@ -64,6 +64,25 @@ $config = [
     'session_idle_timeout' => (int) $env('SESSION_IDLE_TIMEOUT', '28800'),
 ];
 
+/** Carpeta pública del manual («/» o «/manual-digital-skc/»), para redirigir con ruta absoluta. */
+function ruta_base(): string
+{
+    $dir = str_replace('\\', '/', dirname((string) ($_SERVER['SCRIPT_NAME'] ?? '/index.php')));
+
+    return rtrim($dir, '/') . '/';
+}
+
+// Una dirección con algo después del archivo (…/index.php/login.php, o …/index.php/index.php?… cuando
+// MANUAL_URL termina en /index.php) hace que los enlaces relativos se resuelvan mal y el login quede en bucle.
+// Se envía a la misma página sin ese sobrante, conservando los parámetros.
+if (PHP_SAPI !== 'cli' && ($_SERVER['PATH_INFO'] ?? '') !== '') {
+    $limpia = ruta_base() . basename((string) ($_SERVER['SCRIPT_NAME'] ?? 'index.php'));
+    $qs = (string) ($_SERVER['QUERY_STRING'] ?? '');
+    header('Cache-Control: no-store');
+    header('Location: ' . $limpia . ($qs !== '' ? '?' . $qs : ''), true, 302);
+    exit;
+}
+
 if (PHP_SAPI !== 'cli' && session_status() === PHP_SESSION_NONE) {
     ini_set('session.use_strict_mode', '1');
     ini_set('session.gc_maxlifetime', (string) max(14400, $config['session_idle_timeout']));
@@ -172,6 +191,11 @@ function exigir_sesion(Auth $auth): void
 
 function redirigir(string $url, int $code = 302): never
 {
+    // Las direcciones internas son relativas (login.php, index.php?…): se vuelven absolutas
+    // desde la carpeta del manual para que nunca dependan de la dirección actual.
+    if (!preg_match('#^(https?:)?/#i', $url)) {
+        $url = ruta_base() . $url;
+    }
     header('Cache-Control: no-store');
     header('Location: ' . $url, true, $code);
     exit;
