@@ -1,0 +1,1 @@
+Con menos de 3 inmuebles: el motivo y el botón Solicitar autorización a gerencia (el inmueble consultado va primero, con similares sugeridos).
