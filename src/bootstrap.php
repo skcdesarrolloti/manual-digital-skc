@@ -60,6 +60,7 @@ $config = [
     'db_prefix' => $env('DB_PREFIX', 'wp_'),
     'db_charset' => $env('DB_CHARSET', 'utf8mb4'),
     'autologin_secret' => $env('ACTA_AUTOLOGIN_SECRET'),
+    'manual_token' => $env('MANUAL_TOKEN'), // mismo valor en el .env de los dos paneles (botón «Ver guía»)
     'allow_legacy_passwords' => $envBool('AUTH_ALLOW_LEGACY_PASSWORDS', false),
     'session_idle_timeout' => (int) $env('SESSION_IDLE_TIMEOUT', '28800'),
 ];
@@ -149,7 +150,7 @@ function siguiente_seguro(string $raw): string
 function url_sin_token(): string
 {
     $q = $_GET;
-    unset($q['id_empleado'], $q['token']);
+    unset($q['id_empleado'], $q['token'], $q['nombre'], $q['exp'], $q['firma']);
 
     return siguiente_seguro('index.php' . ($q ? '?' . http_build_query($q) : ''));
 }
@@ -163,7 +164,7 @@ function exigir_sesion(Auth $auth): void
     if (acceso_libre($auth)) {
         return;
     }
-    $conEnlace = isset($_GET['id_empleado']) || isset($_GET['token']);
+    $conEnlace = isset($_GET['id_empleado']) || isset($_GET['token']) || isset($_GET['firma']);
     if ($conEnlace) {
         // Igual que el panel administrativo: la dirección con el token no se envía a otros sitios.
         header('Referrer-Policy: no-referrer');
@@ -171,13 +172,7 @@ function exigir_sesion(Auth $auth): void
         if ($auth->isLoggedIn()) {
             redirigir($destino);
         }
-        $ok = false;
-        try {
-            $ok = $auth->configured() && $auth->attemptToken((string) ($_GET['id_empleado'] ?? ''), (string) ($_GET['token'] ?? ''));
-        } catch (Throwable $e) {
-            error_log('[manual-login] ' . $e->getMessage());
-        }
-        if ($ok) {
+        if (entrar_con_enlace($auth, $_GET)) {
             redirigir($destino);
         }
         error_log(sprintf('[manual-login] enlace de acceso rechazado para el funcionario %s', preg_replace('/[^0-9A-Za-z_-]/', '', (string) ($_GET['id_empleado'] ?? ''))));
@@ -186,6 +181,29 @@ function exigir_sesion(Auth $auth): void
     if (!$auth->isLoggedIn()) {
         $actual = url_sin_token();
         redirigir('login.php' . ($actual !== 'index.php' ? '?' . http_build_query(['next' => $actual]) : ''));
+    }
+}
+
+/**
+ * Inicia la sesión con el enlace que trae la dirección: primero el del botón «Ver guía»
+ * (firma con MANUAL_TOKEN, no necesita la base de datos) y si no, el de ActaAutologin
+ * (id_empleado + token con ACTA_AUTOLOGIN_SECRET, que sí busca al funcionario en la base).
+ *
+ * @param array<string, mixed> $q
+ */
+function entrar_con_enlace(Auth $auth, array $q): bool
+{
+    $s = static fn (string $k): string => is_string($q[$k] ?? null) ? (string) $q[$k] : '';
+    try {
+        if ($s('firma') !== '') {
+            return $auth->attemptSignedLink($s('id_empleado'), $s('nombre'), $s('exp'), $s('firma'));
+        }
+
+        return $auth->configured() && $auth->attemptToken($s('id_empleado'), $s('token'));
+    } catch (Throwable $e) {
+        error_log('[manual-login] ' . $e->getMessage());
+
+        return false;
     }
 }
 

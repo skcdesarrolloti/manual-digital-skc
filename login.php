@@ -19,15 +19,11 @@ if ($hash !== '' && !str_contains($next, '#')) {
 }
 
 // Un enlace con id_empleado y token que llegue directo al login también sirve.
-if (isset($_GET['id_empleado']) || isset($_GET['token'])) {
-    $_GET = ['next' => $next] + array_intersect_key($_GET, ['id_empleado' => 1, 'token' => 1]);
+if (isset($_GET['id_empleado']) || isset($_GET['token']) || isset($_GET['firma'])) {
+    header('Referrer-Policy: no-referrer');
     if (!acceso_libre($auth) && !$auth->isLoggedIn()) {
-        try {
-            if ($auth->configured() && $auth->attemptToken((string) ($_GET['id_empleado'] ?? ''), (string) ($_GET['token'] ?? ''))) {
-                redirigir($next);
-            }
-        } catch (Throwable $e) {
-            error_log('[manual-login] ' . $e->getMessage());
+        if (entrar_con_enlace($auth, $_GET)) {
+            redirigir($next);
         }
         redirigir('login.php?' . http_build_query(['next' => $next, 'enlace' => 'invalido']));
     }

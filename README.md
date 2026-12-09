@@ -25,10 +25,11 @@ y abrir `http://127.0.0.1:8790`.
 El manual pide sesión igual que los paneles:
 
 - **Usuario y contraseña** de los paneles: tabla de funcionarios, solo funcionarios activos, con límite de intentos fallidos (10 por usuario y 30 por IP cada 15 minutos).
+- **Botón «Ver guía» de los paneles:** el enlace lleva `id_empleado`, `nombre`, `exp` (vence en 12 horas) y `firma` = `HMAC-SHA256("manual|<id_empleado>|<nombre>|<exp>", MANUAL_TOKEN)`. `MANUAL_TOKEN` es el mismo valor en el `.env` del manual y de los dos paneles. No necesita la base de datos; si el manual sí se conecta, además revisa que el funcionario siga activo.
 - **Autologin por enlace:** cualquier página del manual acepta `?id_empleado=…&token=…`. El token es el mismo que usa el panel administrativo: `HMAC-SHA256("acta-autologin|<id_empleado>", ACTA_AUTOLOGIN_SECRET)` en hexadecimal. Si es válido, entra y quita el token de la dirección; si no, va al login y, al entrar, vuelve a la misma página. Ejemplo: `index.php?app=comercial&m=mandato&id_empleado=123&token=…`.
 - **Sesión compartida:** usa la cookie `scm_sess` y las mismas claves de sesión; si el manual está en el mismo servidor que los paneles, quien ya entró a un panel no vuelve a escribir la contraseña (y al cerrar sesión en el manual también se cierra en los paneles). Vence tras 8 horas sin uso.
 
-Configuración: copia `.env.example` como `.env` en el hosting y pon los mismos datos de base de datos y `ACTA_AUTOLOGIN_SECRET` del `.env` de los paneles. Sin `.env` el manual queda cerrado en el hosting; solo con el servidor de desarrollo de PHP (`php -S`) se abre sin contraseña, para revisar el manual en el equipo.
+Configuración: copia `.env.example` como `.env` en el hosting y pon los mismos datos de base de datos y `ACTA_AUTOLOGIN_SECRET` del `.env` de los paneles, y el mismo `MANUAL_TOKEN` que pongas en los paneles. Sin `.env` el manual queda cerrado en el hosting; solo con el servidor de desarrollo de PHP (`php -S`) se abre sin contraseña, para revisar el manual en el equipo.
 
 ## Estructura
 

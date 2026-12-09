@@ -66,6 +66,48 @@ final class Auth
         return $row !== null && $this->establishSession($row, (string) ($row['user_others_apss'] ?? $employeeId));
     }
 
+    /**
+     * Enlace del botón «Ver guía» de los paneles: `id_empleado`, `nombre`, `exp` y `firma`, donde
+     * firma = HMAC-SHA256("manual|<id_empleado>|<nombre>|<exp>", MANUAL_TOKEN). MANUAL_TOKEN es el mismo
+     * valor en el .env del manual y de los dos paneles. No necesita la base de datos: si está disponible,
+     * además confirma que el funcionario siga activo; si no se puede conectar, basta la firma.
+     */
+    public function attemptSignedLink(string $employeeId, string $name, string $exp, string $signature): bool
+    {
+        $employeeId = trim($employeeId);
+        $name = trim($name);
+        $secret = trim((string) ($this->config['manual_token'] ?? ''));
+        if ($employeeId === '' || strlen($employeeId) > 80 || strlen($name) > 120 || strlen($secret) < 16) {
+            return false;
+        }
+        $expires = ctype_digit($exp) ? (int) $exp : 0;
+        if ($expires < time() || $expires > time() + 3 * 86400) {
+            return false;
+        }
+        if (!hash_equals(self::signLink($secret, $employeeId, $name, $exp), trim($signature))) {
+            return false;
+        }
+        $row = null;
+        if ($this->configured()) {
+            try {
+                $row = $this->findEmployee('id_empleado', $employeeId, false);
+                if ($row === null) {
+                    return false; // la base respondió y el funcionario no existe o está inactivo
+                }
+            } catch (Throwable $e) {
+                error_log('[manual-login] sin base de datos, se usa solo la firma del enlace: ' . $e->getMessage());
+            }
+        }
+        $row ??= ['_ID' => 0, 'id_empleado' => $employeeId, 'nombre' => $name !== '' ? $name : $employeeId, 'user_others_apss' => $employeeId];
+
+        return $this->establishSession($row, $employeeId);
+    }
+
+    public static function signLink(string $secret, string $employeeId, string $name, string $exp): string
+    {
+        return hash_hmac('sha256', 'manual|' . trim($employeeId) . '|' . trim($name) . '|' . trim($exp), trim($secret));
+    }
+
     /** Misma firma que ActaAutologin de los paneles (incluye la compatibilidad con el secreto completo como token). */
     public static function validToken(string $secret, string $employeeId, string $token): bool
     {
@@ -164,7 +206,7 @@ final class Auth
         $_SESSION['scm_user_cargo'] = trim((string) ($row['id_cargo'] ?? ''));
         $_SESSION['scm_last_activity'] = time();
 
-        return $_SESSION['scm_user_id'] > 0;
+        return $_SESSION['scm_user_id'] > 0 || $_SESSION['scm_employee_id'] !== '';
     }
 
     private function db(): PDO
