@@ -1,0 +1,1 @@
+Barra superior con el botón Ver guía, que abre el manual en la guía de la pantalla actual.

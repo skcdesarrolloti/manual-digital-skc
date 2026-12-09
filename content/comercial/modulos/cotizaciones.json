@@ -11,6 +11,10 @@
       "texto": "Muestra “Cotizaciones de inmuebles” (las que el equipo ha enviado a los clientes) o “Mis cotizaciones” (las que tú has enviado). Recuerda que se crean desde la ventana de cada tarea con el botón **Cotizar inmuebles**; por eso en esta pantalla no hay botón para crear."
     },
     {
+      "titulo": "Autorizaciones de gerencia",
+      "texto": "Debajo del encabezado, antes de los filtros, puede aparecer el bloque **Autorizaciones de gerencia**: las solicitudes para enviar cotizaciones con menos de 3 inmuebles. Quien tiene el permiso “Autorizar cotizaciones con menos de 3 inmuebles (gerencia)” lo ve siempre (con los botones **Autorizar** y **Rechazar**); los demás solo lo ven si tienen alguna solicitud, y ahí siguen el estado de las suyas. En Mis cotizaciones siempre salen solo tus solicitudes. El detalle está en la guía Autorizaciones de gerencia."
+    },
+    {
       "titulo": "Filtros",
       "texto": "**Buscar** acepta el nombre del cliente, su celular, su correo, el número de la cotización, el número de la tarea o el código de un inmueble. **Tipo** separa las de Arriendo y las de Venta. **Consultor/a** (solo si ves todo el equipo y no estás en Mis cotizaciones) muestra las de una persona. **Desde** y **Hasta** acotan por fecha. **Filtrar** aplica y **Limpiar** quita todos los filtros."
     },
@@ -83,8 +87,18 @@
       "pasos": [
         "Abre la tarea del cliente (por ejemplo desde Mis tareas).",
         "En la ventana de la tarea, da clic en **Cotizar inmuebles**.",
-        "Sigue los pasos del módulo “Cotizar inmuebles desde la tarea”."
-      ]
+        "Sigue los pasos del módulo “Cotizar inmuebles desde la tarea”: elige mínimo 3 inmuebles."
+      ],
+      "nota": "Con menos de 3 inmuebles la cotización queda como solicitud para gerencia y aparece en **Autorizaciones de gerencia**, arriba de este listado."
+    },
+    {
+      "titulo": "Cómo ver en qué va tu solicitud de autorización",
+      "pasos": [
+        "Entra a Cotizaciones (o Mis cotizaciones).",
+        "En el bloque **Autorizaciones de gerencia**, da clic en la píldora del estado: **Pendientes**, **Autorizadas**, **Rechazadas** o **Anuladas**.",
+        "Busca tu solicitud por su número: en la columna de la respuesta ves quién la respondió, cuándo y su comentario; si se autorizó, el enlace **Ver cotización #N** abre la cotización que se envió."
+      ],
+      "nota": "Las autorizadas, rechazadas y anuladas se muestran de los últimos 30 días."
     }
   ],
   "preguntas": [
@@ -94,7 +108,7 @@
     },
     {
       "pregunta": "En la tarea ya no aparece Cotizar inmuebles. ¿Qué pasó?",
-      "respuesta": "La tarea ya tiene el estudio de aseguradora aprobado (o su contrato de mandato), así que el negocio sigue en **Cierre del negocio** y ya no se cotiza. Si el negocio del estudio se desiste y la tarea no tiene mandato, el botón vuelve a salir. También puede faltarle a tu cargo el permiso “Crear y enviar cotizaciones de inmuebles desde una tarea”, o la tarea no ser de Arriendo, Venta o Arriendo o venta."
+      "respuesta": "La tarea ya tiene el estudio de aseguradora aprobado (o su contrato de mandato), así que el negocio sigue en **Cierre del negocio** y ya no se cotiza. Si el negocio se desiste (desde el estudio o con **Desistir negocio** en **Cierre del negocio**), el botón vuelve a salir: el mandato de un negocio desistido ya no cuenta. También puede faltarle a tu cargo el permiso “Crear y enviar cotizaciones de inmuebles desde una tarea”, o la tarea no ser de Arriendo, Venta o Arriendo o venta."
     },
     {
       "pregunta": "¿Por qué el número de la tarea no se puede abrir?",
@@ -119,5 +133,13 @@
     "“No tienes permiso para ver las cotizaciones.” o “No tienes permiso para ver esta cotización.”: pide a un administrador la vista “Cotizaciones de inmuebles” o el alcance de todo el equipo.",
     "Si tu usuario no está vinculado a un funcionario, el listado sale vacío: avisa a un administrador."
   ],
-  "relacionados": ["cotizar-inmuebles", "detalle-tarea", "mis-tickets", "estudios", "ficha-inmueble", "actualizaciones"]
+  "relacionados": [
+    "cotizar-inmuebles",
+    "autorizaciones-cotizacion",
+    "detalle-tarea",
+    "mis-tickets",
+    "estudios",
+    "ficha-inmueble",
+    "actualizaciones"
+  ]
 }

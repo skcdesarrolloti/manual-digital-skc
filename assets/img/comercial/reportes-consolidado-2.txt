@@ -1,0 +1,1 @@
+Crear reporte manual: funcionario, tipo, fecha, tarea, inmueble, valor con atajos de transporte y qué se hizo.

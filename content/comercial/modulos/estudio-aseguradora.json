@@ -16,7 +16,7 @@
     },
     {
       "titulo": "Lo que cambia en la tarea con el estudio",
-      "texto": "Desde que la tarea tiene un estudio aparece también **Cierre del negocio**, apagado con el texto “Se habilita con el estudio aprobado” mientras la aseguradora no apruebe. Cuando el estudio queda **Aprobado**, ese botón se habilita y **Cotizar inmuebles** deja de salir en la tarea, porque el negocio ya sigue hacia el cierre. Si el negocio del estudio aprobado se desiste (y la tarea todavía no tiene contrato de mandato), **Cierre del negocio** vuelve a quedar apagado y **Cotizar inmuebles** vuelve a salir."
+      "texto": "Desde que la tarea tiene un estudio aparece también **Cierre del negocio**, apagado con el texto “Se habilita con el estudio aprobado” mientras la aseguradora no apruebe. Cuando el estudio queda **Aprobado**, ese botón se habilita y **Cotizar inmuebles** deja de salir en la tarea, porque el negocio ya sigue hacia el cierre. Si el negocio del estudio aprobado se desiste, **Cotizar inmuebles** vuelve a salir: aunque la tarea ya tuviera contrato de mandato, el mandato de un negocio desistido (hoja de cierre «Desistida») deja de contar como el de la tarea y se puede hacer otro con el nuevo inmueble."
     },
     {
       "titulo": "Encabezado de la ventana",
@@ -145,13 +145,13 @@
     {
       "titulo": "Cómo desistir el negocio de un estudio aprobado",
       "pasos": [
-        "En la tarjeta del estudio aprobado, da clic en **Desistir negocio**.",
+        "En la tarjeta del estudio aprobado, da clic en **Desistir negocio** (también está al final de la ventana **Cierre del negocio** de la tarea, en el recuadro **¿El negocio no sigue?**).",
         "Lee la advertencia de lo que va a pasar.",
         "Elige el **Motivo** y, si quieres, escribe una **Observación**.",
         "Marca “Entiendo que esta acción no se puede deshacer desde el panel.”",
         "Da clic en **Desistir negocio**."
       ],
-      "nota": "Resultado: el contrato sin número queda desistido, el inmueble vuelve a “En borrador”, el caso de entrega se cierra como desistido y la tarea queda desistida. Si eliges el motivo **Cambio de inmueble**, el estudio vuelve a “Esperando respuesta” y la tarea a “En estudio” para aprobarlo con otro inmueble."
+      "nota": "Resultado: el contrato sin número queda desistido, el inmueble vuelve a “En borrador”, el caso de entrega se cierra como desistido, la hoja de cierre queda «Desistida» (también la que solo estaba ligada al contrato), la firma del mandato se anula si estaba enviada (el propietario ya no lo puede firmar) y la tarea queda desistida. Si lo haces desde **Cierre del negocio**, la ventana se recarga sola con el estado nuevo. Si eliges el motivo **Cambio de inmueble**, el estudio vuelve a “Esperando respuesta” y la tarea a “En estudio” para aprobarlo con otro inmueble."
     },
     {
       "titulo": "Cómo continuar con el contrato de mandato",
@@ -175,7 +175,7 @@
     },
     {
       "pregunta": "¿Por qué desapareció Cotizar inmuebles de la tarea?",
-      "respuesta": "Porque la tarea ya tiene el estudio aprobado (o su contrato de mandato): el negocio sigue en **Cierre del negocio** y ya no se cotiza. Si el negocio del estudio se desiste y la tarea no tiene mandato, **Cotizar inmuebles** vuelve a aparecer."
+      "respuesta": "Porque la tarea ya tiene el estudio aprobado (o su contrato de mandato): el negocio sigue en **Cierre del negocio** y ya no se cotiza. Si el negocio del estudio se desiste, **Cotizar inmuebles** vuelve a aparecer: el mandato de un negocio desistido ya no cuenta como el de la tarea."
     },
     {
       "pregunta": "Me equivoqué al registrar la respuesta. ¿Puedo responder otra vez?",
@@ -197,12 +197,22 @@
     "Al registrar el estudio: el cliente recibe correo y WhatsApp con el enlace para seguir su estudio; quien lo registró y las personas configuradas en Notificaciones internas para “estudio enviado” reciben correo.",
     "En cada respuesta (aplazado, de nuevo en estudio, aprobado, rechazado o desistido): el cliente recibe correo y WhatsApp con el estado y el detalle; quien hizo el estudio y las personas configuradas en Notificaciones internas reciben correo y WhatsApp con enlace a la tarea. Quien registra la respuesta no recibe el WhatsApp de su propia acción.",
     "Al aprobar, además: el responsable de las entregas recibe por correo y WhatsApp su caso nuevo “Revisión antes de la ocupación” (prioridad urgente), y el propietario recibe un correo avisándole que el futuro arrendatario fue aprobado (salvo que tenga bloqueado el correo en su ficha). El inmueble queda “En proceso de cierre” y la tarea en “Aprobado”.",
-    "Al desistir el negocio: reciben aviso quien hizo el estudio, el responsable de la entrega, el consultor/a del inmueble y las personas configuradas en Notificaciones internas. La hoja de cierre, si existe, pasa sola a Desistida.",
+    "Al desistir el negocio: reciben aviso quien hizo el estudio, el responsable de la entrega, el consultor/a del inmueble y las personas configuradas en Notificaciones internas. La hoja de cierre, si existe, pasa sola a Desistida, y si el mandato estaba enviado a firma, la firma se anula. Si no se pudo anular, el mensaje lo dice: avísale a un administrador para que la anule en la plataforma de firma digital.",
     "“No se le pudo avisar al cliente: revisa su correo y su celular.”: el estudio sí se guardó, pero ningún canal funcionó; corrige los datos con **Editar** y comparte el enlace con **Copiar enlace del cliente**.",
     "“Escribe dónde están las llaves.”, “Escribe quién tiene las llaves.”, “Escribe el teléfono de quien tiene las llaves.” o “Elige la fecha posible de entrega.”: al aprobar faltó un dato del paso 2; vuelve a ese paso, complétalo y guarda de nuevo.",
     "“El estudio #… ya fue respondido”: un estudio aprobado, rechazado o desistido no se vuelve a responder; así se evita crear otro caso de entrega y otro contrato.",
     "“El contrato #… ya se creó: desístelo desde Contratos de arrendamiento del panel inmobiliario”: si el contrato ya tiene número, el negocio no se desiste aquí sino en el panel inmobiliario.",
     "“Estudio de aseguradora no aplica a las tareas de …”: la herramienta solo funciona en tareas de Arriendo o Arriendo o venta."
   ],
-  "relacionados": ["estudios", "detalle-tarea", "cotizar-inmuebles", "cotizaciones", "mandato", "mandatos", "hoja-cierre", "ficha-inmueble", "configuracion"]
+  "relacionados": [
+    "estudios",
+    "detalle-tarea",
+    "cotizar-inmuebles",
+    "cotizaciones",
+    "mandato",
+    "mandatos",
+    "hoja-cierre",
+    "ficha-inmueble",
+    "configuracion"
+  ]
 }

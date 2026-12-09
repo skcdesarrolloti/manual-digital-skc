@@ -36,7 +36,7 @@
     },
     {
       "titulo": "Columna lateral: Partes Interesadas",
-      "texto": "**Responsable Asignado** muestra el funcionario a cargo con los botones **Ver agenda** (su calendario del mes), **Ver pendientes** (sus eventos vencidos, con un contador), **Agendar cita** y **Trasladar caso**. **Arrendatario** muestra nombre, celular y correo, con **Ver datos**, **Editar datos**, **Llamar** y **WhatsApp** (abre un chat directo con ese número). **Propietario del Inmueble** tiene **Ver datos** y **Editar datos**. En casos de entrega aparecen además las tarjetas **Consultor/a de Entrega** y **Llaves del Inmueble** con **Ver llaves registradas**."
+      "texto": "**Responsable Asignado** muestra el funcionario a cargo con los botones **Ver agenda** (su calendario del mes), **Ver pendientes** (sus eventos vencidos, con un contador), **Agendar cita** y **Trasladar caso**. **Arrendatario** muestra nombre, celular y correo, con **Ver datos**, **Editar datos**, **Llamar** y **WhatsApp** (abre un chat directo con ese número). **Propietario del Inmueble** tiene **Ver datos** y **Editar datos**. En casos de entrega aparecen además las tarjetas **Consultor/a de Entrega** y **Llaves del Inmueble** con **Ver llaves registradas**. En un caso creado sin contrato aparece además el bloque **Inmueble y contrato** con el botón **Vincular inmueble o contrato**."
     },
     {
       "titulo": "Ventanas internas",
@@ -74,6 +74,17 @@
         "En la columna lateral usa **Ver datos** en Arrendatario o Propietario para ver sus contactos completos, y **Editar datos** si debes corregir nombre, correo o celular."
       ],
       "nota": "Al usar **Editar datos**, los cambios actualizan de inmediato las fichas vinculadas al inmueble y los contactos que usa el sistema para notificar. Verifica bien antes de guardar."
+    },
+    {
+      "titulo": "Vincular el inmueble o el contrato a un caso creado sin contrato",
+      "pasos": [
+        "Abre el caso. En la columna lateral, en **Inmueble y contrato**, pulsa **Vincular inmueble o contrato**.",
+        "En **Buscar por** elige **Inmueble SIMI** (si el caso aún no tiene inmueble registrado) o **Contrato**.",
+        "Escribe el dato (código web, dirección o propietario para el inmueble; número de contrato, SIMI, propietario o documento para el contrato) y busca. Si el inmueble del caso ya tiene contratos, salen directamente.",
+        "Selecciona el resultado correcto y confirma en la pregunta «¿Vincular … al caso?».",
+        "El caso toma los datos del inmueble o del contrato (propietario, arrendatario, sucursal…) y completa también sus revisiones, cotizaciones, órdenes y actas, solo en lo que tenían vacío."
+      ],
+      "nota": "Necesitas el permiso «Vincular inmueble o contrato a un caso creado sin contrato» en Configuración › Permisos por cargo; ningún cargo lo trae activo de entrada. El contrato debe ser del mismo inmueble del caso, y un caso que ya tiene contrato no permite vincular otro. La acción queda en el historial del caso y del inmueble y no cambia el estado del caso."
     },
     {
       "titulo": "Responder al cliente",

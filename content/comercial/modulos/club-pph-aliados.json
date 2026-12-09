@@ -135,6 +135,10 @@
     {
       "pregunta": "¿Qué pasa si desactivo a un aliado?",
       "respuesta": "Queda con la etiqueta **Inactivo**, aparece en la pestaña **Inactivos** y su tarjeta ya no sirve como referido al registrar aliados nuevos. No se borra nada y lo puedes volver a activar desde **Editar**."
+    },
+    {
+      "pregunta": "Voy a publicar de nuevo un inmueble que refirió un aliado. ¿Tengo que volver a elegir el aliado?",
+      "respuesta": "No. Al editar, actualizar o publicar de nuevo un inmueble que llegó por el Club PPH (por ejemplo uno no público que vuelve a estar disponible), el formulario trae el aliado que ya tenía guardado. Si ese aliado ya recibió los puntos por el inmueble, el campo queda fijo con la nota «Este aliado ya recibió los puntos por el inmueble; no se cambia.»"
     }
   ],
   "consejos": [
@@ -151,5 +155,12 @@
     "“El aliado ya no existe.”: el registro fue eliminado; actualiza el listado.",
     "Los puntos y la membresía no se editan desde esta pantalla."
   ],
-  "relacionados": ["club-pph", "club-pph-registrar", "anadir-aviso", "detalle-tarea", "configuracion"]
+  "relacionados": [
+    "club-pph",
+    "club-pph-registrar",
+    "anadir-aviso",
+    "detalle-tarea",
+    "ingresar-inmueble",
+    "configuracion"
+  ]
 }

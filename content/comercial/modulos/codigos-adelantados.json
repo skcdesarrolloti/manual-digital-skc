@@ -1,0 +1,94 @@
+{
+  "titulo": "Códigos adelantados",
+  "icono": "pin",
+  "ruta": "Menú › Inmuebles › Códigos adelantados (o Mis códigos adelantados)",
+  "url": "",
+  "resumen": "Reúne los códigos de inmueble que se reservaron antes de tener su información, por ejemplo para pegar el aviso apenas se capta. Desde aquí continúas el ingreso del inmueble, registras el aviso nuevo o eliminas el código si la captación se desistió.",
+  "quien": "La vista se habilita por cargo (subpestaña «Códigos adelantados» de Inmuebles). Si tu cargo ve Inmuebles de todo el equipo, se llama **Códigos adelantados** y muestra los de todos; si no, **Mis códigos adelantados** y solo muestra los tuyos. **Continuar ingreso** pide los permisos «Ver detalle de la tarea» e «Ingresar inmuebles desde una tarea»; **Aviso nuevo**, «Ver detalle de la tarea», la vista Añadir aviso y «Registrar avisos nuevos y retoques»; **Eliminar código**, el permiso «Inmuebles: eliminar códigos adelantados que nunca se publicaron, con su motivo (los suyos, o todos si ve Inmuebles del equipo)».",
+  "pantalla": [
+    {
+      "titulo": "Cómo se llega",
+      "texto": "En el menú, dentro de **Inmuebles**, la entrada **Códigos adelantados** (o **Mis códigos adelantados**) con su número. También los ves en **Mis inmuebles** y en **Todos los inmuebles** con la píldora **Adelantados**; ya no se repiten en la píldora En borrador."
+    },
+    {
+      "titulo": "Qué es un código adelantado",
+      "texto": "Es un código de inmueble en borrador que todavía no tiene la información del inmueble (no tiene tipo de inmueble). Se reserva desde la tarea con **Ingresar inmueble**, que pregunta si generar el código adelantado; al confirmar con **Reservar código** queda vinculado a la tarea y ya se puede registrar el aviso nuevo."
+    },
+    {
+      "titulo": "Encabezado y filtros",
+      "texto": "Arriba, el nombre de la vista con el total y la frase «Códigos reservados antes de tener la información del inmueble. Continúa el ingreso, registra el aviso nuevo o elimina el código si la captación se desistió.» Tiene el mismo buscador y filtros de las demás vistas de Inmuebles. Si no eliges otro orden, salen primero los códigos más recientes."
+    },
+    {
+      "titulo": "La tarjeta del código",
+      "texto": "La etiqueta de estado dice **Código adelantado** y el título también (con el barrio si lo tiene). Debajo hay una nota: «Código adelantado desde el» y la fecha en que se reservó, el número de la tarea (o «sin tarea»), «Falta completar la información del inmueble» y si ya tiene el aviso nuevo («Aviso nuevo registrado» o «Sin aviso nuevo»)."
+    },
+    {
+      "titulo": "Botones de la tarjeta",
+      "texto": "**Continuar ingreso** (hoja con lápiz): abre el formulario del inmueble de su tarea, en la ventana de la tarea, para completar la información. **Aviso nuevo** (foto con +): abre el formulario del aviso nuevo de su tarea; sale solo mientras el código no tenga aviso nuevo. Estos dos salen solo si el código tiene tarea. **Eliminar código** (caneca roja): quita el código si la captación se desistió; sale solo si nunca se publicó y, si tu cargo no ve Inmuebles de todo el equipo, solo en tus códigos. Un código adelantado no trae **Publicar inmueble**: primero hay que completar su información."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo continuar el ingreso de un código adelantado",
+      "pasos": [
+        "Abre Menú › Inmuebles › **Códigos adelantados** (o **Mis códigos adelantados**).",
+        "Busca el código y da clic en **Continuar ingreso**.",
+        "Se abre la ventana de la tarea con el formulario del inmueble. Llena la información en sus pasos.",
+        "Guarda al final del formulario."
+      ],
+      "nota": "Cuando el código ya tiene su tipo de inmueble deja de ser un código adelantado y sale de esta vista. Lo mismo puedes hacer desde la tarea con el botón **Completar inmueble #código**."
+    },
+    {
+      "titulo": "Cómo registrar el aviso nuevo de un código adelantado",
+      "pasos": [
+        "En la tarjeta del código da clic en **Aviso nuevo**.",
+        "Se abre el formulario del aviso nuevo de su tarea.",
+        "Toma las fotos, captura la ubicación si estás en el inmueble (es opcional) y guarda.",
+        "La tarjeta pasa a decir «Aviso nuevo registrado» y el botón deja de salir."
+      ],
+      "nota": "En la tarea, el botón **Aviso nuevo** solo sale cuando la tarea ya tiene su código (inmueble ingresado o código adelantado)."
+    },
+    {
+      "titulo": "Cómo eliminar un código adelantado si la captación se desistió",
+      "pasos": [
+        "En la tarjeta del código da clic en **Eliminar código** (o, dentro de la tarea, en **Eliminar código**, junto a **Completar inmueble #código**).",
+        "Lee la ventana **¿Eliminar el código adelantado #…?**.",
+        "Escribe el **Motivo** (mínimo 5 caracteres), por ejemplo «el propietario desistió de la captación».",
+        "Da clic en **Eliminar código**.",
+        "Verás «Código adelantado #… eliminado.» y, si tenía tarea, que la tarea quedó sin inmueble."
+      ],
+      "nota": "El código sale del inventario y la tarea queda sin inmueble; si la captación se retoma, puedes reservar otro código. Los avisos ya registrados con ese código se conservan, y el motivo queda en el historial del inmueble y en una nota interna de la tarea."
+    }
+  ],
+  "preguntas": [
+    {
+      "pregunta": "¿Por qué no me sale Eliminar código en una tarjeta?",
+      "respuesta": "Puede ser que tu cargo no tenga el permiso de eliminar códigos adelantados, que el código sea de otro consultor/a y tu cargo solo vea lo suyo, o que el código ya se haya publicado alguna vez: solo se eliminan códigos en borrador que nunca se publicaron. Si sale «Solo se eliminan códigos en borrador que nunca se publicaron», cambia su estado o despublícalo en lugar de eliminarlo."
+    },
+    {
+      "pregunta": "¿Por qué no me salen Continuar ingreso ni Aviso nuevo?",
+      "respuesta": "Los dos trabajan desde la tarea del código: si la tarjeta dice «sin tarea», no salen. Además, Aviso nuevo deja de salir cuando el código ya tiene su aviso nuevo, y cada botón depende de los permisos de tu cargo."
+    },
+    {
+      "pregunta": "¿Puedo publicar un código adelantado?",
+      "respuesta": "No directamente: primero hay que completar la información del inmueble con **Continuar ingreso**. Cuando ya tiene su información, se publica como cualquier inmueble en borrador."
+    }
+  ],
+  "consejos": [
+    "Reserva el código adelantado apenas captes el inmueble: así puedes pegar y registrar el aviso nuevo de inmediato y completar la información después.",
+    "Revisa esta vista con frecuencia: cada código aquí es un inmueble que todavía no se puede publicar.",
+    "Si la captación no siguió, elimina el código con un motivo claro en vez de dejarlo en borrador."
+  ],
+  "avisos": [
+    "Eliminar un código no se puede deshacer desde el panel: si la captación se retoma, se reserva un código nuevo.",
+    "La eliminación queda registrada en el historial del inmueble y en una nota interna de la tarea, con el motivo y quién la hizo.",
+    "Solo se pueden eliminar códigos que nunca se publicaron."
+  ],
+  "relacionados": [
+    "inmuebles",
+    "ingresar-inmueble",
+    "detalle-tarea",
+    "anadir-aviso",
+    "avisos"
+  ]
+}

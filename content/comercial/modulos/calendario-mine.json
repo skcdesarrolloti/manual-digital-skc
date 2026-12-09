@@ -4,7 +4,7 @@
   "ruta": "Menú › Calendario › Mi calendario",
   "url": "?tab=calendario&subtab=mine",
   "resumen": "Es tu agenda personal dentro del Dashboard Comercial: aquí ves, creas y cierras tus eventos (visitas, citas, captaciones, reuniones) y tus recordatorios. Puedes verla por mes, semana o día, repetir eventos, trasladarlos a otra fecha y dejar constancia de lo que se hizo.",
-  "quien": "Cualquier funcionario que tenga habilitada la pestaña Calendario con la vista Mi calendario. Para relacionar un evento con una tarea necesitas además el permiso «Agendar eventos de la tarea en el calendario comercial». Para registrar eventos en horas o días que ya pasaron necesitas el permiso opcional «Calendario: crear eventos en horas o días ya pasados». Si no ves la pestaña, pide a un administrador que te la active.",
+  "quien": "Cualquier funcionario que tenga habilitada la pestaña Calendario con la vista Mi calendario. Para relacionar un evento con una tarea necesitas además el permiso «Agendar eventos de la tarea en el calendario comercial». Para registrar eventos en horas o días que ya pasaron necesitas el permiso opcional «Calendario: crear eventos en horas o días ya pasados» (salvo el evento que se agenda desde una tarea, que puede ir en hora pasada sin ese permiso). Si no ves la pestaña, pide a un administrador que te la active.",
   "pantalla": [
     {
       "titulo": "Encabezado y botones principales",
@@ -28,7 +28,7 @@
     },
     {
       "titulo": "Panel del día seleccionado",
-      "texto": "A la derecha se lista lo programado para el día elegido: hora de inicio y fin, título, categoría, funcionario y ubicación. Debajo de cada evento hay íconos: **Marcar realizado** (chulo), **Trasladar** (reloj), **Editar** (lápiz) y, si el evento está ligado a una tarea, **Ver tarea #número**. En los recordatorios pendientes los íconos son **Marcar enviado**, **Editar** y **Cancelar recordatorio**. El ícono de flechas circulares **Actualizar** recarga la información y **Agregar a este día** abre el formulario con esa fecha."
+      "texto": "A la derecha se lista lo programado para el día elegido: hora de inicio y fin, título, categoría, funcionario y ubicación. Debajo de cada evento pendiente hay íconos: **Marcar realizado** (chulo), **Trasladar** (reloj), **Editar** (lápiz) y, si el evento está ligado a una tarea, **Ver tarea #número**. Un evento realizado o cancelado ya no trae esos íconos: solo se puede abrir su detalle y su tarea. En los recordatorios pendientes los íconos son **Marcar enviado**, **Editar** y **Cancelar recordatorio**. El ícono de flechas circulares **Actualizar** recarga la información y **Agregar a este día** abre el formulario con esa fecha."
     },
     {
       "titulo": "Próximos",
@@ -36,7 +36,7 @@
     },
     {
       "titulo": "Detalle del evento",
-      "texto": "Al dar clic en el título de un evento se abre «Detalle del evento» con su estado (En curso, Realizado o Cancelado), inicio, fin, categoría, funcionario, ubicación, descripción y, si aplica, el «Caso asociado» con el botón **Ver caso** que abre la tarea. Abajo están los botones **Marcar como realizado**, **Cancelar evento**, **Trasladar evento**, **Editar evento** y **Cerrar**."
+      "texto": "Al dar clic en el título de un evento se abre su detalle. Arriba dice «Evento del calendario», el estado (**Pendiente**, **Realizado** o **Cancelado**) y el título, con una franja del color de la categoría. Debajo, en tarjetas: **Fecha** (el día y las horas de inicio y fin), **Categoría**, **Funcionario**, **Tarea** (el número, si el evento está ligado a una) y **Ubicación**. Después vienen la **Descripción** y, si el evento ya se cerró, el **Resultado** (lo que se escribió al finalizarlo) o el **Motivo de la cancelación**. En un evento pendiente, abajo están **Marcar realizado**, **Trasladar**, **Editar** y **Cancelar**. Un evento realizado o cancelado muestra un candado con el texto «Evento realizado: solo se puede ver y abrir su tarea.» (o «Evento cancelado…») y no trae esos botones. Si hay tarea, el botón **Ver tarea #número** la abre; **Cerrar** sale del detalle."
     },
     {
       "titulo": "Categorías",
@@ -61,7 +61,7 @@
         "Elige la **Categoría**. El título se completa solo con el nombre de la categoría; puedes escribir otro.",
         "Indica **Fecha**, **Hora** y **Duración** (desde 15 minutos hasta 4 horas).",
         "Escribe la **Ubicación** (es obligatoria). Los botones **Oficina Corredor** y **Oficina Manga** la llenan con un clic.",
-        "Revisa el aviso de disponibilidad: «Horario disponible» o «Horario ocupado» con la cantidad de eventos que se cruzan. **Ver agenda del día** despliega todo lo que ya tienes ese día.",
+        "Revisa el aviso de disponibilidad: «Horario disponible» o «Horario ocupado» con la cantidad de eventos que se cruzan. Un evento cancelado no ocupa la agenda: en su hora sale «Horario disponible». **Ver agenda del día** despliega todo lo que ya tienes ese día (los cancelados con la marca «(cancelado)»).",
         "Si quieres, abre **Más opciones** para añadir una **Descripción**.",
         "Da clic en **Crear evento**. Verás un mensaje de confirmación con el número del evento y el calendario se actualiza."
       ],
@@ -106,7 +106,7 @@
       "pasos": [
         "En el formulario de **Nuevo evento**, ubica el campo **Tarea relacionada**.",
         "Escribe el número de la tarea, el nombre del cliente o el inmueble y elige la tarea en la lista (solo aparecen tus tareas abiertas).",
-        "Si la tarea tiene dirección y no habías escrito ubicación, se llena sola. El título pasa a ser «Categoría · Tarea #número · Cliente».",
+        "Si la tarea tiene dirección, no habías escrito ubicación y el evento no es una cita con el cliente, la ubicación se llena sola. El título pasa a ser «Categoría · Tarea #número · Cliente».",
         "En **Más opciones** puedes cambiar el **Estado comercial de la tarea** si tienes permiso para cambiar estados.",
         "Guarda con **Crear evento**. Después, desde el calendario podrás abrir la tarea con **Ver tarea**."
       ],
@@ -117,12 +117,14 @@
       "pasos": [
         "Abre la tarea y busca la tarjeta **Agenda comercial**.",
         "Da clic en **Agendar evento de la tarea**. El evento queda siempre en la agenda del funcionario asignado a la tarea.",
-        "Elige la categoría: Cita con cliente, Precaptación en campo o Captación le avisan al cliente; las demás (por ejemplo Elaboración de contrato o Búsqueda de llaves) son eventos internos que no le avisan y quedan en el historial de la tarea.",
-        "Indica fecha, **Hora de la cita**, duración y, si debes salir antes, el **Tiempo de transporte**: el evento ocupa tu agenda desde la hora de salida, pero al cliente se le informa la hora de la cita.",
+        "Elige la categoría. Desde la tarea solo salen las categorías de la tarea: Cita con cliente, Precaptación en campo y Captación (le avisan al cliente), Elaboración de contrato y Búsqueda de llaves (eventos internos), y las demás categorías que cobran transporte. En una tarea de captación viene elegida la de captación; en las demás, la cita con cliente.",
+        "Indica fecha, **Hora de la cita**, duración y, si debes salir antes, el **Tiempo de transporte**: el evento ocupa tu agenda desde la hora de salida, pero al cliente se le informa la hora de la cita. Puedes elegir una hora que ya pasó (por ejemplo, para registrar una visita que se hizo sin agendar); en ese caso al cliente no se le avisa.",
+        "En **Ubicación** escribe solo el barrio y la ciudad (al escribir sale la lista de barrios). Es lo que recibe el cliente: nunca pongas la dirección del inmueble.",
+        "Si la tarea tiene inmuebles cotizados o ingresados, aparece **Inmuebles de la visita**: elige los que se van a mostrar (busca por código, barrio o propietario). Al finalizar el evento vienen marcados.",
         "Confirma con **Agendar cita** (o **Crear evento** si es interno).",
         "Usa **Ver agenda** para revisar la semana y **Pendientes** para ver los eventos vencidos del asignado: desde ahí mismo puedes verlos, marcarlos **Realizado** (con su reporte comercial si lo pide) o cancelarlos con **Cancelar**."
       ],
-      "nota": "Para una cita con cliente la tarea debe tener cotización, y para una captación debe tener el inmueble ingresado; si falta, el sistema explica qué hacer antes de agendar. Con la categoría de llaves, el formulario trae dónde están las llaves del inmueble. El detalle completo está en el módulo de la tarea."
+      "nota": "En tareas de Arriendo, Venta o Arriendo o venta no se agenda nada hasta que la tarea tenga cotización; si falta, el sistema ofrece **Cotizar inmuebles**. En captación y en los demás temas se agenda sin requisitos: al finalizar se eligen los inmuebles de la tarea o se busca el inmueble. Con la categoría de llaves, el formulario trae dónde están las llaves del inmueble. El detalle completo está en el módulo de la tarea."
     },
     {
       "titulo": "Cómo editar un evento o un recordatorio",
@@ -153,28 +155,30 @@
         "Escribe la **Observación de cierre**. Viene con el texto «Realizado»; amplíalo si tienes algo que contar.",
         "Da clic en **Marcar realizado**. El evento queda tachado y pasa a contarse como realizado."
       ],
-      "nota": "La observación es obligatoria. Un evento cancelado no se puede marcar como realizado: si al final se hace, trasládalo."
+      "nota": "Esta ventana simple sale en los eventos que no piden reporte comercial; los que lo piden abren «Finalizar evento» (mira la tarea siguiente). La observación es obligatoria. Un evento cancelado ya no se puede marcar como realizado ni trasladar: si al final la actividad se hace, crea un evento nuevo."
     },
     {
       "titulo": "Cómo cerrar un evento que pide reporte comercial",
       "pasos": [
-        "Al marcar realizado un evento de ciertas categorías comerciales (por ejemplo una visita), se abre la ventana «Finalizar evento» en lugar de la observación simple.",
-        "Elige el **Tipo de reporte**: Visita u Otras actividades.",
-        "Selecciona el **Inmueble**. Primero aparecen los cotizados en la tarea; con **Buscar inmueble** puedes buscar por código, título o dirección (en algunas actividades solo se permiten los inmuebles de la tarea).",
-        "Responde **¿Deseas cobrar transporte?**: No, un trayecto, o ida y vuelta (se muestra el valor).",
-        "Escribe el **Resultado de la actividad**.",
+        "Al marcar realizado un evento de una categoría que cobra transporte (por ejemplo una cita con cliente o una captación), se abre la ventana «Finalizar evento #número» en lugar de la observación simple.",
+        "Si el evento se creó sin tarea, arriba aparece **Tarea**: elige una de las tareas abiertas del funcionario del evento (o deja **Sin tarea**). Sus inmuebles aparecen al inicio de la lista y el reporte y el evento quedan con esa tarea. En una captación sin tarea, si el funcionario tiene una sola tarea de captación abierta, viene elegida.",
+        "Elige el **Tipo de reporte**: **Visita**, **Llaves**, **Aviso** u **Otras actividades**. Viene elegido según la categoría (por ejemplo, la de llaves trae Llaves).",
+        "En **Inmuebles** elige todos los que se mostraron (hasta 5): cada uno queda con su historial. Primero salen los de la tarea, de todas sus fuentes (cotizados, ingresados o los que tenga anotados); si la tarea tiene uno solo, viene elegido, y los que elegiste al agendar la cita vienen marcados. Con **Buscar inmueble** buscas otro por código, título o dirección (en citas y captaciones de una tarea con inmuebles solo se permiten los de la tarea).",
+        "En una captación cuyo inmueble aún no está ingresado, deja **Inmuebles** vacío y escribe la **Dirección del inmueble visitado**: queda en el reporte como «Inmueble por captar».",
+        "Responde **¿Deseas cobrar transporte?**: **No**, **Sí, un trayecto** o **Sí, ida y vuelta** (con su valor) y, si hay zonas configuradas, **Zona lejana (moto)**. Con zona lejana elige la **Zona lejana** y el **Trayecto** (un trayecto o ida y vuelta). Si el inmueble es de un barrio de una zona, la zona viene elegida y no se puede cambiar por otra.",
+        "En **¿Qué se hizo?** cuenta qué pasó en la actividad, con al menos 15 caracteres. No basta «Realizado», se cobre o no transporte.",
         "Da clic en **Guardar reporte y finalizar**."
       ],
-      "nota": "Si cancelas esta ventana, el evento sigue pendiente. En una visita el inmueble es obligatorio. Qué cargos y categorías piden reporte lo definen los administradores."
+      "nota": "Si cancelas esta ventana, el evento sigue pendiente. El inmueble solo es obligatorio si cobras transporte en un reporte de Visita, Llaves o Aviso, o en una categoría configurada «Sí, con inmueble»; una cita sin cobro se cierra sin inmueble. El valor del transporte lo pone el sistema con la configuración, y la zona lejana queda escrita en el reporte para quien paga. Si no cobras transporte, el reporte queda en $0 como registro y no sale para cobrar en Mis reportes. Qué cargos y categorías piden reporte lo definen los administradores en Configuración."
     },
     {
       "titulo": "Cómo cancelar un evento que no se hizo",
       "pasos": [
-        "Abre el detalle del evento y da clic en **Cancelar evento**.",
+        "Abre el detalle del evento pendiente y da clic en **Cancelar**.",
         "Elige un motivo rápido (**El cliente canceló la cita**, **No se sabe si se reprograma**, **El cliente no llegó**) o escribe el tuyo en **Motivo**.",
         "Confirma con **Cancelar evento**."
       ],
-      "nota": "El evento no queda como realizado ni como pendiente, no pide reporte ni cobra transporte. Si está ligado a una tarea, el motivo queda en su historial. Si después sí se hace, trasládalo a la nueva fecha."
+      "nota": "El evento no queda como realizado ni como pendiente, no pide reporte ni cobra transporte, y deja libre su horario para agendar otro. Si está ligado a una tarea, el motivo queda en su historial. Solo se cancelan eventos pendientes: uno realizado o cancelado ya no se puede editar, trasladar ni cancelar. Si un evento pendiente al final sí se hace en otra fecha, trasládalo antes de cancelarlo."
     },
     {
       "titulo": "Cómo revisar y resolver tus pendientes vencidos",
@@ -182,7 +186,7 @@
         "Da clic en **Sin cerrar**. Se abre «Eventos pendientes» con tu nombre y la cantidad que requiere gestión.",
         "En «Detalle de compromisos» están los eventos vencidos: los que terminaron hace más de dos días y siguen sin marcar.",
         "En «Por marcar realizado» están los que ya pasaron su hora pero todavía están en plazo; no cuentan como vencidos.",
-        "En cada uno usa **Marcar realizado**, **Reprogramar** (lo traslada), **Cancelar**, **Gestionar evento** (abre el detalle) o **Ver caso** (abre la tarea).",
+        "En cada uno usa **Marcar realizado**, **Reprogramar** (lo traslada), **Cancelar**, **Gestionar evento** (abre el detalle) o **Ver tarea** (abre la tarea).",
         "Si cierras una de esas ventanas sin guardar, vuelves a la lista de pendientes para seguir con el siguiente."
       ],
       "nota": "Mientras tengas eventos vencidos, al crear uno nuevo el sistema te avisa cuántos tienes y te pide finalizarlos primero. En tu propia agenda puedes crearlo de todas formas confirmando la pregunta «¿Deseas crearlo de todas formas? Quedará registrado el bloqueo.»."
@@ -238,6 +242,26 @@
       "respuesta": "La fecha y la hora no se cambian con **Editar**: usa **Trasladar** (el ícono del reloj). Allí escribes la nueva fecha, la hora de inicio y de fin y el motivo. No se permite una fecha pasada («No puedes seleccionar una fecha pasada.») y el horario debe estar entre las 8:00 a. m. y las 9:00 p. m."
     },
     {
+      "pregunta": "¿Por qué no puedo editar, trasladar ni cancelar un evento que ya está realizado?",
+      "respuesta": "Un evento realizado o cancelado ya pasó: solo se puede ver su detalle (con el resultado o el motivo de la cancelación) y abrir su tarea. Si lo intentas, el panel responde «El evento ya fue realizado: solo se puede ver.» o «El evento está cancelado: solo se puede ver.». Si la actividad se vuelve a hacer, crea un evento nuevo."
+    },
+    {
+      "pregunta": "Al finalizar el evento me dice «Cuenta qué se hizo en la actividad (al menos 15 caracteres, no solo “Realizado”)». ¿Qué escribo?",
+      "respuesta": "El reporte comercial pide contar lo que pasó, se cobre o no transporte, porque queda en el consolidado y en el historial del inmueble. Por ejemplo: «Visita al apto con el cliente; le gustó y pidió cotizar. Quedamos de llamar el viernes.»."
+    },
+    {
+      "pregunta": "¿Por qué la zona lejana viene elegida y no la puedo cambiar?",
+      "respuesta": "Porque el barrio del inmueble que elegiste está en esa zona (Configuración › Actividades comerciales › Transporte por zona). El sistema no acepta otra zona para ese inmueble y, si la cambias, responde «El barrio del inmueble está en la zona …: cóbralo con esa zona.». En una visita a varios inmuebles manda la zona del primero que esté en una."
+    },
+    {
+      "pregunta": "Creé el evento sin tarea y ahora no aparecen los inmuebles. ¿Qué hago?",
+      "respuesta": "Al finalizarlo, elige la tarea en el campo **Tarea**: aparecen las tareas abiertas del funcionario del evento y, al elegir una, sus inmuebles salen al inicio de la lista. Si la tarea no tiene inmuebles, o el funcionario no tiene tareas abiertas, busca el inmueble con **Buscar inmueble**."
+    },
+    {
+      "pregunta": "Cancelé un evento, ¿puedo agendar otro en esa misma hora?",
+      "respuesta": "Sí. Un evento cancelado no ocupa la agenda: al crear otro en su hora sale «Horario disponible». En la agenda del día lo verás marcado como cancelado."
+    },
+    {
       "pregunta": "¿Por qué me dice «No tienes permiso para modificar este evento»?",
       "respuesta": "Solo puedes cambiar los eventos que están a tu nombre o que tú creaste. Para modificar los eventos de otros funcionarios tu cargo necesita la vista **Calendario del equipo**; si debes hacerlo, pídesela a un administrador o pídele el cambio al responsable del evento."
     }
@@ -246,7 +270,8 @@
     "Cierra tus eventos el mismo día: así no se acumulan en **Sin cerrar** ni te frenan al crear nuevos.",
     "Usa la vista **Semana** para planear: arrastrar sobre la cuadrícula es la forma más rápida de reservar un horario.",
     "Si el cliente cambia la fecha, usa **Trasladar** en vez de crear otro evento: se conserva la historia y se le avisa la nueva fecha.",
-    "Si la cita ya no va, usa **Cancelar evento** en lugar de dejarla vencer.",
+    "Si la cita ya no va, usa **Cancelar** en el detalle del evento en lugar de dejarla vencer.",
+    "Al finalizar con reporte, cuenta en **¿Qué se hizo?** lo que pasó con el cliente: es lo que leen quien paga y quien revise el historial del inmueble.",
     "Antes de guardar mira el aviso «Horario ocupado»: te evita cruzar dos compromisos."
   ],
   "avisos": [
@@ -255,11 +280,20 @@
     "Los recordatorios avisan por WhatsApp al responsable con la anticipación elegida. Si el sistema no logra programarlo, muestra «El recordatorio se guardó, pero no se pudo programar el aviso».",
     "Una cita agendada desde la tarea avisa por WhatsApp al funcionario y al cliente, y al cliente también por correo. Verás el mensaje «notificación(es) WhatsApp encolada(s)».",
     "Al cerrar con reporte comercial llega un correo al funcionario con el reporte y, si el inmueble tiene correo del propietario, también a él.",
+    "En una cita agendada desde la tarea, al cliente le llega como ubicación solo el barrio y la ciudad (o la oficina) que escribiste, nunca la dirección del inmueble.",
+    "Mensaje «Para cobrar transporte debes seleccionar el inmueble»: en Visita, Llaves o Aviso, cobrar transporte exige elegir el inmueble. Si no cobras, puedes finalizar sin inmueble.",
     "Mensaje «Solo se puede crear desde una hora antes de la hora actual»: estás intentando agendar en el pasado. Solo con el permiso «Calendario: crear eventos en horas o días ya pasados» se puede crear un evento (no un recordatorio) en ese horario.",
     "Un evento registrado en una hora que ya pasó no le avisa al cliente.",
     "Mensaje «Tienes N evento/s vencidos sin realizar. Finalízalos antes de crear otro»: resuelve tus pendientes en **Sin cerrar**. Si lo creas de todas formas, queda registrado el bloqueo.",
     "Mensaje «No hay categorías habilitadas para el calendario comercial»: pide a un administrador que las active en Configuración.",
     "Mensaje «No tienes permiso para modificar este evento»: solo puedes cambiar los eventos que son tuyos o que tú creaste, salvo que tengas el Calendario del equipo."
   ],
-  "relacionados": ["calendario-team", "calendario-due", "detalle-tarea", "mis-tickets", "campana-avisos", "configuracion"]
+  "relacionados": [
+    "calendario-team",
+    "calendario-due",
+    "detalle-tarea",
+    "mis-tickets",
+    "campana-avisos",
+    "configuracion"
+  ]
 }

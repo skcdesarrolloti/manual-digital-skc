@@ -3,16 +3,16 @@
   "icono": "signpost",
   "ruta": "Menú › Reportes › Mis reportes de avisos",
   "url": "?tab=mis_reportes_avisos",
-  "resumen": "Muestra tus reportes por retoques de aviso: cada vez que registras un retoque con el aviso pegado, el panel crea un reporte a tu nombre. Aquí los exportas a Excel para cobrarlos y sigues cuáles están pendientes de pago y cuáles ya te pagaron. Estos reportes no usan cuenta de cobro.",
-  "quien": "La usa cada funcionario que pega o retoca avisos, solo para sus propios reportes: nunca ves los de otra persona. El menú Reportes no viene activo por defecto; un administrador debe darte acceso a Reportes y a la sección Mis reportes de avisos. No necesitas ningún permiso adicional para exportar.",
+  "resumen": "Muestra tus reportes por retoques de aviso: si cobras por aviso, cada vez que registras un retoque con el aviso pegado el panel crea un reporte a tu nombre. Aquí los agrupas en una cuenta de cobro, la descargas en PDF o Excel y sigues cuáles están pendientes de pago y cuáles ya te pagaron.",
+  "quien": "La usa cada funcionario que pega o retoca avisos y está marcado en **Cobran por aviso** (Configuración › Inmuebles › Avisos en fachada), solo para sus propios reportes: nunca ves los de otra persona. El menú Reportes no viene activo por defecto; un administrador debe darte acceso a Reportes y a la sección Mis reportes de avisos. No necesitas ningún permiso adicional para crear tu cuenta de cobro.",
   "pantalla": [
     {
       "titulo": "El ciclo de un reporte de aviso",
-      "texto": "1) Registras el retoque con el aviso pegado y el panel crea el reporte: queda en **Sin exportar**. 2) Seleccionas tus reportes y pulsas **Exportar a Excel**: se descarga el archivo y pasan a **Exportados** (pendientes de pago). 3) Entregas el Excel a quien paga. 4) Quien paga los marca como pagados en Reportes de avisos, escribiendo el nombre de quien autoriza. 5) Tus reportes pasan a **Pagados**."
+      "texto": "1) Registras el retoque con el aviso pegado y el panel crea el reporte: queda en **Sin exportar**. 2) Seleccionas tus reportes y pulsas **Crear cuenta de cobro**: pasan a **En cobro** (pendientes de pago) y la pantalla pasa sola a **Mis cuentas de cobro**. 3) Descargas la cuenta en **PDF** o **Excel** y la entregas a quien paga. 4) Quien paga marca la cuenta como pagada en Reportes de avisos. 5) Tus reportes pasan a **Pagados** y la cuenta queda **Pagada**."
     },
     {
       "titulo": "Estados (botones de arriba)",
-      "texto": "Tres botones con su contador: **Sin exportar** (aún no los has cobrado), **Exportados** (ya descargaste el Excel y están pendientes de pago) y **Pagados**. La pantalla abre en **Sin exportar**."
+      "texto": "Cuatro botones con su contador: **Sin exportar** (aún no los has cobrado), **En cobro** (ya están en una cuenta de cobro, o se exportaron antes de que existieran las cuentas, y están pendientes de pago), **Pagados** y **Mis cuentas de cobro** (tus cuentas de cobro de avisos). La pantalla abre en **Sin exportar**."
     },
     {
       "titulo": "Resumen y filtros",
@@ -20,7 +20,11 @@
     },
     {
       "titulo": "Tabla de reportes",
-      "texto": "Columnas: Consecutivo, Fecha, Tarea, Inmueble, Valor, Observación y Aviso. En **Sin exportar** cada fila tiene una casilla y arriba hay una casilla para marcarlas todas. La barra de selección muestra cuántos llevas y cuánto suman, junto al botón **Exportar a Excel**."
+      "texto": "Columnas: Consecutivo, Fecha, Tarea, Inmueble, Valor, Observación y Aviso. En **Sin exportar** cada fila tiene una casilla y arriba hay una casilla para marcarlas todas. La barra de selección muestra cuántos llevas y cuánto suman, junto al botón **Crear cuenta de cobro**."
+    },
+    {
+      "titulo": "Mis cuentas de cobro",
+      "texto": "Lista tus cuentas de cobro de avisos: N° cuenta, Fecha, Período, Reportes, Total y Estado (**Pendiente** o **Pagada**). En Acciones: **Ver** (abre el detalle con los reportes incluidos), **PDF** y **Excel** (descargan la cuenta). Estas cuentas son aparte de las de Mis reportes: no se mezclan con los reportes comerciales."
     },
     {
       "titulo": "Ventana Ver aviso",
@@ -29,17 +33,32 @@
   ],
   "tareas": [
     {
-      "titulo": "Cómo exportar tus reportes para cobrarlos",
+      "titulo": "Cómo crear tu cuenta de cobro de avisos",
       "pasos": [
         "Entra por el menú Reportes › Mis reportes de avisos. Se abre en **Sin exportar**.",
         "Revisa que estén todos tus retoques y que cada uno tenga su aviso.",
         "Marca la casilla de cada reporte que vas a cobrar, o la casilla de arriba para marcarlos todos.",
-        "Pulsa **Exportar a Excel**.",
-        "Lee la ventana «Exportar reportes de avisos»: indica cuántos reportes son y el total. Pulsa **Exportar**.",
-        "Se descarga el Excel y aparece «Reportes exportados. Quedaron pendientes de pago.».",
-        "Entrega ese archivo a quien paga."
+        "Pulsa **Crear cuenta de cobro**.",
+        "Lee la ventana «Crear cuenta de cobro»: indica cuántos reportes incluye y el total. Pulsa **Crear cuenta**.",
+        "Aparece «Cuenta de cobro … creada por $…». Los reportes pasan a **En cobro** y la pantalla pasa sola a **Mis cuentas de cobro**."
       ],
-      "nota": "Un reporte solo se puede exportar una vez. Guarda bien el archivo descargado, porque no podrás volver a generarlo desde esta pantalla."
+      "nota": "Después de crear la cuenta no se puede cambiar lo que incluye. La cuenta queda guardada: la puedes descargar las veces que necesites desde Mis cuentas de cobro."
+    },
+    {
+      "titulo": "Cómo descargar y entregar tu cuenta",
+      "pasos": [
+        "Pulsa el estado **Mis cuentas de cobro**.",
+        "En la fila de la cuenta pulsa **PDF** (o **Excel**).",
+        "Entrega el archivo a quien paga los avisos."
+      ]
+    },
+    {
+      "titulo": "Cómo revisar qué incluye una cuenta",
+      "pasos": [
+        "En **Mis cuentas de cobro** pulsa **Ver**.",
+        "Se abre una ventana con el período, el total y la tabla de reportes incluidos, con su botón **Ver aviso**.",
+        "Ciérrala con la X."
+      ]
     },
     {
       "titulo": "Cómo ver la evidencia de un aviso",
@@ -54,9 +73,9 @@
     {
       "titulo": "Cómo saber si ya te pagaron",
       "pasos": [
-        "Pulsa el estado **Exportados**: lo que siga ahí está pendiente de pago.",
-        "Pulsa el estado **Pagados** para ver lo que ya te pagaron y su total.",
-        "Usa **Desde** y **Hasta** para revisar un período."
+        "En **Mis cuentas de cobro**, mira la columna Estado: **Pendiente** o **Pagada**.",
+        "Pulsa el estado **En cobro**: lo que siga ahí está pendiente de pago.",
+        "Pulsa el estado **Pagados** para ver lo que ya te pagaron y su total. Usa **Desde** y **Hasta** para revisar un período."
       ]
     },
     {
@@ -71,19 +90,15 @@
   "preguntas": [
     {
       "pregunta": "Registré un aviso y no me aparece ningún reporte, ¿por qué?",
-      "respuesta": "Solo genera reporte el **Retoque de aviso** registrado con **¿Pegó aviso?** en «Sí». Un aviso nuevo, o un retoque en el que respondiste «No», no crea reporte."
+      "respuesta": "Solo genera reporte el **Retoque de aviso** registrado con **¿Pegó aviso?** en «Sí», y solo si estás marcado en **Cobran por aviso** en Configuración › Inmuebles › Avisos en fachada. Un aviso nuevo, un retoque en el que respondiste «No» o el retoque de quien no cobra por aviso no crean reporte."
     },
     {
-      "pregunta": "¿Necesito crear una cuenta de cobro para estos reportes?",
-      "respuesta": "No. Los reportes de avisos no usan cuenta de cobro: los seleccionas, pulsas **Exportar a Excel** y entregas ese archivo a quien paga."
+      "pregunta": "¿Ya no se exporta a Excel como antes?",
+      "respuesta": "Ahora, en lugar de exportar los reportes sueltos, creas una cuenta de cobro con **Crear cuenta de cobro**, igual que en Mis reportes. La cuenta se descarga en PDF o en Excel desde **Mis cuentas de cobro** cuantas veces la necesites. Los reportes que ya habías exportado antes siguen en **En cobro** hasta que los paguen."
     },
     {
-      "pregunta": "Perdí el Excel que exporté, ¿lo puedo descargar otra vez?",
-      "respuesta": "No desde esta pantalla. Al exportar, la ventana avisa que ya no podrás volver a exportarlos: los reportes pasan a **Exportados** y salen de **Sin exportar**. Guarda el archivo apenas se descargue."
-    },
-    {
-      "pregunta": "Al exportar sale «Algunos reportes no son tuyos o ya se exportaron. Recarga la lista.», ¿qué hago?",
-      "respuesta": "Alguno de los reportes marcados ya se había exportado (por ejemplo, desde otra pestaña). No se exportó nada: recarga la página, vuelve a **Sin exportar** y selecciona de nuevo lo que falta."
+      "pregunta": "Al crear la cuenta sale «Algunos reportes no son tuyos o ya están en una cuenta de cobro. Recarga la lista.», ¿qué hago?",
+      "respuesta": "Alguno de los reportes marcados ya estaba en otra cuenta (por ejemplo, si la creaste desde otra pestaña). No se creó nada: recarga la página, vuelve a **Sin exportar** y selecciona de nuevo lo que falta."
     },
     {
       "pregunta": "Un reporte desapareció de mi lista, ¿qué pasó?",
@@ -91,15 +106,23 @@
     }
   ],
   "consejos": [
-    "Exporta de una sola vez todos los reportes que vas a cobrar: así entregas un único archivo.",
-    "Antes de exportar, abre **Ver aviso** en los reportes dudosos para confirmar que las fotos quedaron bien.",
-    "Si te falta un reporte, revisa que el retoque se haya registrado con el aviso pegado."
+    "Crea una sola cuenta con todos los reportes que vas a cobrar en el período: así entregas un único archivo.",
+    "Antes de crear la cuenta, abre **Ver aviso** en los reportes dudosos para confirmar que las fotos quedaron bien.",
+    "Si te falta un reporte, revisa que el retoque se haya registrado con el aviso pegado y que estés marcado en Cobran por aviso."
   ],
   "avisos": [
-    "Después de exportar no hay marcha atrás: los reportes pasan a **Exportados** y ya no aparecen en **Sin exportar**.",
-    "«Selecciona al menos un reporte.»: marca alguna casilla antes de exportar.",
+    "Después de crear la cuenta de cobro no hay marcha atrás: los reportes pasan a **En cobro** y ya no aparecen en **Sin exportar**.",
+    "«Selecciona al menos un reporte.»: marca alguna casilla antes de crear la cuenta.",
     "Quien tiene el permiso puede eliminar un reporte de aviso no pagado, dejando el motivo en el historial del inmueble. Si un reporte desaparece, consulta con coordinación.",
-    "El panel no envía el Excel por ti ni avisa por correo cuando te pagan: revisa el estado **Pagados**."
+    "El panel no envía la cuenta por ti ni avisa por correo cuando te pagan: revisa el estado de la cuenta en **Mis cuentas de cobro**."
   ],
-  "relacionados": ["reportes-avisos", "mis-reportes", "anadir-aviso", "avisos", "detalle-tarea"]
+  "relacionados": [
+    "reportes-avisos",
+    "mis-reportes",
+    "cuentas-cobro",
+    "anadir-aviso",
+    "avisos",
+    "detalle-tarea",
+    "configuracion"
+  ]
 }

@@ -8,11 +8,11 @@
   "pantalla": [
     {
       "titulo": "El ciclo completo de un reporte",
-      "texto": "1) El panel genera el reporte con tu gestión y queda en **Sin exportar**. 2) Tú seleccionas los reportes y pulsas **Crear cuenta de cobro**: pasan a **En cobro**. 3) Descargas la cuenta en **PDF** o **Excel** y la envías a gerencia. 4) Quien tiene el permiso de pagos la revisa en Cuentas de cobro o en el Consolidado y la marca como pagada. 5) Tus reportes pasan a **Pagados** y la cuenta queda **Pagada**."
+      "texto": "1) El panel genera el reporte con tu gestión (al finalizar un evento con reporte comercial, o porque alguien con permiso lo creó a mano desde el Consolidado) y queda en **Sin exportar**. Si finalizaste sin cobrar transporte, el reporte queda en $0 como registro de la actividad y no sale aquí: no hay nada que cobrar. 2) Tú seleccionas los reportes y pulsas **Crear cuenta de cobro**: pasan a **En cobro**. 3) Descargas la cuenta en **PDF** o **Excel** y la envías a gerencia. 4) Quien tiene el permiso de pagos la revisa en Cuentas de cobro o en el Consolidado y la marca como pagada. 5) Tus reportes pasan a **Pagados** y la cuenta queda **Pagada**."
     },
     {
       "titulo": "Estados (botones de arriba)",
-      "texto": "Cinco botones, cada uno con su contador: **Sin exportar** (reportes que aún no has metido en una cuenta), **En cobro** (ya están en una cuenta de cobro, pendientes de pago), **Pagados**, **Mis cuentas** (tus cuentas de cobro) y **Arriendos por cobrar** (comisiones por primer arriendo que puedes cobrar)."
+      "texto": "Cinco botones, cada uno con su contador: **Sin exportar** (reportes que aún no has metido en una cuenta), **En cobro** (ya están en una cuenta de cobro, pendientes de pago), **Pagados**, **Mis cuentas de cobro** (tus cuentas de cobro) y **Arriendos por cobrar** (comisiones por primer arriendo que puedes cobrar)."
     },
     {
       "titulo": "Resumen y filtros",
@@ -27,7 +27,7 @@
       "texto": "Columnas: Consecutivo, Fecha, Tipo, Tarea, Inmueble, Valor y Observación. El número de la tarea abre la tarea y el código abre la ficha del inmueble (si tu cargo puede verlas). En **Sin exportar** cada fila tiene una casilla para seleccionarla y hay una casilla arriba para marcar todas. La barra de selección muestra cuántos llevas y cuánto suman, junto al botón **Crear cuenta de cobro**."
     },
     {
-      "titulo": "Mis cuentas",
+      "titulo": "Mis cuentas de cobro",
       "texto": "Lista tus cuentas de cobro: N° cuenta, Fecha, Período, Reportes, Total y Estado (**Pendiente** o **Pagada**, y **Fuera de plazo** si aplica). En Acciones: **Ver** (abre el detalle con sus reportes), **PDF** y **Excel** (descargan la cuenta)."
     },
     {
@@ -44,14 +44,14 @@
         "Marca la casilla de cada reporte que vas a cobrar, o la casilla de arriba para marcarlos todos.",
         "Pulsa **Crear cuenta de cobro**.",
         "Lee la confirmación: indica cuántos reportes incluye y el total. Pulsa **Crear cuenta**.",
-        "Verás «Cuenta de cobro … creada.». Los reportes pasan a **En cobro**."
+        "Verás «Cuenta de cobro … creada.». Los reportes pasan a **En cobro** y la pantalla pasa sola a **Mis cuentas de cobro**, donde puedes descargarla."
       ],
       "nota": "Después de crear la cuenta no se puede cambiar lo que incluye. Si un valor está mal, pide a quien tiene el permiso que lo corrija antes de crearla."
     },
     {
       "titulo": "Cómo descargar y enviar tu cuenta",
       "pasos": [
-        "Pulsa el estado **Mis cuentas**.",
+        "Pulsa el estado **Mis cuentas de cobro**.",
         "En la fila de la cuenta pulsa **PDF** (o **Excel**). Espera a que termine «Generando PDF».",
         "Envía el archivo a gerencia antes de la fecha límite."
       ]
@@ -59,7 +59,7 @@
     {
       "titulo": "Cómo revisar qué incluye una cuenta",
       "pasos": [
-        "En **Mis cuentas** pulsa **Ver**.",
+        "En **Mis cuentas de cobro** pulsa **Ver**.",
         "Se abre una ventana con el funcionario, el período, el total y la tabla de reportes incluidos.",
         "Ciérrala con la X."
       ]
@@ -67,7 +67,7 @@
     {
       "titulo": "Cómo saber si ya te pagaron",
       "pasos": [
-        "En **Mis cuentas**, mira la columna Estado: **Pendiente** o **Pagada**.",
+        "En **Mis cuentas de cobro**, mira la columna Estado: **Pendiente** o **Pagada**.",
         "También puedes entrar al estado **Pagados** para ver los reportes ya pagados y su total.",
         "Lo que siga en **En cobro** está pendiente de pago."
       ]
@@ -92,6 +92,10 @@
     }
   ],
   "preguntas": [
+    {
+      "pregunta": "Finalicé una cita y su reporte no aparece en Sin exportar, ¿por qué?",
+      "respuesta": "Si al finalizarla respondiste que no cobrabas transporte, el reporte quedó en $0: se guarda como registro de lo que hiciste, pero no sale en **Sin exportar** porque no hay nada que cobrar. Si sí cobraste y no lo ves, revisa los filtros y consulta con coordinación."
+    },
     {
       "pregunta": "¿Por qué no veo el menú Reportes o la opción Mis reportes?",
       "respuesta": "El menú Reportes no viene activo por defecto para ningún cargo. Pide a un administrador que, en Configuración, le dé a tu cargo acceso a **Reportes** y a la sección **Mis reportes**."
@@ -129,5 +133,11 @@
     "En Arriendos por cobrar, si en lugar del botón aparece «El contrato no tiene canon.» u otro motivo, avísale a gerencia.",
     "El panel no envía la cuenta por ti: debes descargarla y entregarla."
   ],
-  "relacionados": ["cuentas-cobro", "reportes-consolidado", "comisiones-arriendo", "mis-reportes-avisos", "detalle-tarea"]
+  "relacionados": [
+    "cuentas-cobro",
+    "reportes-consolidado",
+    "comisiones-arriendo",
+    "mis-reportes-avisos",
+    "detalle-tarea"
+  ]
 }

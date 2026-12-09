@@ -20,7 +20,7 @@
     },
     {
       "titulo": "Condiciones Comerciales",
-      "texto": "**Canon Arriendo**, **Valor Venta**, **Administración** y **Tipo Negocio**. Si el inmueble está en arriendo aparece resaltado el **Total arriendo**: lo que paga el arrendatario cada mes, es decir, canon más administración, salvo que la administración esté incluida (la ficha lo aclara entre paréntesis)."
+      "texto": "**Canon Arriendo**, **Valor Venta**, **Administración** (su valor, o «Sin administración») y **Tipo Negocio**. La administración siempre se muestra aparte: ya no existe la opción de administración incluida en el canon. Si el inmueble es comercial y su propietario es responsable de IVA, aparece también **IVA del canon (19 %)** con la nota «Inmueble comercial con propietario responsable de IVA.». Si el inmueble está en arriendo aparece resaltado el **Total arriendo mensual**: lo que paga el arrendatario cada mes, es decir, canon más administración más el IVA del canon cuando aplica; entre paréntesis dice qué suma (por ejemplo «canon + IVA + administración»), igual que la página web."
     },
     {
       "titulo": "Ficha Técnica",
@@ -79,7 +79,7 @@
         "Si el inmueble está en arriendo y en venta, elige cuál texto quieres.",
         "Pega el texto en el chat del cliente."
       ],
-      "nota": "Si al inmueble le falta el precio, el botón se ve apagado y te dice qué falta."
+      "nota": "Si al inmueble le falta el precio, el botón se ve apagado y te dice qué falta. En arriendo, el texto discrimina el canon, el IVA (si el inmueble es comercial con propietario responsable de IVA) y la administración, y termina con el **Total mensual**."
     },
     {
       "titulo": "Cómo solicitar un destacado (se hace desde la tarjeta, no desde la ficha)",
@@ -130,11 +130,19 @@
     {
       "pregunta": "En Solicitudes pendientes sale el nombre de un compañero, ¿qué significa?",
       "respuesta": "Que esa persona pidió destacar el inmueble en ese portal y la solicitud espera a que el encargado la active. El cupo se descuenta de quien la pidió, no del consultor/a del inmueble. Solo quien la pidió puede cancelarla, desde Solicitudes por destacar."
+    },
+    {
+      "pregunta": "¿Por qué el total del arriendo es mayor que el canon más la administración?",
+      "respuesta": "Porque el inmueble es comercial y su propietario es responsable de IVA: al canon se le suma el 19 % de IVA. La ficha lo muestra en **IVA del canon (19 %)** y el total lo aclara entre paréntesis («canon + IVA + administración»). Es el mismo cálculo de la página web."
+    },
+    {
+      "pregunta": "¿Dónde quedó «Incluida en el canon» en la administración?",
+      "respuesta": "Ya no existe. La administración siempre se muestra con su valor aparte y se suma al total mensual; si el inmueble no tiene, dice «Sin administración»."
     }
   ],
   "consejos": [
     "Antes de una visita revisa el recuadro LLAVES y el punto de referencia.",
-    "Usa el **Total arriendo** para decirle al cliente cuánto paga al mes; ya tiene en cuenta la administración.",
+    "Usa el **Total arriendo mensual** para decirle al cliente cuánto paga al mes; ya suma la administración y, en inmuebles comerciales con propietario responsable de IVA, el IVA del canon. Es el mismo valor que muestra la tarjeta del inmueble y la página web.",
     "La ficha es interna: no compartas su pantalla con el cliente porque trae datos del propietario. Para el cliente usa **Ver en la página web** o el texto para WhatsApp.",
     "Si un dato está mal, corrígelo con **Editar** o **Actualizar** desde la tarjeta del inmueble; la ficha es solo de consulta.",
     "Antes de pedir un destacado, abre la ficha y revisa **Portales Activos** y **Solicitudes pendientes**: así no pides un portal donde el inmueble ya está o ya fue pedido."
@@ -145,5 +153,11 @@
     "El video y la galería solo se muestran si el inmueble los tiene cargados.",
     "Si recibes «No tienes permiso para consultar inmuebles», el inmueble no es tuyo ni pertenece a una tarea que puedas ver."
   ],
-  "relacionados": ["inmuebles", "ingresar-inmueble", "detalle-tarea", "avisos", "cotizar-inmuebles"]
+  "relacionados": [
+    "inmuebles",
+    "ingresar-inmueble",
+    "detalle-tarea",
+    "avisos",
+    "cotizar-inmuebles"
+  ]
 }

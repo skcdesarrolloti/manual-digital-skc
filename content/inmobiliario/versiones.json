@@ -1,5 +1,24 @@
 [
   {
+    "fecha": "2026-12-09",
+    "cambios": [
+      {"tipo": "nuevo", "modulo": "primeros-pasos", "titulo": "Botón «Ver guía» al manual", "texto": "El encabezado trae el botón **Ver guía**: abre este manual en la guía de la pantalla en la que estás, sin pedir contraseña.", "commit": "960edb7b"},
+      {"tipo": "mejora", "modulo": "nuevo-caso", "titulo": "Buscar por nombre en cualquier orden", "texto": "Al crear un caso, la búsqueda por nombre acepta las palabras en cualquier orden, y si buscas contrato por propietario o inmueble sin resultados te ofrece buscarlo como inmueble sin contrato. El formulario siempre carga su última versión.", "commit": "84f212c5"}
+    ]
+  },
+  {
+    "fecha": "2026-12-07",
+    "cambios": [
+      {"tipo": "correccion", "modulo": "formulario-hoja-cierre", "titulo": "La hoja de cierre del mandato queda ligada al contrato", "texto": "La hoja de cierre abierta desde el mandato del panel comercial queda unida a su estudio, a su contrato y al medio, y **Crear contrato de arrendamiento** la encuentra y precarga sus datos.", "commit": "fbcb8f9c"}
+    ]
+  },
+  {
+    "fecha": "2026-12-05",
+    "cambios": [
+      {"tipo": "nuevo", "modulo": "nuevo-caso", "titulo": "Casos de inmuebles sin contrato", "texto": "Se pueden crear casos de un inmueble sin contrato: inmueble registrado (por código web, dirección o propietario), propietario con dirección escrita a mano, o todo a mano. La acción **Vincular inmueble o contrato** completa después el caso con sus revisiones, cotizaciones, órdenes y actas.", "commit": "3e1cfca6"}
+    ]
+  },
+  {
     "fecha": "2026-12-04",
     "cambios": [
       {"tipo": "nuevo", "modulo": "primeros-pasos", "titulo": "Entrar al panel desde el menú de la página sin escribir la contraseña", "texto": "El acceso **Dashboard administrativo** del menú de funcionarios de la página web abre el panel con tu sesión iniciada. Si ya tenías la sesión abierta, se conserva.", "commit": "1e656b75d2"}

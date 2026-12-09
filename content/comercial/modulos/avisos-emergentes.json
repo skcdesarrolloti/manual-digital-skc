@@ -27,8 +27,8 @@
       "texto": "Se abre solo cuando hay **llamadas vencidas** de precaptación. Indica si ves el total del equipo o tus registros asignados, y muestra dos cifras: **Llamadas vencidas** y **Registros pendientes**. Debajo lista los registros más urgentes (número y contacto); al dar clic en uno se abre ese registro en Precaptaciones. Si ves al equipo, trae un **Desglose por responsable** que puedes desplegar. Botones: **Cerrar** y **Gestionar precaptaciones →**."
     },
     {
-      "titulo": "Recordatorio «Tienes cupos sin asignar»",
-      "texto": "Sale a quien tiene la vista Inmuebles y el permiso para gestionar destacados, cada vez que entra a Inicio mientras le queden cupos de destacados sin usar. Muestra **Tus cupos**, **Asignados** y **Sin asignar**, y los portales donde te quedan cupos. Botones: **Más tarde** y **Ver inmuebles sin destacar**, que abre tus inmuebles públicos sin destacar para usar el botón **Destacar** de la tarjeta. Se vuelve a abrir con el botón **Cupos sin asignar (N)** de Inicio."
+      "titulo": "Aviso de cupos de destacados",
+      "texto": "Existe para quien tiene la vista Inmuebles y el permiso para pedir destacados, y funciona como los demás: se abre solo cada vez que entras a Inicio mientras te queden cupos de destacados sin asignar, y lo abres a mano cuando quieras con el botón **Cupos de destacados (N)** de Inicio. Se titula **Tienes cupos sin asignar** (o **Tus cupos de destacados** si ya no te quedan). Muestra **Tus cupos**, **Asignados** y **Sin asignar**, y los portales donde te quedan cupos. Si no tienes cupos asignados, te dice que se los pidas al encargado de destacados; si ya usaste todos, que al liberar uno vuelve a quedar disponible. Botones: **Más tarde** y **Ver inmuebles sin destacar**, que abre tus inmuebles públicos sin destacar para usar el botón **Destacar** de la tarjeta."
     },
     {
       "titulo": "Cuando todo está al día",
@@ -60,17 +60,18 @@
       "pasos": [
         "Cierra el aviso con **Cerrar** para seguir trabajando.",
         "Cuando quieras retomarlo, vuelve a **Inicio**.",
-        "Ábrelo otra vez con **Aviso de Pendientes (N)** (arriba), con **Ver aviso** en la tarjeta correspondiente, con **Ver popup** en Prioridades del Día, con **Ver pendientes (N)** en el bloque de precaptaciones o, el de cupos de destacados, con **Cupos sin asignar (N)**."
+        "Ábrelo otra vez con **Aviso de Pendientes (N)** (arriba), con **Ver aviso** en la tarjeta correspondiente, con **Ver popup** en Prioridades del Día, con **Ver pendientes (N)** en el bloque de precaptaciones o, el de cupos de destacados, con **Cupos de destacados (N)**."
       ],
       "nota": "Los avisos no tienen un botón para posponerlos por horas o días: cerrar solo los quita de la pantalla. Mientras el pendiente siga existiendo, el aviso vuelve a abrirse cada vez que entres o recargues Inicio."
     },
     {
       "titulo": "Cómo hacer que un aviso deje de salir",
       "pasos": [
-        "Identifica qué lo causa: tareas atrasadas, inmuebles vencidos o en alerta, avisos en fachada pendientes o llamadas de precaptación vencidas.",
+        "Identifica qué lo causa: tareas atrasadas, inmuebles vencidos o en alerta, avisos en fachada pendientes, llamadas de precaptación vencidas o cupos de destacados sin asignar.",
         "Resuelve todos los pendientes de ese tipo (o los tuyos, si solo ves lo tuyo).",
         "Recarga Inicio: si el contador quedó en cero, ese aviso ya no se abre solo."
-      ]
+      ],
+      "nota": "El de cupos de destacados deja de abrirse solo cuando asignas todos tus cupos (destacando inmuebles); lo sigues viendo con **Cupos de destacados (N)**."
     }
   ],
   "preguntas": [
@@ -102,5 +103,15 @@
     "No envían correo ni WhatsApp; son recordatorios dentro del panel.",
     "Cerrar un aviso no resuelve ni marca nada como atendido."
   ],
-  "relacionados": ["inicio", "abiertos", "mis-tickets", "actualizaciones", "avisos", "precaptacion-listado", "precaptacion-mias", "calendario-due"]
+  "relacionados": [
+    "inicio",
+    "abiertos",
+    "mis-tickets",
+    "actualizaciones",
+    "avisos",
+    "precaptacion-listado",
+    "precaptacion-mias",
+    "calendario-due",
+    "inmuebles"
+  ]
 }

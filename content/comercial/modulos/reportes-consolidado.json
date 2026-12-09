@@ -3,16 +3,20 @@
   "icono": "summarize",
   "ruta": "Menú › Reportes › Consolidado de reportes",
   "url": "?tab=reportes_consolidado",
-  "resumen": "Reúne los reportes comerciales de todo el equipo en un solo lugar, separados en tres estados: los que aún no están en una cuenta de cobro, los que están pendientes de pago y los ya pagados. Desde aquí se corrigen valores antes de que el funcionario cobre y se marcan los pagos.",
-  "quien": "La usan gerencia, coordinación y quien paga. El menú Reportes no viene activo por defecto: un administrador debe darte acceso a Reportes y a la sección Consolidado de reportes. Para cambiar valores necesitas además el permiso «Reportes comerciales: corregir el valor de reportes sin exportar», y para marcar pagos el permiso «Reportes comerciales: marcar reportes y cuentas de cobro como pagados». Sin esos permisos solo consultas.",
+  "resumen": "Reúne los reportes comerciales de todo el equipo en un solo lugar, separados en tres estados: los que aún no están en una cuenta de cobro, los que están pendientes de pago y los ya pagados. Desde aquí se corrigen valores antes de que el funcionario cobre, se marcan los pagos y se crean reportes manuales para lo que no pasó por el calendario.",
+  "quien": "La usan gerencia, coordinación y quien paga. El menú Reportes no viene activo por defecto: un administrador debe darte acceso a Reportes y a la sección Consolidado de reportes. Para cambiar valores necesitas además el permiso «Reportes comerciales: corregir el valor de reportes sin exportar», para marcar pagos el permiso «Reportes comerciales: marcar reportes y cuentas de cobro como pagados» y para crear reportes a mano el permiso «Reportes comerciales: crear reportes manuales para un funcionario». Sin esos permisos solo consultas.",
   "pantalla": [
     {
       "titulo": "El ciclo de un reporte visto desde el consolidado",
-      "texto": "1) El panel crea el reporte con la gestión del funcionario y aparece en **Sin exportar**. 2) El funcionario lo incluye en una cuenta de cobro desde Mis reportes y pasa a **Pendientes de pago**. 3) Quien paga lo marca como pagado aquí o desde Cuentas de cobro y pasa a **Pagados**."
+      "texto": "1) El panel crea el reporte cuando el funcionario finaliza un evento con reporte comercial (o alguien con permiso lo crea a mano con **Crear reporte manual**) y aparece en **Sin exportar**. Los reportes de $0, sin cobro de transporte, quedan como registro de la actividad pero no salen aquí porque no hay nada que cobrar ni pagar. 2) El funcionario lo incluye en una cuenta de cobro desde Mis reportes y pasa a **Pendientes de pago**. 3) Quien paga lo marca como pagado aquí o desde Cuentas de cobro y pasa a **Pagados**."
     },
     {
       "titulo": "Estados (botones de arriba)",
-      "texto": "Tres botones con su contador: **Sin exportar** (reportes que el funcionario todavía no ha metido en una cuenta de cobro), **Pendientes de pago** (ya están en una cuenta de cobro) y **Pagados**. Al abrir la pantalla empiezas en **Sin exportar**. Junto al título verás cuántos reportes hay en el estado elegido."
+      "texto": "Tres botones con su contador: **Sin exportar** (reportes con valor que el funcionario todavía no ha metido en una cuenta de cobro; los de $0 no se cuentan), **Pendientes de pago** (ya están en una cuenta de cobro) y **Pagados**. Al abrir la pantalla empiezas en **Sin exportar**. Junto al título verás cuántos reportes hay en el estado elegido."
+    },
+    {
+      "titulo": "Botón Crear reporte manual",
+      "texto": "Si tu cargo tiene el permiso para crear reportes manuales, a la derecha del título aparece **Crear reporte manual**. Abre una ventana para registrar una actividad que no pasó por el calendario: **Funcionario** (solo los activos), **Tipo de reporte** (Visita, Llaves, Aviso, Otras actividades y los demás tipos que ya existen en los reportes), **Fecha de la actividad** (hasta hoy), **Tarea** (opcional), **Inmueble** (código; obligatorio en visitas, llaves y avisos), **Valor** y **¿Qué se hizo?**. Debajo del valor hay atajos con los valores de transporte: **Un trayecto**, **Ida y vuelta** y, por cada zona lejana configurada, su valor de ida y vuelta; al dar clic, el valor se llena solo."
     },
     {
       "titulo": "Resumen y filtros",
@@ -74,6 +78,20 @@
       "nota": "Esta acción no se puede deshacer. Revisa los filtros y el total antes de confirmar."
     },
     {
+      "titulo": "Cómo crear un reporte manual",
+      "pasos": [
+        "Entra al Consolidado de reportes y pulsa **Crear reporte manual** (arriba a la derecha).",
+        "En **Funcionario** elige a la persona a quien se le reconoce la actividad.",
+        "Elige el **Tipo de reporte** y la **Fecha de la actividad** (no puede ser futura).",
+        "Si la actividad es de una tarea, escribe su número en **Tarea**.",
+        "Escribe el código en **Inmueble**: es obligatorio si el tipo es Visita, Llaves o Aviso; en los demás tipos es opcional.",
+        "Escribe el **Valor** o da clic en uno de los atajos (un trayecto, ida y vuelta o una zona lejana).",
+        "En **¿Qué se hizo?** cuenta la actividad con al menos 15 caracteres: no basta «Realizado».",
+        "Pulsa **Crear reporte**. La lista se abre en **Sin exportar**, donde ya aparece el reporte."
+      ],
+      "nota": "El reporte queda a nombre del funcionario elegido, en su **Sin exportar**, para que lo incluya en su cuenta de cobro. Si escribiste un inmueble, la actividad también queda en el historial de ese inmueble. El valor debe ser de al menos $1."
+    },
+    {
       "titulo": "Cómo consultar lo que ya se pagó",
       "pasos": [
         "Pulsa el estado **Pagados**.",
@@ -106,12 +124,25 @@
     {
       "pregunta": "¿Qué significa la etiqueta Fuera de plazo en un reporte?",
       "respuesta": "Que ya pasó el día límite para cobrarlo (el sábado de la semana en que se hizo) y el funcionario aún no lo ha incluido en una cuenta de cobro. Solo se muestra en reportes sin exportar."
+    },
+    {
+      "pregunta": "Un funcionario finalizó una cita sin cobrar transporte y no veo su reporte, ¿se perdió?",
+      "respuesta": "No. Los reportes de $0 (sin cobro de transporte) quedan como registro de la actividad, pero no salen en **Sin exportar** porque no hay nada que cobrar ni pagar."
+    },
+    {
+      "pregunta": "¿Por qué no veo el botón Crear reporte manual?",
+      "respuesta": "Solo aparece en el Consolidado de reportes y si tu cargo tiene el permiso «Reportes comerciales: crear reportes manuales para un funcionario». Pídeselo a un administrador."
+    },
+    {
+      "pregunta": "Al crear el reporte manual sale «En un reporte de visita indica el código del inmueble.», ¿qué hago?",
+      "respuesta": "Los tipos Visita, Llaves y Aviso son sobre un inmueble: escribe su código en **Inmueble**. Si la actividad no fue sobre un inmueble, elige **Otras actividades**. Si sale «No se encontró el inmueble…» o «No se encontró la tarea…», revisa el número."
     }
   ],
   "consejos": [
     "Corrige los valores antes del día límite de la semana: cuando el funcionario crea su cuenta de cobro ya no se pueden cambiar.",
     "Si vas a pagar una cuenta de cobro completa, es más fácil hacerlo desde Cuentas de cobro: marcas la cuenta y se pagan todos sus reportes.",
-    "Usa el filtro Funcionario junto con Desde y Hasta para cuadrar lo pagado en un período."
+    "Usa el filtro Funcionario junto con Desde y Hasta para cuadrar lo pagado en un período.",
+    "Usa **Crear reporte manual** solo para lo que no pasó por el calendario. Si la actividad tiene un evento, lo correcto es que el funcionario lo finalice con su reporte comercial."
   ],
   "avisos": [
     "Los botones para pagar solo aparecen en **Pendientes de pago** y si tienes el permiso de pagos; la casilla para corregir el valor solo aparece en **Sin exportar** y con el permiso de corrección.",
@@ -119,5 +150,12 @@
     "**Marcar todos pagados** actúa sobre todas las páginas, no solo sobre lo que ves en pantalla.",
     "El panel no envía correo ni mensaje al funcionario cuando se marca un pago: él lo ve en Mis reportes."
   ],
-  "relacionados": ["mis-reportes", "cuentas-cobro", "comisiones-arriendo", "reportes-avisos", "detalle-tarea", "ficha-inmueble"]
+  "relacionados": [
+    "mis-reportes",
+    "cuentas-cobro",
+    "comisiones-arriendo",
+    "reportes-avisos",
+    "detalle-tarea",
+    "ficha-inmueble"
+  ]
 }

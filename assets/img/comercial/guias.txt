@@ -1,0 +1,1 @@
+El botón Ver guía del encabezado abre el manual en la guía de la pantalla actual.

@@ -15,6 +15,10 @@
       "texto": "Arriba ves el título (Ingresar inmueble, Completar inmueble #código, Editar, Actualizar o Publicar inmueble #código), el número de la tarea y el botón **Volver a la tarea** (o **Cerrar** si lo abriste desde el listado de Inmuebles). Debajo están los seis pasos numerados: **Datos**, **Detalles**, **Ubicación**, **Características**, **Título y descripción** y **Fotos y video**; puedes dar clic en cualquiera. Los dos últimos quedan bloqueados hasta completar los cuatro primeros («Completa primero Datos, Detalles, Ubicación y Características.»). Al pie están el nombre de la sección, el aviso del autoguardado y los botones **Anterior**, **Continuar** y, en el último paso, **Guardar inmueble** (o **Guardar cambios**, **Actualizar inmueble** o **Publicar inmueble**, según la operación). Los campos con * son obligatorios."
     },
     {
+      "titulo": "Punto rojo en las pestañas",
+      "texto": "Cada paso muestra un punto rojo con el número de datos obligatorios que le faltan. Al pasar el mouse por encima del paso ves cuáles son (por ejemplo «Faltan 2 datos: Barrio, Dirección completa.»). El punto se actualiza mientras llenas el formulario e incluye la foto de portada y el mínimo de fotos de la galería. Cuando el paso está completo, el punto desaparece."
+    },
+    {
       "titulo": "Paso 1 · Datos",
       "texto": "**¿Cómo deseas ingresar el inmueble?**: «Nuevo inmueble · generar código» o «Completar un código adelantado» (pide el **Código adelantado**, que debe ser un inmueble en borrador asignado a tu usuario). **Datos de ingreso**: Tipo de captación, Código anterior (en recaptaciones), Tarea (ya viene y no se cambia) y Propietario. **Oferta y tipo de inmueble**: Tipo de oferta, Tipo de inmueble y Destinación, que se eligen con tarjetas de íconos."
     },
@@ -24,15 +28,15 @@
     },
     {
       "titulo": "Paso 2 · Detalles",
-      "texto": "Varias secciones que puedes abrir y cerrar: **Tamaño y espacios** (¿pertenece a propiedad horizontal?, áreas construida, privada y del terreno, uso del suelo en PDF de hasta 6 MB, parqueadero, depósito, vigilancia, habitaciones, baños, parqueaderos y piso), **Precios** (arriendo, venta, administración y si el propietario es responsable de IVA; los valores se escriben con puntos de miles), **Estado y comercial** (antigüedad, año de construcción, edad del inmueble que se calcula sola, avalúo catastral y su fecha, referencia catastral y matrícula inmobiliaria), **Datos comerciales adicionales** (estrato, procedencia, restricciones, observaciones internas, administración incluida, amoblado, ¿Desea aviso? y ¿Presenta aviso?), **Horarios** (mudanzas, zonas comunes, gimnasio, piscina y canchas), **Llaves del inmueble** (ubicación, persona, contacto y dónde están), **Datos adicionales** (RNT), **Club PPH** (aliado) y **Permutas**. Algunos campos solo aparecen según lo que respondas (por ejemplo los de recaptación, propiedad horizontal, RNT o permutas)."
+      "texto": "Varias secciones que puedes abrir y cerrar: **Tamaño y espacios** (¿pertenece a propiedad horizontal?, áreas construida, privada y del terreno, uso del suelo en PDF de hasta 6 MB, parqueadero, depósito, vigilancia, habitaciones, baños, parqueaderos y piso), **Precios** (arriendo, venta, administración y si el propietario es responsable de IVA; los valores se escriben con puntos de miles; la administración siempre va aparte del canon), **Estado y comercial** (antigüedad, año de construcción, edad del inmueble que se calcula sola, avalúo catastral y su fecha, referencia catastral y matrícula inmobiliaria), **Datos comerciales adicionales** (estrato, procedencia, restricciones, observaciones internas, amoblado, ¿Desea aviso? y ¿Presenta aviso?), **Horarios** (mudanzas, zonas comunes, gimnasio, piscina y canchas), **Llaves del inmueble** (ubicación, persona, contacto y dónde están), **Datos adicionales** (RNT), **Club PPH** (aliado) y **Permutas**. Algunos campos solo aparecen según lo que respondas (por ejemplo los de recaptación, propiedad horizontal, RNT o permutas)."
     },
     {
       "titulo": "Copropiedad",
-      "texto": "Si respondes que el inmueble pertenece a propiedad horizontal, aparece el campo **Copropiedad**, que es obligatorio. Búscala por nombre o NIT (mínimo 3 caracteres) o usa **Registrar copropiedad nueva**, que solo pide **Nombre de la copropiedad** y **NIT**; el administrador y los demás datos se completan después en Copropiedades. Al elegirla, las zonas sociales y los horarios que estén vacíos se llenan con lo que ya se sabe de esa copropiedad; el formulario te avisa de dónde salió y lo puedes corregir."
+      "texto": "Si respondes que el inmueble pertenece a propiedad horizontal, aparece el campo **Copropiedad (opcional)**: si la conoces, búscala o regístrala para que traiga los horarios y las zonas sociales; si no tienes sus datos, sigue sin ella (no bloquea **Continuar** ni los pasos Título y Fotos). Búscala por nombre o NIT (mínimo 3 caracteres) o usa **Registrar copropiedad nueva**, que solo pide **Nombre de la copropiedad** y **NIT**; el administrador y los demás datos se completan después en Copropiedades. Al elegirla, las zonas sociales y los horarios que estén vacíos se llenan con lo que ya se sabe de esa copropiedad; el formulario te avisa de dónde salió y lo puedes corregir."
     },
     {
       "titulo": "Campos que no puedes cambiar",
-      "texto": "**Tarea**, **Ruta** y **Edad del inmueble** se llenan solas. **Procedencia** es el medio con el que se creó la tarea. **¿Presenta aviso?** se marca solo: «Sí» cuando ya se registró el aviso nuevo de ese código; si el inmueble se registra antes de montar el aviso, queda en «No». Cuando el aviso nuevo ya se montó, **¿Desea aviso?** también queda en «Sí» y bloqueado. Al Actualizar, el tipo de captación y el código anterior se muestran pero no se cambian."
+      "texto": "**Tarea**, **Ruta** y **Edad del inmueble** se llenan solas. **Procedencia** es el medio con el que se creó la tarea. **¿Presenta aviso?** se marca solo: «Sí» cuando ya se registró el aviso nuevo de ese código; si el inmueble se registra antes de montar el aviso, queda en «No». Cuando el aviso nuevo ya se montó, **¿Desea aviso?** también queda en «Sí» y bloqueado. Al Actualizar, el tipo de captación y el código anterior se muestran pero no se cambian. En un inmueble del Club PPH, el aliado guardado viene cargado al editar, actualizar o publicar de nuevo; si ese aliado ya recibió los puntos, queda fijo con la nota «Este aliado ya recibió los puntos por el inmueble; no se cambia.»"
     },
     {
       "titulo": "Paso 3 · Ubicación",
@@ -93,7 +97,7 @@
         "Da clic en **Guardar inmueble** y espera sin cerrar la ventana: primero se guardan los datos y después las fotos y el video.",
         "Al terminar verás «Inmueble #código guardado con su portada, galería y video. La tarea quedó por publicar.» Da clic en **Volver a la tarea**."
       ],
-      "nota": "Si al dar **Continuar** falta algo obligatorio, el formulario te lleva al campo pendiente."
+      "nota": "Si al dar **Continuar** falta algo obligatorio, el formulario te lleva al campo pendiente. El punto rojo de cada paso te dice cuántos datos faltan; pasa el mouse por encima para ver cuáles."
     },
     {
       "titulo": "Cómo completar un código adelantado",
@@ -120,11 +124,11 @@
       "titulo": "Cómo elegir o registrar la copropiedad",
       "pasos": [
         "En **Detalles**, responde «Sí» en ¿El inmueble pertenece a propiedad horizontal?",
-        "En **Copropiedad** escribe el nombre o el NIT (mínimo 3 caracteres) y elige la que corresponde.",
+        "Si conoces la copropiedad, en **Copropiedad (opcional)** escribe el nombre o el NIT (mínimo 3 caracteres) y elige la que corresponde. Si no tienes sus datos, déjala vacía y sigue con **Continuar**.",
         "Si no existe, da clic en **Registrar copropiedad nueva**, escribe el nombre y el NIT y da clic en **Guardar copropiedad**.",
         "Revisa las zonas sociales y los horarios que se llenaron solos y corrige lo que sea distinto en este inmueble."
       ],
-      "nota": "Si ya hay una copropiedad con el mismo NIT o el mismo nombre, se usa esa y no se duplica. Si el nombre del conjunto estaba vacío, toma el de la copropiedad."
+      "nota": "La copropiedad es opcional al ingresar, editar, actualizar y publicar. Si ya hay una copropiedad con el mismo NIT o el mismo nombre, se usa esa y no se duplica. Si el nombre del conjunto estaba vacío, toma el de la copropiedad."
     },
     {
       "titulo": "Cómo elegir o registrar el barrio",
@@ -259,7 +263,7 @@
         "Da clic en **Publicar inmueble** y espera: se guardan los datos, luego las fotos y al final se publica.",
         "Lee el mensaje final: confirma el código publicado y, si tenía tarea, que quedó cerrada."
       ],
-      "nota": "Al publicar, el inmueble queda Público en la página web y los portales lo toman en su próxima sincronización. La tarea de la captación se cierra como Captado (captación nueva) o Recaptado; si el inmueble estaba arrendado, vendido o no público, solo se publica de nuevo, sin cerrar otra vez esa tarea ni repetirle al cliente la bienvenida. Si el inmueble llegó por el Club PPH, el aliado suma sus puntos."
+      "nota": "Al publicar, el inmueble queda Público en la página web y los portales lo toman en su próxima sincronización. La tarea de la captación se cierra como Captado (captación nueva) o Recaptado; si el inmueble estaba arrendado, vendido o no público, solo se publica de nuevo, sin cerrar otra vez esa tarea ni repetirle al cliente la bienvenida. Si el inmueble llegó por el Club PPH, el aliado suma sus puntos. Al publicar de nuevo un inmueble del Club PPH no se vuelve a pedir el aliado: viene cargado y, si ya recibió los puntos, queda fijo."
     },
     {
       "titulo": "Cómo actualizar un inmueble público",
@@ -297,6 +301,18 @@
     {
       "pregunta": "El guardado falló a la mitad, ¿si lo intento de nuevo se crea otro inmueble?",
       "respuesta": "No. Si el mensaje rojo dice que los datos ya quedaron guardados, corrige la foto o el video que falló y da clic en **Reintentar multimedia** (o **Reintentar publicación**). El reintento usa el mismo código."
+    },
+    {
+      "pregunta": "El inmueble es de propiedad horizontal pero no tengo los datos de la copropiedad, ¿puedo seguir?",
+      "respuesta": "Sí. La copropiedad es opcional: deja el campo vacío y da clic en **Continuar**. Ya no bloquea los pasos Título y descripción ni Fotos y video. Si después la conoces, edita o actualiza el inmueble y elígela: así se traen sus horarios y zonas sociales."
+    },
+    {
+      "pregunta": "¿Qué significa el punto rojo con un número en un paso?",
+      "respuesta": "Es la cantidad de datos obligatorios que le faltan a ese paso. Pasa el mouse por encima del paso para ver cuáles. Se actualiza mientras llenas y desaparece cuando el paso está completo."
+    },
+    {
+      "pregunta": "¿Dónde quedó la pregunta «¿Administración incluida?»?",
+      "respuesta": "Se quitó del formulario. La administración siempre se registra con su valor aparte y se suma al total mensual del arriendo (canon + administración, más el IVA del canon si el inmueble es comercial con propietario responsable de IVA)."
     }
   ],
   "consejos": [
@@ -320,5 +336,14 @@
     "«No se pudo reducir la imagen a 1 MB» o «La imagen debe medir al menos 500 × 500 píxeles»: comprime o cambia la foto.",
     "Si el dictado no funciona, revisa el permiso del micrófono en el navegador o escribe el texto."
   ],
-  "relacionados": ["detalle-tarea", "inmuebles", "ficha-inmueble", "anadir-aviso", "actualizaciones", "videos-inmuebles", "club-pph", "configuracion"]
+  "relacionados": [
+    "detalle-tarea",
+    "inmuebles",
+    "ficha-inmueble",
+    "anadir-aviso",
+    "actualizaciones",
+    "videos-inmuebles",
+    "club-pph",
+    "configuracion"
+  ]
 }

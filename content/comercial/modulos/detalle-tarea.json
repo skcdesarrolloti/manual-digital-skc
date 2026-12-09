@@ -16,7 +16,7 @@
     },
     {
       "titulo": "¿Va a tiempo? · Plazo para atenderla",
-      "texto": "Al pie de Cliente e inmueble hay una barra que indica cómo va la tarea frente al plazo de su tema, contado en días hábiles. Verde y **A tiempo**: vas dentro del plazo (por ejemplo «Va en el día 2 de 5 hábiles que tiene para atenderla»). Amarilla y **Por vencer**: se acerca el límite. Roja y **Fuera de plazo**: ya se pasó el plazo y te dice cuántos días hábiles lleva sin atender y cuál era el plazo. Si la tarea está **Postergada**, dice que el plazo no corre mientras esté postergada; si está **Cerrada**, que ya no cuenta plazo."
+      "texto": "Al pie de Cliente e inmueble hay una barra que indica cómo va la tarea frente al plazo de su tema, contado en días hábiles desde la actividad más reciente de la tarea: responder, cotizar, cambiar el estado, trasladar, editar datos, poner la fecha para retomar, ingresar el inmueble o el código adelantado, registrar el aviso o trabajar los estudios reinician la cuenta. Verde y **A tiempo**: vas dentro del plazo (por ejemplo «Va en el día 2 de 5 hábiles que tiene para atenderla»). Amarilla y **Por vencer**: se acerca el límite. Roja y **Fuera de plazo**: ya se pasó el plazo y te dice cuántos días hábiles lleva sin atender y cuál era el plazo. Si la tarea está **Postergada**, dice que el plazo no corre mientras esté postergada; si está **Cerrada**, que ya no cuenta plazo."
     },
     {
       "titulo": "Gestión Operativa",
@@ -36,7 +36,11 @@
     },
     {
       "titulo": "Agenda comercial",
-      "texto": "Tarjeta que trabaja siempre con el calendario del responsable de la tarea. **Agendar evento de la tarea** crea en su agenda un evento ligado a esta tarea, de cualquier categoría del calendario comercial. **Ver agenda** abre la semana de tu calendario (con flechas y botón Hoy) y, si tienes acceso al calendario del equipo, otra pestaña con el del responsable. **Pendientes** abre los eventos vencidos sin cerrar del responsable, con un contador rojo cuando hay alguno; ahí cada uno tiene **Ver**, **Realizado** y **Cancelar**. Debajo se listan las citas y eventos pendientes de esta tarea, también con **Realizado** y **Cancelar**. La tarjeta solo aparece si tienes acceso al Calendario, y el botón para agendar, si además tienes el permiso para agendar eventos de la tarea."
+      "texto": "Tarjeta que trabaja siempre con el calendario del responsable de la tarea. **Agendar evento de la tarea** crea en su agenda un evento ligado a esta tarea, con las categorías de la tarea (cita con cliente, precaptación en campo, captación, elaboración de contrato, búsqueda de llaves) y las demás que cobran transporte. **Ver agenda** abre la semana de tu calendario (con flechas y botón Hoy) y, si tienes acceso al calendario del equipo, otra pestaña con el del responsable. **Pendientes** abre los eventos vencidos sin cerrar del responsable, con un contador rojo cuando hay alguno; ahí cada uno tiene **Ver**, **Realizado** y **Cancelar**. Debajo se listan las citas y eventos pendientes de esta tarea, también con **Realizado** y **Cancelar**. La tarjeta solo aparece si tienes acceso al Calendario, y el botón para agendar, si además tienes el permiso para agendar eventos de la tarea."
+    },
+    {
+      "titulo": "Avisos enviados",
+      "texto": "Tarjeta plegable, encima de Trazabilidad y Cronología, que dice si al cliente, al consultor/a y al equipo les salieron el correo y el WhatsApp de esta tarea. En la cabecera muestra cuántos avisos van **enviados**, cuántos **en cola** y cuántos **sin enviar**; si alguno falló, la tarjeta se abre sola. Al desplegarla, los avisos se agrupan por momento (por ejemplo «Tarea creada», «Respuesta al cliente», «Tarea postergada», «Cotización #… enviada» o «Estudio #… · aprobado»), con la fecha y, por cada uno, a quién, por qué canal (Correo o WhatsApp), a qué dirección o número y su estado: **Enviado**, **En cola**, **Programado**, **Enviando**, **Reintentando**, **No se pudo enviar** o **Cancelado**, con el motivo cuando falla. **Enviado** quiere decir que el servidor de correo o WhatsApp lo recibió para entregarlo. El botón **Actualizar** vuelve a consultar sin recargar la tarea."
     },
     {
       "titulo": "Asistente SuCasa (IA)",
@@ -56,7 +60,7 @@
     },
     {
       "titulo": "A quién le avisa cada acción",
-      "texto": "**Responder**: al cliente, por correo y WhatsApp. **Nota interna**: a nadie. **Seguimiento**: al consultor/a responsable de la tarea (si lo registró otra persona) por correo y WhatsApp; el cliente no lo recibe ni lo ve en su enlace. **Postergar**: al cliente, con el motivo y la fecha en que se retoma, por correo y WhatsApp; cuando la tarea vuelve sola a Nuevo, le llega un correo al responsable. **Activar**: al cliente, con el motivo, por correo y WhatsApp. **Trasladar**: al nuevo responsable por WhatsApp y correo, y al cliente le llega el contacto y la ficha de su nuevo consultor/a (el motivo no se le envía). **Cerrar Tarea**: al cliente, con la observación, por correo y WhatsApp, excepto en los cierres Duplicado y Trasladado. **Editar datos**: a nadie, salvo que cambies el responsable (avisa igual que un traslado). **Agendar evento de la tarea**: si es una cita con el cliente (cita con cliente, precaptación o captación), se le avisa al cliente por WhatsApp y correo; los demás eventos son internos y no se le avisan. **Mensaje del cliente desde su enlace**: al responsable de la tarea. En respuestas, seguimientos, postergaciones, cierres y reactivaciones también reciben copia los funcionarios marcados en Configuración › Notificaciones internas, y el responsable cuando la acción la hizo otra persona. Quien hace la acción no recibe aviso de lo suyo. Editar o eliminar una entrada de la cronología no le reenvía nada al cliente."
+      "texto": "**Responder**: al cliente, por correo y WhatsApp. **Nota interna**: a nadie. **Seguimiento**: al consultor/a responsable de la tarea (si lo registró otra persona) por correo y WhatsApp; el cliente no lo recibe ni lo ve en su enlace. **Postergar**: al cliente, con el motivo y la fecha en que se retoma, por correo y WhatsApp; cuando la tarea vuelve sola a Nuevo, le llega un correo al responsable. **Activar**: al cliente, con el motivo, por correo y WhatsApp. **Trasladar**: al nuevo responsable por WhatsApp y correo, y al cliente le llega el contacto y la ficha de su nuevo consultor/a (el motivo no se le envía). **Cerrar Tarea**: al cliente, con la observación, por correo y WhatsApp, excepto en los cierres Duplicado y Trasladado. **Editar datos**: a nadie, salvo que cambies el responsable (avisa igual que un traslado). **Agendar evento de la tarea**: si es una cita con el cliente (cita con cliente, precaptación o captación), se le avisa al cliente por WhatsApp y correo, con el barrio y la ciudad que escribiste como ubicación (nunca la dirección del inmueble); los demás eventos son internos y no se le avisan. Una cita registrada en una hora que ya pasó tampoco se le avisa. **Mensaje del cliente desde su enlace**: al responsable de la tarea. En respuestas, seguimientos, postergaciones, cierres y reactivaciones también reciben copia los funcionarios marcados en Configuración › Notificaciones internas, y el responsable cuando la acción la hizo otra persona. Quien hace la acción no recibe aviso de lo suyo. Editar o eliminar una entrada de la cronología no le reenvía nada al cliente."
     },
     {
       "titulo": "Vista pública del cliente",
@@ -168,11 +172,13 @@
       "titulo": "Cómo corregir los datos de la tarea",
       "pasos": [
         "Da clic en **Editar datos**. Se abre **Editar datos de la tarea**.",
-        "Corrige el **Asunto**, la **Descripción**, el **Tema** o la **Prioridad**.",
+        "Corrige el **Asunto** o la **Descripción**.",
+        "En la sección **Datos del cliente** corrige el **Nombre**, el **Correo**, el **Celular** (sin indicativo) o el **País** si se registraron mal.",
+        "Corrige el **Tema** o la **Prioridad** si hace falta.",
         "Si además puedes trasladar tareas, verás el campo **Responsable**: al cambiarlo aparece **Motivo del cambio de responsable**, que es obligatorio.",
         "Da clic en **Guardar cambios**."
       ],
-      "nota": "Los cambios quedan en la cronología como nota interna y el cliente no los ve. Si cambias el responsable, se avisa igual que en un traslado. Ten presente que al cambiar el tema pueden cambiar los botones de herramientas que salen en la tarea."
+      "nota": "Los cambios quedan en la cronología como nota interna y el cliente no los ve. Lo que corrijas en Datos del cliente pasa también a la llamada de la tarea y a la ficha del cliente, y la nota interna dice qué más se corrigió. Si el celular estaba mal y la ficha era de otra persona, esa ficha no se toca: el cliente pasa a la ficha de su celular correcto (se crea si no existe). Si cambias el responsable, se avisa igual que en un traslado. Ten presente que al cambiar el tema pueden cambiar los botones de herramientas que salen en la tarea."
     },
     {
       "titulo": "Cómo editar o eliminar una entrada de la cronología",
@@ -212,12 +218,14 @@
       "titulo": "Cómo agendar un evento de la tarea",
       "pasos": [
         "En **Agenda comercial** da clic en **Agendar evento de la tarea**.",
-        "Si la tarea es de Arriendo, Venta o Arriendo o venta y aún no tiene cotización, el panel avisa «La tarea no tiene cotización»: da clic en **Cotizar inmuebles**, haz la cotización y vuelve a agendar.",
-        "Elige la categoría. Primero salen las citas con el cliente (**Cita con cliente**, la precaptación en campo y la captación) y después las demás categorías del calendario comercial (elaboración de contrato, **Búsqueda de llaves** y las otras), que son eventos internos de la tarea. Debajo el panel te dice si al cliente se le avisa o no.",
-        "Elige la fecha, la **Hora de la cita**, el **Tiempo de transporte** si debes salir antes, la **Ubicación** y completa los demás datos.",
+        "Si la tarea es de Arriendo, Venta o Arriendo o venta y aún no tiene cotización, el panel avisa «La tarea no tiene cotización»: da clic en **Cotizar inmuebles**, haz la cotización y vuelve a agendar. En captación y en los demás temas no hay requisito.",
+        "Elige la categoría. Primero salen las citas con el cliente (**Cita con cliente**, la precaptación en campo y la captación), después la elaboración de contrato y **Búsqueda de llaves** (eventos internos) y, por último, las demás categorías que cobran transporte. En una tarea de captación viene elegida la de captación. Debajo el panel te dice si al cliente se le avisa o no.",
+        "Elige la fecha, la **Hora de la cita** y el **Tiempo de transporte** si debes salir antes. Puedes poner una hora que ya pasó, por ejemplo para registrar una visita que se hizo sin agendar.",
+        "En **Ubicación** escribe solo el barrio y la ciudad (al escribir sale la lista de barrios) o la oficina. Es lo que recibe el cliente: nunca la dirección del inmueble.",
+        "Si la tarea tiene inmuebles cotizados o ingresados, elige en **Inmuebles de la visita** los que se van a mostrar (busca por código, barrio o propietario). Al finalizar el evento vienen marcados.",
         "Da clic en **Agendar cita** (o **Crear evento** si es un evento interno). Queda en la agenda del responsable de la tarea y se lista en la misma tarjeta."
       ],
-      "nota": "El evento siempre queda a nombre del responsable de la tarea. Las citas con el cliente se le avisan por WhatsApp y correo; los eventos internos no, y quedan anotados en la cronología de la tarea. Con tiempo de transporte, el evento ocupa la agenda desde la hora de salida, pero al cliente se le avisa la hora de la cita. Si eliges Búsqueda de llaves, el panel trae dónde están las llaves del inmueble. Para agendar una captación, la tarea debe tener el inmueble ingresado o al menos su código adelantado."
+      "nota": "El evento siempre queda a nombre del responsable de la tarea. Las citas con el cliente se le avisan por WhatsApp y correo, salvo que las registres en una hora que ya pasó; los eventos internos no se le avisan y quedan anotados en la cronología de la tarea. Con tiempo de transporte, el evento ocupa la agenda desde la hora de salida, pero al cliente se le avisa la hora de la cita. Si eliges Búsqueda de llaves, el panel trae dónde están las llaves del inmueble."
     },
     {
       "titulo": "Cómo revisar la agenda y cerrar los pendientes del responsable",
@@ -225,11 +233,11 @@
         "En **Agenda comercial** da clic en **Ver agenda** para abrir la semana; muévete con las flechas o vuelve con **Hoy**.",
         "Si tienes acceso al calendario del equipo, cambia a la pestaña del responsable para ver su disponibilidad.",
         "Da clic en **Pendientes** para ver los eventos vencidos sin cerrar del responsable; el número rojo indica cuántos son. Con **Ver** lees el detalle.",
-        "Si el evento se hizo, da clic en **Realizado**. Si pide reporte comercial (inmueble y transporte), lo llenas en ese momento.",
+        "Si el evento se hizo, da clic en **Realizado**. Si pide reporte comercial, se abre «Finalizar evento»: elige el tipo (Visita, Llaves, Aviso u Otras actividades), los inmuebles que se mostraron (salen los de la tarea, de todas sus fuentes; en una captación sin inmueble ingresado puedes escribir la dirección visitada), si cobras transporte (normal o por zona lejana) y cuenta en **¿Qué se hizo?** lo que pasó, con al menos 15 caracteres. El inmueble solo es obligatorio si cobras transporte.",
         "Si no se hizo, da clic en **Cancelar** y escribe por qué: no cuenta como realizado ni como pendiente, y queda en la cronología de la tarea.",
         "Los eventos de esta tarea que aún no se cierran también tienen **Realizado** y **Cancelar** en la lista de la tarjeta."
       ],
-      "nota": "Un evento que ya tiene reporte comercial no se puede cancelar: el panel responde «Este evento ya tiene reporte comercial, con lo que se cobró de transporte: no se puede cancelar.»"
+      "nota": "Solo se cancelan eventos pendientes. Un evento realizado o cancelado solo se puede ver: si intentas cancelarlo, el panel responde «El evento ya fue realizado: solo se puede ver.». Un evento cancelado deja libre su horario en la agenda. El paso a paso del reporte comercial está en Mi calendario."
     },
     {
       "titulo": "Cómo cotizar inmuebles desde la tarea",
@@ -307,7 +315,19 @@
     },
     {
       "pregunta": "Al agendar me sale «La tarea no tiene cotización». ¿Qué hago?",
-      "respuesta": "En tareas de Arriendo, Venta y Arriendo o venta primero hay que cotizar: sin cotización la visita no se puede reportar ni finalizar. Da clic en **Cotizar inmuebles** en el mismo aviso, haz la cotización y vuelve a dar clic en **Agendar evento de la tarea**."
+      "respuesta": "En tareas de Arriendo, Venta y Arriendo o venta no se agenda ningún evento hasta que la tarea tenga cotización, porque la visita se reporta sobre lo cotizado. Da clic en **Cotizar inmuebles** en el mismo aviso, haz la cotización y vuelve a dar clic en **Agendar evento de la tarea**. En captación y en los demás temas se agenda sin ese requisito."
+    },
+    {
+      "pregunta": "¿Cómo sé si al cliente le llegó el correo o el WhatsApp?",
+      "respuesta": "Despliega la tarjeta **Avisos enviados**: por cada momento de la tarea (creación, respuestas, postergación, cotizaciones, estudios…) muestra a quién se le envió, por qué canal y su estado. Si dice **No se pudo enviar**, lee el motivo; si un WhatsApp no sale, revisa que el número tenga WhatsApp. Con **Actualizar** vuelves a consultar."
+    },
+    {
+      "pregunta": "El celular o el correo del cliente quedó mal escrito. ¿Dónde lo corrijo?",
+      "respuesta": "En **Editar datos**, sección **Datos del cliente**. Lo que corrijas pasa también a la llamada de la tarea y a la ficha del cliente. Necesitas el permiso para editar datos de la tarea; también se puede corregir desde la llamada, con ese mismo permiso."
+    },
+    {
+      "pregunta": "Ya atendí la tarea y la barra ¿Va a tiempo? sigue en Fuera de plazo. ¿Por qué?",
+      "respuesta": "El plazo cuenta desde la actividad más reciente de la tarea (responder, cotizar, cambiar el estado, trasladar, editar datos, registrar el inmueble, el aviso o los estudios). Abrirla no cuenta. Si ya hiciste una de esas gestiones, da clic en la flecha circular **Actualizar tarea**."
     },
     {
       "pregunta": "Al agendar dice «Tienes N evento/s vencidos sin realizar. Finalízalos antes de crear otro.» ¿Puedo seguir?",
@@ -344,12 +364,16 @@
     "Quien hace la acción no recibe aviso de lo suyo; los avisos internos les llegan a los demás.",
     "Cerrar ventana no cierra la tarea: solo cierra la ventana.",
     "Si intentas agendar en una tarea de arriendo o venta sin cotización, el panel no deja continuar y te ofrece Cotizar inmuebles.",
+    "La ubicación de una cita agendada desde la tarea es solo barrio y ciudad: es lo que recibe el cliente. La dirección del inmueble nunca se le envía.",
+    "Si en Avisos enviados un aviso dice **No se pudo enviar**, el cliente o el funcionario no lo recibió: avísale por otro medio y revisa el correo o el número.",
     "Si el asistente con IA responde que la tarea ya tiene un análisis guardado hoy o que ya tiene 3 análisis guardados, no es un error: es el límite de uso.",
     "Si una herramienta no corresponde al tema, el panel la rechaza con un mensaje como «Cotizar inmuebles no aplica a las tareas de Captación».",
     "Eliminar una entrada de la cronología deja siempre una nota interna de constancia que no se puede borrar.",
     "Eliminar una respuesta guía la borra para todo el equipo y no se puede deshacer.",
     "El botón Ficha del inmueble abre la ficha interna del panel; si no tienes acceso al módulo Inmuebles, puede mostrar menos opciones.",
-    "Si el cliente dice que su enlace no abre, puede estar vencido (dura 90 días): la página le indica que pida un enlace nuevo a su consultor/a."
+    "Si el cliente dice que su enlace no abre, puede estar vencido (dura 90 días): la página le indica que pida un enlace nuevo a su consultor/a.",
+    "El botón **Aviso nuevo** de la tarea solo aparece cuando la tarea ya tiene su código: el inmueble ingresado o un código adelantado. Los códigos adelantados también se gestionan en Inmuebles › Códigos adelantados.",
+    "Si el negocio no sigue, la ventana **Cierre del negocio** trae **Desistir negocio**: pide motivo y confirmación, deja la hoja de cierre desistida y anula la firma pendiente del mandato. Después vuelve **Cotizar inmuebles**."
   ],
   "relacionados": [
     "mis-tickets",
@@ -368,6 +392,8 @@
     "calendario-mine",
     "calendario-due",
     "campana-avisos",
-    "llamadas"
+    "llamadas",
+    "codigos-adelantados",
+    "cierres"
   ]
 }

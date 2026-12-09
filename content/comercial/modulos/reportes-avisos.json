@@ -3,20 +3,20 @@
   "icono": "fact_check",
   "ruta": "Menú › Reportes › Reportes de avisos",
   "url": "?tab=reportes_avisos",
-  "resumen": "Reúne los reportes por retoques de aviso de todo el equipo. Desde aquí quien paga revisa los que los funcionarios ya exportaron, los marca como pagados escribiendo el nombre de quien autoriza y obtiene el Excel del pago. También permite eliminar, con motivo, reportes que no corresponden.",
+  "resumen": "Reúne los reportes por retoques de aviso de todo el equipo y las cuentas de cobro de avisos que crean los funcionarios. Desde aquí quien paga revisa y paga las cuentas completas o, para los reportes exportados antes de que existieran las cuentas, los marca como pagados escribiendo el nombre de quien autoriza. También permite eliminar, con motivo, reportes que no corresponden.",
   "quien": "La usan coordinación, gerencia y quien paga los avisos. El menú Reportes no viene activo por defecto: un administrador debe darte acceso a Reportes y a la sección Reportes de avisos. Para pagar necesitas el permiso «Reportes de avisos: marcar como pagados los reportes exportados», y para eliminar, el permiso «Reportes de avisos: eliminar reportes no pagados (con motivo)». Sin ellos solo consultas.",
   "pantalla": [
     {
       "titulo": "El ciclo de un reporte de aviso",
-      "texto": "1) El funcionario registra un retoque con el aviso pegado y el panel crea el reporte: aquí aparece en **Sin exportar**. 2) El funcionario lo exporta a Excel desde Mis reportes de avisos y pasa a **Pendientes de pago**. 3) Quien paga lo selecciona aquí, escribe quién autoriza y pulsa **Pagar y exportar**: pasa a **Pagados** y se descarga el Excel del pago."
+      "texto": "1) Un funcionario marcado en **Cobran por aviso** registra un retoque con el aviso pegado y el panel crea el reporte: aquí aparece en **Sin exportar**. 2) El funcionario crea su cuenta de cobro desde Mis reportes de avisos: sus reportes pasan a **Pendientes de pago** y la cuenta aparece en **Cuentas de cobro**. 3) Quien paga marca la cuenta como pagada en **Cuentas de cobro**: la cuenta queda **Pagada** y todos sus reportes pasan a **Pagados**. Quien no está marcado en Cobran por aviso no genera reportes por sus retoques."
     },
     {
       "titulo": "Estados (botones de arriba)",
-      "texto": "Tres botones con su contador: **Sin exportar** (el funcionario aún no los ha cobrado), **Pendientes de pago** (ya exportados por el funcionario) y **Pagados**. La pantalla abre en **Pendientes de pago**, que es donde se trabaja."
+      "texto": "Cuatro botones: **Sin exportar** (el funcionario aún no los ha cobrado), **Pendientes de pago** (ya están en una cuenta de cobro, o se exportaron antes de que existieran las cuentas), **Pagados** y **Cuentas de cobro** (las cuentas de avisos de todo el equipo). Los tres primeros tienen su contador. La pantalla abre en **Pendientes de pago**."
     },
     {
       "titulo": "Resumen y filtros",
-      "texto": "Dos tarjetas muestran la cantidad de **Reportes** y el **Total** del estado elegido. Los filtros son **Funcionario** (lista desplegable), **Inmueble**, **Desde** y **Hasta**; se aplican con **Filtrar** y se borran con el botón de la flecha circular (Limpiar filtros)."
+      "texto": "En los estados de reportes, dos tarjetas muestran la cantidad de **Reportes** y el **Total** del estado elegido. Los filtros son **Funcionario** (lista desplegable), **Inmueble**, **Desde** y **Hasta**; se aplican con **Filtrar** y se borran con el botón de la flecha circular (Limpiar filtros)."
     },
     {
       "titulo": "Tabla de reportes",
@@ -25,27 +25,43 @@
     {
       "titulo": "Barra de selección y botones",
       "texto": "Si tienes permisos, cada fila tiene una casilla y arriba hay una para marcarlas todas. La barra muestra cuántos reportes llevas seleccionados y cuánto suman. En **Pendientes de pago** aparece el botón **Exportar y marcar pagados** (con el permiso de pago). En **Sin exportar** y en **Pendientes de pago** aparece el botón rojo **Eliminar** (con el permiso de eliminar). En **Pagados** no hay acciones."
+    },
+    {
+      "titulo": "Cuentas de cobro",
+      "texto": "Arriba, dos tarjetas con el total **Pendiente de pago** y el total **Pagado**. Filtros: **N° cuenta**, **Funcionario**, **Desde**, **Hasta** y **Estado** (Pendiente o Pagada). La tabla muestra N° cuenta, Fecha, Funcionario, Período, Reportes, Total, Estado y, en Acciones, **Ver** (el detalle con sus reportes), **PDF** y **Excel**. Con el permiso de pago, las cuentas pendientes tienen una casilla y aparece el botón **Marcar cuentas como pagadas**. Si se pagan uno a uno, desde Pendientes de pago, todos los reportes de una cuenta, la cuenta también queda pagada."
     }
   ],
   "tareas": [
     {
-      "titulo": "Cómo pagar los reportes de avisos de un funcionario",
+      "titulo": "Cómo pagar las cuentas de cobro de avisos",
+      "pasos": [
+        "Entra por el menú Reportes › Reportes de avisos y pulsa **Cuentas de cobro**.",
+        "Si quieres, filtra por **Funcionario**, fechas o **Estado** Pendiente y pulsa **Filtrar**.",
+        "Revisa cada cuenta con **Ver** o descárgala en **PDF** o **Excel**.",
+        "Marca la casilla de las cuentas que vas a pagar.",
+        "Pulsa **Marcar cuentas como pagadas** y confirma en la ventana «Pagar cuentas de cobro» con **Marcar pagadas**.",
+        "Aparece «Cuentas pagadas: N. Reportes actualizados: N.». Las cuentas quedan **Pagada** y sus reportes pasan a **Pagados**."
+      ],
+      "nota": "Se paga la cuenta completa con todos sus reportes. Las cuentas ya pagadas no tienen casilla."
+    },
+    {
+      "titulo": "Cómo pagar reportes exportados antes de las cuentas de cobro",
       "pasos": [
         "Entra por el menú Reportes › Reportes de avisos. Se abre en **Pendientes de pago**.",
         "Elige al funcionario en **Funcionario** y, si quieres, un rango de fechas. Pulsa **Filtrar**.",
-        "Compara la lista con el Excel que te entregó el funcionario.",
+        "Compara la lista con el archivo que te entregó el funcionario.",
         "Marca la casilla de cada reporte que vas a pagar, o la de arriba para marcarlos todos.",
         "Pulsa **Exportar y marcar pagados**.",
         "En la ventana «Marcar como pagados» escribe el **Nombre de quien autoriza el pago**.",
         "Pulsa **Pagar y exportar**.",
         "Se descarga el Excel del pago y aparece «Reportes de avisos marcados como pagados.». Los reportes pasan a **Pagados**."
       ],
-      "nota": "El nombre de quien autoriza es obligatorio y queda escrito en el Excel del pago. Guarda ese archivo como soporte."
+      "nota": "El nombre de quien autoriza es obligatorio y queda escrito en el Excel del pago. Guarda ese archivo como soporte. Para lo que ya está en una cuenta de cobro es más fácil pagar desde **Cuentas de cobro**."
     },
     {
       "titulo": "Cómo verificar un aviso antes de pagarlo",
       "pasos": [
-        "En la fila del reporte pulsa **Ver aviso**.",
+        "En la fila del reporte (o en el detalle de una cuenta) pulsa **Ver aviso**.",
         "Revisa el inmueble, el barrio, la fecha y si se pegó el aviso.",
         "Amplía las fotos con un clic para comprobar la evidencia.",
         "Si tiene ubicación, ábrela con **Ver ubicación en Google Maps**.",
@@ -75,7 +91,7 @@
     {
       "titulo": "Cómo consultar pagos anteriores",
       "pasos": [
-        "Pulsa el estado **Pagados**.",
+        "Pulsa el estado **Pagados** para ver los reportes, o **Cuentas de cobro** con el **Estado** Pagada para ver las cuentas.",
         "Filtra por funcionario, inmueble o fechas.",
         "Revisa la cantidad y el total pagado con esos filtros."
       ]
@@ -83,16 +99,20 @@
   ],
   "preguntas": [
     {
-      "pregunta": "¿Por qué no veo el botón Exportar y marcar pagados?",
-      "respuesta": "Solo aparece en el estado **Pendientes de pago** y si tu cargo tiene el permiso «Reportes de avisos: marcar como pagados los reportes exportados»."
+      "pregunta": "¿Por qué no veo el botón Marcar cuentas como pagadas o Exportar y marcar pagados?",
+      "respuesta": "Necesitas el permiso «Reportes de avisos: marcar como pagados los reportes exportados». **Marcar cuentas como pagadas** sale en **Cuentas de cobro** y **Exportar y marcar pagados** en **Pendientes de pago**."
     },
     {
       "pregunta": "¿Por qué no veo el botón Eliminar?",
       "respuesta": "Necesitas el permiso «Reportes de avisos: eliminar reportes no pagados (con motivo)», y solo aparece en **Sin exportar** y **Pendientes de pago**. Los reportes pagados no se pueden eliminar."
     },
     {
-      "pregunta": "¿Puedo pagar reportes que el funcionario aún no ha exportado?",
-      "respuesta": "No. En **Sin exportar** no hay botón de pago: el funcionario primero debe exportarlos desde Mis reportes de avisos para que pasen a **Pendientes de pago**."
+      "pregunta": "¿Puedo pagar reportes que el funcionario aún no ha cobrado?",
+      "respuesta": "No. En **Sin exportar** no hay botón de pago: el funcionario primero debe crear su cuenta de cobro desde Mis reportes de avisos."
+    },
+    {
+      "pregunta": "Un funcionario retocó avisos y no tiene reportes, ¿por qué?",
+      "respuesta": "Solo generan reporte de pago los retoques con aviso pegado de quienes están marcados en **Cobran por aviso** (Configuración › Inmuebles › Avisos en fachada). A los demás el retoque no les genera reporte."
     },
     {
       "pregunta": "Al pagar sale «Algunos reportes ya se pagaron o no se han exportado. Recarga la lista.», ¿qué hago?",
@@ -100,7 +120,7 @@
     },
     {
       "pregunta": "¿Dónde queda el nombre de quien autoriza el pago?",
-      "respuesta": "En el título del Excel del pago, junto al rango de fechas de los reportes. Guarda ese archivo: es el soporte del pago."
+      "respuesta": "Solo en el pago de reportes sueltos con **Exportar y marcar pagados**: va en el título del Excel del pago, junto al rango de fechas de los reportes. Guarda ese archivo: es el soporte del pago."
     },
     {
       "pregunta": "¿Queda registro cuando elimino un reporte?",
@@ -108,16 +128,24 @@
     }
   ],
   "consejos": [
-    "Paga funcionario por funcionario usando el filtro: así cada Excel de pago corresponde a una sola persona.",
+    "Paga desde **Cuentas de cobro**: con una sola marca se pagan la cuenta y todos sus reportes.",
     "Revisa las fotos de los avisos antes de pagar; después de pagado un reporte ya no se puede eliminar.",
-    "Escribe siempre el nombre completo de quien autoriza para que el soporte sea claro."
+    "Si pagas reportes sueltos, hazlo funcionario por funcionario y escribe el nombre completo de quien autoriza para que el soporte sea claro."
   ],
   "avisos": [
     "«Escribe el nombre de quien autoriza el pago.»: no dejes ese campo vacío.",
     "«Escribe el motivo para eliminar los reportes.»: el motivo es obligatorio.",
+    "«Selecciona al menos una cuenta.»: marca alguna cuenta antes de pagar.",
     "«Algunos reportes ya se pagaron o ya no existen. Recarga la lista.»: otra persona los modificó mientras trabajabas; vuelve a filtrar.",
-    "Los reportes de avisos no pasan por cuentas de cobro: se pagan directamente desde esta pantalla.",
-    "El panel no avisa por correo al funcionario: él ve el cambio en el estado **Pagados** de Mis reportes de avisos."
+    "Las cuentas de cobro de avisos son aparte de las comerciales: no aparecen en Cuentas de cobro de Reportes comerciales.",
+    "El panel no avisa por correo al funcionario: él ve el cambio en **Mis cuentas de cobro** y en el estado **Pagados** de Mis reportes de avisos."
   ],
-  "relacionados": ["mis-reportes-avisos", "reportes-consolidado", "cuentas-cobro", "avisos", "anadir-aviso"]
+  "relacionados": [
+    "mis-reportes-avisos",
+    "reportes-consolidado",
+    "cuentas-cobro",
+    "avisos",
+    "anadir-aviso",
+    "configuracion"
+  ]
 }

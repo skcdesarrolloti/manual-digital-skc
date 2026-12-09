@@ -3,7 +3,7 @@
   "icono": "add_photo_alternate",
   "ruta": "Menú › Actividades comerciales › Registrar › Añadir aviso (también desde el detalle de una tarea, con el botón Aviso nuevo de Gestión Operativa)",
   "url": "?tab=anadir_aviso",
-  "resumen": "Es el formulario para dejar constancia de la visita al inmueble cuando instalas un aviso por primera vez (Aviso nuevo) o cuando lo retocas (Retoque de aviso). Guarda las fotos de evidencia y la ubicación GPS del inmueble, y actualiza la tarea y el historial.",
+  "resumen": "Es el formulario para dejar constancia de la visita al inmueble cuando instalas un aviso por primera vez (Aviso nuevo) o cuando lo retocas (Retoque de aviso). Guarda las fotos de evidencia y, si la capturas, la ubicación GPS del inmueble, y actualiza la tarea y el historial.",
   "quien": "Necesitas la vista «Añadir aviso» y el permiso «Registrar avisos nuevos y retoques». Si tienes la vista pero no el permiso, la página te dice que tu cargo puede consultarla pero no registrar avisos. Para usar el botón **Aviso nuevo** dentro de una tarea necesitas además poder ver el detalle de esa tarea. Si tu cargo solo ve lo suyo, la tarea debe estar asignada a ti.",
   "pantalla": [
     {
@@ -12,7 +12,7 @@
     },
     {
       "titulo": "1 · Tarea e inmueble",
-      "texto": "**Número de tarea** (solo en aviso nuevo; el retoque hecho desde el menú no pide tarea) y **Código del inmueble**. El botón **Consultar inmueble** busca los datos y los muestra. En aviso nuevo eliges el **Barrio** del catálogo y la **Ruta** se completa automáticamente; también eliges **Tipo de inmueble** y **Categoría**. En retoque, el barrio, la ruta, el tipo y la categoría vienen del inmueble y no se cambian. **Punto de referencia** es obligatorio: describe cómo identificar el inmueble."
+      "texto": "**Número de tarea** (solo en aviso nuevo; el retoque hecho desde el menú no pide tarea) y **Código del inmueble**. El botón **Consultar inmueble** busca los datos y debajo muestra el código y la dirección del inmueble (y la tarea, si la hay). En aviso nuevo eliges el **Barrio** del catálogo y la **Ruta** se completa automáticamente; también eliges **Tipo de inmueble** y **Categoría**. En retoque, el barrio, la ruta, el tipo y la categoría vienen del inmueble y no se cambian. **Punto de referencia** es obligatorio: describe cómo identificar el inmueble."
     },
     {
       "titulo": "2 · Resultado de la visita",
@@ -20,11 +20,11 @@
     },
     {
       "titulo": "3 · Evidencia y ubicación",
-      "texto": "**Fotografías de la visita**: entre 1 y 3 fotos, de hasta 10 MB cada una. El formulario las comprime y muestra una vista previa de cada una con el botón **Quitar foto**. **Ubicación actual del inmueble**: el botón **Capturar ubicación** toma el GPS; cuando termina muestra la precisión aproximada en metros y el enlace **Ver ubicación en Google Maps** para comprobarla."
+      "texto": "**Fotografías de la visita**: entre 1 y 3 fotos, de hasta 10 MB cada una. El formulario las comprime y muestra una vista previa de cada una con el botón **Quitar foto**. **Ubicación actual del inmueble (opcional)**: mientras no la captures dice «Sin ubicación (opcional).». El botón **Capturar ubicación** toma el GPS; cuando termina muestra la precisión aproximada en metros y el enlace **Ver ubicación en Google Maps** para comprobarla."
     },
     {
       "titulo": "Regla del GPS",
-      "texto": "La ubicación es obligatoria en los dos tipos de aviso: sin capturarla no se puede guardar. Al dar clic en **Capturar ubicación** el formulario escucha el GPS hasta unos 10 segundos y se queda con la lectura más precisa («Afinando la ubicación… margen actual: X metros»). Desde un celular con el GPS activo queda exacta. Desde un computador, que no tiene GPS, se acepta la ubicación aproximada, pero si el margen supera los 100 metros el formulario te advierte: «Es aproximada porque este equipo no usa GPS: revisa en el mapa que corresponda al inmueble»."
+      "texto": "La ubicación es opcional en los dos tipos de aviso: puedes guardar sin capturarla, y en ese caso el aviso se guarda sin cambiar la ubicación que el inmueble ya tenía en el mapa. Si estás en el inmueble, captúrala: al dar clic en **Capturar ubicación** el formulario escucha el GPS hasta unos 10 segundos y se queda con la lectura más precisa («Afinando la ubicación… margen actual: X metros»). Desde un celular con el GPS activo queda exacta. Desde un computador, que no tiene GPS, se acepta la ubicación aproximada, pero si el margen supera los 100 metros el formulario te advierte: «Es aproximada porque este equipo no usa GPS: revisa en el mapa que corresponda al inmueble»."
     },
     {
       "titulo": "Pie del formulario y resultado",
@@ -32,7 +32,7 @@
     },
     {
       "titulo": "Desde una tarea",
-      "texto": "En el detalle de la tarea, **Gestión Operativa** tiene el botón **Aviso nuevo** en las tareas de Captación, Recaptación, Retoque y Ruta. El formulario abre dentro de la misma ventana, directamente en Aviso nuevo, con el número de la tarea ya puesto. Si la tarea tiene inmueble vinculado, el código también viene fijo y los datos se consultan solos. El botón **Volver a la tarea** regresa sin guardar."
+      "texto": "En el detalle de la tarea, **Gestión Operativa** tiene el botón **Aviso nuevo** en las tareas de Captación, Recaptación, Retoque y Ruta, pero solo cuando la tarea ya tiene su código: el inmueble ingresado o su código adelantado. Si aún no lo tiene, primero usa **Ingresar inmueble** en la tarea. El formulario abre dentro de la misma ventana, directamente en Aviso nuevo, con el número de la tarea y el código ya puestos, y los datos se consultan solos. El botón **Volver a la tarea** regresa sin guardar."
     }
   ],
   "tareas": [
@@ -45,7 +45,7 @@
         "Escribe el **Punto de referencia**.",
         "Responde **¿Pegó aviso señuelo?**, escribe la **Cantidad de avisos** y marca **Promocionado por**.",
         "Adjunta de 1 a 3 fotografías de la visita.",
-        "Estando en el inmueble, da clic en **Capturar ubicación** y permite el acceso a la ubicación en el navegador.",
+        "Si estás en el inmueble, da clic en **Capturar ubicación** y permite el acceso a la ubicación en el navegador (es opcional).",
         "Da clic en **Guardar aviso** y espera el mensaje de confirmación."
       ],
       "nota": "Si el inmueble todavía no existe en el sistema, genera primero el código adelantado desde la tarea (Ingresar inmueble › Generar código adelantado) y registra el aviso con ese código."
@@ -56,10 +56,10 @@
         "Abre la tarea y, en **Gestión Operativa**, da clic en **Aviso nuevo**.",
         "Revisa que la tarea y el código del inmueble sean los correctos (vienen de la tarea y no se pueden cambiar).",
         "Completa barrio, tipo, categoría y punto de referencia.",
-        "Responde el resultado de la visita, adjunta las fotos y captura la ubicación.",
+        "Responde el resultado de la visita, adjunta las fotos y, si estás en el inmueble, captura la ubicación (opcional).",
         "Da clic en **Guardar aviso**."
       ],
-      "nota": "Al guardar, el sistema confirma y vuelve solo a la tarea, donde el botón pasa a **Ver aviso nuevo**. Una tarea lleva un solo aviso nuevo; los retoques sí se pueden repetir."
+      "nota": "El botón **Aviso nuevo** solo sale cuando la tarea ya tiene el inmueble ingresado o su código adelantado. Al guardar, el sistema confirma y vuelve solo a la tarea, donde el botón pasa a **Ver aviso nuevo**. Una tarea lleva un solo aviso nuevo; los retoques sí se pueden repetir."
     },
     {
       "titulo": "Cómo registrar un retoque de aviso",
@@ -69,10 +69,10 @@
         "Revisa o corrige el **Punto de referencia**.",
         "En **¿Pegó aviso?** deja «Sí».",
         "Responde **¿Pegó aviso señuelo?**, la **Cantidad de avisos** y **Promocionado por**.",
-        "Adjunta de 1 a 3 fotografías y da clic en **Capturar ubicación**.",
+        "Adjunta de 1 a 3 fotografías y, si estás en el inmueble, da clic en **Capturar ubicación** (opcional).",
         "Da clic en **Guardar retoque**."
       ],
-      "nota": "Un retoque con aviso pegado genera automáticamente tu reporte de aviso para cobro; lo ves en Mis reportes de avisos."
+      "nota": "Un retoque con aviso pegado genera automáticamente tu reporte de aviso para cobro solo si estás entre las personas que cobran por aviso (las marca un administrador en Configuración); lo ves en Mis reportes de avisos. A los demás el retoque no les genera reporte."
     },
     {
       "titulo": "Cómo registrar que no se pudo pegar el aviso",
@@ -81,7 +81,7 @@
         "En **¿Pegó aviso?** elige «No».",
         "Elige el **Motivo por el que no pegó aviso**.",
         "Si el motivo es Arrendado, Vendido o No quiere promoción, lee la advertencia: «Este motivo despublicará el inmueble y registrará el cambio en su historial.»",
-        "Adjunta la foto de evidencia y captura la ubicación.",
+        "Adjunta la foto de evidencia y, si quieres, captura la ubicación.",
         "Da clic en **Guardar retoque**."
       ],
       "nota": "Con Arrendado el inmueble queda en estado Arrendado; con Vendido, en Vendido; con No quiere promoción, en Desistido. En los tres casos sale del portal. Cuando no se pega aviso no se genera reporte para cobro."
@@ -95,7 +95,7 @@
         "Cuando diga «Ubicación capturada. Precisión aproximada: X metros», da clic en **Ver ubicación en Google Maps** y confirma que el punto cae en el inmueble.",
         "Si quedó lejos, vuelve a dar clic en **Capturar ubicación**."
       ],
-      "nota": "Si cambias el número de tarea o el código después de capturar, la ubicación se borra y hay que consultar el inmueble y capturarla de nuevo."
+      "nota": "La ubicación es opcional. Si cambias el número de tarea o el código después de capturarla, se borra: consulta el inmueble y captúrala de nuevo si la quieres guardar."
     },
     {
       "titulo": "Cómo agregar una inmobiliaria que no está en la lista",
@@ -110,7 +110,7 @@
   "preguntas": [
     {
       "pregunta": "¿Por qué no me sale el botón Aviso nuevo en la tarea?",
-      "respuesta": "Solo aparece en tareas de Captación, Recaptación, Retoque y Ruta, y tu cargo necesita la vista «Añadir aviso» y el permiso «Registrar avisos nuevos y retoques». Si la tarea ya tiene su aviso nuevo, en su lugar verás **Ver aviso nuevo**."
+      "respuesta": "Solo aparece en tareas de Captación, Recaptación, Retoque y Ruta que ya tengan su código (el inmueble ingresado o su código adelantado; si no, usa primero **Ingresar inmueble**), y tu cargo necesita la vista «Añadir aviso» y el permiso «Registrar avisos nuevos y retoques». Si la tarea ya tiene su aviso nuevo, en su lugar verás **Ver aviso nuevo**."
     },
     {
       "pregunta": "Al guardar sale «Esta tarea ya tiene su aviso nuevo registrado.», ¿cómo registro la nueva visita?",
@@ -118,7 +118,11 @@
     },
     {
       "pregunta": "Hice un retoque y no me aparece en Mis reportes de avisos, ¿por qué?",
-      "respuesta": "Solo el retoque con **¿Pegó aviso?** en «Sí» genera el reporte para cobro. Un retoque en el que respondiste «No» y el aviso nuevo no generan reporte."
+      "respuesta": "Solo el retoque con **¿Pegó aviso?** en «Sí» genera el reporte para cobro, y solo a las personas que cobran por aviso (las marca un administrador en Configuración). Un retoque en el que respondiste «No», el aviso nuevo y los retoques de quien no cobra por aviso no generan reporte."
+    },
+    {
+      "pregunta": "¿Puedo guardar el aviso sin capturar la ubicación?",
+      "respuesta": "Sí. La ubicación es opcional en el aviso nuevo y en el retoque. Si no la capturas, el aviso se guarda igual y la ubicación que el inmueble ya tenía en el mapa no cambia. Si estás frente al inmueble, captúrala: así queda actualizada."
     },
     {
       "pregunta": "Capturé la ubicación desde el computador y sale «Es aproximada porque este equipo no usa GPS…», ¿la puedo guardar?",
@@ -133,16 +137,26 @@
     "Antes de elegir Arrendado, Vendido o No quiere promoción confirma el dato: el inmueble se despublica de inmediato."
   ],
   "avisos": [
-    "Al guardar un aviso nuevo: queda en el historial del inmueble, el inmueble se marca con ¿Presenta aviso? = Sí y con la fecha del aviso, se guarda su ubicación y su punto de referencia, y en el historial de la tarea queda la respuesta que informa al propietario que se colocó el aviso.",
+    "Al guardar un aviso nuevo: queda en el historial del inmueble, el inmueble se marca con ¿Presenta aviso? = Sí y con la fecha del aviso, se guarda su punto de referencia (y su ubicación, si la capturaste), y en el historial de la tarea queda la respuesta que informa al propietario que se colocó el aviso.",
     "Al guardar un retoque: queda en el historial del inmueble y reinicia los días de retoque. Si se hizo desde una tarea, la tarea pasa a En proceso / Retocando y queda la respuesta en su historial.",
-    "Un retoque con aviso pegado crea un reporte de aviso para cobro a tu nombre (ver Mis reportes de avisos). El aviso nuevo no genera ese reporte.",
+    "Un retoque con aviso pegado crea un reporte de aviso para cobro a tu nombre solo si estás entre quienes cobran por aviso (ver Mis reportes de avisos). El aviso nuevo no genera ese reporte.",
     "Correo: al guardar se envía un correo a quien registró el aviso, con copia a administración (las personas marcadas en las notificaciones internas de avisos). Incluye el enlace para ver el aviso y, si hay tarea, para abrirla.",
     "«Esta tarea no está asignada a tu usuario.»: solo puedes registrar avisos en tus tareas, salvo que tu cargo vea las de todo el equipo.",
     "«El inmueble no corresponde a la tarea seleccionada.»: el código que escribiste no es el inmueble vinculado a esa tarea.",
     "«Esta tarea ya tiene su aviso nuevo registrado.»: ábrelo con **Ver aviso nuevo** en la tarea; para una nueva visita registra un retoque.",
-    "«Consulta y verifica el inmueble antes de guardar.» o «Captura la ubicación actual del inmueble antes de guardar.»: falta dar clic en **Consultar inmueble** o en **Capturar ubicación**.",
+    "«Consulta y verifica el inmueble antes de guardar.»: falta dar clic en **Consultar inmueble**.",
+    "«La ubicación GPS capturada no es válida. Vuelve a capturarla o guarda sin ubicación.»: da clic otra vez en **Capturar ubicación** o guarda sin ella.",
+    "«Primero ingresa el inmueble o genera su código adelantado con «Ingresar inmueble»: el aviso nuevo se registra con ese código.»: la tarea aún no tiene código; usa **Ingresar inmueble** en la tarea.",
     "«Selecciona hasta 3 fotografías con el formato y tamaño permitidos.»: quita fotos o usa imágenes de máximo 10 MB.",
     "Si falla el guardado puedes volver a dar clic en guardar: el sistema no duplica el aviso."
   ],
-  "relacionados": ["avisos", "detalle-tarea", "ingresar-inmueble", "mis-reportes-avisos", "reportes-avisos", "inmuebles", "ficha-inmueble"]
+  "relacionados": [
+    "avisos",
+    "detalle-tarea",
+    "ingresar-inmueble",
+    "mis-reportes-avisos",
+    "reportes-avisos",
+    "inmuebles",
+    "ficha-inmueble"
+  ]
 }

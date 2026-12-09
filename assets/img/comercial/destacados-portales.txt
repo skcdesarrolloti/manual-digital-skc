@@ -1,0 +1,1 @@
+Solicitudes por activar: inmueble, portal, razón, quién lo pidió y el botón Marcar como destacado.

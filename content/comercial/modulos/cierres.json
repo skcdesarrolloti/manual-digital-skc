@@ -95,7 +95,7 @@
         "Elige el motivo, escribe una observación si hace falta, marca la confirmación y guarda.",
         "Cierra la ventana: la hoja pasa a la pestaña **Desistida**."
       ],
-      "nota": "Si ves “Esta hoja no se puede desistir desde aquí: tu cargo no tiene ese permiso en el panel inmobiliario o la hoja ya no lo admite.”, pide el permiso a un administrador del panel inmobiliario. Desistir tiene efectos sobre el contrato, el estudio y el inmueble del negocio: hazlo solo cuando el negocio realmente se cayó."
+      "nota": "Si ves “Esta hoja no se puede desistir desde aquí: tu cargo no tiene ese permiso en el panel inmobiliario o la hoja ya no lo admite.”, pide el permiso a un administrador del panel inmobiliario. Desistir tiene efectos sobre el contrato, el estudio y el inmueble del negocio: hazlo solo cuando el negocio realmente se cayó. También puedes desistir desde la tarea, con **Desistir negocio** al final de la ventana **Cierre del negocio**: la hoja queda igualmente **Desistida** y, si el mandato estaba enviado a firma, la firma se anula."
     },
     {
       "titulo": "Cómo abrir la tarea o el inmueble de una hoja",
@@ -146,7 +146,16 @@
     "“Tu cargo no tiene permiso para abrir esta hoja de cierre.”: la hoja es de otra persona y tu cargo no ve las del equipo.",
     "“La hoja de cierre #… está “…”: ya no se puede editar.”: la hoja está Realizada o Desistida.",
     "“No tienes permiso para ver las hojas de cierre.”: pide a un administrador la vista “Hojas de cierre”.",
-    "Una hoja **Desistida** no se puede editar, revisar, aprobar ni desistir otra vez. Si el negocio se retoma, se crea una hoja nueva desde el mandato."
+    "Una hoja **Desistida** no se puede editar, revisar, aprobar ni desistir otra vez. Si el negocio se retoma, se crea una hoja nueva desde el mandato. Si el cliente busca otro inmueble, el mandato del negocio desistido deja de contar en la tarea: vuelve **Cotizar inmuebles** y se puede hacer otro mandato."
   ],
-  "relacionados": ["hoja-cierre", "mandatos", "mandato", "estudios", "estudio-aseguradora", "detalle-tarea", "ficha-inmueble"]
+  "relacionados": [
+    "hoja-cierre",
+    "mandatos",
+    "mandato",
+    "estudios",
+    "estudio-aseguradora",
+    "detalle-tarea",
+    "cotizar-inmuebles",
+    "ficha-inmueble"
+  ]
 }

@@ -1,0 +1,1 @@
+Códigos adelantados: tarjetas con la tarea de origen, lo que falta y los botones para continuar el ingreso, registrar el aviso o eliminar el código.

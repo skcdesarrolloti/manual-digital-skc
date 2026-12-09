@@ -121,6 +121,16 @@
       "nota": "Desistir también marca como desistido el contrato pendiente del negocio, deja el inmueble en borrador, actualiza el estudio de aseguradora y cierra el caso de entrega. Se puede hacer mientras la hoja está En verificación de servicios, Esperando respuesta, No aprobada o Aprobada. Si después el negocio se retoma, el botón del mandato vuelve a decir **Crear hoja de cierre**."
     },
     {
+      "titulo": "Cómo desistir el negocio desde la tarea (Cierre del negocio)",
+      "pasos": [
+        "Abre la tarea y, en Gestión operativa, da clic en **Cierre del negocio**.",
+        "Baja hasta el recuadro **¿El negocio no sigue?** y da clic en **Desistir negocio**.",
+        "En el formulario del estudio elige el **Motivo**, escribe una **Observación** si hace falta y marca “Entiendo que esta acción no se puede deshacer desde el panel.”",
+        "Da clic en **Desistir negocio**: la ventana se recarga con el estado nuevo."
+      ],
+      "nota": "El recuadro sale cuando el estudio está aprobado, el inmueble aún no se entregó y tu cargo tiene el permiso “Estudios de aseguradora: desistir el negocio de un estudio aprobado”. La hoja de cierre del negocio queda «Desistida» (también la que solo estaba ligada al contrato) y, si el mandato estaba enviado a firma, la firma se anula. Después vuelve a salir **Cotizar inmuebles** en la tarea."
+    },
+    {
       "titulo": "Cómo imprimir la hoja",
       "pasos": [
         "En Hojas de cierre o Mis cierres, da clic en **Imprimir** en la fila de la hoja.",
@@ -166,5 +176,13 @@
     "Si dentro de la ventana no ves un botón (editar, aprobar, desistir), tu cargo no tiene ese permiso en el panel inmobiliario o el estado de la hoja ya no lo admite.",
     "Si la ventana pide iniciar sesión, entra una vez con tu mismo usuario y continúa."
   ],
-  "relacionados": ["cierres", "mandato", "mandatos", "estudio-aseguradora", "estudios", "detalle-tarea", "ficha-inmueble"]
+  "relacionados": [
+    "cierres",
+    "mandato",
+    "mandatos",
+    "estudio-aseguradora",
+    "estudios",
+    "detalle-tarea",
+    "ficha-inmueble"
+  ]
 }

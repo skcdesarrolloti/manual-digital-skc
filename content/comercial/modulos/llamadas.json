@@ -4,7 +4,7 @@
   "ruta": "Actividades comerciales › Registrar › Llamadas",
   "url": "?tab=llamadas",
   "resumen": "Aquí registras cada contacto que llega a la inmobiliaria (por llamada, WhatsApp, redes, Club PPH u otro medio) y decides si merece una tarea comercial. Cada llamada es una solicitud con su propio medio; si la misma persona vuelve por otra cosa o por otro medio, se registra una nueva solicitud y todo queda en el historial del contacto.",
-  "quien": "Lo usa quien tiene habilitada la vista Llamadas. Según tu cargo ves solo tus llamadas (las asignadas a ti y las que registraste) o las de todo el equipo. Registrar, editar y crear la tarea son permisos separados: si no ves el botón, pide a un administrador el permiso para «Registrar llamadas y nuevas solicitudes de un contacto», «Editar llamadas (el medio no se puede cambiar)» o «Crear tarea desde una llamada».",
+  "quien": "Lo usa quien tiene habilitada la vista Llamadas. Según tu cargo ves solo tus llamadas (las asignadas a ti y las que registraste) o las de todo el equipo. Registrar, editar, borrar y crear la tarea son permisos separados: si no ves el botón, pide a un administrador el permiso para «Registrar llamadas y nuevas solicitudes de un contacto», «Editar llamadas (sin tarea también el medio y si merece tarea)», «Borrar llamadas sin tarea registradas por error» o «Crear tarea desde una llamada». Para corregir el nombre, el correo, el celular o el país de una llamada que ya tiene tarea necesitas además el permiso «Editar datos de la tarea».",
   "pantalla": [
     {
       "titulo": "Encabezado y botón Registrar llamada",
@@ -24,11 +24,11 @@
     },
     {
       "titulo": "Columna Tarea",
-      "texto": "Si la llamada ya tiene tarea, ves su número (clic para abrirla) y su estado. Si se marcó que no la merece, dice «No merece tarea». Si la merece y aún no la tiene, aparece el botón **Crear tarea**. Si en su lugar ves la etiqueta «Pendiente», es porque tu cargo no tiene los permisos «Crear tarea desde una llamada» y «Editar llamadas (el medio no se puede cambiar)», o porque la llamada no es tuya y no ves las de todo el equipo."
+      "texto": "Si la llamada ya tiene tarea, ves su número (clic para abrirla) y su estado. Si se marcó que no la merece, dice «No merece tarea». Si la merece y aún no la tiene, aparece el botón **Crear tarea**. Si en su lugar ves la etiqueta «Pendiente», es porque tu cargo no tiene los permisos «Crear tarea desde una llamada» y «Editar llamadas (sin tarea también el medio y si merece tarea)», o porque la llamada no es tuya y no ves las de todo el equipo."
     },
     {
       "titulo": "Acciones de cada fila",
-      "texto": "Tres íconos: **Historial del contacto** (reloj), **Editar llamada** (lápiz, solo si puedes editarla) y **Nueva solicitud de este contacto** (teléfono con +)."
+      "texto": "Hasta cuatro íconos: **Historial del contacto** (reloj), **Editar llamada** (lápiz, solo si puedes editarla), **Nueva solicitud de este contacto** (teléfono con +) y **Borrar llamada** (caneca roja), que solo aparece si la llamada no tiene tarea y tu cargo tiene el permiso para borrar llamadas."
     }
   ],
   "tareas": [
@@ -38,7 +38,7 @@
         "Da clic en **Registrar llamada**.",
         "En **Contacto** escribe el **Celular** (sin indicativo), el **Nombre**, el **Correo** y elige el **País**. Si quieres, agrega **Celular WhatsApp** y **Usuario WhatsApp**.",
         "Si el número ya existe, aparece un aviso: «Este número ya tiene N solicitudes registradas. Esta se guardará como una solicitud nueva, con su propio medio». Puedes pulsar **Usar sus datos** para traer nombre, correo y país, o **Ver historial**.",
-        "En **Origen** elige el **Medio** por el que llegó. Revísalo bien: una vez guardado no se puede cambiar.",
+        "En **Origen** elige el **Medio** por el que llegó. Revísalo bien: mientras la llamada no tenga tarea se puede corregir, pero después de crear su tarea queda fijo.",
         "En **Solicitud** confirma la **Fecha** (no puede ser futura) y elige el **Motivo**.",
         "Completa lo que el formulario te vaya pidiendo según el motivo (código del inmueble, tipo, destinación, uso, barrio, presupuesto, factores importantes).",
         "Si el motivo es Arriendo, Venta o Arriendo o venta, responde en **Tipo de cliente**: **¿Es comisionista?** y **¿Cliente inmediato?**. Si no es inmediato, elige el **Mes en que necesita el inmueble**.",
@@ -108,21 +108,32 @@
     {
       "titulo": "Editar una llamada",
       "pasos": [
-        "Pulsa el ícono del lápiz (**Editar llamada**) en la fila.",
-        "Corrige los datos personales del contacto: celular, nombre, correo, país y datos de WhatsApp. Es lo único que se puede cambiar.",
-        "El medio aparece con candado: el medio, el motivo, el inmueble y la asignación pertenecen a esa solicitud. Si algo de eso cambió, usa **Nueva solicitud**.",
-        "Si la llamada es antigua y no tenía medio, aquí puedes completarlo una sola vez.",
-        "Pulsa **Guardar cambios**. Verás «Llamada actualizada.»."
-      ]
+        "Pulsa el ícono del lápiz (**Editar llamada**) en la fila o en la solicitud dentro del historial del contacto.",
+        "Corrige los datos personales del contacto: celular, nombre, correo, país y datos de WhatsApp.",
+        "Si la llamada no tiene tarea, la ventana dice «Corrige los datos del contacto, el medio y si merece tarea.»: en **Origen** puedes cambiar el **Medio** y **¿Merece tarea?**.",
+        "Si la llamada ya tiene tarea, el medio aparece con candado: la tarea lo heredó y queda fijo. El motivo, el inmueble y la asignación pertenecen a esa solicitud; si algo de eso cambió, usa **Nueva solicitud**.",
+        "Pulsa **Guardar cambios**. Verás «Llamada actualizada.». Si abriste la edición desde el historial del contacto, al guardar vuelves al historial."
+      ],
+      "nota": "Si la llamada tiene tarea y corriges el nombre, el correo, el celular o el país, también se corrigen la tarea (queda una nota interna) y la ficha del cliente, y el mensaje lo dice, por ejemplo «También se corrigió la tarea #…». Eso solo lo puede hacer quien tiene el permiso «Editar datos de la tarea»; sin él, esos cuatro datos aparecen fijos y la ventana lo explica con un candado."
     },
     {
-      "titulo": "Cambiar una llamada a «Ahora sí merece tarea»",
+      "titulo": "Corregir el medio o si merece tarea (llamada sin tarea)",
       "pasos": [
-        "Abre con el lápiz una llamada que quedó como «No merece tarea» y que no tiene tarea.",
-        "En la sección **Tarea** marca la casilla **Ahora sí merece tarea**.",
-        "Pulsa **Guardar cambios**: se abre el formulario para crear su tarea."
+        "Abre con el lápiz una llamada que aún no tiene tarea.",
+        "En **Origen** cambia el **Medio** si se registró mal, o **¿Merece tarea?** si se marcó al revés.",
+        "Pulsa **Guardar cambios**. Si la pasaste a que sí merece tarea, al guardar se abre su tarea."
       ],
-      "nota": "Márcalo solo si es la misma solicitud (mismo motivo, inmueble y medio). Si el cliente pide algo distinto, usa **Nueva solicitud**. El cambio no se puede devolver a «No»."
+      "nota": "Corrige el medio solo si se registró mal. Si la persona volvió por otro medio o pide algo distinto, es otra solicitud: usa **Nueva solicitud**. Si cambias el medio de Club PPH a otro, la llamada pierde el aliado. Cuando la llamada ya tiene tarea, el medio y si merece tarea quedan fijos."
+    },
+    {
+      "titulo": "Borrar una llamada registrada por error",
+      "pasos": [
+        "Ubica la llamada en la tabla o en el historial del contacto.",
+        "Pulsa la caneca roja (**Borrar llamada**).",
+        "Lee la pregunta «¿Borrar la llamada #…?» y confirma con **Sí, borrar**.",
+        "Verás «Llamada #… borrada.». Si el contacto tiene otras solicitudes y estabas en su historial, el historial sigue abierto con ellas."
+      ],
+      "nota": "Úsalo solo si la llamada se registró por error: se borra del listado, del historial del contacto y de las estadísticas, y no se puede deshacer. Solo se pueden borrar llamadas sin tarea; si ya tiene tarea, el panel responde «Esta llamada ya tiene la tarea #…: no se puede borrar.». Necesitas el permiso «Borrar llamadas sin tarea registradas por error»."
     },
     {
       "titulo": "Ver el historial del contacto",
@@ -130,6 +141,7 @@
         "Pulsa el ícono del reloj (**Historial del contacto**) o el botón «N solicitudes» debajo del nombre.",
         "Verás todas las solicitudes de esa persona, agrupadas por su celular: fecha, motivo, medio, responsable, aliado (si aplica) y descripción.",
         "Cada solicitud muestra su tarea y el estado, «No merece tarea» o «Sin tarea». Si puedes, ahí mismo tienes el botón **Crear tarea** para la que aún no la tiene.",
+        "Junto a la fecha de cada llamada están el lápiz (**Editar llamada**) y, si no tiene tarea y tienes el permiso, la caneca (**Borrar llamada**).",
         "Da clic en el número de una tarea tuya para abrirla.",
         "Al final está el botón **Nueva solicitud**."
       ]
@@ -150,15 +162,23 @@
     },
     {
       "pregunta": "En la columna Tarea me sale «Pendiente» y no el botón Crear tarea, ¿por qué?",
-      "respuesta": "Para crear la tarea desde la tabla tu cargo necesita los permisos «Crear tarea desde una llamada» y «Editar llamadas (el medio no se puede cambiar)», y la llamada debe ser tuya (asignada a ti o registrada por ti), salvo que veas las llamadas de todo el equipo. Si te falta algo, pídele al responsable de la llamada que cree la tarea."
+      "respuesta": "Para crear la tarea desde la tabla tu cargo necesita los permisos «Crear tarea desde una llamada» y «Editar llamadas (sin tarea también el medio y si merece tarea)», y la llamada debe ser tuya (asignada a ti o registrada por ti), salvo que veas las llamadas de todo el equipo. Si te falta algo, pídele al responsable de la llamada que cree la tarea."
     },
     {
       "pregunta": "Me equivoqué de medio al registrar la llamada, ¿cómo lo corrijo?",
-      "respuesta": "El medio no se puede cambiar después de guardar, ni al editar: aparece con candado. Al editar solo se corrigen los datos personales del contacto. Si el medio, el motivo o el inmueble son otros, registra una **Nueva solicitud** del mismo contacto con los datos correctos. Solo las llamadas antiguas que no tenían medio permiten completarlo una vez."
+      "respuesta": "Si la llamada todavía no tiene tarea, ábrela con el lápiz, cambia el **Medio** y pulsa **Guardar cambios**. Si ya tiene tarea, el medio aparece con candado y no se puede cambiar, porque la tarea lo heredó. Si en realidad la persona volvió por otro medio o pide otra cosa, registra una **Nueva solicitud** del mismo contacto."
     },
     {
       "pregunta": "Marqué que la llamada no merecía tarea y ahora sí la necesita, ¿qué hago?",
-      "respuesta": "Abre la llamada con el lápiz, marca **Ahora sí merece tarea** y pulsa **Guardar cambios**: se abre el formulario para crear su tarea. La casilla solo aparece si la llamada no tiene tarea y tu cargo puede crear tareas desde llamadas. Úsala solo si es la misma solicitud; si el cliente pide otra cosa, registra una **Nueva solicitud**."
+      "respuesta": "Abre la llamada con el lápiz, cambia **¿Merece tarea?** a Sí y pulsa **Guardar cambios**: al guardar se abre su tarea. Solo se puede mientras la llamada no tenga tarea. Hazlo solo si es la misma solicitud; si el cliente pide otra cosa, registra una **Nueva solicitud**."
+    },
+    {
+      "pregunta": "Registré una llamada por error, ¿cómo la quito?",
+      "respuesta": "Si no tiene tarea, pulsa la caneca roja (**Borrar llamada**) en la tabla o en el historial del contacto y confirma con **Sí, borrar**. No se puede deshacer. Si no ves la caneca, la llamada ya tiene tarea o tu cargo no tiene el permiso «Borrar llamadas sin tarea registradas por error»."
+    },
+    {
+      "pregunta": "El cliente quedó con el celular o el correo mal escrito, ¿dónde lo corrijo?",
+      "respuesta": "Puedes corregirlo en la llamada (lápiz **Editar llamada**) o en la tarea (**Editar datos**, sección **Datos del cliente**): lo que corrijas en uno pasa también al otro y a la ficha del cliente. Si el celular estaba mal y la ficha era de otra persona, esa ficha no se toca: el cliente pasa a la ficha de su celular correcto (se crea si no existe). En una llamada con tarea, solo lo corrige quien tiene el permiso «Editar datos de la tarea»."
     },
     {
       "pregunta": "Sale «Esta llamada ya tiene la tarea #…. Si la persona hace otra solicitud, registra una llamada nueva.», ¿por qué?",
@@ -171,7 +191,8 @@
   ],
   "consejos": [
     "Escribe siempre primero el celular: así el sistema te avisa si la persona ya tiene solicitudes y evitas duplicar datos.",
-    "El medio no se puede cambiar después de guardar. Si te equivocaste de medio, tendrás que registrar una nueva solicitud.",
+    "Revisa el medio antes de crear la tarea: mientras la llamada no tenga tarea puedes corregirlo, pero después queda fijo.",
+    "No borres una llamada para «empezar de nuevo»: si solo hay un dato mal, edítala. Borrar es para las que se registraron por error.",
     "Los valores de dinero se escriben solo con números; el sistema pone los puntos de miles.",
     "Puedes cerrar cualquier ventana con la X, con **Cancelar** o con la tecla Esc.",
     "Los filtros quedan en la dirección de la página: puedes guardar o compartir ese enlace para volver a la misma búsqueda."
@@ -182,9 +203,17 @@
     "Las personas marcadas en Configuración › Notificaciones internas reciben copia de la tarea creada.",
     "Registrar la llamada sola (sin tarea) no envía avisos.",
     "Si la llamada pregunta por un inmueble con código, al crear la tarea queda una anotación en el historial de ese inmueble.",
-    "Errores frecuentes: «Escribe el celular sin indicativo (solo números)», «Escribe un correo válido», «Selecciona el medio por el que llegó el contacto: después no se puede cambiar», «La fecha de la llamada no puede ser futura», «Selecciona un funcionario activo para asignar la llamada».",
+    "Errores frecuentes: «Escribe el celular sin indicativo (solo números)», «Escribe un correo válido», «Selecciona el medio por el que llegó el contacto», «La fecha de la llamada no puede ser futura», «Selecciona un funcionario activo para asignar la llamada».",
     "Si intentas abrir una llamada ajena sin ver todo el equipo, aparece «Esta llamada es de otro funcionario».",
     "Dictado: si el micrófono está bloqueado, revisa el permiso del sitio en el candado de la barra de direcciones y recarga la página."
   ],
-  "relacionados": ["detalle-tarea", "mis-tickets", "abiertos", "club-pph", "club-pph-aliados", "cotizar-inmuebles", "precaptacion-registrar"]
+  "relacionados": [
+    "detalle-tarea",
+    "mis-tickets",
+    "abiertos",
+    "club-pph",
+    "club-pph-aliados",
+    "cotizar-inmuebles",
+    "precaptacion-registrar"
+  ]
 }

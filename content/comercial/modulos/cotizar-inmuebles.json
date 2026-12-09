@@ -3,16 +3,20 @@
   "icono": "request_quote",
   "ruta": "Ventana de la tarea › Gestión operativa › Cotizar inmuebles",
   "url": "",
-  "resumen": "Aquí armas y envías una cotización de inmuebles al cliente de una tarea. Revisas sus datos, buscas inmuebles con filtros y fotos, eliges hasta 20 y la envías: al cliente le llega por correo y WhatsApp, con un enlace para ver fotos y una comparación entre los inmuebles, y con el PDF. La tarea pasa sola al estado **Mostrando**.",
-  "quien": "Consultores comerciales con el permiso “Crear y enviar cotizaciones de inmuebles desde una tarea” y permiso para abrir tareas. El botón **Cotizar inmuebles** (en Gestión operativa, grupo **Avanzar el negocio**) solo aparece en tareas de los temas Arriendo, Venta o Arriendo o venta, y deja de salir cuando la tarea ya tiene el estudio de aseguradora aprobado o su contrato de mandato: desde ahí el negocio sigue en **Cierre del negocio**. Si el negocio del estudio se desiste (y la tarea no tiene mandato), vuelve a salir.",
+  "resumen": "Aquí armas y envías una cotización de inmuebles al cliente de una tarea. Revisas sus datos, buscas inmuebles con filtros y fotos, eliges mínimo 3 y hasta 20 y la envías: al cliente le llega por correo y WhatsApp, con un enlace para ver fotos y una comparación entre los inmuebles, y con el PDF. Si la tarea tiene el inmueble por el que preguntó el cliente, ese va de primero y marcado, con inmuebles similares sugeridos. Con menos de 3 inmuebles la cotización necesita la autorización de gerencia. La tarea pasa sola al estado **Mostrando**.",
+  "quien": "Consultores comerciales con el permiso “Crear y enviar cotizaciones de inmuebles desde una tarea” y permiso para abrir tareas. El botón **Cotizar inmuebles** (en Gestión operativa, grupo **Avanzar el negocio**) solo aparece en tareas de los temas Arriendo, Venta o Arriendo o venta, y deja de salir cuando la tarea ya tiene el estudio de aseguradora aprobado o su contrato de mandato: desde ahí el negocio sigue en **Cierre del negocio**. Si el negocio se desiste (el estudio aprobado, o el negocio completo con **Desistir negocio**, que deja la hoja de cierre «Desistida»), vuelve a salir: el mandato de un negocio desistido ya no cuenta. Para enviar cotizaciones con menos de 3 inmuebles sin pedir autorización se necesita además el permiso “Autorizar cotizaciones con menos de 3 inmuebles (gerencia)”.",
   "pantalla": [
     {
       "titulo": "Encabezado de la cotización",
-      "texto": "Muestra el número y el asunto de la tarea, el título “Cotización de inmuebles” y un recordatorio de lo que vas a hacer. **Volver a la tarea** regresa al detalle de la tarea sin crear nada y la X cierra la ventana."
+      "texto": "Muestra el número y el asunto de la tarea, el título “Cotización de inmuebles” y un recordatorio de lo que vas a hacer: “Elige mínimo 3 inmuebles, revisa los datos del cliente y envíala”. **Volver a la tarea** regresa al detalle de la tarea sin crear nada y la X cierra la ventana."
     },
     {
       "titulo": "1 · Datos del cliente",
-      "texto": "Vienen llenos con los datos de la tarea y los puedes corregir. **Tipo de cotización** (Arriendo o Venta, obligatorio; se propone según el tema de la tarea), **Cliente** (obligatorio), **Correo**, **Celular (WhatsApp)** y **Observaciones para el cliente** (opcional: aparece en la cotización que ve el cliente). Necesitas al menos el correo o el celular para poder enviarla."
+      "texto": "Vienen llenos con los datos de la tarea y los puedes corregir. **Tipo de cotización** (Arriendo o Venta, obligatorio; se propone según el tema de la tarea), **Cliente** (obligatorio), **Correo**, **Celular (WhatsApp)** y **Observaciones para el cliente** (opcional: aparece en la cotización que ve el cliente). Necesitas al menos el correo o el celular para poder enviarla. Lo que corrijas aquí va solo en la cotización; para corregir los datos del cliente en la tarea usa **Editar datos** en la tarea (sección **Datos del cliente**)."
+    },
+    {
+      "titulo": "El inmueble consultado y los similares",
+      "texto": "Si la tarea tiene el inmueble por el que preguntó el cliente, arriba del buscador sale “El cliente preguntó por el #código” con su tarjeta marcada **Consultado por el cliente** y, al lado, hasta seis inmuebles similares: mismo tipo de inmueble y ciudad, precio 20 % arriba o abajo y con la actualización al día; primero los del mismo barrio (con la marca **Mismo barrio**). Si el consultado se puede cotizar, entra solo a la bandeja, de primero. Si no está público sale “No está público” y te sugiere ofrecer los similares. Si no hay similares, búscalos abajo con otros filtros."
     },
     {
       "titulo": "2 · Elige los inmuebles: buscador",
@@ -20,7 +24,7 @@
     },
     {
       "titulo": "Más filtros",
-      "texto": "El botón **Más filtros** despliega filtros adicionales y muestra un número con cuántos tienes puestos (se convierte en **Menos filtros** para plegarlos): **Área desde** y **Área hasta** (m²), **Parqueaderos**, **Estrato**, **Destinación**, **Antigüedad** (hasta 1, 5, 10, 20 o 30 años), **Amoblado**, **Depósito**, **Vigilancia**, **Negociable**, **Turístico (con RNT)**, **Administración incluida**, **Tipo de apartamento** (Loft, Dúplex o Penthouse) y **Piso desde** / **Piso hasta**. En cotizaciones de venta aparecen además **Acepta permuta** y **Qué recibe en permuta**."
+      "texto": "El botón **Más filtros** despliega filtros adicionales y muestra un número con cuántos tienes puestos (se convierte en **Menos filtros** para plegarlos): **Área desde** y **Área hasta** (m²), **Parqueaderos**, **Estrato**, **Destinación**, **Antigüedad** (hasta 1, 5, 10, 20 o 30 años), **Amoblado**, **Depósito**, **Vigilancia**, **Negociable**, **Turístico (con RNT)**, **Tipo de apartamento** (Loft, Dúplex o Penthouse) y **Piso desde** / **Piso hasta**. En cotizaciones de venta aparecen además **Acepta permuta** y **Qué recibe en permuta**."
     },
     {
       "titulo": "Resultados",
@@ -32,7 +36,11 @@
     },
     {
       "titulo": "Bandeja Seleccionados",
-      "texto": "A la derecha está la bandeja **Seleccionados** con el contador (por ejemplo 3/20). Lista los inmuebles elegidos en orden, con foto, código y precio; la X de cada uno lo quita. Debajo está el botón **Crear y enviar cotización**, que se activa cuando hay al menos un inmueble. Si la tarea ya tiene cotizaciones, al final aparece **Cotizaciones de esta tarea** con el número, la fecha y la cantidad de inmuebles de cada una y el botón **Ver**."
+      "texto": "A la derecha está la bandeja **Seleccionados** con el contador (por ejemplo 3/20). Lista los inmuebles elegidos en orden, con foto, código y precio; el consultado por el cliente va siempre de primero con la etiqueta **Consultado**, y la X de cada uno lo quita. Debajo dice “Mínimo 3 inmuebles”. Si eliges menos de 3 aparece el campo del motivo (obligatorio, mínimo 15 caracteres) y el botón cambia a **Solicitar autorización a gerencia**; si tienes el permiso para autorizar, el botón sigue siendo **Crear y enviar cotización** y el motivo queda en la tarea. Si la tarea tiene solicitudes de autorización, aparece **Solicitudes de autorización** con su número, fecha, cantidad de inmuebles y estado (Pendiente, Autorizada, Rechazada o Anulada). Si ya tiene cotizaciones, al final aparece **Cotizaciones de esta tarea** con el número, la fecha y la cantidad de inmuebles de cada una y el botón **Ver**."
+    },
+    {
+      "titulo": "Confirmación: Solicitud enviada a gerencia",
+      "texto": "Cuando pides autorización, la ventana muestra “Solicitud #N enviada a gerencia” y aclara que la cotización no se le ha enviado al cliente: sale sola cuando la autoricen. Cuando gerencia responda te llega un correo y un WhatsApp, y queda anotado en la tarea. El botón **Volver a la tarea** regresa al detalle."
     },
     {
       "titulo": "Confirmación: Cotización creada",
@@ -40,7 +48,7 @@
     },
     {
       "titulo": "Lo que ve el cliente (vista pública)",
-      "texto": "El cliente abre el enlace sin iniciar sesión. Ve un saludo, los datos de su consultor/a con los botones **Escribir por WhatsApp**, el correo y **Descargar en PDF**, y cada inmueble con su galería de fotos, precio (canon mensual o precio de venta), datos (área, habitaciones, baños, parqueaderos, estrato, antigüedad, precio por m²), descripción, características y los botones **Me interesa: agendar visita** (te escribe por WhatsApp con el código del inmueble), **Ver en la página web** y **Ver video** si lo tiene. Si hay varios inmuebles, cada uno muestra **Sus ventajas frente a las otras opciones**. Al final salen tus observaciones y las notas de la cotización. La vista no muestra la dirección exacta, el propietario ni las llaves."
+      "texto": "El cliente abre el enlace sin iniciar sesión. Ve un saludo, los datos de su consultor/a con los botones **Escribir por WhatsApp**, el correo y **Descargar en PDF**, y cada inmueble con su galería de fotos, precio (canon mensual o precio de venta), datos (área, habitaciones, baños, parqueaderos, estrato, antigüedad, precio por m²), descripción, características y los botones **Me interesa: agendar visita** (te escribe por WhatsApp con el código del inmueble), **Ver en la página web** y **Ver video** si lo tiene. Si hay varios inmuebles, cada uno muestra **Sus ventajas frente a las otras opciones**. El inmueble por el que preguntó el cliente va de primero con la marca “El inmueble por el que consultó” (también en el PDF). Al final salen tus observaciones y las notas de la cotización. La vista no muestra la dirección exacta, el propietario ni las llaves."
     },
     {
       "titulo": "Comparación de los inmuebles",
@@ -54,14 +62,26 @@
         "Abre la tarea del cliente y, en Gestión operativa, da clic en **Cotizar inmuebles**.",
         "En **1 · Datos del cliente** revisa el **Tipo de cotización**, el nombre, el correo y el celular. Corrige lo que esté mal.",
         "Si quieres, escribe un mensaje en **Observaciones para el cliente**.",
+        "Si la tarea tiene el inmueble por el que preguntó el cliente, revisa que ya esté en la bandeja (marcado **Consultado**) y mira los similares que salen arriba del buscador.",
         "En **2 · Elige los inmuebles** usa los filtros para encontrar opciones que se ajusten a lo que busca el cliente.",
-        "Da clic en **Agregar** en cada inmueble que quieras incluir (hasta 20). Van quedando en la bandeja **Seleccionados**.",
+        "Da clic en **Agregar** en cada inmueble que quieras incluir: mínimo 3 y hasta 20. Van quedando en la bandeja **Seleccionados**.",
         "Revisa la bandeja y quita con la X los que no vayan.",
         "Da clic en **Crear y enviar cotización**.",
         "Espera el mensaje “Creando la cotización”: el sistema arma la cotización, genera el PDF y la envía. Puede tardar unos segundos.",
         "Lee la confirmación “Cotización #N creada” y revisa si el correo y el WhatsApp quedaron en camino."
       ],
-      "nota": "El orden en que agregas los inmuebles es el orden en que aparecen en la bandeja (1, 2, 3…)."
+      "nota": "El orden en que agregas los inmuebles es el orden en que aparecen en la bandeja (1, 2, 3…), salvo el consultado por el cliente, que siempre va de primero."
+    },
+    {
+      "titulo": "Cómo enviar una cotización con menos de 3 inmuebles",
+      "pasos": [
+        "Arma la cotización como siempre y deja en la bandeja solo 1 o 2 inmuebles.",
+        "En la bandeja aparece el campo del motivo: escribe por qué no se envían 3 o más (mínimo 15 caracteres), por ejemplo que el cliente solo quiere ver el inmueble que consultó y no hay similares disponibles.",
+        "Si no tienes el permiso de gerencia, da clic en **Solicitar autorización a gerencia**: verás “Solicitud #N enviada a gerencia” y al cliente no le llega nada todavía.",
+        "Espera la respuesta: te llega por correo y WhatsApp y queda anotada en la tarea. Si gerencia la autoriza, la cotización se crea a tu nombre y sale sola al cliente; si la rechaza, arma otra con más inmuebles.",
+        "Si tienes el permiso “Autorizar cotizaciones con menos de 3 inmuebles (gerencia)”, el botón sigue siendo **Crear y enviar cotización**: se envía de una vez y el motivo queda en el historial de la tarea."
+      ],
+      "nota": "Una tarea solo puede tener una solicitud pendiente a la vez. Si mientras esperas envías una cotización con 3 o más inmuebles, la solicitud pendiente queda **Anulada**. Gerencia responde en Cotizaciones › **Autorizaciones de gerencia**."
     },
     {
       "titulo": "Cómo buscar inmuebles con los filtros",
@@ -114,7 +134,7 @@
       "pasos": [
         "Si la confirmación dice “No se pudo enviar al cliente: revisa su correo y celular y comparte el enlace”, la cotización sí quedó creada.",
         "Da clic en **Copiar enlace** y envíaselo tú mismo al cliente.",
-        "Corrige el correo o el celular del cliente en la tarea para los próximos envíos."
+        "Corrige el correo o el celular del cliente en la tarea para los próximos envíos: en la tarea da clic en **Editar datos** y usa la sección **Datos del cliente** (también se corrigen su llamada y su ficha de cliente)."
       ],
       "nota": "Si solo uno de los dos canales dice “sin enviar”, puede ser porque el cliente no tiene ese dato o porque tiene bloqueado ese canal en su ficha."
     },
@@ -135,7 +155,19 @@
     },
     {
       "pregunta": "El cliente desistió del negocio aprobado y quiere ver otras opciones. ¿Puedo volver a cotizar?",
-      "respuesta": "Sí. Cuando el negocio del estudio aprobado se desiste, el estudio deja de contar como aprobado y **Cotizar inmuebles** vuelve a salir en la tarea (siempre que la tarea no tenga contrato de mandato)."
+      "respuesta": "Sí. Cuando el negocio se desiste (desde el estudio o con **Desistir negocio** en **Cierre del negocio**), el estudio deja de contar como aprobado, la hoja de cierre queda «Desistida» y el mandato de ese negocio ya no cuenta como el de la tarea: **Cotizar inmuebles** vuelve a salir y luego se puede hacer otro mandato con el nuevo inmueble."
+    },
+    {
+      "pregunta": "¿Por qué el botón dice Solicitar autorización a gerencia?",
+      "respuesta": "Porque en la bandeja hay menos de 3 inmuebles y no tienes el permiso para autorizarlas. Agrega más inmuebles hasta completar 3 (el botón vuelve a **Crear y enviar cotización**) o escribe el motivo y pide la autorización."
+    },
+    {
+      "pregunta": "Sale “Esta tarea ya tiene una solicitud de autorización pendiente”. ¿Qué hago?",
+      "respuesta": "Cada tarea puede tener una sola solicitud pendiente. Espera la respuesta de gerencia, o agrega más inmuebles hasta tener 3 o más y envía la cotización: la solicitud pendiente queda anulada."
+    },
+    {
+      "pregunta": "¿Por qué ya me salen inmuebles en la bandeja apenas abro la cotización?",
+      "respuesta": "Es el inmueble por el que preguntó el cliente, que está registrado en la tarea: entra solo a la bandeja, de primero y marcado **Consultado**. Si no quieres incluirlo, quítalo con la X. Arriba del buscador salen además inmuebles similares para completar la cotización."
     },
     {
       "pregunta": "¿Por qué un inmueble no tiene el botón Agregar?",
@@ -151,8 +183,9 @@
     }
   ],
   "consejos": [
-    "Cotiza pocas opciones bien elegidas: el cliente recibe una comparación, y con tres a cinco inmuebles se lee mejor que con veinte.",
-    "En el PDF, cada inmueble lleva hasta tres fotos; con más de seis inmuebles solo va la foto de portada de cada uno. En el enlace siempre están todas las fotos.",
+    "Cotiza pocas opciones bien elegidas: el mínimo son tres, y con tres a cinco inmuebles la comparación se lee mejor que con veinte.",
+    "Usa los similares sugeridos para completar los 3 inmuebles sin buscar desde cero: ya vienen filtrados por tipo, ciudad y precio parecido al consultado.",
+    "En el PDF, cada inmueble lleva hasta tres fotos, cada una dentro de su recuadro; con más de seis inmuebles solo va la foto de portada de cada uno. En el enlace siempre están todas las fotos.",
     "Usa **Observaciones para el cliente** para explicar por qué elegiste esas opciones o proponer horarios de visita.",
     "Si el cliente responde el correo de la cotización, la respuesta te llega a ti.",
     "En las tareas de arriendo, después de enviar la cotización aparece en la tarea el botón **Estudio de aseguradora** para seguir con el negocio.",
@@ -165,11 +198,23 @@
     "La tarea pasa sola al estado comercial **Mostrando** y queda una nota del cambio, salvo que la tarea esté postergada o cerrada.",
     "El enlace del cliente funciona durante un año. Si un inmueble deja de estar disponible, el cliente ve el aviso “Este inmueble ya no está disponible”.",
     "“Puedes cotizar hasta 20 inmuebles a la vez.”: quita uno de la bandeja antes de agregar otro.",
+    "“Cotizar menos de 3 inmuebles requiere autorización de gerencia: escribe el motivo (mínimo 15 caracteres) o agrega más inmuebles.”: completa el motivo o agrega inmuebles.",
+    "Una solicitud de autorización no le envía nada al cliente. Gerencia (las personas marcadas en Notificaciones internas para “Cotización con menos de 3 inmuebles por autorizar”) recibe el aviso por correo y WhatsApp; si nadie está marcado, el mensaje te pide avisarle a gerencia para que la revise en Cotizaciones.",
     "“Elige al menos un inmueble para cotizar.”, “Elige si la cotización es de arriendo o de venta.”, “Escribe el nombre del cliente.”: completa lo que falta.",
     "“Escribe el correo o el celular del cliente para enviarle la cotización.”: se necesita al menos uno de los dos. “El correo del cliente no es válido.”: corrígelo.",
     "“El inmueble … tiene la actualización vencida: actualízalo antes de cotizarlo.” o “El inmueble … no está público y no se puede cotizar.”: el inmueble cambió mientras armabas la cotización; quítalo o actualízalo.",
     "“Cotizar inmuebles no aplica a las tareas de …”: la herramienta solo funciona en tareas de Arriendo, Venta o Arriendo o venta.",
     "“No tienes permiso para crear cotizaciones de inmuebles.”: pide a un administrador el permiso para crear y enviar cotizaciones desde una tarea."
   ],
-  "relacionados": ["cotizaciones", "detalle-tarea", "mis-tickets", "ficha-inmueble", "actualizaciones", "estudio-aseguradora", "inmuebles", "configuracion"]
+  "relacionados": [
+    "cotizaciones",
+    "autorizaciones-cotizacion",
+    "detalle-tarea",
+    "mis-tickets",
+    "ficha-inmueble",
+    "actualizaciones",
+    "estudio-aseguradora",
+    "inmuebles",
+    "configuracion"
+  ]
 }

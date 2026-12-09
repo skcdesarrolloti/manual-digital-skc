@@ -1,0 +1,168 @@
+{
+  "titulo": "Destacados en portales",
+  "icono": "star",
+  "ruta": "Menú › Promoción › Destacados en portales (y Promoción › Dashboard portales)",
+  "url": "?tab=destacados_portales",
+  "resumen": "Es la administración de los destacados en los portales (Mercado Libre, Proppit, Ciencuadras y Finca Raíz) dentro del panel. Aquí el encargado ve las solicitudes de destacado del equipo, las marca como destacadas después de activarlas en el portal, reparte los cupos de cada persona, libera los que ya no se usan, revisa el historial y lleva la promoción Premium.",
+  "quien": "La usa el encargado de destacados y quien necesite consultarlos. Promoción es una vista que hay que habilitar por cargo, y dentro de ella la subpestaña **Destacados en portales**. Para ver basta con la subpestaña; para activar solicitudes, cambiar cupos, liberar, marcar Premium y registrar reportes hace falta además el permiso «Promoción: activar solicitudes de destacado, asignar cupos por persona, liberar y marcar Premium», que no viene marcado por defecto. Sin ese permiso la pantalla dice **Solo consulta** y no muestra los botones de acción. El botón **Editar límites generales** solo lo ven los administradores. **Dashboard portales** es otra subpestaña de Promoción, con su propio permiso de vista.",
+  "pantalla": [
+    {
+      "titulo": "Encabezado",
+      "texto": "Título **Destacados en portales** con una etiqueta «N por activar» y una frase que resume la pantalla: activa en el portal lo que pidió el equipo y márcalo aquí como destacado, reparte los cupos, libera los que ya no se usan y lleva la promoción Premium. Si no tienes el permiso de administrar, a la derecha sale **Solo consulta**."
+    },
+    {
+      "titulo": "Pestañas",
+      "texto": "Debajo hay cinco pestañas, cada una con su número: **Por activar** (solicitudes que esperan que las activen en el portal), **Activos** (inmuebles públicos con algún destacado activo), **Cupos por persona**, **Historial** (cada vez que un inmueble quedó destacado) y **Premium** (inmuebles que pueden ser Premium). Si entras sin elegir, abre **Por activar**."
+    },
+    {
+      "titulo": "Filtros",
+      "texto": "En Por activar, Activos e Historial: **Buscar** (código, barrio, ciudad o persona), **Portal** (Todos los portales o uno de los siete productos) y la persona: **Lo pidió** en Por activar, **Consultor/a** en Activos y **Funcionario** en Historial. Historial suma **Desde** y **Hasta** (fechas). Premium tiene **Buscar** y **Estado** (Todos, Premium o Estándar). Los botones **Filtrar** y **Limpiar** aplican o borran los filtros. Cada lista muestra 25 por página, con **Anterior**, **Siguiente** y «Página X de Y · N en total»."
+    },
+    {
+      "titulo": "Por activar",
+      "texto": "Tabla con las solicitudes pendientes, de la más antigua a la más nueva: **Inmueble** (el código abre el inmueble en Inmuebles, con su tipo, barrio y ciudad), **Portal**, **Razón** (con las marcas Oportunidad y Negociable si aplican), **Lo pidió** (persona y fecha) y el botón **Marcar como destacado**. Arriba de la tabla recuerda que se confirma solo después de activarlo en el portal: se descuenta el cupo de quien lo pidió y se le avisa. Si no hay nada, dice «No hay solicitudes por activar»."
+    },
+    {
+      "titulo": "Activos",
+      "texto": "Columnas: **Inmueble**, **Portales activos** (cada portal con «Cupo de» y el nombre de la persona dueña del cupo), **Consultor/a**, **Desde** (fecha en que quedó destacado, la razón y cuántas veces se ha destacado) y el botón **Liberar**. Arriba recuerda que liberar quita el destacado del portal elegido en el panel y avisa a quien tenía el cupo, y que también hay que retirarlo del portal."
+    },
+    {
+      "titulo": "Cupos por persona",
+      "texto": "Arriba, **Administración de cupos**: explica que lo disponible de cada persona es asignados menos activos menos pendientes y que, si el portal tiene límite general, la suma de los cupos asignados no puede pasarlo. Siete cifras: **Límite general**, **Asignados**, **Activos usados**, **Pendientes**, **Disponibles asignados**, **Sin asignar** y **Excedidos** (en rojo si hay alguien con más en uso que cupos). Luego una tarjeta por portal con su barra (cuántos asignados de su límite, o «sin límite general»), el porcentaje y **Usados**, **Pend.**, **Disp.** y **Libres**. Debajo, el buscador (nombre, rol o gestión) y la tabla: **Funcionario** (con su rol y, por portal, cuántos tiene en uso sobre sus cupos; en rojo si se pasa), **Asignados**, **Usados**, **Pendientes**, **Disponibles**, **Exceso** y **Acción** con el botón **Cupos**. Solo aparecen las personas activas de los cargos comerciales."
+    },
+    {
+      "titulo": "Historial",
+      "texto": "Columnas: **Fecha**, **Inmueble**, **Portales**, **Funcionario** (la persona dueña del cupo), **Razón** (con Oportunidad y Negociable si aplican) y **Veces** (cuántas veces se ha destacado ese inmueble)."
+    },
+    {
+      "titulo": "Premium",
+      "texto": "Lista los inmuebles públicos de estratos 4, 5 y 6, que son los que pueden ser Premium. Columnas: **Inmueble**, **Estrato**, **Consultor/a**, **Estado** (Premium o Estándar) y los botones **Reportes (N)** y **Marcar Premium** o **Retirar Premium**. Premium marca el inmueble también en la web, y a los Premium se les registra la actividad (visitas, promoción, retoques) en Reportes."
+    },
+    {
+      "titulo": "Dashboard portales",
+      "texto": "Es otra entrada de Promoción. Explica que el panel de portales muestra la publicación y la actividad de los inmuebles en Finca Raíz, Ciencuadras, Mercado Libre y Proppit, y tiene el botón **Abrir el panel de portales**, que lo abre en otra pestaña; allá se entra con tu usuario y contraseña de funcionario. Los destacados ya no se administran allá sino aquí."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo activar una solicitud de destacado",
+      "pasos": [
+        "Entra a Menú › Promoción › **Destacados en portales**, pestaña **Por activar**.",
+        "Revisa la solicitud: inmueble, portal, razón y quién la pidió.",
+        "Activa el destacado en el portal correspondiente (eso se hace en el portal, no en el panel).",
+        "De vuelta en el panel, da clic en **Marcar como destacado** en esa fila.",
+        "La ventana te recuerda que confirmes solo si ya lo activaste en el portal. Da clic en **Marcar como destacado**.",
+        "Verás «El inmueble #… quedó destacado en … con el cupo de …» y la página se recarga."
+      ],
+      "nota": "Se descuenta un cupo de quien lo pidió, el inmueble queda destacado en ese portal y la solicitud pasa a «Ya destacada» en sus solicitudes. Si a esa persona ya no le quedan cupos en ese portal, sale «No hay cupos libres de … para …»: auméntale los cupos en **Cupos por persona** o pídele que libere uno."
+    },
+    {
+      "titulo": "Cómo cambiar los cupos de una persona",
+      "pasos": [
+        "Abre la pestaña **Cupos por persona**.",
+        "Busca a la persona por su nombre, rol o gestión y da clic en **Filtrar**.",
+        "En su fila da clic en **Cupos**.",
+        "En la ventana **Cupos de …** escribe, para cada portal, cuántos inmuebles puede tener destacados al mismo tiempo. Debajo de cada portal ves cuántos tiene «En uso».",
+        "Da clic en **Guardar cupos**."
+      ],
+      "nota": "Si dejas un portal con menos cupos que los que ya tiene en uso, la ventana te avisa: no se quita ningún destacado, pero esa persona no podrá pedir más hasta liberar. Si el portal tiene límite general y la suma pasaría de ese límite, sale «… pasa el límite general» y no se guarda."
+    },
+    {
+      "titulo": "Cómo cambiar el límite general de un portal",
+      "pasos": [
+        "En **Cupos por persona** da clic en **Editar límites generales** (solo lo ven los administradores).",
+        "Se abre Configuración en la sección **Cupos de destacados**.",
+        "Cambia el límite del portal y guarda."
+      ],
+      "nota": "Un límite general en 0 significa que el portal no tiene límite general."
+    },
+    {
+      "titulo": "Cómo liberar un destacado",
+      "pasos": [
+        "Abre la pestaña **Activos** y busca el inmueble (por código, portal o consultor/a).",
+        "Da clic en **Liberar**.",
+        "En **¿Qué portal liberas?** elige el portal (o **Todos los portales** si está en varios).",
+        "Da clic en **Liberar cupo**.",
+        "Retira también el destacado en el portal."
+      ],
+      "nota": "El cupo vuelve a quedar libre para quien lo tenía. También se puede liberar desde la tarjeta del inmueble en Inmuebles, con la media estrella."
+    },
+    {
+      "titulo": "Cómo marcar o retirar Premium",
+      "pasos": [
+        "Abre la pestaña **Premium** y busca el inmueble.",
+        "Da clic en **Marcar Premium** (o en **Retirar Premium** si ya lo es).",
+        "Confirma en la ventana."
+      ],
+      "nota": "Solo pueden ser Premium los inmuebles públicos de estratos 4, 5 y 6. El cambio se ve también en la web y queda en el historial del inmueble; al retirar Premium se conservan sus reportes."
+    },
+    {
+      "titulo": "Cómo ver o registrar los reportes de un inmueble Premium",
+      "pasos": [
+        "En la pestaña **Premium** da clic en **Reportes (N)** del inmueble.",
+        "La ventana muestra las actividades registradas, con su tipo, fecha, funcionario y observación.",
+        "Para registrar una, en **Registrar actividad** elige el **Tipo** (Promoción premium, Visita, Otras actividades o Retoque), la **Fecha** y escribe la **Observación** (mínimo 10 caracteres).",
+        "Da clic en **Registrar reporte**."
+      ],
+      "nota": "Solo se registran reportes de inmuebles Premium y solo con el permiso de administrar destacados; sin él, la ventana solo deja consultar."
+    },
+    {
+      "titulo": "Cómo revisar el historial de destacados",
+      "pasos": [
+        "Abre la pestaña **Historial**.",
+        "Si quieres, elige el **Portal**, el **Funcionario** y las fechas **Desde** y **Hasta**.",
+        "Da clic en **Filtrar**."
+      ]
+    },
+    {
+      "titulo": "Cómo abrir el panel de portales",
+      "pasos": [
+        "Entra a Menú › Promoción › **Dashboard portales**.",
+        "Da clic en **Abrir el panel de portales**: se abre en otra pestaña.",
+        "Entra con tu usuario y contraseña de funcionario."
+      ]
+    }
+  ],
+  "preguntas": [
+    {
+      "pregunta": "¿Marcar como destacado activa el inmueble en el portal?",
+      "respuesta": "No. El panel solo registra que quedó destacado, descuenta el cupo y avisa. Primero tienes que activarlo tú en el portal; por eso la ventana pide confirmar solo si ya lo hiciste."
+    },
+    {
+      "pregunta": "¿Por qué veo la pantalla pero no los botones?",
+      "respuesta": "Porque tu cargo tiene la subpestaña pero no el permiso «Promoción: activar solicitudes de destacado, asignar cupos por persona, liberar y marcar Premium». Por eso la pantalla dice **Solo consulta**. Pídele a un administrador que lo active en Configuración › Permisos del panel."
+    },
+    {
+      "pregunta": "¿De quién es el cupo cuando activo una solicitud?",
+      "respuesta": "De la persona que pidió el destacado (columna **Lo pidió**), no del consultor/a del inmueble ni de quien lo activa. En **Activos** cada portal dice «Cupo de» y el nombre."
+    },
+    {
+      "pregunta": "¿Qué significa Exceso en Cupos por persona?",
+      "respuesta": "Que la persona tiene más destacados activos y solicitudes pendientes que cupos asignados en algún portal (pasa, por ejemplo, si le bajaron los cupos). No se quita nada solo; esa persona no podrá pedir más en ese portal hasta que libere o le suban los cupos."
+    },
+    {
+      "pregunta": "Me llegó un WhatsApp de solicitud de destacado, ¿a dónde me lleva su botón?",
+      "respuesta": "A esta pantalla, en **Por activar**, con tu sesión ya iniciada. El de destacado liberado abre **Historial**. Si el enlace ya venció, el panel te pide iniciar sesión y luego abre la misma vista."
+    }
+  ],
+  "consejos": [
+    "Revisa **Por activar** a diario: atiende primero las más antiguas, que salen arriba.",
+    "Después de liberar aquí, retira también el destacado en el portal para que el cupo quede libre allá.",
+    "Antes de bajarle los cupos a alguien, mira en su fila cuántos tiene en uso para no dejarlo en exceso.",
+    "En Inmuebles › Mis solicitudes de destacado ves un resumen del equipo con accesos directos a Por activar, Activos y Cupos por persona."
+  ],
+  "avisos": [
+    "Solicitud de destacado: cada vez que alguien pide destacar un inmueble, a los marcados en Notificaciones internas (el encargado) les llega un correo y un WhatsApp con el inmueble, el portal y la razón; quien la pide no recibe su propio WhatsApp. El botón del WhatsApp abre **Por activar** con la sesión iniciada; el correo trae **Abrir destacados en portales** y **Ver el inmueble en el panel**.",
+    "Al marcar como destacado: le llega un correo al propietario («Su inmueble está destacado», con el botón para ver el inmueble en la web) y un correo y un WhatsApp a quien lo pidió, siempre; su botón de WhatsApp abre sus inmuebles destacados con la sesión iniciada. Los marcados en Notificaciones internas (Destacado activado) reciben copia por correo; la copia por WhatsApp viene apagada.",
+    "Al liberar: correo y WhatsApp a quien tenía el cupo (si lo liberó otra persona) y a los marcados en Notificaciones internas (Destacado liberado), para que lo retiren del portal. Nadie recibe el WhatsApp de lo que hizo él mismo.",
+    "Activar, liberar y marcar o retirar Premium quedan en el historial del inmueble.",
+    "El servidor revisa el permiso de administrar destacados en cada acción, aunque alguien vea la pantalla."
+  ],
+  "relacionados": [
+    "inmuebles",
+    "actividad-portales",
+    "inicio",
+    "configuracion",
+    "ficha-inmueble"
+  ]
+}

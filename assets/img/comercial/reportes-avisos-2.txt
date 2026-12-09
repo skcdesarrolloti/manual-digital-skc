@@ -1,0 +1,1 @@
+Reportes de avisos › Cuentas de cobro: totales pendiente y pagado, filtros y la lista de cuentas de cobro de avisos.

@@ -12,5 +12,8 @@
   "calendario-due": ["vencimientos"],
   "mis-reportes": ["mis reportes", "arriendos por cobrar", "cuenta de cobro"],
   "menu-usuario": ["mi perfil", "mis politicas", "mis funciones", "mis presupuestos"],
-  "configuracion": ["configuracion", "permisos", "notificaciones internas"]
+  "configuracion": ["configuracion", "permisos", "notificaciones internas"],
+  "destacados-portales": ["destacados en portales", "activar destacado", "cupos por persona", "liberar destacado", "premium", "dashboard portales", "limites de destacados"],
+  "codigos-adelantados": ["codigo adelantado", "reservar codigo", "eliminar codigo", "continuar ingreso", "adelantados"],
+  "autorizaciones-cotizacion": ["autorizacion de gerencia", "menos de 3 inmuebles", "minimo 3 inmuebles", "autorizar cotizacion", "rechazar cotizacion"]
 }

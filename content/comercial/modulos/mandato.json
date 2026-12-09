@@ -19,8 +19,12 @@
       "texto": "Se titula **Cierre del negocio** y muestra los pasos en orden: **1. Estudio de aseguradora aprobado** (con **Ver estudio**), **2. Contrato de mandato creado** (con **Editar datos** y **Ver contrato**), **3. Enviar mandato para revisión** (marcado “Opcional” con el estado de la revisión), **4. Hoja de cierre** y **5. Firma digital**. Cada paso dice en qué va y qué hacer, tiene sus propios botones, y el que sigue queda resaltado con la etiqueta **Sigue aquí**. Si la tarea aún no tiene mandato, la ventana explica el proceso completo y ofrece **Nuevo mandato**. **Volver a la tarea** regresa al detalle."
     },
     {
+      "titulo": "¿El negocio no sigue? · Desistir negocio",
+      "texto": "Al final de la ventana **Cierre del negocio** aparece el recuadro **¿El negocio no sigue?** con el botón **Desistir negocio**, cuando el estudio está aprobado y el inmueble todavía no se entregó, y tu cargo tiene el permiso “Estudios de aseguradora: desistir el negocio de un estudio aprobado”. Abre el mismo formulario del estudio: **Motivo**, **Observación** y la casilla “Entiendo que esta acción no se puede deshacer desde el panel.”. Al confirmar se desiste todo el proceso: el estudio, el contrato de arrendamiento sin número, la hoja de cierre (queda «Desistida»), la firma del mandato si estaba enviada (se anula y el propietario ya no la puede firmar) y el caso de entrega; el inmueble vuelve a «En borrador». La ventana se recarga sola con el estado nuevo."
+    },
+    {
       "titulo": "Un solo mandato por tarea",
-      "texto": "Cada tarea tiene un solo contrato de mandato: el creado desde ella o desde sus estudios, o uno sin firmar de su inmueble que se haya creado después de la tarea. Cuando ya lo tiene, **Nuevo mandato** deja de salir y lo que haces es editar ese. Un mandato viejo del mismo inmueble (de otro negocio, o de otra tarea) no aparece en una tarea nueva."
+      "texto": "Cada tarea tiene un solo contrato de mandato: el creado desde ella o desde sus estudios, o uno sin firmar de su inmueble que se haya creado después de la tarea. Cuando ya lo tiene, **Nuevo mandato** deja de salir y lo que haces es editar ese. Un mandato viejo del mismo inmueble (de otro negocio, o de otra tarea) no aparece en una tarea nueva, y tampoco el que se hizo con el estudio de otra tarea, aunque sea del mismo inmueble. El mandato de un negocio desistido (hoja de cierre «Desistida») ya no cuenta como el de la tarea: vuelve **Cotizar inmuebles** y se puede hacer otro mandato con el nuevo inmueble."
     },
     {
       "titulo": "Formulario por pasos",
@@ -202,7 +206,15 @@
     },
     {
       "pregunta": "El inmueble ya tenía un mandato de antes. ¿Por qué no aparece en la tarea nueva?",
-      "respuesta": "Porque es de otro negocio. En la tarea solo cuentan el mandato creado desde ella o desde sus estudios, y los del inmueble creados después de la tarea que no estén ligados a otra tarea. Un mandato viejo del mismo inmueble lo encuentras en Actividades comerciales › Registros › Mandatos, buscando por el código del inmueble."
+      "respuesta": "Porque es de otro negocio. En la tarea solo cuentan el mandato creado desde ella o desde sus estudios, y los del inmueble creados después de la tarea que no estén ligados a otra tarea. Un mandato hecho con el estudio de otra tarea tampoco sale, aunque sea del mismo inmueble. Un mandato viejo del mismo inmueble lo encuentras en Actividades comerciales › Registros › Mandatos, buscando por el código del inmueble."
+    },
+    {
+      "pregunta": "El negocio se cayó y el cliente quiere otro inmueble. ¿Cómo hago otro mandato?",
+      "respuesta": "Desiste el negocio con **Desistir negocio** al final de **Cierre del negocio** (o desde el estudio). La hoja de cierre queda «Desistida» y ese mandato deja de contar como el de la tarea: vuelve a salir **Cotizar inmuebles** y, con el nuevo estudio aprobado, puedes crear otro mandato con el nuevo inmueble."
+    },
+    {
+      "pregunta": "El mandato ya estaba enviado a firma cuando se desistió el negocio. ¿El propietario lo puede firmar?",
+      "respuesta": "No. Al desistir el negocio, la firma pendiente del mandato se anula y el mandato vuelve a «No enviado». Si el sistema dice que no pudo anular la firma, avísale a un administrador para que la anule en la plataforma de firma digital."
     }
   ],
   "consejos": [
@@ -219,7 +231,17 @@
     "“El propietario #… necesita correo o celular para poder firmar”: completa ese dato con **Editar**.",
     "“Los porcentajes de participación deben sumar 100 %”: ajusta los porcentajes de los propietarios.",
     "“No encontramos ese inmueble. Revisa el código.”: el código del inmueble escrito al crear no existe.",
-    "“Este mandato ya está firmado: no se puede editar.”: un mandato firmado queda cerrado para cambios."
+    "“Este mandato ya está firmado: no se puede editar.”: un mandato firmado queda cerrado para cambios.",
+    "**Desistir negocio** no se puede deshacer desde el panel: desiste el estudio, el contrato sin número, la hoja de cierre, la firma pendiente del mandato y el caso de entrega, y deja el inmueble en borrador. Úsalo solo cuando el negocio realmente se cayó."
   ],
-  "relacionados": ["mandatos", "hoja-cierre", "cierres", "estudio-aseguradora", "estudios", "detalle-tarea", "cotizar-inmuebles", "configuracion"]
+  "relacionados": [
+    "mandatos",
+    "hoja-cierre",
+    "cierres",
+    "estudio-aseguradora",
+    "estudios",
+    "detalle-tarea",
+    "cotizar-inmuebles",
+    "configuracion"
+  ]
 }

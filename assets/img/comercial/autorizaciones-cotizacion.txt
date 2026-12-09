@@ -1,0 +1,1 @@
+Autorizaciones de gerencia: solicitudes Pendientes, Autorizadas, Rechazadas y Anuladas, arriba de la lista de cotizaciones.

@@ -192,6 +192,10 @@
     {
       "pregunta": "Desistí un negocio por error, ¿lo puedo reversar?",
       "respuesta": "No desde el panel: la confirmación lo advierte con «No se puede deshacer desde el panel». Una hoja desistida tampoco admite cambios. Por eso revisa bien antes de confirmar: si lo que cambió fue el inmueble, el motivo correcto es **Cambio de inmueble**, que deja el estudio en Esperando respuesta para usarlo en otro inmueble."
+    },
+    {
+      "pregunta": "Abrí la hoja de cierre desde el mandato del panel comercial. ¿Queda ligada al contrato?",
+      "respuesta": "Sí. La hoja queda unida a su estudio, a su contrato y al medio de la tarea. Al usar **Crear contrato de arrendamiento**, el contrato encuentra la hoja y precarga sus datos. Si una hoja en curso se guardó sin esos datos, los recupera al editarla."
     }
   ],
   "consejos": [
@@ -209,7 +213,16 @@
     "Editar una hoja no envía avisos, salvo que estuviera Aprobada o No aprobada.",
     "Los enlaces de los avisos vencen: 30 días para revisar o responder y 180 días para ver. Si sale «El enlace no es válido o ya venció», pide uno nuevo o entra por el panel. Si el funcionario ya no está activo, su enlace deja de abrir.",
     "Si la sesión se vence mientras guardas, sale «Tu sesión venció. Lo escrito quedó como borrador en este navegador»: inicia sesión y recupéralo.",
-    "Todos los cambios (creación, revisión, respuesta, desistimiento) quedan anotados en el historial del inmueble."
+    "Todos los cambios (creación, revisión, respuesta, desistimiento) quedan anotados en el historial del inmueble.",
+    "Si el negocio se desiste desde el estudio en el panel comercial, la hoja de cierre ligada a ese negocio también queda desistida."
   ],
-  "relacionados": ["hojas-cierre", "contratos-arrendamiento", "formulario-revision-servicios-publicos", "notificaciones", "configuracion", "gestor-organizacional", "historial-inmueble"]
+  "relacionados": [
+    "hojas-cierre",
+    "contratos-arrendamiento",
+    "formulario-revision-servicios-publicos",
+    "notificaciones",
+    "configuracion",
+    "gestor-organizacional",
+    "historial-inmueble"
+  ]
 }

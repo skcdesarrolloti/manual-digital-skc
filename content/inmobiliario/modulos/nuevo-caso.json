@@ -19,6 +19,10 @@
       "texto": "Tiene la lista **Buscar por** con cinco opciones: **Contrato** (número del contrato), **Inmueble SIMI** (código o nombre del inmueble), **Propietario** (nombre o documento), **Arrendatario** (nombre o documento) y **Copropiedad** (nombre o NIT). Al lado están el cuadro de búsqueda y el botón **Buscar** (también sirve la tecla Enter). El título del paso, el nombre del cuadro y el ejemplo cambian según lo que elijas: por ejemplo **Número del contrato**, **Nombre o documento del propietario** o, con Copropiedad, **Encuentra la copropiedad** y **Nombre o NIT de la copropiedad**. Debajo salen los resultados: cada contrato muestra número, inmueble SIMI, dirección, estado, propietario y arrendatario. Se muestran máximo 30 contratos o 15 copropiedades por búsqueda."
     },
     {
+      "titulo": "Paso 1 · Inmueble sin contrato",
+      "texto": "Para reparaciones u otras gestiones antes de firmar el contrato, en **Buscar por** elige **Inmueble sin contrato**. Busca por **código web, dirección o propietario** (nombre o documento). Cada resultado muestra el propietario de la ficha y, si el inmueble ya tiene contratos, te ofrece **Usar contrato …** para crear el caso con ese contrato. Si no encuentras el inmueble, puedes elegir al propietario y escribir la dirección a mano, o usar **No está registrado: escribir propietario y dirección** para escribir todo."
+    },
+    {
       "titulo": "Recuadro azul de la selección",
       "texto": "Al elegir un resultado aparece un recuadro azul con los datos cargados. Para un contrato: **Contrato**, **SIMI**, dirección, **Propietario** y **Arrendatario**. Para una copropiedad: nombre, NIT, dirección, administrador, correo y celular de su ficha (o el aviso «La ficha de la copropiedad no tiene correo ni celular registrados.»), más la lista **¿El caso es de un contrato?**, que viene en **No, caso general (sin contrato)** y permite elegir uno de los contratos vinculados a esa copropiedad."
     },
@@ -70,9 +74,23 @@
         "Escribe el código o nombre del inmueble, o el nombre o el documento de la persona.",
         "Da clic en **Buscar**.",
         "Revisa los resultados: cada uno muestra contrato, SIMI, dirección, estado, propietario y arrendatario.",
-        "Da clic en el contrato correcto. Si salen 30 resultados y no lo ves, escribe un dato más preciso y busca de nuevo."
+        "Da clic en el contrato correcto. Si salen 30 resultados y no lo ves, escribe un dato más preciso y busca de nuevo.",
+        "Al buscar por nombre puedes escribir las palabras en cualquier orden: «Ana Pérez» también encuentra «Ana María Pérez Gómez».",
+        "Si buscas por propietario o inmueble y el inmueble aún no tiene contrato, el panel te ofrece repetir la búsqueda como **Inmueble sin contrato**."
       ],
       "nota": "Al buscar por el documento de un propietario también aparecen los contratos donde esa persona figura como copropietaria. El recuadro del contrato solo muestra el propietario principal y el arrendatario."
+    },
+    {
+      "titulo": "Cómo crear un caso de un inmueble sin contrato",
+      "pasos": [
+        "Pulsa **Nuevo Caso** y, en **Buscar por**, elige **Inmueble sin contrato**.",
+        "Escribe el código web, la dirección o el nombre o documento del propietario y busca.",
+        "Si aparece el inmueble, selecciónalo: el caso toma su código, dirección y propietario. Si la ficha no tiene propietario, escribe sus datos.",
+        "Si solo aparece el propietario, selecciónalo y escribe la dirección del inmueble.",
+        "Si no aparece nada, elige **No está registrado: escribir propietario y dirección** y escribe la dirección, el barrio y los datos del propietario.",
+        "Sigue con los pasos 2, 3 y 4 como en cualquier caso y pulsa crear."
+      ],
+      "nota": "Sin contrato no hay arrendatario: en el paso 4 solo se le puede avisar al propietario, y para eso necesita correo y celular válidos. Con esos datos también se le puede enviar la cotización y podrá firmar el acta. Un caso de recibo de inmueble sí exige contrato."
     },
     {
       "titulo": "Cómo crear un caso de una copropiedad (con o sin contrato)",
@@ -181,6 +199,10 @@
     {
       "pregunta": "El asistente dice «Se alcanzó el límite de análisis» o «El asistente está pendiente de activar».",
       "respuesta": "Cada funcionario puede hacer 6 análisis cada 5 minutos; espera unos minutos y vuelve a intentar. Si el asistente no está activo, completa el caso a mano con **No, completar manualmente**: el formulario funciona igual sin el asistente."
+    },
+    {
+      "pregunta": "El inmueble todavía no tiene contrato. ¿Puedo crear el caso?",
+      "respuesta": "Sí. En **Buscar por** elige **Inmueble sin contrato**. Cuando el contrato exista, lo vinculas desde el caso con **Vincular inmueble o contrato** (ver Detalle del caso)."
     }
   ],
   "consejos": [
@@ -205,7 +227,18 @@
     "Adjuntos: «Revisa los adjuntos: agrega al menos uno si elegiste Sí, máximo 10 archivos y respeta los límites de tamaño.», «Usa imágenes JPG, PNG o WebP de máximo 16 megapíxeles.», «Los documentos deben estar en formato PDF.», «Carga máximo 10 adjuntos y 25 MB en total.», «Pega imágenes en formato JPG, PNG o WebP.»",
     "Asistente: «Pega el contenido del mensaje o agrega una captura.», «Usa máximo 4 capturas JPG, PNG o WebP, 5 MB por captura y 12 MB en total.», «Se alcanzó el límite de análisis. Espera unos minutos o completa el caso manualmente.» (6 análisis cada 5 minutos por funcionario) y «Espera a que termine el análisis antes de crear el caso.»",
     "Recibo: «El recibo de inmuebles necesita un contrato. Elige uno de los contratos de la copropiedad.», «Este contrato ya tiene el caso de recibo #… para esa fecha de recibo.», «El arrendatario necesita un correo válido para recibir el aviso previo de revisión antes de la desocupación.», «La fecha prevista de recibo no es válida.»",
-    "Si falla el envío de algún aviso al guardar, el caso no se crea y verás, por ejemplo, «No se pudieron encolar todos los correos. El caso no se guardó; intenta nuevamente.». Corrige y vuelve a dar clic en **Crear caso**."
+    "Si falla el envío de algún aviso al guardar, el caso no se crea y verás, por ejemplo, «No se pudieron encolar todos los correos. El caso no se guardó; intenta nuevamente.». Corrige y vuelve a dar clic en **Crear caso**.",
+    "En los casos sin contrato, el correo y el WhatsApp al propietario dicen «Sin contrato» junto al código del inmueble o «inmueble no registrado»."
   ],
-  "relacionados": ["detalle-caso", "abiertos", "mis-tickets", "contratos-arrendamiento", "servicios-publicos-pendientes", "formulario-revision-servicios-publicos", "contracts-ending", "configuracion", "notificaciones"]
+  "relacionados": [
+    "detalle-caso",
+    "abiertos",
+    "mis-tickets",
+    "contratos-arrendamiento",
+    "servicios-publicos-pendientes",
+    "formulario-revision-servicios-publicos",
+    "contracts-ending",
+    "configuracion",
+    "notificaciones"
+  ]
 }

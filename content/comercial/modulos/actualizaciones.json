@@ -66,7 +66,7 @@
         "En el último paso da clic en **Actualizar inmueble**.",
         "Vuelve al control: el inmueble reinicia sus días y pasa a estar al día."
       ],
-      "nota": "Antes de actualizar, confirma con el propietario que el inmueble sigue disponible y que el precio es el mismo."
+      "nota": "Antes de actualizar, confirma con el propietario que el inmueble sigue disponible y que el precio es el mismo. En el formulario, el punto rojo de cada paso indica cuántos datos obligatorios faltan (pasa el mouse para ver cuáles). Si el inmueble es de propiedad horizontal, la copropiedad es opcional: sin ella **Continuar** sigue funcionando."
     },
     {
       "titulo": "Cómo consultar los datos del propietario y las llaves",
@@ -105,6 +105,14 @@
     {
       "pregunta": "¿Por qué no puedo elegir un funcionario en los filtros?",
       "respuesta": "El filtro **Funcionario** y la columna del mismo nombre solo aparecen si tu cargo ve las actualizaciones con el alcance «Inmuebles de todo el equipo». Con «Solo sus inmuebles» ves únicamente los tuyos. Desde Mi portafolio siempre ves solo lo tuyo."
+    },
+    {
+      "pregunta": "Al actualizar, el botón Continuar se quedaba quieto en Características. ¿Ya se puede seguir?",
+      "respuesta": "Sí. Pasaba con inmuebles de propiedad horizontal sin copropiedad. Ahora la copropiedad es opcional y ya no bloquea los pasos Título y descripción ni Fotos y video. Si algo obligatorio falta, el formulario te lleva a ese campo y el punto rojo del paso te dice qué es."
+    },
+    {
+      "pregunta": "¿Dónde quedó «¿Administración incluida?» en el formulario de actualización?",
+      "respuesta": "Se quitó. La administración siempre se registra aparte y se suma al total mensual del arriendo, junto con el IVA del canon cuando el inmueble es comercial con propietario responsable de IVA."
     }
   ],
   "consejos": [
@@ -121,5 +129,13 @@
     "Despublicar le envía un correo al propietario, al consultor/a del inmueble y a las personas marcadas en las notificaciones internas.",
     "Si no ves el botón **Actualizar** o **Despublicar**, tu cargo no tiene ese permiso."
   ],
-  "relacionados": ["inmuebles", "ingresar-inmueble", "ficha-inmueble", "avisos", "cotizar-inmuebles", "inicio", "configuracion"]
+  "relacionados": [
+    "inmuebles",
+    "ingresar-inmueble",
+    "ficha-inmueble",
+    "avisos",
+    "cotizar-inmuebles",
+    "inicio",
+    "configuracion"
+  ]
 }

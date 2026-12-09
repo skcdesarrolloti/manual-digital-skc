@@ -32,7 +32,7 @@
     },
     {
       "titulo": "Tareas atrasadas y tareas por vencer",
-      "texto": "Salen de los tiempos de atención definidos para cada tema de tarea. El plazo se cuenta en días hábiles (sin sábados, domingos ni festivos de Colombia) desde la última gestión de la tarea. Si el plazo aún no se cumple, la tarea aparece como **por vencer** en el día en que vence; si ya se cumplió, aparece como **atrasada**. El título es «Tarea #número · tema» y la descripción trae el asunto, el solicitante, el responsable y el plazo («Plazo: N días hábiles desde la última gestión»)."
+      "texto": "Salen de los tiempos de atención definidos para cada tema de tarea. El plazo se cuenta en días hábiles (sin sábados, domingos ni festivos de Colombia) desde la actividad más reciente de la tarea. Si el plazo aún no se cumple, la tarea aparece como **por vencer** en el día en que vence; si ya se cumplió, aparece como **atrasada**. El título es «Tarea #número · tema» y la descripción trae el asunto, el solicitante, el responsable y el plazo («Plazo: N días hábiles desde la última gestión»)."
     },
     {
       "titulo": "Seguimientos programados",
@@ -126,7 +126,7 @@
     },
     {
       "pregunta": "Ya gestioné la tarea y sigue saliendo como atrasada. ¿Qué pasa?",
-      "respuesta": "El plazo se vuelve a contar desde la última gestión registrada en la tarea (respuesta, seguimiento, etc.); solo abrirla no cuenta. Si ya registraste la gestión, da clic en el ícono **Actualizar** para recargar los datos."
+      "respuesta": "El plazo se vuelve a contar desde la actividad más reciente registrada en la tarea: responder, cotizar, cambiar el estado, trasladar, editar sus datos, ponerle fecha para retomar, ingresar el inmueble o el código adelantado, registrar el aviso o trabajar los estudios; solo abrirla no cuenta. Si ya registraste la gestión, da clic en el ícono **Actualizar** para recargar los datos."
     },
     {
       "pregunta": "¿Por qué una tarea nunca aparece como atrasada ni por vencer?",
@@ -146,5 +146,15 @@
     "Si uno de los orígenes de datos falla, el calendario muestra los demás en lugar de quedar vacío; usa **Actualizar** para reintentar.",
     "Los días vencidos se cuentan en días calendario desde la fecha en que se cumplió el plazo."
   ],
-  "relacionados": ["calendario-mine", "calendario-team", "mis-tickets", "postergados", "detalle-tarea", "actualizaciones", "avisos", "precaptacion-mias", "configuracion"]
+  "relacionados": [
+    "calendario-mine",
+    "calendario-team",
+    "mis-tickets",
+    "postergados",
+    "detalle-tarea",
+    "actualizaciones",
+    "avisos",
+    "precaptacion-mias",
+    "configuracion"
+  ]
 }

@@ -12,7 +12,7 @@
     },
     {
       "titulo": "Barra superior",
-      "texto": "Siempre está visible arriba. A la izquierda está el logo con el texto **Dashboard Administrativo**: al dar clic vuelves al inicio del panel. A la derecha están, en orden: **Nuevo Caso**, **Añadir nota al contrato**, **Solicitud de crédito**, **Configuración**, la campana de **Notificaciones operativas** y tu nombre con tu cargo (menú del usuario)."
+      "texto": "Siempre está visible arriba. A la izquierda está el logo con el texto **Dashboard Administrativo**: al dar clic vuelves al inicio del panel. A la derecha están, en orden: **Nuevo Caso**, **Añadir nota al contrato**, **Solicitud de crédito**, **Configuración**, la campana de **Notificaciones operativas** y tu nombre con tu cargo (menú del usuario). El botón **Ver guía**, con el ícono de un libro, abre este manual en la guía de la pantalla en la que estás, en una pestaña nueva y sin pedirte contraseña."
     },
     {
       "titulo": "Botones de acción rápida",
@@ -84,6 +84,15 @@
         "En el celular toca primero **Menú** y luego elige la opción."
       ],
       "nota": "Si no ves un grupo o una opción es porque tu cargo no la tiene permitida. No es un error."
+    },
+    {
+      "titulo": "Cómo abrir la guía de la pantalla en la que estás",
+      "pasos": [
+        "Pulsa **Ver guía** en la barra superior, junto a Configuración.",
+        "El manual se abre en una pestaña nueva, en la guía de esa pantalla.",
+        "Vuelve a la pestaña del panel para seguir trabajando."
+      ],
+      "nota": "Si la pantalla no tiene guía propia, se abre el inicio del manual del Dashboard Administrativo. Si el manual pide usuario y contraseña, son los mismos del panel."
     },
     {
       "titulo": "Cómo usar la campana de notificaciones",
@@ -177,5 +186,16 @@
     "Recordatorio diario: si tu cargo lo tiene activo, recibes un correo o un WhatsApp al día con tus tareas vencidas o que vencen hoy. No se envía en festivos y, si no tienes tareas, no llega nada.",
     "El globo con número junto a **Vencimientos** en el menú indica cuántas tareas tienes en control."
   ],
-  "relacionados": ["ini", "nuevo-caso", "nota-contrato", "solicitud-credito", "configuracion", "menu-usuario", "abiertos", "mis-tickets", "due", "notificaciones"]
+  "relacionados": [
+    "ini",
+    "nuevo-caso",
+    "nota-contrato",
+    "solicitud-credito",
+    "configuracion",
+    "menu-usuario",
+    "abiertos",
+    "mis-tickets",
+    "due",
+    "notificaciones"
+  ]
 }

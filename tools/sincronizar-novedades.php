@@ -124,12 +124,23 @@ echo "\n" . ($aplicar
 /** @return list<array{hash: string, fecha: string, asunto: string, archivos: list<string>}> */
 function leerCommits(string $repo, string $desde): array
 {
+    // Lo publicado es la rama main del remoto: la copia local puede estar en otra rama de trabajo.
+    $hasta = 'HEAD';
+    $verifica = proc_open(['git', '-C', $repo, 'rev-parse', '--verify', '--quiet', 'origin/main'], [1 => ['pipe', 'w'], 2 => ['pipe', 'w']], $p);
+    if (is_resource($verifica)) {
+        stream_get_contents($p[1]);
+        stream_get_contents($p[2]);
+        if (proc_close($verifica) === 0) {
+            $hasta = 'origin/main';
+        }
+    }
     $cmd = ['git', '-C', $repo, 'log', '--no-merges', '--date=short', '--name-only', '--pretty=format:%x1e%H%x1f%ad%x1f%s'];
     if ($desde !== '') {
-        $cmd[] = $desde . '..HEAD';
+        $cmd[] = $desde . '..' . $hasta;
     } else {
         $cmd[] = '-n';
         $cmd[] = '50';
+        $cmd[] = $hasta;
     }
     $proc = proc_open($cmd, [1 => ['pipe', 'w'], 2 => ['pipe', 'w']], $pipes);
     if (!is_resource($proc)) {

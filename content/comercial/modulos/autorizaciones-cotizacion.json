@@ -1,0 +1,103 @@
+{
+  "titulo": "Autorizaciones de gerencia (cotizaciones con menos de 3 inmuebles)",
+  "icono": "approval",
+  "ruta": "Menú › Actividades comerciales › Cotizaciones › Autorizaciones de gerencia",
+  "url": "",
+  "resumen": "Las cotizaciones deben llevar mínimo 3 inmuebles. Cuando un consultor/a quiere enviar una con 1 o 2, escribe el motivo y la cotización queda como solicitud, sin enviarle nada al cliente. Gerencia la revisa en este bloque de la pantalla Cotizaciones y la autoriza (la cotización sale sola al cliente a nombre del consultor/a) o la rechaza con su motivo.",
+  "quien": "Responde las solicitudes quien tiene el permiso “Autorizar cotizaciones con menos de 3 inmuebles (gerencia); quien lo tiene también las envía sin pedir autorización” (grupo Cotizaciones en los permisos de Configuración; un cargo sin configurar no lo tiene: hay que marcarlo) y la vista “Cotizaciones de inmuebles”. Los consultores con solicitudes ven el bloque para seguir el estado de las suyas. Quien ve las cotizaciones de todo el equipo ve también las solicitudes de todos, pero sin los botones para responder.",
+  "pantalla": [
+    {
+      "titulo": "Dónde está",
+      "texto": "Es un bloque en la pestaña Cotizaciones, debajo del encabezado y antes de los filtros, con el título **Autorizaciones de gerencia** y un número con las solicitudes pendientes. Para gerencia dice que son cotizaciones con menos de 3 inmuebles que esperan su respuesta y que, al autorizarla, sale sola al cliente a nombre del consultor/a. A quien no tiene el permiso solo le aparece si tiene alguna solicitud, y le muestra las suyas. En Mis cotizaciones siempre salen solo tus solicitudes y sin botones para responder."
+    },
+    {
+      "titulo": "Píldoras por estado",
+      "texto": "**Pendientes**, **Autorizadas**, **Rechazadas** y **Anuladas**, cada una con su cantidad. Da clic en una para ver las solicitudes de ese estado. Las pendientes salen todas; las de los otros estados, las de los últimos 30 días. Una solicitud queda **Anulada** cuando el consultor/a envía en su lugar una cotización con 3 o más inmuebles."
+    },
+    {
+      "titulo": "Columnas de la tabla",
+      "texto": "**Solicitud**: número, fecha y estado. **Consultor/a**: quien la pidió. **Cliente**: nombre y tipo (Arriendo o Venta). **Inmuebles**: cuántos y sus códigos; cada código abre la ficha del inmueble y el que preguntó el cliente lleva la etiqueta **Consultado**. **Motivo**: lo que escribió el consultor/a. **Tarea**: el número de la tarea (si tu cargo puede abrir tareas, abre su ventana). La última columna tiene, en las pendientes, los botones **Autorizar** y **Rechazar** para gerencia (los demás ven “Esperando a gerencia”); en los otros estados muestra la **Respuesta**: quién respondió, cuándo, su comentario y, si se autorizó, el enlace **Ver cotización #N**."
+    },
+    {
+      "titulo": "Llegar desde el aviso",
+      "texto": "El correo (botón **Revisar solicitud**) y el WhatsApp que recibe gerencia abren la pantalla Cotizaciones con esa solicitud resaltada en la tabla. Si otra persona ya la respondió, se abre en su estado con el aviso “La solicitud #N ya está … por …: no hay nada pendiente.”"
+    },
+    {
+      "titulo": "Ventana para autorizar o rechazar",
+      "texto": "Al dar clic en **Autorizar** sale “¿Autorizar la solicitud #N?” con un **Comentario (opcional)** y el botón **Autorizar y enviar**. Al dar clic en **Rechazar** sale el campo **Motivo del rechazo** (mínimo 10 caracteres) y el botón **Rechazar**. **Cancelar** cierra sin responder. Mientras se autoriza aparece “Respondiendo la solicitud”: se arma la cotización, se genera su PDF y se le envía al cliente."
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo autorizar una solicitud",
+      "pasos": [
+        "Abre el aviso que te llegó (**Revisar solicitud**) o entra a Actividades comerciales › Registros › Cotizaciones.",
+        "En **Autorizaciones de gerencia**, con la píldora **Pendientes** activa, ubica la solicitud.",
+        "Revisa los inmuebles (da clic en un código para ver su ficha), el cliente y el **Motivo**.",
+        "Da clic en **Autorizar**.",
+        "Si quieres, escribe un comentario y da clic en **Autorizar y enviar**.",
+        "Espera “Respondiendo la solicitud”: la cotización se crea a nombre del consultor/a y se le envía al cliente por correo y WhatsApp."
+      ],
+      "nota": "Antes de enviarla, el sistema revisa otra vez los inmuebles. Si uno dejó de estar público o se le venció la actualización, sale “No se puede autorizar: … Recházala para que el consultor/a la arme de nuevo.”"
+    },
+    {
+      "titulo": "Cómo rechazar una solicitud",
+      "pasos": [
+        "En **Autorizaciones de gerencia**, en la solicitud pendiente, da clic en **Rechazar**.",
+        "Escribe el **Motivo del rechazo** (mínimo 10 caracteres): se lo enviamos al consultor/a.",
+        "Da clic en **Rechazar**."
+      ],
+      "nota": "El rechazo queda anotado en la tarea y el consultor/a recibe tu motivo por correo y WhatsApp para que arme la cotización con más inmuebles."
+    },
+    {
+      "titulo": "Cómo pedir la autorización (consultor/a)",
+      "pasos": [
+        "En la tarea, abre **Cotizar inmuebles** y deja en la bandeja 1 o 2 inmuebles.",
+        "Escribe el motivo (mínimo 15 caracteres) en el campo que aparece en la bandeja.",
+        "Da clic en **Solicitar autorización a gerencia**.",
+        "Sigue el estado en Cotizaciones o en Mis cotizaciones, en el bloque **Autorizaciones de gerencia**."
+      ],
+      "nota": "El paso a paso completo está en la guía Cotizar inmuebles desde la tarea."
+    }
+  ],
+  "preguntas": [
+    {
+      "pregunta": "¿Al pedir la autorización se le envía algo al cliente?",
+      "respuesta": "No. La cotización no se crea ni se le envía al cliente mientras la solicitud esté pendiente. Sale sola, a nombre del consultor/a, cuando gerencia la autoriza."
+    },
+    {
+      "pregunta": "¿Por qué no veo los botones Autorizar y Rechazar?",
+      "respuesta": "Porque a tu cargo le falta el permiso “Autorizar cotizaciones con menos de 3 inmuebles (gerencia)”, o porque estás en Mis cotizaciones, donde solo se siguen tus propias solicitudes. Entra a Registros › Cotizaciones."
+    },
+    {
+      "pregunta": "Tengo el permiso de gerencia. ¿También tengo que pedir autorización para mis cotizaciones?",
+      "respuesta": "No. Con ese permiso, cuando cotizas menos de 3 inmuebles solo escribes el motivo y la cotización se envía de una vez; el motivo queda en el historial de la tarea."
+    },
+    {
+      "pregunta": "Sale “Otra persona ya respondió la solicitud #N.” ¿Qué pasó?",
+      "respuesta": "Alguien más de gerencia la respondió antes que tú. Da clic en la píldora **Autorizadas** o **Rechazadas** para ver quién la respondió y qué dijo."
+    },
+    {
+      "pregunta": "¿Por qué una solicitud aparece como Anulada?",
+      "respuesta": "Porque, mientras esperaba, el consultor/a envió desde la tarea una cotización con 3 o más inmuebles. La respuesta dice qué cotización se envió en su lugar."
+    }
+  ],
+  "consejos": [
+    "Revisa la ficha de los inmuebles antes de responder: con un clic en el código ves si de verdad no hay más opciones parecidas.",
+    "Si rechazas, explica qué inmuebles o qué tipo de opciones esperas: el consultor/a recibe tu motivo tal cual.",
+    "Marca a las personas de gerencia en Configuración › Notificaciones internas, en “Cotización con menos de 3 inmuebles por autorizar”: sin nadie marcado, las solicitudes no le avisan a nadie."
+  ],
+  "avisos": [
+    "Gerencia recibe cada solicitud por correo y WhatsApp (las personas marcadas en Notificaciones internas para “Cotización con menos de 3 inmuebles por autorizar”); quien la pidió no recibe su propio aviso.",
+    "Al responder, el consultor/a recibe siempre la respuesta por correo y WhatsApp, y los demás marcados reciben copia del correo. En el historial de la tarea queda la solicitud, el rechazo o la cotización enviada con quién la autorizó y el motivo.",
+    "“No tienes permiso para autorizar cotizaciones con menos de 3 inmuebles.”: pide a un administrador el permiso de gerencia.",
+    "“Escribe por qué la rechazas (mínimo 10 caracteres): se lo enviamos a quien la pidió.”: completa el motivo del rechazo.",
+    "“No se puede autorizar: …”: un inmueble cambió mientras tanto (no está público o se le venció la actualización). Recházala para que el consultor/a la arme de nuevo."
+  ],
+  "relacionados": [
+    "cotizaciones",
+    "cotizar-inmuebles",
+    "detalle-tarea",
+    "configuracion"
+  ]
+}

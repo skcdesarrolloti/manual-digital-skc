@@ -1,0 +1,1 @@
+Consolidado de reportes: pestañas Sin exportar, Pendientes de pago y Pagados, y el botón Crear reporte manual.

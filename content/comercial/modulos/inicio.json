@@ -8,11 +8,11 @@
   "pantalla": [
     {
       "titulo": "Franja de bienvenida",
-      "texto": "Arriba verás «Monitor Operativo en Vivo», la fecha de hoy, el título **Centro de Control & Servicios Comerciales** y un saludo con tu nombre. A la derecha hay tres botones: **Aviso de Pendientes (N)**, que solo aparece si hay algo pendiente y abre los avisos emergentes (el número suma tareas atrasadas, inmuebles por actualizar y avisos en fachada pendientes); **Auditar Atrasados (N)**, que abre el panel lateral con las tareas atrasadas; e **Ir a Gestión de Tareas**, que te lleva a Tareas Abiertas. Si tienes cupos de destacados sin usar, aparece además **Cupos sin asignar (N)**, con una estrella, que vuelve a abrir el recordatorio de cupos."
+      "texto": "Arriba verás «Monitor Operativo en Vivo», la fecha de hoy, el título **Centro de Control & Servicios Comerciales** y un saludo con tu nombre. A la derecha hay tres botones: **Aviso de Pendientes (N)**, que solo aparece si hay algo pendiente y abre los avisos emergentes (el número suma tareas atrasadas, inmuebles por actualizar y avisos en fachada pendientes); **Auditar Atrasados (N)**, que abre el panel lateral con las tareas atrasadas; e **Ir a Gestión de Tareas**, que te lleva a Tareas Abiertas. Si tu cargo puede pedir destacados, aparece además **Cupos de destacados (N)**, con una estrella: N son los cupos que te quedan sin asignar (si te quedan, el botón sale resaltado) y abre el aviso de cupos."
     },
     {
-      "titulo": "Recordatorio «Tienes cupos sin asignar»",
-      "texto": "Se abre solo cada vez que entras a Inicio mientras tengas cupos de destacados en portales sin usar (junto con los demás avisos emergentes). Arriba dice **Destacados en portales**; muestra tres cifras: **Tus cupos**, **Asignados** (inmuebles destacados y solicitudes pendientes) y **Sin asignar**, y la lista de los portales donde te quedan cupos («N de M sin asignar»). Recuerda que se destaca desde la tarjeta del inmueble con el botón **Destacar** (la estrella). Botones: **Más tarde** (lo cierra) y **Ver inmuebles sin destacar**, que abre tus inmuebles públicos sin destacar (Mis inmuebles; si tu cargo no tiene esa vista, Inmuebles públicos). Solo les sale a quienes tienen la vista Inmuebles y el permiso para gestionar destacados."
+      "titulo": "Aviso de cupos de destacados",
+      "texto": "Funciona como los avisos de tareas, inmuebles y avisos en fachada: se abre solo cada vez que entras a Inicio mientras tengas cupos de destacados en portales sin asignar (junto con los demás avisos emergentes), y en cualquier momento lo abres con el botón **Cupos de destacados (N)**. Arriba dice **Destacados en portales** y el título **Tienes cupos sin asignar** (o **Tus cupos de destacados** si ya no te quedan). Muestra tres cifras: **Tus cupos**, **Asignados** (inmuebles destacados y solicitudes pendientes) y **Sin asignar**, y la lista de los portales donde te quedan cupos («N de M sin asignar»). Si no tienes cupos asignados, te dice que se los pidas al encargado de destacados; si ya los usaste todos, te recuerda que al liberar uno vuelve a quedar disponible. Se destaca desde la tarjeta del inmueble con el botón **Destacar** (la estrella). Botones: **Más tarde** (lo cierra) y **Ver inmuebles sin destacar**, que abre tus inmuebles públicos sin destacar (Mis inmuebles; si tu cargo no tiene esa vista, Inmuebles públicos). Solo existe para quien tiene la vista Inmuebles y el permiso «Inmuebles: solicitar destacados en portales, cancelar sus solicitudes y liberar cupos»."
     },
     {
       "titulo": "Tarjeta «Tareas Atrasadas»",
@@ -123,12 +123,12 @@
     {
       "titulo": "Cómo usar los cupos de destacados que te recuerda Inicio",
       "pasos": [
-        "En el recordatorio **Tienes cupos sin asignar** mira en qué portales te quedan cupos.",
+        "En el aviso **Tienes cupos sin asignar** (o con el botón **Cupos de destacados (N)**) mira en qué portales te quedan cupos.",
         "Da clic en **Ver inmuebles sin destacar**: se abren tus inmuebles públicos que no están destacados.",
         "En la tarjeta del inmueble que quieras destacar da clic en la estrella, **Destacar**, elige el portal y la razón y da clic en **Solicitar destacado**.",
-        "Cuando ya no te queden cupos sin asignar, el recordatorio deja de salir."
+        "Cuando ya no te queden cupos sin asignar, el aviso deja de abrirse solo; lo sigues viendo con el botón **Cupos de destacados (N)**."
       ],
-      "nota": "Si lo cierras con **Más tarde**, vuelve a salir la próxima vez que entres a Inicio. Para abrirlo a mano usa el botón **Cupos sin asignar (N)** de arriba."
+      "nota": "Si lo cierras con **Más tarde**, vuelve a salir la próxima vez que entres a Inicio mientras te queden cupos sin asignar. Tus solicitudes y cupos los sigues en Menú › Inmuebles › **Mis solicitudes de destacado**."
     }
   ],
   "preguntas": [
@@ -146,7 +146,11 @@
     },
     {
       "pregunta": "¿Por qué cada vez que entro a Inicio me sale «Tienes cupos sin asignar»?",
-      "respuesta": "Porque te quedan cupos de destacados en portales sin usar, y el recordatorio sale en cada visita mientras sea así. Deja de salir cuando los asignas todos (destacando inmuebles con el botón **Destacar** de la tarjeta). Los asignados son tus inmuebles destacados más tus solicitudes pendientes."
+      "respuesta": "Porque te quedan cupos de destacados en portales sin usar, y el aviso se abre en cada visita mientras sea así. Deja de abrirse solo cuando los asignas todos (destacando inmuebles con el botón **Destacar** de la tarjeta). Los asignados son tus inmuebles destacados más tus solicitudes pendientes."
+    },
+    {
+      "pregunta": "El botón Cupos de destacados dice (0), ¿qué significa?",
+      "respuesta": "Que no te queda ningún cupo sin asignar: o no tienes cupos asignados (pídeselos al encargado de destacados) o ya los usaste todos. Ábrelo para ver cuál de los dos es; si liberas el destacado de un inmueble, ese cupo vuelve a quedar disponible."
     },
     {
       "pregunta": "Ya gestioné las tareas atrasadas y el número no baja. ¿Qué hago?",
@@ -165,10 +169,22 @@
     "Las cifras se calculan al cargar la página: recarga la pestaña para ver los números actualizados después de gestionar."
   ],
   "avisos": [
-    "Al entrar a Inicio se abren solos los avisos emergentes de lo que tengas pendiente (tareas atrasadas, inmuebles por actualizar, avisos en fachada y llamadas de precaptación vencidas) y el recordatorio de cupos de destacados sin asignar, si tienes.",
+    "Al entrar a Inicio se abren solos los avisos emergentes de lo que tengas pendiente (tareas atrasadas, inmuebles por actualizar, avisos en fachada y llamadas de precaptación vencidas) y el aviso de cupos de destacados, si te quedan cupos sin asignar.",
     "Inicio no envía correos ni WhatsApp: es un tablero de consulta.",
     "Si tus cifras no coinciden con las de un compañero, revisa el alcance: puede que uno vea solo lo suyo y el otro a todo el equipo.",
     "Los plazos de atención de las tareas y los días de vigencia de inmuebles y avisos los define un administrador en Configuración."
   ],
-  "relacionados": ["avisos-emergentes", "primeros-pasos", "campana-avisos", "mis-tickets", "abiertos", "actualizaciones", "avisos", "precaptacion-listado", "calendario-due", "configuracion"]
+  "relacionados": [
+    "avisos-emergentes",
+    "primeros-pasos",
+    "campana-avisos",
+    "mis-tickets",
+    "abiertos",
+    "actualizaciones",
+    "avisos",
+    "precaptacion-listado",
+    "calendario-due",
+    "inmuebles",
+    "configuracion"
+  ]
 }

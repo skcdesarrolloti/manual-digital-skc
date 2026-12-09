@@ -8,11 +8,11 @@
   "pantalla": [
     {
       "titulo": "El menú Configuración",
-      "texto": "Está en la parte derecha del encabezado, con un ícono de engranaje, entre **Ver guías** y la campana de avisos. Al dar clic se despliega la lista **Configuración comercial** con seis entradas, cada una con una descripción corta: **Permisos del panel** (vistas, acciones y cargos visibles), **Notificaciones internas** (quién recibe copia de cada aviso), **Actividades comerciales** (calendario y tiempos de atención, entre otras), **Inmuebles** (avisos, actualizaciones, destacados y ubicaciones), **Herramientas** (Calculadora de aseo, Generador UTM y Plan estratégico) y **Promoción** (medios, analítica web y Material POP)."
+      "texto": "Está en la parte derecha del encabezado, con un ícono de engranaje, entre **Ver guía** y la campana de avisos. Al dar clic se despliega la lista **Configuración comercial** con seis entradas, cada una con una descripción corta: **Permisos del panel** (vistas, acciones y cargos visibles), **Notificaciones internas** (quién recibe copia de cada aviso), **Actividades comerciales** (calendario y tiempos de atención, entre otras), **Inmuebles** (avisos, actualizaciones, destacados y ubicaciones), **Herramientas** (Calculadora de aseo, Generador UTM y Plan estratégico) y **Promoción** (medios, analítica web y Material POP)."
     },
     {
       "titulo": "Cómo funcionan las ventanas de configuración",
-      "texto": "Salvo Permisos del panel, que tiene su propia ventana, cada entrada abre una ventana con una fila de pestañas arriba (una por tema) y dos botones abajo: **Cancelar** y **Guardar**. **Guardar** guarda solo la pestaña que estás viendo y NO cierra la ventana: aparece una franja con el mensaje de confirmación (por ejemplo «Tiempos de atención de tareas guardados.») y puedes seguir cambiando esa u otra pestaña. Si cambias de pestaña con cambios sin guardar, el sistema pregunta «Hay cambios sin guardar en esta pestaña. ¿Descartarlos?». Si algo está mal diligenciado, el error aparece dentro de la misma ventana y no se guarda nada. Algunas pestañas (Ubicaciones, Medios y Contratos de mandato) no tienen botón Guardar: cada cambio se guarda en el momento en que lo confirmas y el botón de abajo dice **Cerrar**."
+      "texto": "Salvo Permisos del panel, que tiene su propia ventana, cada entrada abre una ventana con una fila de pestañas arriba (una por tema) y dos botones abajo: **Cancelar** y **Guardar**. **Guardar** guarda solo la pestaña que estás viendo y NO cierra la ventana. Mientras guarda, el botón dice **Guardando…** con un círculo girando y el contenido queda bloqueado. Al terminar aparece, sobre los botones, un aviso flotante **Guardado** con el mensaje de confirmación (por ejemplo «Tiempos de atención de tareas guardados.»); se quita solo a los pocos segundos o con su X, y puedes seguir cambiando esa u otra pestaña. Cuando cambias algo y no lo has guardado, junto a los botones aparece la marca **Cambios sin guardar**. Si cambias de pestaña con cambios sin guardar, el sistema pregunta «Hay cambios sin guardar en esta pestaña. ¿Descartarlos?», y si intentas cerrar la ventana (con la X, **Cancelar** o la tecla Esc), pregunta «Hay cambios sin guardar. ¿Cerrar sin guardar?». Si algo está mal diligenciado, el error aparece dentro de la misma ventana y no se guarda nada. Algunas pestañas (Ubicaciones, Medios y Contratos de mandato) no tienen botón Guardar: cada cambio se guarda en el momento en que lo confirmas y el botón de abajo dice **Cerrar**."
     },
     {
       "titulo": "Permisos del panel · Permisos por cargo",
@@ -24,7 +24,7 @@
     },
     {
       "titulo": "Permisos del panel · Acciones",
-      "texto": "Lista lo que el cargo puede hacer, agrupado por módulo: Reportes comerciales (marcar pagados, corregir valores, pagar y eliminar reportes de avisos), Tareas (ver el detalle, responder al cliente, notas internas, seguimientos, postergar, activar, cerrar, cambiar el estado comercial, trasladar, editar datos, agendar eventos de la tarea en el calendario, análisis con IA, exportar, respuestas guía y editar su historial), Calendario («Calendario: crear eventos en horas o días ya pasados», para registrar lo que se hizo sin haberlo agendado; al cliente no se le avisa), Notificaciones (enviar notificaciones, envíos masivos y plantillas de correo), Llamadas, Cotizaciones, Estudios de aseguradora, Contratos de mandato, Precaptación, Club PPH, Inmuebles y avisos (ingresar, fotos y video, cambiar estado, ver historial, transferir, editar, actualizar, publicar, despublicar, destacados, registrar avisos y editar actores), Herramientas (vista completa de la Calculadora de mercado, vista interna de la Calculadora de aseo y editar el Plan estratégico) y Promoción (ver IP, Material POP, Redes sociales, Banco de piezas, Fichas de funcionarios, Videos de inmuebles y Banner y revista). Cada casilla trae una frase que explica qué permite. «Eliminar notificaciones comerciales» aparece bloqueada: va con el acceso total administrativo y no se delega por separado. Al final hay otro bloque **Calendario**, aparte, con la casilla para que el cargo deba llenar el reporte comercial (transporte e inmueble) al cerrar citas, captaciones y demás eventos; sin marcar, el evento se cierra solo con la observación y no queda reporte. Esta casilla es una obligación del cargo, no un permiso: el acceso total no la marca, y se comparte con el panel inmobiliario."
+      "texto": "Lista lo que el cargo puede hacer, agrupado por módulo: Reportes comerciales (marcar pagados, corregir valores, crear reportes manuales para un funcionario, pagar y eliminar reportes de avisos), Tareas (ver el detalle, responder al cliente, notas internas, seguimientos, postergar, activar, cerrar, cambiar el estado comercial, trasladar, editar datos, agendar eventos de la tarea en el calendario, análisis con IA, exportar, respuestas guía y editar su historial), Calendario («Calendario: crear eventos en horas o días ya pasados», para registrar lo que se hizo sin haberlo agendado; al cliente no se le avisa), Notificaciones (enviar notificaciones, envíos masivos y plantillas de correo), Llamadas, Cotizaciones, Estudios de aseguradora, Contratos de mandato, Precaptación, Club PPH, Inmuebles y avisos (ingresar, fotos y video, cambiar estado, ver historial, transferir, editar, actualizar, publicar, despublicar, destacados, registrar avisos y editar actores), Herramientas (vista completa de la Calculadora de mercado, vista interna de la Calculadora de aseo y editar el Plan estratégico) y Promoción (ver IP, Material POP, Redes sociales, Banco de piezas, Fichas de funcionarios, Videos de inmuebles y Banner y revista). Cada casilla trae una frase que explica qué permite. «Eliminar notificaciones comerciales» aparece bloqueada: va con el acceso total administrativo y no se delega por separado. Al final hay otro bloque **Calendario**, aparte, con la casilla para que el cargo deba llenar el reporte comercial (transporte e inmueble) al cerrar citas, captaciones y demás eventos; sin marcar, el evento se cierra solo con la observación y no queda reporte. Con la casilla marcada, el reporte se pide solo en las categorías que en Actividades comerciales › Calendario tienen **Cobra transporte** en Sí. Esta casilla es una obligación del cargo, no un permiso: el acceso total no la marca, y se comparte con el panel inmobiliario."
     },
     {
       "titulo": "Permisos del panel · Cargos en filtros y traslados",
@@ -36,7 +36,11 @@
     },
     {
       "titulo": "Actividades comerciales · Calendario",
-      "texto": "Tiene tres partes. **Categorías del calendario**: una tabla con Panel (Comercial, Inmobiliario o Ambos: dónde se ofrece la categoría), Color, Nombre, **Notificar a** (los funcionarios que reciben correo cuando se crea un evento de esa categoría, además del responsable) y la cantidad de eventos; el botón **Agregar categoría** añade una fila y **Eliminar** solo aparece en las categorías sin eventos. Nombres, colores, panel y Notificar a se comparten con el panel administrativo. **Cita con cliente**: la categoría que se elige sola al agendar una cita. **Cargos de los funcionarios del calendario**: los funcionarios activos de los cargos marcados aparecen en Mi calendario, Calendario equipo y al agendar desde una tarea. Debe quedar al menos una categoría para el panel comercial y al menos un cargo."
+      "texto": "Tiene tres partes. **Categorías del calendario**: una tabla con Panel (Comercial, Inmobiliario o Ambos: dónde se ofrece la categoría), Color, Nombre, **Cobra transporte**, **Notificar a** (los funcionarios que reciben correo cuando se crea un evento de esa categoría, además del responsable) y la cantidad de eventos; el botón **Agregar categoría** añade una fila y **Eliminar** solo aparece en las categorías sin eventos. Nombres, colores, panel y Notificar a se comparten con el panel administrativo. **Cobra transporte** es solo de este panel y tiene tres opciones: **No** (el evento se finaliza sin reporte comercial), **Sí** (al finalizar pide el reporte comercial y deja cobrar transporte) y **Sí, con inmueble** (además exige el inmueble para cobrar). Al agendar desde una tarea, además de las categorías de cita, captación, precaptación, contrato y llaves, solo se ofrecen las que cobran transporte. **Cita con cliente**: la categoría que se elige sola al agendar una cita. **Cargos de los funcionarios del calendario**: los funcionarios activos de los cargos marcados aparecen en Mi calendario, Calendario equipo y al agendar desde una tarea. Debe quedar al menos una categoría para el panel comercial y al menos un cargo."
+    },
+    {
+      "titulo": "Actividades comerciales · Transporte por zona",
+      "texto": "Segunda pestaña de Actividades comerciales. Define las zonas donde el transporte normal no alcanza y hay que tomar moto (zona norte, zonas industriales y similares). Arriba, un texto recuerda el valor del transporte normal por trayecto, que sale de Inmuebles › Avisos en fachada. Cada zona es una tarjeta con **Nombre de la zona**, **Valor por trayecto** (en pesos), unas etiquetas que muestran el valor de **Un trayecto** y de **Ida y vuelta** y cuántos barrios tiene, y **Barrios de la zona**: una lista de selección múltiple con buscador que toma los barrios de Inmuebles › Ubicaciones. Un barrio solo puede estar en una zona. El ícono de la caneca (**Quitar zona**) la borra al guardar; los reportes ya hechos no cambian. **Agregar zona** añade una tarjeta nueva. Sin zonas, al finalizar una cita solo se ofrece el transporte normal."
     },
     {
       "titulo": "Actividades comerciales · Tiempos de atención",
@@ -64,7 +68,7 @@
     },
     {
       "titulo": "Inmuebles · Avisos en fachada",
-      "texto": "Una tabla de conceptos y valores: días para retocar el aviso de arriendo, de venta y de arriendo y venta, días para instalar un aviso nuevo, valor pagado por aviso instalado, valor de transporte por aviso y factor prestacional. Debajo, **Cobran por aviso**: un buscador y la lista de funcionarios; los marcados cobran cada retoque con aviso pegado al valor pagado por aviso, y los demás cobran la mitad del valor de transporte por aviso dividida por el factor prestacional. Estos valores se comparten con las demás aplicaciones de la inmobiliaria."
+      "texto": "Una tabla de conceptos y valores: días para retocar el aviso de arriendo, de venta y de arriendo y venta, días para instalar un aviso nuevo, valor pagado por aviso instalado, valor de transporte por aviso y factor prestacional. Debajo, **Cobran por aviso**: un buscador y la lista de funcionarios. Solo los marcados generan reporte de pago: cada retoque con aviso pegado se les paga al valor pagado por aviso y lo cobran con una cuenta de cobro desde Mis reportes de avisos. A los demás el retoque no les genera reporte. El valor de transporte por aviso es también el transporte normal por trayecto que se ofrece al finalizar un evento con reporte comercial. Estos valores se comparten con las demás aplicaciones de la inmobiliaria."
     },
     {
       "titulo": "Inmuebles · Actualizaciones",
@@ -191,11 +195,24 @@
         "Abre **Configuración › Actividades comerciales**; la primera pestaña es **Calendario**.",
         "Para crear, da clic en **Agregar categoría** y escribe el nombre en la fila nueva. Para cambiar, edita directamente la fila.",
         "Elige el **Panel** donde se usa (Comercial, Inmobiliario o Ambos) y el **Color**.",
+        "En **Cobra transporte** elige **No**, **Sí** o **Sí, con inmueble**: define si al finalizar un evento de esa categoría se pide el reporte comercial y si se exige el inmueble para cobrar transporte.",
         "Da clic en el botón de la columna **Notificar a** y marca a los funcionarios que deben recibir correo cuando se cree un evento de esa categoría.",
         "Si aplica, elige en **Cita con cliente** la categoría que se pone sola al agendar una cita, y revisa los cargos marcados en **Cargos de los funcionarios del calendario**.",
         "Da clic en **Guardar**."
       ],
-      "nota": "Una categoría con eventos no se puede eliminar. Si eliminas una sin eventos, el sistema pide confirmación y el cambio se aplica al guardar."
+      "nota": "Una categoría con eventos no se puede eliminar. Si eliminas una sin eventos, el sistema pide confirmación y el cambio se aplica al guardar. El reporte comercial solo se pide a los cargos marcados en Permisos del panel › Acciones, bloque Calendario."
+    },
+    {
+      "titulo": "Cómo crear o cambiar una zona de transporte lejana",
+      "pasos": [
+        "Abre **Configuración › Actividades comerciales** y da clic en la pestaña **Transporte por zona**.",
+        "Para crear, da clic en **Agregar zona**. Para cambiar una, edita su tarjeta.",
+        "Escribe el **Nombre de la zona** (por ejemplo «Zona norte») y el **Valor por trayecto**. Las etiquetas de la tarjeta muestran cuánto queda un trayecto e ida y vuelta.",
+        "En **Barrios de la zona** escribe para buscar y marca los barrios que pertenecen a ella. Un barrio va en una sola zona.",
+        "Para quitar una zona, da clic en la caneca de su tarjeta y confirma.",
+        "Da clic en **Guardar**."
+      ],
+      "nota": "Si un barrio quedó en dos zonas, el sistema no guarda y te dice cuál es. Al finalizar una cita, si el inmueble es de un barrio de una zona, la zona viene elegida sola y no se puede cobrar con otra. Los reportes ya hechos no cambian al editar o quitar una zona. Los barrios se crean en Inmuebles › Ubicaciones."
     },
     {
       "titulo": "Cómo cambiar las notas que salen en las cotizaciones",
@@ -242,7 +259,7 @@
       "pasos": [
         "Abre **Configuración › Inmuebles**; la primera pestaña es **Avisos en fachada**.",
         "Cambia los días para retocar según el tipo de negocio, los días para instalar un aviso nuevo y los valores de pago y transporte.",
-        "En **Cobran por aviso** busca y marca a los funcionarios que cobran cada retoque al valor pagado por aviso.",
+        "En **Cobran por aviso** busca y marca a los funcionarios que cobran cada retoque al valor pagado por aviso. Solo ellos generan reporte de pago por sus retoques.",
         "Da clic en **Guardar**."
       ],
       "nota": "Estos valores se comparten con otras aplicaciones de la inmobiliaria: un cambio aquí también aplica allá."
@@ -338,6 +355,14 @@
       "respuesta": "En **Permisos del panel**, elige el cargo y en la pestaña **Acciones** marca, en el grupo Calendario, «Calendario: crear eventos en horas o días ya pasados». Es un permiso opcional: un cargo que nunca se ha configurado no lo trae. Con él se pueden crear eventos en la franja gris del calendario y con fecha anterior en el formulario, sin aviso al cliente; los recordatorios siguen sin poder crearse en el pasado."
     },
     {
+      "pregunta": "Al finalizar un evento no se pide el reporte comercial (o se pide en uno que no cobra). ¿Dónde se ajusta?",
+      "respuesta": "Se combinan dos cosas: el cargo del responsable debe tener marcada la casilla del reporte comercial en **Permisos del panel › Acciones**, bloque Calendario, y la categoría del evento debe tener **Cobra transporte** en Sí o Sí, con inmueble en **Actividades comerciales › Calendario**. Si la categoría está en No, el evento se finaliza sin reporte."
+    },
+    {
+      "pregunta": "Cerré la ventana de configuración y me preguntó «Hay cambios sin guardar. ¿Cerrar sin guardar?». ¿Qué hago?",
+      "respuesta": "Cambiaste algo en la pestaña y no lo guardaste. Da **Cancelar** en la pregunta para volver a la ventana y pulsar **Guardar**, o **Aceptar** si quieres descartar los cambios."
+    },
+    {
       "pregunta": "¿Por qué un cargo no ve Todas las tareas o Todos los inmuebles?",
       "respuesta": "**Todas las tareas** no se marca en ninguna casilla: aparece sola cuando el cargo tiene «Tareas de todo el equipo» en Tareas abiertas, Tareas postergadas y Tareas cerradas (las tres). **Todos los inmuebles** necesita su casilla en Inmuebles y, además, el alcance «Todo el equipo: destacados, negocio desistido y Todos los inmuebles»; con «Solo los suyos…» no se muestra."
     },
@@ -347,7 +372,8 @@
     }
   ],
   "consejos": [
-    "Guarda antes de cambiar de pestaña: cada pestaña se guarda por separado y la ventana no se cierra al guardar.",
+    "Guarda antes de cambiar de pestaña: cada pestaña se guarda por separado y la ventana no se cierra al guardar. Si ves la marca **Cambios sin guardar**, todavía falta dar **Guardar**.",
+    "Espera a que el botón deje de decir **Guardando…** y aparezca el aviso **Guardado** antes de cerrar la ventana.",
     "Después de cambiar permisos, pide al funcionario que recargue el panel y confirme que ve lo que debe ver.",
     "Si un cargo ve listas de tareas pero no puede abrirlas, le falta la acción «Ver detalle de la tarea»; la misma ventana de permisos muestra una advertencia amarilla cuando pasa.",
     "Antes de marcar muchas copias en Notificaciones internas, lee la descripción del aviso: quien ya lo recibe siempre no necesita estar marcado.",
@@ -373,7 +399,9 @@
   "relacionados": [
     "menu-usuario",
     "primeros-pasos",
+    "calendario-mine",
     "calendario-team",
+    "reportes-avisos",
     "abiertos",
     "detalle-tarea",
     "cotizar-inmuebles",

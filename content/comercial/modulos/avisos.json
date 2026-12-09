@@ -72,7 +72,7 @@
         "Da clic en **Ver en Google Maps** para abrir la ubicación.",
         "Si necesitas más datos (propietario, llaves), da clic en **Ficha del inmueble**."
       ],
-      "nota": "El enlace del mapa solo aparece cuando el inmueble tiene una ubicación guardada; se guarda al registrar un aviso o un retoque con el GPS."
+      "nota": "El enlace del mapa solo aparece cuando el inmueble tiene una ubicación guardada; se guarda cuando alguien captura la ubicación al registrar un aviso o un retoque (es opcional, así que puede faltar)."
     },
     {
       "titulo": "Cómo armar la ruta del día",
@@ -90,10 +90,11 @@
       "pasos": [
         "Ve al inmueble y retoca o instala el aviso.",
         "Para un retoque, abre Menú › Actividades comerciales › Registrar › **Añadir aviso** y elige **Retoque de aviso**.",
-        "Para un aviso nuevo, abre la tarea del inmueble y usa el botón **Aviso nuevo** (o Añadir aviso › **Aviso nuevo** con el número de la tarea).",
-        "Toma las fotos, captura la ubicación y guarda.",
+        "Para un aviso nuevo, abre la tarea del inmueble y usa el botón **Aviso nuevo** (o Añadir aviso › **Aviso nuevo** con el número de la tarea). Si el inmueble todavía es un código adelantado, también puedes usar **Aviso nuevo** en su tarjeta de Inmuebles › **Códigos adelantados**.",
+        "Toma las fotos y guarda. Si estás en el inmueble, captura también la ubicación (es opcional, pero sin ella no sale el enlace del mapa).",
         "Vuelve a este control: el retoque reinicia los días y el aviso nuevo pasa de la pestaña Avisos nuevos a Retoque de avisos."
-      ]
+      ],
+      "nota": "En la tarea, el botón **Aviso nuevo** solo sale cuando la tarea ya tiene su código (el inmueble ingresado o un código adelantado). Si no lo tiene, primero usa **Ingresar inmueble** y reserva el código adelantado."
     }
   ],
   "preguntas": [
@@ -111,7 +112,7 @@
     },
     {
       "pregunta": "En el Detalle no sale Ver en Google Maps, ¿por qué?",
-      "respuesta": "El enlace solo aparece cuando el inmueble tiene una ubicación guardada. Esa ubicación se guarda al registrar un aviso o un retoque con el GPS en **Añadir aviso**."
+      "respuesta": "El enlace solo aparece cuando el inmueble tiene una ubicación guardada. Esa ubicación se guarda cuando se captura al registrar un aviso o un retoque en **Añadir aviso**; como capturarla es opcional, si nadie lo hizo el inmueble queda sin mapa. La próxima vez que estés en el inmueble, captúrala al registrar el retoque."
     }
   ],
   "consejos": [
@@ -126,5 +127,14 @@
     "En Inicio puede aparecer la alerta «Avisos nuevos atrasados» cuando hay inmuebles que pidieron aviso y siguen pendientes por instalación.",
     "Si no ves las pestañas de rutas, tu cargo solo ve sus propios avisos."
   ],
-  "relacionados": ["anadir-aviso", "actualizaciones", "ficha-inmueble", "inmuebles", "mis-reportes-avisos", "reportes-avisos", "inicio"]
+  "relacionados": [
+    "anadir-aviso",
+    "actualizaciones",
+    "ficha-inmueble",
+    "inmuebles",
+    "codigos-adelantados",
+    "mis-reportes-avisos",
+    "reportes-avisos",
+    "inicio"
+  ]
 }
