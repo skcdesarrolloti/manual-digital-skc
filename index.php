@@ -22,6 +22,13 @@ $app = (string) ($_GET['app'] ?? '');
 $slug = (string) ($_GET['m'] ?? '');
 $page = (string) ($_GET['p'] ?? '');
 
+// Botón «Ver guía» de los paneles: llega con la pestaña en la que está el funcionario
+// (?app=comercial&tab=mis_tickets[&subtab=…]) y se abre la guía de esa pantalla.
+if ($manual->hasApp($app) && $slug === '' && is_string($_GET['tab'] ?? null)) {
+    $destino = $manual->slugForTab($app, (string) $_GET['tab'], is_string($_GET['subtab'] ?? null) ? (string) $_GET['subtab'] : '');
+    redirigir(url(['app' => $app, 'm' => $destino]));
+}
+
 $view = 'home';
 $data = [];
 $status = 200;

@@ -118,6 +118,37 @@ final class Manual
         return self::validSlug($slug) && is_file($this->contentPath($app, "modulos/$slug.json"));
     }
 
+    /**
+     * Guía de una pestaña del panel (?tab=…&subtab=…), según el campo "url" de cada guía.
+     * Si no hay guía para esa subpestaña usa la de la pestaña; si tampoco, null.
+     */
+    public function slugForTab(string $app, string $tab, string $subtab = ''): ?string
+    {
+        $soloTab = null;    // guía de la pestaña sin subpestaña
+        $cualquiera = null; // primera guía de esa pestaña
+        foreach ($this->moduleSlugs($app) as $slug) {
+            $m = $this->module($app, $slug);
+            $url = (string) ($m['url'] ?? '');
+            if ($m === null || !str_starts_with($url, '?')) {
+                continue;
+            }
+            parse_str(substr($url, 1), $q);
+            if (($q['tab'] ?? '') !== $tab) {
+                continue;
+            }
+            $sub = (string) ($q['subtab'] ?? '');
+            if ($subtab !== '' && $sub === $subtab) {
+                return $slug;
+            }
+            if ($sub === '') {
+                $soloTab ??= $slug;
+            }
+            $cualquiera ??= $slug;
+        }
+
+        return $soloTab ?? $cualquiera;
+    }
+
     /** @return array<string, mixed>|null */
     public function module(string $app, string $slug): ?array
     {

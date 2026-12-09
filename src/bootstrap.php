@@ -116,7 +116,7 @@ function siguiente_seguro(string $raw): string
     }
     parse_str($query, $q);
     $keep = [];
-    foreach (['p' => '/^[a-z]{1,20}$/', 'app' => '/^[a-z]{1,20}$/', 'm' => '/^[a-z0-9-]{1,80}$/', 'q' => '/^[^\x00-\x1F]{1,120}$/u'] as $k => $re) {
+    foreach (['p' => '/^[a-z]{1,20}$/', 'app' => '/^[a-z]{1,20}$/', 'm' => '/^[a-z0-9-]{1,80}$/', 'q' => '/^[^\x00-\x1F]{1,120}$/u', 'tab' => '/^[a-z0-9_]{1,60}$/', 'subtab' => '/^[a-z0-9_]{1,60}$/'] as $k => $re) {
         if (is_string($q[$k] ?? null) && preg_match($re, $q[$k])) {
             $keep[$k] = $q[$k];
         }
