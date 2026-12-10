@@ -1,0 +1,1 @@
+Al terminar aparecen los enlaces «Órdenes Generadas (PDF)» y la franja «Notificaciones en cola».

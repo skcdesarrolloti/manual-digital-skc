@@ -1,0 +1,1 @@
+El informe se abre dentro del panel; desde ahí puedes imprimirlo o guardarlo como PDF.

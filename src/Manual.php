@@ -167,10 +167,47 @@ final class Manual
                 $m[$k] = is_array($m[$k] ?? null) ? $m[$k] : [];
             }
             $m['imagenes'] = $this->images($app, $slug);
+            $m['capturas_pasos'] = $this->stepImages($app, $slug);
             $this->cache[$key] = $m;
         }
 
         return $this->cache[$key];
+    }
+
+    /**
+     * Capturas del paso a paso: assets/img/<app>/pasos/<slug>/<N>-<M>.jpg es la
+     * captura del paso M de la gestión N (con el botón o campo resaltado) y
+     * <N>.jpg una captura de toda la gestión. Un .txt al lado es el pie de foto.
+     *
+     * @return array<int, array{tarea: ?array{src: string, pie: string}, pasos: array<int, array{src: string, pie: string}>}>
+     */
+    public function stepImages(string $app, string $slug): array
+    {
+        $dir = $this->root . "/assets/img/$app/pasos/$slug";
+        if (!is_dir($dir)) {
+            return [];
+        }
+        $out = [];
+        foreach (scandir($dir) ?: [] as $name) {
+            if (!preg_match('/^(\d{1,3})(?:-(\d{1,3}))?\.(\w+)$/', $name, $mm) || !in_array(strtolower($mm[3]), self::IMG_EXT, true)) {
+                continue;
+            }
+            $file = "$dir/$name";
+            $txt = preg_replace('/\.\w+$/', '.txt', $file);
+            $img = [
+                'src' => "assets/img/$app/pasos/$slug/" . rawurlencode($name) . '?v=' . filemtime($file),
+                'pie' => is_file($txt) ? trim((string) file_get_contents($txt)) : '',
+            ];
+            $n = (int) $mm[1];
+            $out[$n] ??= ['tarea' => null, 'pasos' => []];
+            if (($mm[2] ?? '') === '') {
+                $out[$n]['tarea'] = $img;
+            } else {
+                $out[$n]['pasos'][(int) $mm[2]] = $img;
+            }
+        }
+
+        return $out;
     }
 
     /**

@@ -39,7 +39,7 @@
     {
       "titulo": "Cómo consultar las metas de un funcionario",
       "pasos": [
-        "Entra por **Métricas › Presupuesto y ejecución de funcionario**.",
+        "Entra por **Métricas › Presupuesto y ejecución › Presupuesto y ejecución de funcionario**.",
         "Elige el **Funcionario**.",
         "Deja **Vista** en **Mes** y elige el **Año** y el **Mes** que quieres revisar.",
         "Lee primero las tarjetas de cumplimiento (revisiones y casos al día) y luego la tabla **Cómo va en …**.",

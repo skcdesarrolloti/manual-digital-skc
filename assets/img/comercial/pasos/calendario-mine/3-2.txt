@@ -1,0 +1,1 @@
+Arrastra sobre las horas: verás el inicio, el fin y la duración.

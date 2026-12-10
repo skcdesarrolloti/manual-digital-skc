@@ -1,0 +1,1 @@
+Escribe los valores con punto para miles y coma para decimales (ej.: 80.000 o 1.250,5).

@@ -35,7 +35,7 @@
     {
       "titulo": "Cómo buscar una revisión",
       "pasos": [
-        "Entra por el menú a **Actividades Administrativas** y elige **Revisiones antes de la Ocupación**.",
+        "Entra por el menú a **Actividades Administrativas › Proceso de Entrega** y elige **Revisiones antes de la Ocupación**.",
         "Si conoces el número exacto, escríbelo en **Contrato**, **Inmueble SIMI** o **Caso**. Si solo tienes un dato parcial (una dirección, un nombre), escríbelo en **Buscar**.",
         "Si quieres, acota con **Propietario**, **Arrendatario**, **Realizada por** o con las fechas **Desde** y **Hasta**.",
         "Da clic en **Filtrar**. La tabla y el contador de **Registros encontrados** se actualizan."

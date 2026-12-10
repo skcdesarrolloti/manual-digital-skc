@@ -35,7 +35,7 @@
     {
       "titulo": "Cómo ver las ocupaciones de un mes",
       "pasos": [
-        "Entra por **Métricas › Ocupaciones**.",
+        "Entra por **Métricas › Contratos › Ocupaciones**.",
         "Elige el **Año** y luego el **Mes**.",
         "Lee las tarjetas: total, canon promedio y reparto entre vivienda y comercio.",
         "Baja a **Detalle de ocupaciones** para ver contrato por contrato.",

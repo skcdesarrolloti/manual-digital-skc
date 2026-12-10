@@ -1,0 +1,1 @@
+La fecha límite de cada fila dice «Plazo vencido» cuando ya pasaron las 72 horas.

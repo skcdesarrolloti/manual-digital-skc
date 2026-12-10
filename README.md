@@ -57,6 +57,7 @@ Todo el contenido es JSON en `content/`; no hace falta tocar código.
 | Una guía (pantalla) | `content/<app>/modulos/<slug>.json` |
 | Novedades / versiones | `content/<app>/versiones.json` |
 | Capturas | `assets/img/<app>/<slug>.jpg` y, si hay más, `<slug>-2.jpg`, `<slug>-3.jpg`… Un archivo `<slug>.txt` junto a la imagen se usa como pie de foto. |
+| Capturas del paso a paso | `assets/img/<app>/pasos/<slug>/<N>-<M>.jpg` es la captura del paso M de la gestión N (contados desde 1 en el orden del JSON), con el botón o campo resaltado en rojo; `<N>.jpg` es una captura de toda la gestión. Se muestran debajo del paso. Si cambias el orden o el número de pasos de una gestión, renombra sus capturas. |
 
 **Slug:** el valor de `tab` (y `subtab`) de la URL del panel con guiones, por ejemplo `?tab=mis_tickets` → `mis-tickets`, `?tab=calendario&subtab=mine` → `calendario-mine`. Para ventanas que no tienen URL se usa un nombre descriptivo (`detalle-tarea`, `nuevo-caso`…).
 

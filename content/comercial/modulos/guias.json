@@ -45,8 +45,8 @@
     {
       "titulo": "Cómo consultar qué significa un estado comercial",
       "pasos": [
-        "Dentro de la tarea, pulsa **Guía de estados**, junto a la lista de estado comercial.",
-        "Ubica el bloque del estado: Abiertos, Postergados o Cerrados.",
+        "Dentro de la tarea, abre **Responder** (o Cerrar Tarea / Activar) y pulsa **Guía de estados**, junto a la lista de estado comercial.",
+        "Da clic en la pestaña **Estados comerciales** y ubica el bloque del estado: Abiertos, Postergados o Cerrados.",
         "Lee la tarjeta del estado que te interesa.",
         "Cierra la ventana con la X para seguir donde estabas."
       ]

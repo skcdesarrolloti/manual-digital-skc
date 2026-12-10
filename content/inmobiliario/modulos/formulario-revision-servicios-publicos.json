@@ -58,7 +58,7 @@
       "pasos": [
         "En cada servicio que tiene el inmueble, deja marcada **El inmueble tiene este servicio**.",
         "Deja marcada **Revisar ahora** en los servicios que vas a revisar.",
-        "Verifica la **Cuenta** y el **Número de medidor**; corrígelos si están mal.",
+        "Verifica la cuenta del servicio (**NIC** en energía, **Poliza** en acueducto) y el **Número de medidor**; corrígelos si están mal.",
         "Elige el resultado: **Al día / sin mora**, **30 días**, **60 días** o **Estado crítico / superior a 90 días**.",
         "Escribe el **Valor reportado (COP)**: 0 si está al día, o el valor de la deuda si está en mora.",
         "Lee el recuadro **Al guardar** y da clic en **Guardar servicios, revisión y actas**.",
@@ -71,7 +71,7 @@
       "pasos": [
         "Abre el formulario del contrato.",
         "Desmarca **Revisar ahora** en todos los servicios.",
-        "Corrige la **Cuenta** o el **Número de medidor** que haga falta.",
+        "Corrige la cuenta del servicio (**NIC** o **Poliza**) o el **Número de medidor** que haga falta.",
         "Da clic en **Guardar servicios**."
       ],
       "nota": "En este caso no se crea revisión, acta ni correo, y no cambian la fecha de la última revisión ni el mes de la siguiente. El cambio queda en el historial. Puedes dejar datos incompletos y terminarlos después."

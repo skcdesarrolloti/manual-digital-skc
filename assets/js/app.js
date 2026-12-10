@@ -176,4 +176,103 @@
     }));
     q.addEventListener('input', aplicar);
   }
+
+  // Buscadores dentro de cada sección: menú lateral, tarjetas de la app y la guía abierta.
+  const norm = (s) => String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
+  const coincide = (texto, palabras) => palabras.every((w) => norm(texto).includes(w));
+  const palabrasDe = (v) => norm(v.trim()).split(/\s+/).filter(Boolean);
+
+  const filtroLat = $('[data-filtro-lateral]');
+  if (filtroLat) {
+    const grupos = $$('.lateral .grupo');
+    const abiertos = grupos.map((g) => g.open);
+    filtroLat.addEventListener('input', () => {
+      const p = palabrasDe(filtroLat.value);
+      let total = 0;
+      grupos.forEach((g, i) => {
+        const titulo = $('summary', g).textContent;
+        let vis = 0;
+        $$('li', g).forEach((li) => {
+          const ok = !p.length || coincide(li.textContent + ' ' + titulo, p);
+          li.hidden = !ok; if (ok) vis++;
+        });
+        g.hidden = vis === 0;
+        g.open = p.length ? vis > 0 : abiertos[i];
+        total += vis;
+      });
+      $('[data-filtro-lateral-nada]').hidden = total > 0;
+    });
+    filtroLat.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter') { const a = $$('.lateral li:not([hidden]) a')[0]; if (a) location.href = a.href; }
+      if (e.key === 'Escape') { filtroLat.value = ''; filtroLat.dispatchEvent(new Event('input')); }
+    });
+  }
+
+  const filtroTarj = $('[data-filtro-tarjetas]');
+  if (filtroTarj) {
+    const n = $('[data-filtro-tarjetas-n]');
+    filtroTarj.addEventListener('input', () => {
+      const p = palabrasDe(filtroTarj.value);
+      let total = 0;
+      $$('.indice').forEach((sec) => {
+        const titulo = $('h2', sec).textContent;
+        let vis = 0;
+        $$('.tarjeta', sec).forEach((t) => { const ok = !p.length || coincide(t.textContent + ' ' + titulo, p); t.hidden = !ok; if (ok) vis++; });
+        sec.hidden = vis === 0; total += vis;
+      });
+      n.textContent = p.length ? (total ? `${total} guía${total === 1 ? '' : 's'}` : 'Sin resultados') : '';
+    });
+  }
+
+  // Buscar en la guía abierta: deja visibles solo las partes, gestiones, preguntas
+  // y consejos que tienen el texto, las abre y subraya las palabras encontradas.
+  const buscarGuia = $('[data-buscar-guia-input]');
+  if (buscarGuia) {
+    const n = $('[data-buscar-guia-n]');
+    const items = $$('.guia .partes > li, .guia details.tarea, .guia details.faq, .guia .bloque--consejos li, .guia .bloque--avisos li');
+    const estado = items.map((el) => (el.tagName === 'DETAILS' ? el.open : null));
+    const limpiar = () => { $$('.guia mark.hl').forEach((m) => m.replaceWith(document.createTextNode(m.textContent))); $('.guia').normalize(); };
+    const marcar = (el, palabras) => {
+      const walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT, {
+        acceptNode: (t) => (t.parentElement.closest('.material-symbols-outlined, .paso-img, .tarea__n') ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT),
+      });
+      const nodos = []; while (walker.nextNode()) nodos.push(walker.currentNode);
+      nodos.forEach((t) => {
+        // norm() conserva la longitud de cada letra sin tilde, así que las posiciones coinciden
+        const plano = norm(t.textContent);
+        const rangos = [];
+        palabras.forEach((w) => { let i = plano.indexOf(w); while (i !== -1) { rangos.push([i, i + w.length]); i = plano.indexOf(w, i + w.length); } });
+        if (!rangos.length) return;
+        rangos.sort((a, b) => a[0] - b[0]);
+        const frag = document.createDocumentFragment(); let pos = 0;
+        rangos.forEach(([a, b]) => {
+          if (a < pos) return;
+          frag.append(t.textContent.slice(pos, a));
+          const mk = document.createElement('mark'); mk.className = 'hl'; mk.textContent = t.textContent.slice(a, b); frag.append(mk);
+          pos = b;
+        });
+        frag.append(t.textContent.slice(pos)); t.replaceWith(frag);
+      });
+    };
+    let timer;
+    const aplicar = () => {
+      limpiar();
+      const palabras = palabrasDe(buscarGuia.value).filter((w) => w.length > 1);
+      let total = 0;
+      items.forEach((el, i) => {
+        const ok = !palabras.length || coincide(el.textContent, palabras);
+        el.hidden = !ok;
+        if (el.tagName === 'DETAILS') el.open = palabras.length ? ok : estado[i];
+        if (ok && palabras.length) { total++; marcar(el, palabras); }
+      });
+      $$('.guia .bloque').forEach((b) => {
+        const hijos = $$('.partes > li, details.tarea, details.faq, ul > li', b);
+        if (hijos.length) b.hidden = palabras.length > 0 && hijos.every((h) => h.hidden);
+      });
+      n.textContent = palabras.length ? (total ? `${total} resultado${total === 1 ? '' : 's'}` : 'Sin resultados en esta guía') : '';
+      if (palabras.length && total) $('.guia mark.hl')?.scrollIntoView({ block: 'center', behavior: 'smooth' });
+    };
+    buscarGuia.addEventListener('input', () => { clearTimeout(timer); timer = setTimeout(aplicar, 200); });
+    buscarGuia.addEventListener('keydown', (e) => { if (e.key === 'Escape') { buscarGuia.value = ''; aplicar(); } });
+  }
 })();

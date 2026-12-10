@@ -1,0 +1,1 @@
+Si el proveedor ya existe, elígelo en esta lista; si es nuevo, deja «Proveedor nuevo».

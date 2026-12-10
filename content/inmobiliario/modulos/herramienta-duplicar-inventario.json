@@ -49,7 +49,7 @@
             "titulo": "Cómo revisar y ajustar la copia",
             "pasos": [
                 "Anota el número del inventario nuevo que aparece en el mensaje final.",
-                "Ve a **Actividades Administrativas › Inventarios** y búscalo por ese número o por el caso.",
+                "Ve a **Actividades Administrativas › Proceso de Entrega › Inventarios** y búscalo por ese número o por el caso.",
                 "Da clic en **Ver** para revisar el documento, o en **Editar** para corregir estados, cantidades u observaciones que hayan cambiado."
             ]
         },

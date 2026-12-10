@@ -1,0 +1,1 @@
+Los casos con cita vencida sin realizar pasan a esta cola; las filas «Vencido» muestran los días de atraso.

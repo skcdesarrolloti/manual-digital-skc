@@ -39,7 +39,7 @@
     {
       "titulo": "Cómo ver cuánto costaron las entregas y recibos del mes",
       "pasos": [
-        "Entra por **Métricas › Costo entrega y recibo**. Abre en **Mes actual**.",
+        "Entra por **Métricas › Contratos › Costo entrega y recibo**. Abre en **Mes actual**.",
         "Mira la tarjeta **Gastos** y, en **Composición del gasto**, cuánto es servicio y cuánto transporte.",
         "Usa **Tipo de gasto** para separar entregas de recibos.",
         "Compara con **Ingresos** y revisa el **Beneficio neto**."

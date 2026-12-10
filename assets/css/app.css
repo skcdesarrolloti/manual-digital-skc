@@ -239,6 +239,28 @@ code { background: #eef1f7; padding: 0 .3em; border-radius: 4px; font-size: .9em
 .anterior-siguiente small { display: block; font-weight: 400; color: var(--suave); font-size: .78rem; }
 .anterior-siguiente .sig { text-align: right; margin-left: auto; }
 
+/* Buscadores de cada sección (menú lateral, tarjetas de la app y la guía abierta) */
+.filtro-lateral { display: flex; align-items: center; gap: .4rem; margin: 0 .1rem .75rem; padding: 0 .65rem; border: 1px solid var(--linea); border-radius: 10px; background: var(--fondo); color: var(--suave); cursor: text; }
+.filtro-lateral:focus-within { border-color: var(--acento); background: #fff; box-shadow: 0 0 0 3px var(--acento-suave); }
+.filtro-lateral input { flex: 1; min-width: 0; border: 0; background: none; padding: .55rem 0; font: inherit; font-size: .88rem; outline: none; color: var(--tinta); }
+.filtro-lateral__nada { font-size: .8rem; color: var(--suave); margin: 0 .5rem .75rem; line-height: 1.4; }
+.buscar-guia { display: flex; align-items: center; gap: .6rem; margin: 0 0 1.5rem; padding: 0 1rem; border: 1px solid var(--linea); border-radius: 12px; background: #fff; box-shadow: var(--sombra); color: var(--acento); }
+.buscar-guia:focus-within { border-color: var(--acento); box-shadow: 0 0 0 3px var(--acento-suave); }
+.buscar-guia input { flex: 1; min-width: 0; border: 0; background: none; padding: .8rem 0; font: inherit; outline: none; color: var(--tinta); }
+.buscar-guia__n { font-size: .8rem; color: var(--suave); white-space: nowrap; }
+.buscar-guia--app { max-width: 640px; }
+mark.hl { background: #ffe27a; color: inherit; border-radius: 3px; padding: 0 1px; box-shadow: 0 2px 0 var(--amarillo-2); }
+.lateral li[hidden], .grupo[hidden], .tarjeta[hidden], .indice[hidden], .guia [hidden] { display: none !important; }
+
+/* Palabras del panel (botones, campos, pestañas) subrayadas en el paso a paso */
+.pasos strong { color: var(--tinta); background: linear-gradient(transparent 58%, #ffe27a 58%); padding: 0 2px; }
+
+/* Captura de cada paso, con el botón o campo resaltado en rojo */
+.paso-img { position: relative; display: block; margin: .6rem 0 .3rem; padding: 0; border: 1px solid var(--linea); border-radius: 10px; overflow: hidden; background: #fff; cursor: zoom-in; width: fit-content; max-width: min(100%, 680px); box-shadow: var(--sombra); }
+.paso-img img { display: block; max-width: 100%; height: auto; }
+.paso-img--tarea { margin: 0 1rem 1rem 3.4rem; max-width: min(calc(100% - 4.4rem), 820px); }
+.paso-img:hover .captura__zoom, .paso-img:focus-visible .captura__zoom { opacity: 1; }
+
 /* Novedades */
 .chip { display: inline-block; font-size: .72rem; font-weight: 600; padding: .1rem .55rem; border-radius: 999px; background: var(--fondo); color: var(--texto); font-style: normal; }
 .chip--amber { background: #fff4d1; color: #7a5800; }
@@ -326,4 +348,6 @@ code { background: #eef1f7; padding: 0 .3em; border-radius: 4px; font-size: .9em
   .tarea { break-inside: avoid; border: 0; box-shadow: none; }
   .tarea .pasos { display: block; }
   .captura button { box-shadow: none; }
+  .buscar-guia, .filtro-lateral { display: none !important; }
+  .paso-img { break-inside: avoid; max-width: 70%; box-shadow: none; }
 }

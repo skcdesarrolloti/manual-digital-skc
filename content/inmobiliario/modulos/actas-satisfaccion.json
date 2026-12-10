@@ -44,7 +44,7 @@
       "titulo": "Cómo crear un acta y pedir la firma",
       "pasos": [
         "Abre el formulario del acta. Puedes llegar desde la ventana del caso (acta de solución y firma) o desde la tarjeta de una cotización aprobada con **Crear acta de cotización**.",
-        "En **¿Quién realizó la solución?** elige el responsable: Inmobiliaria, Propietario, Arrendatario o Copropiedad. Si el acta es de una cotización aprobada, queda fijo en Inmobiliaria.",
+        "En **¿Quién realizó la solución?** elige el responsable: Propietario, Arrendatario o Copropiedad. Si el acta es de una cotización aprobada, queda fijo en Inmobiliaria.",
         "En **¿A quién se solicita la firma?** elige el firmante. Si una opción dice «falta contacto para verificación», esa persona no tiene correo ni celular registrado.",
         "Revisa el **Nombre completo de la persona que firma**. Para empresas o copropiedades escribe el nombre de quien firma en su representación.",
         "Revisa el **Correo para recibir la firma** y el **WhatsApp para recibir la firma**, y elige **Enviar invitación y copia firmada por**: **Correo y WhatsApp**, **Solo correo** o **Solo WhatsApp**.",
@@ -86,7 +86,7 @@
     {
       "titulo": "Cómo hacer seguimiento a las actas sin firmar",
       "pasos": [
-        "Entra a **Actividades Administrativas › Actas de Satisfacción**. Se abre en la pestaña **Sin firmar**.",
+        "Entra a **Actividades Administrativas › Mantenimiento › Actas de Satisfacción**. Se abre en la pestaña **Sin firmar**.",
         "Filtra por caso, inmueble, contrato o firmante si buscas una en particular.",
         "Da clic en **Ver** para revisar qué se le envió a la persona.",
         "Si la persona no encuentra el mensaje, abre el caso y usa **Reenviar invitación** (se explica en «Detalle del caso»)."

@@ -35,7 +35,7 @@
     {
       "titulo": "Cómo buscar un inventario",
       "pasos": [
-        "Entra por el menú a **Actividades Administrativas** y elige **Inventarios**.",
+        "Entra por el menú a **Actividades Administrativas › Proceso de Entrega** y elige **Inventarios**.",
         "Si conoces el número exacto, escríbelo en **Contrato**, **Inmueble SIMI** o **Caso**. Si solo tienes un dato parcial, escríbelo en **Buscar**.",
         "Si quieres, acota con **Propietario**, **Arrendatario**, **Elaborado por**, **Tipo de inventario**, **Categoría** o las fechas **Desde** y **Hasta**.",
         "Da clic en **Filtrar**."

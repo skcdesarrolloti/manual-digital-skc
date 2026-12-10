@@ -31,7 +31,7 @@
     {
       "titulo": "Cómo ver el balance de un año y sus meses",
       "pasos": [
-        "Entra por **Métricas › Ocupaciones vs Desocupaciones**. Sin filtros ves todo el histórico.",
+        "Entra por **Métricas › Contratos › Ocupaciones vs Desocupaciones**. Abre en el año en curso; con **Año** en «Todos los años» ves todo el histórico.",
         "En **Resumen anual** toca el año que te interesa (o elígelo en el filtro **Año**).",
         "Las tarjetas cambian a ese año y aparece **Resumen mensual**.",
         "Para ver un solo mes, elige además el **Mes**."

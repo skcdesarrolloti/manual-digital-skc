@@ -208,7 +208,7 @@
       "titulo": "Crear una cotización de mantenimiento (asistente paso a paso)",
       "pasos": [
         "Primero registra la revisión del daño: el botón **Añadir cotización** aparece cuando el caso ya tiene una revisión correctiva (o una revisión preventiva con daños).",
-        "En **Acciones del caso › Cotización** da clic en **Añadir cotización**.",
+        "En **Acciones del caso › Cotización** da clic en **Añadir cotización** (si el caso ya tiene una, el botón dice **Añadir nueva cotización**).",
         "Si el caso ya tiene una cotización activa, aparece **Este caso ya tiene una cotización activa**. Elige **Agregar como adicional** (la nueva se guarda aparte y la anterior no cambia; úsalo si la anterior ya fue aprobada o facturada y aparecieron otros daños) o **Reemplazar la anterior** (la anterior queda **Desaprobada**; úsalo solo si la nueva la corrige o la sustituye).",
         "Paso **Destinatario**: elige **¿Quién aprobará la cotización?** y confirma **Destinatario**, **Email**, **Indicativo** (código del país del celular) y **Celular**.",
         "Paso **Mano de obra**: en cada fila escribe **Descripción**, **Unidad**, **Cantidad** y **Valor**. Usa **Agregar mano de obra** para más filas y **Quitar** para borrar una.",

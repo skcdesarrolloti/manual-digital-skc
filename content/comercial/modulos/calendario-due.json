@@ -68,7 +68,7 @@
     {
       "titulo": "Cómo abrir el caso de un vencimiento",
       "pasos": [
-        "Da clic en el vencimiento dentro del calendario. Se abre una ficha pequeña con el título, la fecha, el tipo, la descripción, cuándo vence (o cuántos días lleva vencido) y el funcionario.",
+        "En la vista **Semana** o **Día**, da clic en el vencimiento. Se abre una ficha pequeña con el título, la fecha, el tipo, la descripción, cuándo vence (o cuántos días lleva vencido) y el funcionario.",
         "Usa el enlace de la parte de abajo según el tipo: **Ver tarea** abre la tarea; **Actualizar** abre la actualización del inmueble; **Ver ubicación** abre el mapa del aviso; **Ir a precaptación** lleva al módulo de precaptación; **Ver inmueble** abre la ficha del inmueble.",
         "Los mismos enlaces están en cada renglón del panel del día y de «Atrasados de meses anteriores».",
         "Para cerrar la ficha da clic en la X, fuera de ella o presiona Esc."

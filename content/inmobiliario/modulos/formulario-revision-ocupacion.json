@@ -12,7 +12,7 @@
     },
     {
       "titulo": "Aviso de guardado automático",
-      "texto": "Arriba del formulario dice: \"Lo que escribas se guarda solo en este equipo mientras terminas; puedes cerrar y continuar después.\" Si vuelves y había algo sin guardar, aparece el aviso \"Hay un borrador sin guardar\" con los botones **Recuperar** y **Descartar**."
+      "texto": "Arriba del formulario dice: \"Lo que escribas se guarda solo en este equipo mientras terminas; puedes cerrar y continuar después.\" Si vuelves y había algo sin guardar, el formulario lo recupera solo y muestra el aviso \"Borrador del caso recuperado, incluidas las fotos.\""
     },
     {
       "titulo": "Paso Inmueble",
@@ -111,8 +111,8 @@
       "titulo": "Cómo continuar una revisión que dejaste a medias",
       "pasos": [
         "Vuelve a abrir el formulario del mismo caso, en el mismo equipo y navegador.",
-        "Si aparece el aviso \"Hay un borrador sin guardar\", da clic en **Recuperar** para seguir donde ibas.",
-        "Si prefieres empezar desde cero, da clic en **Descartar**."
+        "El formulario recupera solo lo que llevabas y muestra arriba el aviso \"Borrador del caso recuperado, incluidas las fotos.\"",
+        "Continúa desde el paso donde ibas y guarda al terminar."
       ],
       "nota": "El borrador se guarda solo en el equipo donde estabas trabajando; no aparece en otro computador o celular. Mientras no elijas Recuperar o Descartar, lo nuevo que escribas no se guarda como borrador."
     },
@@ -161,7 +161,7 @@
     },
     {
       "pregunta": "Se me cerró el navegador a mitad de la revisión. ¿Perdí lo que llevaba?",
-      "respuesta": "No, si vuelves en el mismo equipo y navegador. Abre otra vez el formulario del caso y, en el aviso \"Hay un borrador sin guardar\", da clic en **Recuperar**. Desde otro computador o celular el borrador no aparece."
+      "respuesta": "No, si vuelves en el mismo equipo y navegador. Abre otra vez el formulario del caso: lo que llevabas se recupera solo y aparece el aviso \"Borrador del caso recuperado, incluidas las fotos.\" Desde otro computador o celular el borrador no aparece."
     },
     {
       "pregunta": "¿El propietario o el arrendatario reciben esta revisión?",

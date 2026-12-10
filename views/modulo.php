@@ -48,6 +48,12 @@ if ($cambios) $secciones['cambios'] = 'Últimos cambios';
     </nav>
   <?php endif; ?>
 
+  <div class="buscar-guia" data-buscar-guia>
+    <?= icon('manage_search') ?>
+    <input type="search" placeholder="Buscar en esta guía: pasos, preguntas, consejos…" aria-label="Buscar en esta guía" data-buscar-guia-input>
+    <span class="buscar-guia__n" data-buscar-guia-n aria-live="polite"></span>
+  </div>
+
   <?php if (isset($secciones['pantalla'])): ?>
   <section id="pantalla" class="bloque">
     <h2><?= icon('desktop_windows') ?> La pantalla</h2>
@@ -79,9 +85,25 @@ if ($cambios) $secciones['cambios'] = 'Últimos cambios';
     <?php foreach ($m['tareas'] as $i => $t): ?>
       <details class="tarea" id="paso-<?= $i + 1 ?>" <?= $i === 0 ? 'open' : '' ?>>
         <summary><span class="tarea__n"><?= $i + 1 ?></span><?= e($t['titulo'] ?? '') ?><?= icon('expand_more', 'flecha') ?></summary>
+        <?php $cap = $m['capturas_pasos'][$i + 1] ?? ['tarea' => null, 'pasos' => []]; ?>
         <ol class="pasos">
-          <?php foreach ((array) ($t['pasos'] ?? []) as $paso): ?><li><?= txt((string) $paso) ?></li><?php endforeach; ?>
+          <?php foreach (array_values((array) ($t['pasos'] ?? [])) as $j => $paso): $ci = $cap['pasos'][$j + 1] ?? null; ?>
+            <li><?= txt((string) $paso) ?>
+              <?php if ($ci): ?>
+                <button type="button" class="paso-img" data-zoom="<?= e($ci['src']) ?>" data-caption="<?= e($ci['pie'] ?: strip_tags(txt((string) $paso))) ?>" aria-label="Ampliar la captura del paso <?= $j + 1 ?>">
+                  <img src="<?= e($ci['src']) ?>" alt="Captura del paso <?= $j + 1 ?>: <?= e(strip_tags(txt((string) $paso))) ?>" loading="lazy">
+                  <span class="captura__zoom"><?= icon('zoom_in') ?> Ampliar</span>
+                </button>
+              <?php endif; ?>
+            </li>
+          <?php endforeach; ?>
         </ol>
+        <?php if ($cap['tarea']): $ct = $cap['tarea']; ?>
+          <button type="button" class="paso-img paso-img--tarea" data-zoom="<?= e($ct['src']) ?>" data-caption="<?= e($ct['pie'] ?: ($t['titulo'] ?? '')) ?>" aria-label="Ampliar la captura de esta gestión">
+            <img src="<?= e($ct['src']) ?>" alt="Captura: <?= e($t['titulo'] ?? '') ?>" loading="lazy">
+            <span class="captura__zoom"><?= icon('zoom_in') ?> Ampliar</span>
+          </button>
+        <?php endif; ?>
         <?php if (!empty($t['nota'])): ?><p class="nota"><?= icon('info') ?><span><?= txt($t['nota']) ?></span></p><?php endif; ?>
       </details>
     <?php endforeach; ?>

@@ -39,7 +39,7 @@
     {
       "titulo": "Cómo ver las desocupaciones de un mes",
       "pasos": [
-        "Entra por **Métricas › Desocupaciones**.",
+        "Entra por **Métricas › Contratos › Desocupaciones**.",
         "Elige el **Año** y el **Mes**.",
         "Lee las tarjetas: total, canon promedio y reparto entre vivienda y comercio.",
         "Revisa el **Detalle de desocupaciones**; fíjate en la columna **Permanencia** para ver cuánto duró cada arrendatario."

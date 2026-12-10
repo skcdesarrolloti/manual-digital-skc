@@ -1,0 +1,1 @@
+El documento se abre dentro del panel con el título «Inventario #número».

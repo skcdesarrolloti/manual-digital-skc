@@ -43,7 +43,7 @@
     {
       "titulo": "Cómo saber si el mantenimiento dejó beneficio en el mes",
       "pasos": [
-        "Entra por **Métricas › Costo-beneficio mantenimiento**. Abre en **Mes actual** y en la pestaña **General**.",
+        "Entra por **Métricas › Mantenimiento › Costo-beneficio mantenimiento**. Abre en **Mes actual** y en la pestaña **General**.",
         "Mira **Beneficio neto**: verde es ganancia, rojo es pérdida.",
         "Mira **Relación beneficio/costo**: si es menor que 1, se gastó más de lo que ingresó.",
         "Cambia a **Correctiva** o **Preventiva** para ver cuál de las dos pesa más en el resultado."

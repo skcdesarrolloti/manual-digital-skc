@@ -62,6 +62,11 @@ $apps = $manual->apps();
     <div class="lateral__app">
       <a href="<?= e(url(['app' => $app])) ?>"><?= icon($appData['icono']) ?><span><?= e($appData['nombre']) ?></span></a>
     </div>
+    <label class="filtro-lateral">
+      <?= icon('search') ?>
+      <input type="search" placeholder="Buscar una guía…" aria-label="Buscar una guía de <?= e($appData['nombre']) ?>" data-filtro-lateral>
+    </label>
+    <p class="filtro-lateral__nada" data-filtro-lateral-nada hidden>Ninguna guía con ese nombre. Prueba el buscador de arriba: busca también dentro de los pasos.</p>
     <nav aria-label="Módulos de <?= e($appData['nombre']) ?>">
       <?php foreach ($appData['grupos'] as $g):
           $abierto = in_array($slug, $g['modulos'], true); ?>

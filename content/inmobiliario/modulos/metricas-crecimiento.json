@@ -39,8 +39,8 @@
     {
       "titulo": "Cómo ver el crecimiento del año",
       "pasos": [
-        "Entra por **Métricas › Crecimiento de la empresa**. Abre en **Mes actual**.",
-        "Da clic en **Anual**, elige el **Año** y da clic en **Aplicar**.",
+        "Entra por **Métricas › Contratos › Crecimiento de la empresa**. Abre en **Mes actual**.",
+        "Da clic en **Anual** y elige el **Año**; la pantalla se actualiza sola.",
         "Lee **Aumento mensual en canon**: es lo que se factura de más cada mes por los aumentos de ese año.",
         "Baja a **Mes a mes** para ver en qué meses se generaron más cartas y más aumento."
       ]

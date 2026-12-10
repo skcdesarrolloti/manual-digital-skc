@@ -38,7 +38,7 @@
         "Busca la precaptación (por ejemplo en la pestaña **Por llamar**) y pulsa **Editar**.",
         "En **Tipo de gestión** deja «Llamada realizada».",
         "Corrige si hace falta el **Contacto**, el **Correo** y el **Celular**.",
-        "Elige la **Razón** y escribe en **Resultado** lo que pasó en la llamada (es obligatorio).",
+        "Si aplica, elige una opción en **Razones** y escribe en **Resultado** lo que pasó en la llamada (es obligatorio).",
         "En **Resultado del contacto** elige **Contestó** o **No contestó**.",
         "En **¿Merece tarea o seguir llamando?** elige Si, No o Seguir llamando, según el caso.",
         "Pulsa **Guardar respuesta**. Verás el aviso «Guardado» y la fila se actualiza con el nuevo estado."

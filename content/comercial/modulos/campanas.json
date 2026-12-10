@@ -73,7 +73,7 @@
     {
       "titulo": "Pausar y reanudar un envío",
       "pasos": [
-        "En la tabla Envíos da clic en **Ver envío**.",
+        "En la tabla Envíos da clic en **Ver informe** (o en **Ver envío** dentro de Ver campaña).",
         "Da clic en **Pausar**. Los mensajes que faltan quedan en cola sin salir.",
         "Cuando quieras continuar, abre de nuevo el envío y da clic en **Reanudar**."
       ]
@@ -81,7 +81,7 @@
     {
       "titulo": "Reintentar los mensajes que fallaron",
       "pasos": [
-        "Abre el envío con **Ver envío** y revisa **Últimos fallidos** para ver el motivo.",
+        "Abre el envío con **Ver informe** y revisa **Últimos fallidos** para ver el motivo.",
         "Si el fallo se puede corregir, da clic en **Reintentar fallidos**.",
         "Si una persona no debe recibir la campaña, da clic en **Excluir** en su fila y confirma: no la recibirá, tampoco si se vuelve a enviar."
       ]
@@ -89,8 +89,8 @@
     {
       "titulo": "Cancelar lo que falta por enviar",
       "pasos": [
-        "Abre el envío con **Ver envío** y da clic en **Cancelar lo pendiente**.",
-        "Escribe el motivo si lo deseas.",
+        "Abre el envío con **Ver informe** y da clic en **Cancelar lo pendiente**.",
+        "Lee la ventana «Cancelar lo pendiente»: muestra el nombre del envío.",
         "Marca «Entiendo que los mensajes que faltan no se enviarán. Los enviados no cambian y quedan en el historial» y da clic en **Confirmar**."
       ]
     },

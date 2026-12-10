@@ -44,7 +44,7 @@
       "titulo": "Cómo simular un crédito",
       "pasos": [
         "Entra por **Menú › Herramientas › Simulador de crédito**.",
-        "Revisa el recuadro **Tasa vigente** para confirmar que la usura está al día.",
+        "Revisa el recuadro de la tasa (debe decir **Tasa actualizada**) para confirmar que la usura está al día.",
         "Escribe el **Valor del crédito** (por ejemplo 2.500.000).",
         "Escribe el **Plazo (meses)**. Ten en cuenta el tope de la política que aparece debajo.",
         "Deja la **Tasa mensual N.M.V. (%)** que trae el simulador, o cámbiala si te indicaron otra.",

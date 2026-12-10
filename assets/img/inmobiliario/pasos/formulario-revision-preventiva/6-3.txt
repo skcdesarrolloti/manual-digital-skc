@@ -1,0 +1,1 @@
+Cada daño lleva los mismos campos de la preventiva: índice, área, descripción, consecuencia, nivel, tiempo, a quién corresponde y fotos.

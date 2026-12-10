@@ -11,6 +11,12 @@
   </div>
 </section>
 
+<div class="buscar-guia buscar-guia--app">
+  <?= icon('manage_search') ?>
+  <input type="search" placeholder="Buscar una guía de <?= e($appData['nombre']) ?>…" aria-label="Buscar una guía de <?= e($appData['nombre']) ?>" data-filtro-tarjetas>
+  <span class="buscar-guia__n" data-filtro-tarjetas-n aria-live="polite"></span>
+</div>
+
 <?php foreach ($appData['grupos'] as $g): ?>
   <section class="indice">
     <h2><?= icon($g['icono']) ?> <?= e($g['titulo']) ?></h2>

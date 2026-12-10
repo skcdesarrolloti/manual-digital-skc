@@ -47,7 +47,7 @@
     {
       "titulo": "Cómo ver qué contratos tienen la preventiva pendiente",
       "pasos": [
-        "Entra a **Menú › Actividades Administrativas › Revisión Preventiva**. Se abre la vista **Pendientes**.",
+        "Entra a **Menú › Actividades Administrativas › Mantenimiento › Revisión Preventiva**. Se abre la vista **Pendientes**.",
         "Para priorizar, elige el **Mes de vencimiento** actual y da clic en **Filtrar contratos**.",
         "Revisa las columnas **Últ. revisión** y **Sig. revisión** para saber cuáles están más atrasados.",
         "Para buscar uno en particular, escribe el **Contrato**, el **Inmueble** o un nombre y vuelve a filtrar.",
