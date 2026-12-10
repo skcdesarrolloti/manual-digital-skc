@@ -136,7 +136,7 @@
     "No compartas tu usuario: todo lo que se registra queda a nombre de quien tiene la sesión abierta."
   ],
   "avisos": [
-    "Al entrar a Inicio pueden abrirse solos uno o varios avisos emergentes si tienes tareas atrasadas, inmuebles por actualizar, avisos en fachada pendientes o llamadas de precaptación vencidas.",
+    "Al entrar a Inicio pueden abrirse solos uno o varios avisos emergentes si tienes tareas atrasadas, inmuebles por actualizar, avisos en fachada pendientes o precaptaciones abiertas.",
     "«Usuario o contraseña incorrectos»: los datos no coinciden; verifica y vuelve a intentar.",
     "«Demasiados intentos fallidos. Intenta nuevamente en N minutos»: espera el tiempo indicado antes de volver a probar.",
     "«No tienes permiso para entrar a esta página»: tu cargo no tiene esa sección; solicita el permiso a un administrador.",

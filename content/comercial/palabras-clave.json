@@ -1,13 +1,14 @@
 {
   "detalle-tarea": ["ventana de la tarea", "popup de la tarea", "gestion operativa", "detalle de la tarea", "cronologia", "responder", "postergar", "reasignar", "trasladar", "nota interna", "asistente de ia", "agenda comercial", "agendar cita"],
-  "inmuebles": ["todos los inmuebles", "mis inmuebles", "inmuebles publicos", "destacados", "despublicar"],
+  "inmuebles": ["todos los inmuebles", "mis inmuebles", "inmuebles publicos", "destacados", "despublicar", "sin video de youtube", "con video de youtube"],
   "ficha-inmueble": ["ficha del inmueble", "ficha interna"],
-  "ingresar-inmueble": ["ingresar inmueble", "editar inmueble", "publicar inmueble", "actualizar inmueble", "llenado inteligente", "escribir con ia"],
+  "ingresar-inmueble": ["ingresar inmueble", "editar inmueble", "publicar inmueble", "actualizar inmueble", "llenado inteligente", "escribir con ia", "corregir foto", "ojo de pez", "enderezar foto", "borrador magico", "borrar con ia", "recorte del video", "agregar fotos al video"],
+  "publicar-video-youtube": ["publicar en youtube", "subir video a youtube", "short de youtube", "canal de youtube", "video del inmueble", "video hecho en otro lado", "miniatura", "listas de youtube"],
   "cotizar-inmuebles": ["cotizar inmuebles", "notas de la cotizacion"],
   "estudio-aseguradora": ["estudio de aseguradora", "respuesta del estudio", "estudio aprobado"],
   "mandato": ["contrato de mandato", "anexo", "esignatures", "enviar a firma"],
   "hoja-cierre": ["hoja de cierre"],
-  "llamadas": ["registrar llamada", "llamadas"],
+  "llamadas": ["registrar llamada", "llamadas", "llamada de la precaptacion", "captacion desde llamadas"],
   "calendario-mine": ["calendario", "citas y eventos", "evento", "recordatorio"],
   "calendario-due": ["vencimientos"],
   "mis-reportes": ["mis reportes", "arriendos por cobrar", "cuenta de cobro"],
@@ -15,5 +16,7 @@
   "configuracion": ["configuracion", "permisos", "notificaciones internas"],
   "destacados-portales": ["destacados en portales", "activar destacado", "cupos por persona", "liberar destacado", "premium", "dashboard portales", "limites de destacados"],
   "codigos-adelantados": ["codigo adelantado", "reservar codigo", "eliminar codigo", "continuar ingreso", "adelantados"],
-  "autorizaciones-cotizacion": ["autorizacion de gerencia", "menos de 3 inmuebles", "minimo 3 inmuebles", "autorizar cotizacion", "rechazar cotizacion"]
+  "autorizaciones-cotizacion": ["autorizacion de gerencia", "menos de 3 inmuebles", "minimo 3 inmuebles", "autorizar cotizacion", "rechazar cotizacion"],
+  "precaptacion-listado": ["pendientes de precaptacion", "redistribuir pendientes", "repartir pendientes", "funcionario retirado", "vincular captaciones", "depurar precaptaciones", "no efectiva", "anterior a 2026", "por responsable"],
+  "precaptacion-mias": ["mis pendientes", "por contactar", "por determinar", "llamadas vencidas", "guia del modulo"]
 }

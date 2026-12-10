@@ -215,7 +215,8 @@ function commitsRegistrados(string $root, string $app): array
     }
     // Se comparan por los primeros 10 caracteres del hash.
     foreach (array_keys($out) as $h) {
-        $out[substr($h, 0, 10)] = true;
+        // Un hash solo de dígitos (p. ej. 3964466) PHP lo vuelve entero al usarlo como clave.
+        $out[substr((string) $h, 0, 10)] = true;
     }
 
     return $out;

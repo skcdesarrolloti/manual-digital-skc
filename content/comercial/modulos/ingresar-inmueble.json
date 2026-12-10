@@ -56,15 +56,15 @@
     },
     {
       "titulo": "Paso 6 · Fotos y video",
-      "texto": "**Foto de portada** (obligatoria; elige una estancia luminosa y evita la fachada) y **Galería del inmueble** (obligatoria). Arrastra las imágenes o da clic para elegirlas. Reglas: JPG o PNG, hasta 1 MB por foto y de 500 × 500 a 1700 × 1200 píxeles; las fotos grandes se ajustan solas. La galería pide mínimo 12 fotos (6 en locales, lotes y bodegas) y admite hasta 30; el contador dice cuántas llevas y cuántas faltan. Cada foto tiene **Editar** y **Quitar**, y en la galería las flechas **←** y **→** (o arrastrar la foto) cambian el orden. Debajo están **Crear video con fotos** y el campo **Video del inmueble**, donde pegas el enlace de YouTube."
+      "texto": "**Foto de portada** (obligatoria; elige una estancia luminosa y evita la fachada) y **Galería del inmueble** (obligatoria). Arrastra las imágenes o da clic para elegirlas. Reglas: JPG o PNG, hasta 1 MB por foto y de 500 × 500 a 1700 × 1200 píxeles; las fotos grandes se ajustan solas. La galería pide mínimo 12 fotos (6 en locales, lotes y bodegas) y admite hasta 30; el contador dice cuántas llevas y cuántas faltan. Cada foto tiene **Editar** y **Quitar**, y en la galería las flechas **←** y **→** (o arrastrar la foto) cambian el orden. Debajo están **Crear video con fotos** y el campo **Video del inmueble**, donde va el enlace de YouTube (se llena solo si publicas el video desde el estudio)."
     },
     {
       "titulo": "Editor de fotos SuCasa Studio",
-      "texto": "Se abre con **Editar** en cualquier foto. Arriba: **Deshacer**, **Rehacer**, **Cancelar** y **Aplicar cambios**. Bajo la imagen: **Ajustar** a la ventana, alejar y acercar, y **Ver original** para comparar. A la izquierda, las herramientas: **Ajustes** (**Mejorar automáticamente** luz, contraste, color y nitidez; **Restablecer original**; tamaño en píxeles con Mantener proporción, Calidad JPG y **Aplicar tamaño**; Brillo, Contraste, Saturación, Desenfoque, **Restablecer filtros** y giros de 90°), **Retocar** (**Pintar zona** con el pincel, Tamaño del pincel, **Limpiar selección**, **Aplicar retoque local** y **Eliminar objeto con IA**), **Recortar** (proporción Libre, Cuadrado 1:1, Horizontal 4:3 o Panorámica 16:9, **Seleccionar recorte**, **Aplicar recorte**, **Voltear horizontal** y **Voltear vertical**), **Texto** (texto, fuente, tamaño, colores, negrita, cursiva y fondo), **Figuras** (Cuadro, Círculo y Marco, con relleno, borde, opacidad y grosor) y **Capas** (seleccionar, girar o eliminar un elemento, **Traer al frente** y **Enviar atrás**)."
+      "texto": "Se abre con **Editar** en cualquier foto. Arriba: **Deshacer**, **Rehacer**, **Cancelar** y **Aplicar cambios**. Bajo la imagen: **Ajustar** a la ventana, alejar y acercar, y **Ver original** para comparar. A la izquierda, las herramientas: **Ajustes** (**Mejorar automáticamente**, que aclara las sombras y ajusta color y nitidez, con su barra de **Intensidad** y **Quitar mejora**; **Restablecer original**; tamaño en píxeles con Mantener proporción, Calidad JPG y **Aplicar tamaño**; Brillo, Contraste, Saturación, Desenfoque, **Restablecer filtros** y giros de 90°), **Retocar** (**Pintar zona** con el pincel, Tamaño del pincel, **Limpiar selección**, el **Borrador mágico con IA** con su botón **Borrar con IA** y el **Retoque rápido** con **Aplicar retoque rápido**), **Recortar** (proporción Libre, Cuadrado 1:1, Horizontal 4:3 o Panorámica 16:9, **Seleccionar recorte**, **Aplicar recorte**, **Voltear horizontal** y **Voltear vertical**), **Corregir** (barras **Ojo de pez** y **Enderezar** con una cuadrícula encima de la foto, y **Quitar corrección**), **Texto** (texto, fuente, tamaño, colores, negrita, cursiva y fondo), **Figuras** (Cuadro, Círculo y Marco, con relleno, borde, opacidad y grosor) y **Capas** (seleccionar, girar o eliminar un elemento, **Traer al frente** y **Enviar atrás**)."
     },
     {
       "titulo": "Estudio de video",
-      "texto": "**Crear video con fotos** arma un video vertical con tres partes. **Portada**: se arma sola con la foto de portada y los datos del inmueble (tipo de inmueble, negocio, ciudad, barrio y código). **Contenido**: solo fotos, solo el video del recorrido, fotos y luego video, o video y luego fotos; van las fotos de la galería en su orden (hasta 20) y puedes quitar o reordenar; eliges el encuadre (Llenar la pantalla o Foto completa con fondo), el tiempo por foto y las transiciones (Variadas, Alegres y dinámicas, Suaves, Clásica o Sorpresa). El video del recorrido puede ser MP4, MOV o WebM de hasta 3 minutos y va completo y sin su sonido. **Cierre**: la imagen de la empresa o una tarjeta con el contacto comercial. En **Estilo y música** escuchas la canción, pides **Otra al azar del estilo**, subes la tuya o eliges Sin música."
+      "texto": "**Crear video con fotos** abre el estudio **Video del inmueble**, que arma un video vertical por pasos. **Portada**: se arma sola con la foto de portada y los datos del inmueble (tipo de inmueble, negocio, ciudad, barrio y código); esos datos vienen bloqueados y solo se escribe lo que le falte al inmueble. **Contenido**: solo fotos, solo el video del inmueble, video y luego fotos, o fotos y luego video. El video del recorrido puede ser MP4, MOV o WebM: con **Desde** y **Hasta** eliges el tramo que va (hasta 3 minutos), lo revisas con **Ver el tramo** y en **Sonido del video** decides si se quita o se conserva (la música baja mientras suena). **Fotos**: van las de la galería en su orden (hasta 20); puedes quitar o reordenar, y con **Agregar fotos** (o pegando con Ctrl + V) sumas fotos de tu equipo que solo van en este video y no se guardan en la galería. Las fotos siempre llenan la pantalla. **Estilo y música**: transiciones (Variadas, Alegres y dinámicas, Suaves, Clásica o Sorpresa), tiempo por foto, **Cierre** (imagen de la empresa o tarjeta con el contacto comercial) y la canción: la escuchas, pides **Otra al azar del estilo**, subes la tuya o eliges Sin música. Si tu cargo puede, al final está el paso **Publicar en YouTube** (tiene su propia guía)."
     },
     {
       "titulo": "Bloque de Editar, Actualizar y Publicar",
@@ -181,45 +181,49 @@
       "titulo": "Cómo mejorar una foto en SuCasa Studio",
       "pasos": [
         "Da clic en **Editar** en la foto.",
-        "En **Ajustes** prueba **Mejorar automáticamente** y compara con **Ver original**.",
+        "En **Ajustes** da clic en **Mejorar automáticamente** y compara con **Ver original**.",
+        "Si la mejora quedó muy fuerte o muy suave, mueve **Intensidad**; volver a pulsar el botón no la repite. **Quitar mejora** la deshace.",
         "Si hace falta, mueve Brillo, Contraste o Saturación, o gira la foto.",
+        "Si las paredes o el techo salen curvos o la foto está torcida, entra a **Corregir** y mueve **Ojo de pez** y **Enderezar** hasta que las líneas queden rectas con la cuadrícula. **Quitar corrección** la deshace.",
         "En **Recortar** elige la proporción, da clic en **Seleccionar recorte**, ajusta el rectángulo y da clic en **Aplicar recorte**.",
         "Si te equivocas usa **Deshacer**; **Restablecer original** vuelve a la foto como estaba.",
         "Da clic en **Aplicar cambios**. Verás «Edición aplicada. Los cambios se guardarán con el inmueble.»"
       ],
-      "nota": "La foto final debe quedar entre 500 × 500 y 1700 × 1200 píxeles."
+      "nota": "La foto final debe quedar entre 500 × 500 y 1700 × 1200 píxeles. Al enderezar o corregir el ojo de pez, los bordes se recortan un poco para que no queden esquinas vacías. Todo se procesa en tu equipo."
     },
     {
       "titulo": "Cómo quitar un objeto de una foto",
       "pasos": [
         "Abre la foto con **Editar** y entra a **Retocar**.",
-        "Da clic en **Pintar zona** y pinta encima de lo que quieres quitar; ajusta el **Tamaño del pincel** si lo necesitas.",
-        "Para manchas, cables o fondos sencillos, da clic en **Aplicar retoque local**.",
-        "Para objetos más grandes, da clic en **Eliminar objeto con IA** (si está disponible).",
-        "Revisa el resultado; si no te convence, **Deshacer**.",
+        "Da clic en **Pintar zona** y pinta encima de lo que quieres quitar, con un poco de margen e incluyendo su sombra; ajusta el **Tamaño del pincel** si lo necesitas.",
+        "Para objetos como cables, bolsas, escobas o ropa, da clic en **Borrar con IA** (Borrador mágico con IA) y espera: quita lo pintado y reconstruye el piso o la pared.",
+        "Para manchas pequeñas en fondos lisos, da clic en **Aplicar retoque rápido**.",
+        "Revisa el resultado; si no te convence, **Deshacer**. **Limpiar selección** borra lo que pintaste.",
         "Da clic en **Aplicar cambios**."
       ],
-      "nota": "El retoque local se hace en tu equipo. **Eliminar objeto con IA** envía la foto y la zona marcada a un servicio externo de IA solo cuando das clic en el botón; si aparece «IA no activada», usa el retoque local."
+      "nota": "El borrador mágico funciona en tu navegador: la foto no sale de tu equipo. La primera vez descarga la IA (unos 200 MB) y la deja guardada en ese navegador; después solo tarda unos segundos en prepararse cada vez que abres el panel. No lo uses para ocultar humedades, grietas ni daños del inmueble."
     },
     {
       "titulo": "Cómo crear un video con las fotos",
       "pasos": [
         "Sube primero la portada y las fotos de la galería.",
         "Da clic en **Crear video con fotos**.",
-        "En **Portada** revisa tipo de inmueble, negocio, ciudad, barrio y código.",
-        "En **Contenido** elige si va solo fotos, solo el video del recorrido o los dos; quita las fotos que no quieras y ordénalas.",
-        "En **Cierre** elige la imagen de la empresa o la tarjeta con el contacto comercial.",
-        "En **Estilo y música** deja la canción propuesta, pide otra, sube la tuya o elige Sin música.",
+        "En **Portada** revisa tipo de inmueble, negocio, ciudad, barrio y código. Vienen del inmueble y no se cambian aquí: solo escribe lo que falte.",
+        "En **Contenido** elige si va solo fotos, solo el video del inmueble o los dos; si lleva video, súbelo en **Video del recorrido**.",
+        "Con el video subido, mueve **Desde** y **Hasta** para elegir el tramo, revísalo con **Ver el tramo** y en **Sonido del video** elige si se quita o se conserva.",
+        "En **Fotos** quita las que no quieras y ordénalas con las flechas. Con **Agregar fotos** (o pegando con Ctrl + V) sumas fotos de tu equipo solo para este video.",
+        "En **Estilo y música** elige las transiciones, el tiempo por foto, el **Cierre** (imagen de la empresa o tarjeta con el contacto comercial) y la canción: deja la propuesta, pide otra, sube la tuya o elige Sin música.",
+        "Si te sale el paso **Publicar en YouTube**, revísalo (lo explica la guía Publicar el video del inmueble en YouTube).",
         "Revisa la **Vista previa** y da clic en **Crear video**.",
         "Espera sin cambiar de pestaña: tarda lo mismo que dura el video. Al terminar da clic en **Descargar video**."
       ],
-      "nota": "El video se graba en tu navegador: usa Chrome o Edge actualizados. Si cambias de pestaña, la grabación se pausa hasta que vuelvas. El archivo descargado sirve para WhatsApp, Instagram, TikTok o YouTube; para que quede en el inmueble, súbelo a YouTube y pega el enlace en **Video del inmueble**."
+      "nota": "El video se graba en tu navegador: usa Chrome o Edge actualizados. Si cambias de pestaña, la grabación se pausa hasta que vuelvas. El tramo del video del recorrido puede durar hasta 3 minutos; si conservas su sonido, la música baja mientras suena. Las fotos que agregas desde tu equipo no se guardan en la galería del inmueble. El archivo descargado sirve para WhatsApp, Instagram, TikTok o YouTube."
     },
     {
       "titulo": "Cómo agregar el video de YouTube",
       "pasos": [
-        "Sube el video al canal de YouTube.",
-        "Copia el enlace del video (debe empezar por https://).",
+        "Si te sale el paso **Publicar en YouTube** en el estudio de video, publícalo desde ahí: el enlace queda guardado solo en **Video del inmueble** y no tienes que hacer nada más.",
+        "Si no, sube el video al canal de YouTube (o pídeselo a quien lo administra) y copia el enlace del video (debe empezar por https://).",
         "Pégalo en **Video del inmueble**, en el paso Fotos y video.",
         "Guarda el inmueble."
       ],
@@ -296,7 +300,7 @@
     },
     {
       "pregunta": "Al publicar me dice «Agrega el enlace del video de YouTube del inmueble para publicarlo.», ¿qué falta?",
-      "respuesta": "Para publicar, el video es obligatorio. Sube el video a YouTube, pega el enlace (que empiece por https://) en **Video del inmueble**, en el paso Fotos y video, y da clic de nuevo en **Publicar inmueble**. Al ingresar o editar el video sigue siendo opcional."
+      "respuesta": "Para publicar, el video es obligatorio. Publícalo desde el estudio de video con **Publicar en YouTube** (el enlace queda solo) o súbelo a YouTube y pega el enlace (que empiece por https://) en **Video del inmueble**, en el paso Fotos y video, y da clic de nuevo en **Publicar inmueble**. Al ingresar o editar el video sigue siendo opcional."
     },
     {
       "pregunta": "El guardado falló a la mitad, ¿si lo intento de nuevo se crea otro inmueble?",
@@ -343,6 +347,7 @@
     "anadir-aviso",
     "actualizaciones",
     "videos-inmuebles",
+    "publicar-video-youtube",
     "club-pph",
     "configuracion"
   ]

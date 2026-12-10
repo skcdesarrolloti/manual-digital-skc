@@ -211,7 +211,7 @@
         "Registra tomas, interruptores, lámparas y apliques en el espacio donde están: se copian solos a la pestaña de elementos eléctricos, con el lugar donde se encuentran. En esa pestaña agrega a mano solo lo que no pertenece a ningún espacio, como el contador o la caja de fusibles; lo demás se corrige en el espacio donde se registró."
     ],
     "avisos": [
-        "Guardar, editar y eliminar un inventario deja una anotación en el historial del caso; crear y eliminar también dejan anotación en el historial del inmueble. El inventario no envía correos ni mensajes de WhatsApp al guardarse.",
+        "Guardar, editar y eliminar un inventario deja una anotación en el historial del caso; crear y eliminar también dejan anotación en el historial del inmueble. Además se avisa a los funcionarios configurados en las notificaciones internas de **Entregas de inmuebles** («Inventario registrado», con el cobro generado, «Inventario editado» e «Inventario eliminado»). Al propietario y al arrendatario no se les envía nada.",
         "Al guardar un inventario tipo Nuevo se crea su reporte administrativo (si aplica). Al editarlo, el reporte se recalcula, salvo que ya haya sido exportado o pagado.",
         "Si otra persona modificó el inventario mientras lo editabas verás: \"Otro funcionario modificó este inventario mientras lo editabas. Vuelve a abrirlo; tu borrador sigue guardado.\"",
         "Otros mensajes comunes: \"No tienes permiso para gestionar inventarios.\", \"No tienes permiso para eliminar inventarios.\", \"Se alcanzó el límite de dictados. Espera unos minutos o registra las filas a mano.\" y \"No se pudo calcular la tarifa del servicio\" (avisa al administrador para que revise la configuración del sistema).",

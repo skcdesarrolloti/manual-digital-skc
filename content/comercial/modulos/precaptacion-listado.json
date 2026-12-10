@@ -3,12 +3,16 @@
   "icono": "list_alt",
   "ruta": "Actividades comerciales › Registros › Precaptaciones",
   "url": "?tab=precaptacion&subtab=listado",
-  "resumen": "Es el control completo de las precaptaciones de todo el equipo. Sirve para hacer seguimiento a las llamadas de cada funcionario, depurar registros duplicados o sin información, reasignar responsables, cerrar o reabrir registros y crear la tarea cuando la oportunidad lo merece.",
-  "quien": "Solo aparece en el menú para los cargos que tienen la subpestaña Precaptaciones y el alcance «Precaptaciones de todo el equipo». Quien solo ve lo suyo usa Mi portafolio › Mis precaptaciones. Las acciones de administrar el proceso, marcar duplicadas y normalizar datos son de administradores.",
+  "resumen": "Es el control completo de las precaptaciones de todo el equipo. Sirve para ver los pendientes de cada responsable, hacer seguimiento a las llamadas, redistribuir la carga entre funcionarios, depurar registros duplicados, sin información o de años anteriores, cerrar o reabrir registros y crear la tarea cuando la oportunidad lo merece.",
+  "quien": "Solo aparece en el menú para los cargos que tienen la subpestaña Precaptaciones y el alcance «Precaptaciones de todo el equipo». Quien solo ve lo suyo usa Mi portafolio › Mis precaptaciones. Las acciones de administrar el proceso, marcar duplicadas, normalizar datos y las herramientas de la ventana Pendientes (redistribuir, repartir, vincular captaciones y depurar años anteriores) son de administradores.",
   "pantalla": [
     {
       "titulo": "Encabezado",
-      "texto": "Título Precaptaciones con el total, la frase «Las oportunidades de captación de todo el equipo…» y el botón **↓ Exportar CSV**. Los administradores ven además **Normalizar promocionado por** y **Normalizar competencia**, con el número de registros por corregir."
+      "texto": "Título Precaptaciones con el total, la frase «Las oportunidades de captación de todo el equipo…» y los botones **Guía** (el paso a paso del módulo, de registrar la oportunidad a crear la tarea), **Pendientes** (con el número de precaptaciones abiertas) y **↓ Exportar CSV**. Los administradores ven además **Normalizar promocionado por** y **Normalizar competencia**, con el número de registros por corregir."
+    },
+    {
+      "titulo": "Ventana Pendientes",
+      "texto": "Se abre con el botón **Pendientes**. Arriba dice cuántas precaptaciones hay abiertas y cuántas están por contactar, por determinar y con tarea por crear. Seis tarjetas: **Por llamar**, **No contestó**, **Por determinar**, **En seguimiento**, **Tarea por crear** y **Llamadas vencidas** (en rojo si hay alguna); cada una abre el listado filtrado. La tabla **Por responsable** muestra de cada persona sus pendientes Por contactar, Por determinar, Tarea por crear, Vencidas, Antes de 2026 y el Total; un clic en el nombre filtra el listado y el botón de flechas del final lleva a redistribuir sus pendientes. Debajo, solo para administradores: **Captaciones hechas desde Llamadas** (botón **Vincular**), **Pendientes de funcionarios retirados** (botón **Repartir**), **Redistribuir pendientes** y **Depurar años anteriores**. Botones **Cerrar** y **Ver todos los pendientes**."
     },
     {
       "titulo": "Tarjetas de resumen",
@@ -45,6 +49,45 @@
       ]
     },
     {
+      "titulo": "Ver los pendientes del equipo",
+      "pasos": [
+        "Pulsa **Pendientes** en el encabezado. El número del botón es el total de precaptaciones abiertas.",
+        "Revisa las tarjetas: **Por llamar** y **No contestó** son las que faltan por contactar; **Por determinar** y **En seguimiento**, las que contestaron y falta decidir; **Tarea por crear**, las aprobadas sin tarea; **Llamadas vencidas** sale en rojo si alguna llamada programada ya pasó.",
+        "En **Por responsable** mira cuántas tiene cada persona por contactar, por determinar, con tarea por crear, vencidas y de antes de 2026.",
+        "Da clic en una tarjeta o en el nombre de una persona para ver esas precaptaciones en el listado, o pulsa **Ver todos los pendientes**."
+      ],
+      "nota": "Si hay precaptaciones en No contestó o En seguimiento sin la próxima llamada programada, la ventana lo advierte. Al entrar a Inicio se abre sola esta misma ventana mientras haya precaptaciones abiertas."
+    },
+    {
+      "titulo": "Redistribuir pendientes",
+      "pasos": [
+        "Abre **Pendientes**.",
+        "En **Por responsable** pulsa el botón de flechas al final de la fila de la persona, o baja directo a **Redistribuir pendientes**.",
+        "En **De** elige de quién son las precaptaciones y en **Cuáles** elige «Todas las abiertas», «Solo por contactar» o «Solo por determinar».",
+        "En **Para** elige «Repartir entre consultores/as (arriendo / venta)» o «Todas a» una persona en particular.",
+        "Pulsa **Redistribuir** y confirma con **Sí, redistribuir**. Al terminar verás cuántas quedaron con su nuevo responsable."
+      ],
+      "nota": "Al repartir entre consultores/as, las de arriendo van a los de arriendo y las de venta a los de venta (si la precaptación dice «Arriendo o venta», según el negocio de quien las tenía), siempre a quien tenga menos pendientes y nunca a quien las tenía. Las que ya tienen tarea no se mueven y cada cambio queda en el historial. Si un funcionario retirado tiene precaptaciones abiertas, aparece además el recuadro **Pendientes de funcionarios retirados** con el botón **Repartir N**, que las reparte todas de una vez con la misma regla."
+    },
+    {
+      "titulo": "Vincular captaciones ya creadas desde Llamadas",
+      "pasos": [
+        "Abre **Pendientes**.",
+        "Si aparece el recuadro **Captaciones hechas desde Llamadas**, pulsa **Vincular N**: son precaptaciones que ya tienen una tarea de captación creada en Llamadas con su mismo celular o correo, después de registrarlas.",
+        "Confirma con **Sí, vincular N**. Quedan «Convertida a tarea», con esa tarea vinculada y una nota en su historial, y cuentan en la conversión."
+      ],
+      "nota": "Las nuevas se vinculan solas: cuando alguien crea en Llamadas una tarea de captación con el celular o el correo de una precaptación, esa precaptación queda convertida en el momento. Este botón es para las que se crearon antes."
+    },
+    {
+      "titulo": "Depurar lo anterior a 2026",
+      "pasos": [
+        "Abre **Pendientes** y baja a **Depurar años anteriores**: dice cuántas precaptaciones siguen abiertas desde antes del 1 de enero de 2026 y en qué estado están.",
+        "Pulsa **Marcar N no efectivas**.",
+        "Confirma con **Sí, marcar N**. Se cierran con el motivo «No efectiva: registro anterior a 2026»."
+      ],
+      "nota": "Las que ya tienen tarea no se tocan. Cada una conserva su historial y se puede reabrir después desde **Detalles** › **Administrar proceso**. Cuando no queda nada de antes de 2026, el recuadro lo indica y el botón desaparece."
+    },
+    {
       "titulo": "Registrar un resultado o crear la tarea",
       "pasos": [
         "Funciona igual que en Mis precaptaciones: pulsa **Editar**, elige el tipo de gestión, el resultado del contacto y si merece tarea, y guarda con **Guardar respuesta**.",
@@ -61,7 +104,7 @@
         "Escribe el **Motivo de asignación** (obligatorio).",
         "Pulsa **Asignar responsable**. Verás «Proceso actualizado» y el cambio queda en el historial de gestiones."
       ],
-      "nota": "Solo se puede asignar a un funcionario activo cuyo cargo tenga acceso a Precaptación y permiso para editar resultados. La sección no aparece si la precaptación ya tiene tarea."
+      "nota": "Solo se puede asignar a un funcionario activo cuyo cargo tenga acceso a Precaptación y permiso para editar resultados. La sección no aparece si la precaptación ya tiene tarea. Para pasar muchas de una vez usa **Redistribuir pendientes**."
     },
     {
       "titulo": "Cerrar un registro manualmente",
@@ -140,21 +183,52 @@
     {
       "pregunta": "Me sale «Gestiona el registro desde su tarea vinculada». ¿Qué significa?",
       "respuesta": "La precaptación ya se convirtió en tarea, así que no se puede reasignar, cerrar ni reabrir aquí. Abre la tarea (columna **Tarea**) y continúa la gestión desde ella."
+    },
+    {
+      "pregunta": "¿Qué diferencia hay entre «por contactar» y «por determinar»?",
+      "respuesta": "Por contactar son las que están en **Por llamar** o **No contestó**: todavía falta hablar con la persona. Por determinar son las que contestaron (**Contactado** o **En seguimiento**) y falta decidir si merecen tarea. Las de **Tarea por crear** ya están aprobadas y solo falta crear la tarea."
+    },
+    {
+      "pregunta": "¿Qué pasa con las precaptaciones de un funcionario que se retiró?",
+      "respuesta": "En **Pendientes** aparece el recuadro **Pendientes de funcionarios retirados** con el botón **Repartir N**: las de arriendo pasan a los consultores/as de arriendo y las de venta a los de venta, siempre a quien tenga menos pendientes. Si prefieres pasarlas todas a una sola persona, usa **Redistribuir pendientes** y elige en **Para** a esa persona."
+    },
+    {
+      "pregunta": "Al redistribuir me dice que algunas no se pudieron pasar. ¿Por qué?",
+      "respuesta": "Pasa cuando no hay un consultor/a activo del negocio de esa precaptación (arriendo o venta) o cuando ya tiene tarea. Elige en **Para** una persona concreta o asígnalas una por una desde **Detalles** › **Administrar proceso**."
+    },
+    {
+      "pregunta": "¿Por qué una precaptación quedó «Convertida a tarea» si nadie la convirtió desde aquí?",
+      "respuesta": "Porque alguien creó una tarea de captación desde **Llamadas** con el mismo celular o correo después de registrarla. El sistema la vincula con esa tarea y deja una nota en su historial, para que cuente en la conversión."
+    },
+    {
+      "pregunta": "Depuré lo anterior a 2026 y necesito retomar una. ¿Se puede?",
+      "respuesta": "Sí. Quedó **Cerrada** con el motivo «No efectiva: registro anterior a 2026» y conserva su historial. Ábrela en **Detalles**, ve a **Administrar proceso**, escribe el motivo y pulsa **Reabrir e iniciar nuevo ciclo**."
     }
   ],
   "consejos": [
+    "Empieza el día con **Pendientes**: la tabla Por responsable muestra quién tiene llamadas vencidas o demasiada carga.",
     "La pestaña «Pendiente de crear tarea» muestra oportunidades ya aprobadas que nadie ha convertido: revísala a diario.",
+    "Antes de redistribuir, da clic en el nombre de la persona en Pendientes para revisar en el listado qué se va a mover.",
     "Antes de marcar Duplicada, busca por celular con **Más filtros** para confirmar que el otro registro existe.",
-    "El desglose por responsable de los pendientes también está en el aviso de precaptaciones de Inicio.",
     "Escribe motivos claros al asignar, cerrar o reabrir: quedan en el historial para siempre."
   ],
   "avisos": [
     "Una precaptación se cierra sola al tercer intento seguido sin respuesta, con el motivo «Sin contacto: 3 intentos agotados».",
     "Una precaptación con tarea ya no se administra aquí: aparece «Gestiona el registro desde su tarea vinculada».",
     "«Solo puedes reabrir un registro cerrado» e «Indica el motivo de la acción» son los mensajes al administrar el proceso sin cumplir esas condiciones.",
+    "Redistribuir, repartir, vincular y depurar trabajan por tandas: no cierres la ventana mientras aparece el aviso de progreso. Si no eres administrador verás «Esta acción requiere acceso administrativo».",
     "«No tienes permiso para exportar el panel administrativo» aparece si tu cargo no ve el equipo.",
     "Cada precaptación nueva avisa por correo a las personas marcadas en Configuración › Notificaciones internas.",
-    "En Inicio, quien ve todo el equipo encuentra el total global: Por llamar, Sin respuesta, Llamadas vencidas y Tareas por crear."
+    "En Inicio, quien ve todo el equipo encuentra el total global (Por llamar, Sin respuesta, Llamadas vencidas y Tareas por crear) y, al entrar, la misma ventana de Pendientes; ahí las herramientas de administrador tienen el botón **Hacerlo en Precaptaciones**, que trae a esta pantalla."
   ],
-  "relacionados": ["precaptacion-mias", "precaptacion-registrar", "detalle-tarea", "abiertos", "inicio", "configuracion"]
+  "relacionados": [
+    "precaptacion-mias",
+    "precaptacion-registrar",
+    "detalle-tarea",
+    "abiertos",
+    "inicio",
+    "configuracion",
+    "llamadas",
+    "avisos-emergentes"
+  ]
 }

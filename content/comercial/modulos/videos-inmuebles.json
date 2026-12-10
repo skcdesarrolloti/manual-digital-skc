@@ -87,5 +87,11 @@
     "Subir una imagen no la deja en uso: siempre hay que pulsar **Guardar**.",
     "Si no tienes el permiso, los campos aparecen bloqueados y no hay botón Guardar."
   ],
-  "relacionados": ["ficha-inmueble", "ingresar-inmueble", "banner-revista", "banco-piezas"]
+  "relacionados": [
+    "ficha-inmueble",
+    "ingresar-inmueble",
+    "publicar-video-youtube",
+    "banner-revista",
+    "banco-piezas"
+  ]
 }

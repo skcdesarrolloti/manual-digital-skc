@@ -3,12 +3,20 @@
   "icono": "add_home_work",
   "ruta": "Actividades comerciales › Mi portafolio › Mis precaptaciones",
   "url": "?tab=precaptacion&subtab=mias",
-  "resumen": "Es tu bandeja de trabajo de precaptaciones: solo las que están a tu cargo. Desde aquí llamas a cada contacto, registras el resultado de la llamada, programas la siguiente y creas la tarea comercial cuando la oportunidad lo merece.",
+  "resumen": "Es tu bandeja de trabajo de precaptaciones: solo las que están a tu cargo. Desde aquí revisas tus pendientes, llamas a cada contacto, registras el resultado de la llamada, programas la siguiente y creas la tarea comercial cuando la oportunidad lo merece.",
   "quien": "Quien tiene habilitada la vista Precaptación. Para registrar resultados necesitas el permiso «Editar resultados de precaptación» y para convertirlas en tarea, «Crear tarea desde precaptación». Sin esos permisos solo puedes consultar.",
   "pantalla": [
     {
       "titulo": "Encabezado",
-      "texto": "Título Mis precaptaciones, una etiqueta con el total y el botón **↓ Exportar CSV**, que descarga el listado con los filtros que tengas puestos."
+      "texto": "Título Mis precaptaciones, una etiqueta con el total y los botones **Guía** (el paso a paso del módulo), **Pendientes** (con el número de precaptaciones abiertas a tu cargo) y **↓ Exportar CSV**, que descarga el listado con los filtros que tengas puestos."
+    },
+    {
+      "titulo": "Ventana Pendientes",
+      "texto": "Se abre con el botón **Pendientes** y, si tienes precaptaciones abiertas, también sola al entrar a Inicio. Dice cuántas tienes por contactar, por determinar y con tarea por crear; trae seis tarjetas (**Por llamar**, **No contestó**, **Por determinar**, **En seguimiento**, **Tarea por crear** y **Llamadas vencidas**, en rojo si hay alguna) y un **Resumen** con tus vencidas y las que siguen abiertas desde antes de 2026. Cada tarjeta filtra la tabla. Botones **Cerrar** y **Ver todos los pendientes**."
+    },
+    {
+      "titulo": "Guía del módulo",
+      "texto": "El botón **Guía** abre «Cómo trabajar una precaptación»: seis pasos (registrar la oportunidad, llamar y registrar cada llamada, qué hacer si no contesta, si contesta decidir si merece tarea, crear la tarea y revisar tus pendientes) y las buenas prácticas. Se cierra con **Entendido**."
     },
     {
       "titulo": "Tarjetas de resumen",
@@ -32,6 +40,15 @@
     }
   ],
   "tareas": [
+    {
+      "titulo": "Ver tus pendientes de precaptación",
+      "pasos": [
+        "Pulsa **Pendientes** en el encabezado. El número del botón es lo que tienes abierto.",
+        "Revisa las tarjetas: **Por llamar** y **No contestó** son las que faltan por contactar; **Por determinar** y **En seguimiento**, las que contestaron y falta decidir; **Tarea por crear**, las aprobadas sin tarea; **Llamadas vencidas** sale en rojo si alguna llamada programada ya pasó.",
+        "Da clic en una tarjeta para ver solo esas en la tabla, o pulsa **Ver todos los pendientes**."
+      ],
+      "nota": "Si alguna en No contestó o En seguimiento no tiene la próxima llamada programada, la ventana te lo advierte. Al entrar a Inicio se abre sola esta misma ventana mientras tengas precaptaciones abiertas."
+    },
     {
       "titulo": "Registrar el resultado de una llamada",
       "pasos": [
@@ -82,7 +99,7 @@
         "Ajusta el **Asunto** y el **Resumen**: vienen sugeridos con el tipo de inmueble, la dirección, el barrio y el origen.",
         "Pulsa **Crear tarea comercial**. Verás «Tarea creada» y la tarea se abre en otra pestaña."
       ],
-      "nota": "La precaptación pasa a «Convertida a tarea» y su gestión continúa desde la tarea. Solo quien tiene el permiso de crear tareas ve la opción Si."
+      "nota": "La precaptación pasa a «Convertida a tarea» y su gestión continúa desde la tarea. La solicitud también queda registrada como llamada en **Llamadas**, con el medio de la precaptación y la tarea vinculada. Solo quien tiene el permiso de crear tareas ve la opción Si."
     },
     {
       "titulo": "Corregir datos sin gastar un intento",
@@ -119,6 +136,14 @@
         "Aplica los filtros que necesites.",
         "Pulsa **↓ Exportar CSV**. Se descarga un archivo con las precaptaciones filtradas, que puedes abrir en Excel."
       ]
+    },
+    {
+      "titulo": "Consultar la guía del módulo",
+      "pasos": [
+        "Pulsa **Guía** en el encabezado.",
+        "Lee los pasos: registrar la oportunidad, llamar y registrar cada llamada, qué hacer si no contesta o si contesta, crear la tarea y revisar tus pendientes. Al final están las buenas prácticas.",
+        "Ciérrala con **Entendido**."
+      ]
     }
   ],
   "preguntas": [
@@ -145,16 +170,25 @@
     {
       "pregunta": "Me salió «Otra gestión se guardó mientras editabas». ¿Qué hago?",
       "respuesta": "Alguien más registró una gestión en la misma precaptación mientras tenías abierto el formulario. Recarga el listado, revisa lo que quedó guardado en **Detalles** y registra de nuevo tu gestión si todavía aplica."
+    },
+    {
+      "pregunta": "Una precaptación mía pasó a «Convertida a tarea» sin que yo creara la tarea. ¿Por qué?",
+      "respuesta": "Alguien creó una tarea de captación desde **Llamadas** con el mismo celular o correo de esa precaptación. El sistema las vincula solo y deja una nota en el historial: la gestión sigue desde esa tarea."
+    },
+    {
+      "pregunta": "Ya no veo una precaptación que tenía a mi cargo. ¿Qué pasó?",
+      "respuesta": "Un administrador pudo redistribuirla a otra persona (por ejemplo para equilibrar la carga) o cerrarla. Si era de antes de 2026 y seguía abierta, pudo quedar cerrada como «No efectiva: registro anterior a 2026». Cada cambio queda en el historial de la precaptación; pregúntale a tu coordinador."
     }
   ],
   "consejos": [
+    "Revisa **Pendientes** al empezar el día y atiende primero las Llamadas vencidas.",
     "Trabaja en orden: Por llamar, No contestó (con llamada vencida) y En seguimiento.",
     "Programa siempre la próxima llamada con una hora realista: el sistema te la recordará en Inicio y en el calendario.",
     "Escribe en Resultado todo lo que te dijeron; es lo que verá quien reciba la tarea.",
     "Una precaptación cerrada solo la puede reabrir un administrador, con un motivo."
   ],
   "avisos": [
-    "En Inicio, el bloque de precaptaciones muestra tus Por llamar, Sin respuesta, Llamadas vencidas y Tareas por crear; si tienes llamadas vencidas, al entrar se abre el aviso de pendientes.",
+    "En Inicio, el bloque de precaptaciones muestra tus Por llamar, Sin respuesta, Llamadas vencidas y Tareas por crear; si tienes precaptaciones abiertas, al entrar se abre la ventana **Pendientes de precaptación**.",
     "Las llamadas con próxima fecha programada aparecen en el calendario comercial.",
     "Al crear la tarea, el responsable recibe el correo de nueva tarea asignada y el contacto recibe la confirmación por correo y WhatsApp (si tiene esos datos y no bloqueó el canal), igual que una tarea creada desde Llamadas.",
     "«Otra gestión se guardó mientras editabas. Recarga el listado antes de continuar»: alguien más actualizó el mismo registro; recarga y vuelve a intentarlo.",
@@ -163,5 +197,14 @@
     "«El registro está cerrado. Un administrador debe reabrirlo antes de registrar llamadas».",
     "«Esta precaptación ya tiene una tarea y no se puede editar»."
   ],
-  "relacionados": ["precaptacion-registrar", "precaptacion-listado", "detalle-tarea", "mis-tickets", "inicio", "calendario-mine", "club-pph"]
+  "relacionados": [
+    "precaptacion-registrar",
+    "precaptacion-listado",
+    "detalle-tarea",
+    "mis-tickets",
+    "inicio",
+    "calendario-mine",
+    "club-pph",
+    "llamadas"
+  ]
 }

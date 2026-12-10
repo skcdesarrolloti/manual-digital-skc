@@ -129,14 +129,21 @@
     "Toma la foto de modo que se lea el aviso y el teléfono: es tu evidencia y te sirve al llamar.",
     "Escribe el celular sin indicativo ni espacios; el país se elige aparte.",
     "Usa el punto de referencia para que cualquier compañero pueda ubicar el inmueble.",
-    "Las listas largas tienen buscador: escribe parte del nombre para afinar."
+    "Las listas largas tienen buscador: escribe parte del nombre para afinar.",
+    "Escribe bien el celular y el correo: si después se crea la tarea de captación desde Llamadas con esos mismos datos, la precaptación se vincula sola y cuenta como convertida."
   ],
   "avisos": [
     "Al guardar, el sistema envía un correo de aviso a las personas marcadas en Configuración › Notificaciones internas para precaptaciones nuevas.",
     "No se permiten duplicados: si ya hay una precaptación con el mismo teléfono y dirección, verás «Ya existe una precaptación con ese teléfono y dirección. Gestiona el registro existente o solicita su reapertura».",
     "Si falta un dato obligatorio aparece «Revisa el campo: [nombre del campo]».",
     "Otros mensajes: «El celular debe tener entre 7 y 15 dígitos sin indicativo», «Selecciona al menos una inmobiliaria en competencia», «Selecciona un barrio existente o créalo desde el formulario», «Selecciona un aliado PPH válido».",
-    "La precaptación nueva queda en estado «Por llamar» y aparece en tus pendientes de Inicio."
+    "La precaptación nueva queda en estado «Por llamar», a tu cargo, y suma en la ventana **Pendientes** de Precaptaciones y en el aviso de pendientes de Inicio."
   ],
-  "relacionados": ["precaptacion-mias", "precaptacion-listado", "club-pph-aliados", "anadir-aviso", "inicio"]
+  "relacionados": [
+    "precaptacion-mias",
+    "precaptacion-listado",
+    "club-pph-aliados",
+    "anadir-aviso",
+    "inicio"
+  ]
 }

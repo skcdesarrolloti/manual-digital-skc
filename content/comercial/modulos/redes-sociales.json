@@ -12,7 +12,7 @@
     },
     {
       "titulo": "Botones de sincronización y conexión",
-      "texto": "Solo con el permiso de sincronizar. **Sincronizar este rango** trae de la red los datos de las fechas elegidas (puede tardar unos minutos). En YouTube y TikTok aparecen además **Conectar cuenta** (o **Reconectar** si ya está conectada) y **Desconectar**."
+      "texto": "Solo con el permiso de sincronizar. **Sincronizar este rango** trae de la red los datos de las fechas elegidas (puede tardar unos minutos). En YouTube y TikTok aparecen además **Conectar cuenta** (o **Reconectar** si ya está conectada) y **Desconectar**. Debajo de las pestañas, en YouTube y TikTok, sale la **Dirección de retorno que el panel envía**: la dirección a la que la red devuelve al panel después de autorizar. Debe estar registrada idéntica en la configuración de la aplicación de Google o de TikTok."
     },
     {
       "titulo": "Rango de fechas",
@@ -77,9 +77,9 @@
         "Abre la pestaña **YouTube** o **TikTok**.",
         "Pulsa **Conectar cuenta** (o **Reconectar**).",
         "Se abre la página de la red para autorizar el acceso: inicia sesión con la cuenta de la empresa y acepta.",
-        "Al volver, la pantalla muestra un aviso con el resultado."
+        "Al terminar, la red te devuelve a esta misma pantalla del panel con un aviso del resultado."
       ],
-      "nota": "Hazlo solo si eres responsable de las cuentas de la empresa."
+      "nota": "Hazlo solo si eres responsable de las cuentas de la empresa. Para publicar videos del inmueble en YouTube desde el estudio, al conectar acepta todos los permisos, incluido «Administrar tus videos de YouTube»; si conectaste antes sin ese permiso, **Desconectar** y vuelve a conectar."
     },
     {
       "titulo": "Cómo desconectar una cuenta",
@@ -120,6 +120,10 @@
     {
       "pregunta": "¿Cómo conecto Instagram, Facebook o la publicidad en Meta?",
       "respuesta": "Desde esta pantalla solo se conectan **YouTube** y **TikTok**. Las cuentas de Meta no tienen botón de conexión aquí; si sus datos no llegan, avisa a sistemas."
+    },
+    {
+      "pregunta": "Al conectar, Google o TikTok dicen «redirect_uri_mismatch». ¿Qué hago?",
+      "respuesta": "La red no reconoce la dirección a la que debe devolverte al panel. En la pestaña de esa red copia tal cual la **Dirección de retorno que el panel envía** (sale debajo de las pestañas) y pásala a quien administra la aplicación en Google Cloud o en la consola de desarrolladores de TikTok para que la registre idéntica. Después vuelve a pulsar **Conectar cuenta**."
     }
   ],
   "consejos": [
@@ -134,5 +138,10 @@
     "Facebook no entrega la audiencia de la página ni el alcance único por publicación.",
     "TikTok entrega acumulados actuales por video, no cifras históricas día a día."
   ],
-  "relacionados": ["banco-piezas", "analitica-web", "generador-utm"]
+  "relacionados": [
+    "banco-piezas",
+    "publicar-video-youtube",
+    "analitica-web",
+    "generador-utm"
+  ]
 }

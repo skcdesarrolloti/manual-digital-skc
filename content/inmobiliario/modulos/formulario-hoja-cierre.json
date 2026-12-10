@@ -110,10 +110,10 @@
       "titulo": "Cómo recuperar un borrador",
       "pasos": [
         "Mientras llenas la hoja o la revisión de servicios, lo que escribes se guarda solo en tu navegador, incluidas las filas de mascotas, vehículos y personas.",
-        "Si cierras la página o se vence la sesión, vuelve a abrir la misma hoja en el mismo computador y navegador.",
+        "Si cierras la página o se vence la sesión, vuelve a abrir la misma hoja, en el mismo equipo o en otro con tu usuario.",
         "Aparece el aviso **Hay un borrador sin guardar** con su fecha. Da clic en **Recuperar** para seguir donde ibas, o en **Descartar** para empezar de cero."
       ],
-      "nota": "El borrador vive solo en ese navegador (no pasa a otro equipo) y se borra al guardar con éxito o a los 7 días. Mientras no elijas Recuperar o Descartar, lo nuevo que escribas no se guarda como borrador."
+      "nota": "El borrador también se guarda con tu usuario en el servidor (sin fotos ni archivos), así que puedes seguirlo desde otro equipo; si viene de otro equipo, el aviso lo dice y los archivos se adjuntan de nuevo. Se borra al guardar con éxito. Mientras no elijas Recuperar o Descartar, lo nuevo que escribas no se guarda como borrador."
     },
     {
       "titulo": "Cómo hacer la revisión de servicios públicos antes de la ocupación",
@@ -134,7 +134,7 @@
         "Baja a **Responder la hoja de cierre** (o da clic en **Ir a responder**).",
         "Escribe la **Observación**. Es obligatoria si no vas a aprobar: la recibe quien hizo la hoja para corregirla.",
         "Da clic en **Aprobar** o en **No aprobar**.",
-        "Confirma el mensaje «¿Confirmas que la hoja queda aprobada / no aprobada? Se avisará a quien la hizo»."
+        "Debajo de los botones aparece el recuadro «¿Confirmas que la hoja queda aprobada / no aprobada? Se avisará a quien la hizo»: da clic en **Sí, aprobar** (o **Sí, no aprobar**), o en **Cancelar** para volver."
       ],
       "nota": "Mientras no exista la revisión de servicios, la hoja muestra «Podrás aprobarla o no cuando se registre la revisión de servicios públicos». Una hoja Aprobada no admite otra respuesta; una No aprobada sí se puede volver a responder."
     },

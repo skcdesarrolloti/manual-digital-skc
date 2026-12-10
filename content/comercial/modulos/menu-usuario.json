@@ -8,7 +8,7 @@
   "pantalla": [
     {
       "titulo": "El botón y el menú",
-      "texto": "El botón muestra tu nombre, tu cargo y un círculo con tus iniciales. Al dar clic se despliega el menú con tu nombre y cargo arriba, la sección **Mi gestión** (Mi perfil, Mis políticas, Mis funciones, Mis presupuestos), la sección **Accesos rápidos** y, al final, **Cerrar sesión**. Junto a **Mis políticas** aparece un número cuando tienes políticas por confirmar. Cada opción de Mi gestión se abre en una ventana encima de la pantalla donde estés, sin sacarte de ella."
+      "texto": "El botón muestra tu nombre, tu cargo y un círculo con tus iniciales. Al dar clic se despliega el menú con tu nombre y cargo arriba, la sección **Mi gestión** (Mi perfil, Mis políticas, Mis funciones, Mis ejecuciones y presupuestos), la sección **Accesos rápidos** y, al final, **Cerrar sesión**. Junto a **Mis políticas** aparece un número cuando tienes políticas por confirmar. Cada opción de Mi gestión se abre en una ventana encima de la pantalla donde estés, sin sacarte de ella."
     },
     {
       "titulo": "Mi perfil",
@@ -23,8 +23,8 @@
       "texto": "«Lo que le corresponde a tu cargo». Muestra las funciones de tu cargo agrupadas por frecuencia (las que no la tienen salen en «Sin frecuencia definida»), con el total de funciones y el buscador «Buscar función…». Si tu cargo no tiene funciones verás «Tu cargo no tiene funciones registradas»."
     },
     {
-      "titulo": "Mis presupuestos",
-      "texto": "«Metas y ejecución comercial del mes y del año». Arriba eliges **Año** y **Mes** para consultar. Muestra tarjetas de resumen (actividades con meta, cuántas llevas cumplidas, cumplimiento promedio del mes) y, por cada actividad, el porcentaje de cumplimiento con **Ejecutado** y **Meta**, tanto del mes como del **Acumulado del año**. En cada actividad puedes desplegar **Ver mes a mes**. Las cifras son las mismas del reporte por funcionario de Reportes. Mientras carga dice «Consultando tus presupuestos» y puede tardar unos segundos."
+      "titulo": "Mis ejecuciones y presupuestos",
+      "texto": "«Tus metas, tu ejecución del año y del mes, y tu presupuesto». Arriba eliges el **Año** y el **Mes de corte** y das clic en **Filtrar**. Tiene cuatro vistas: **Resumen del mes** (una tarjeta por actividad con su meta y lo que llevas en el mes), **Ejecución anual** (el mes, lo acumulado del año y el año completo por actividad), **Ejecución mensual** (ejecutado y meta de cada actividad mes a mes) y **Presupuesto** (las metas asignadas para cada mes del año). Con «Buscar actividad…» encuentras una actividad. Las cifras son las mismas del reporte por funcionario de Reportes; mientras carga dice «Consultando presupuestos» y puede tardar unos segundos."
     },
     {
       "titulo": "Accesos rápidos",
@@ -77,13 +77,13 @@
     {
       "titulo": "Cómo revisar tus metas y tu ejecución",
       "pasos": [
-        "Abre tu menú y da clic en **Mis presupuestos**.",
-        "Espera a que termine de consultar.",
-        "Elige el **Año** y el **Mes** que quieres ver.",
-        "Compara **Ejecutado** contra **Meta** en cada actividad, del mes y del acumulado del año.",
-        "Despliega **Ver mes a mes** para ver cómo te ha ido en cada mes."
+        "Abre tu menú y da clic en **Mis ejecuciones y presupuestos**.",
+        "Elige el **Año** y el **Mes de corte** y da clic en **Filtrar**; espera a que termine de consultar.",
+        "En **Resumen del mes** compara lo que llevas contra la meta de cada actividad.",
+        "Cambia a **Ejecución anual** para ver el mes, lo acumulado del año y el año completo, o a **Ejecución mensual** para ver cómo te ha ido mes a mes.",
+        "Abre **Presupuesto** para ver las metas que tienes para cada mes del año."
       ],
-      "nota": "Si no tienes metas asignadas para ese periodo verás «No tienes presupuestos para…» y el mensaje «Cuando te asignen metas en Reportes aparecerán aquí con su ejecución»."
+      "nota": "Si no tienes metas asignadas para ese periodo verás «No tienes presupuestos para…». Las metas las carga gerencia en Reportes."
     },
     {
       "titulo": "Cómo usar los accesos rápidos",
@@ -116,18 +116,22 @@
       "respuesta": "Mi perfil es solo de consulta. Pide la corrección de tu correo, celular, documento o cargo a quien administra los funcionarios."
     },
     {
-      "pregunta": "En Mis presupuestos dice «No tienes presupuestos para…». ¿Qué significa?",
+      "pregunta": "En Mis ejecuciones y presupuestos dice «No tienes presupuestos para…». ¿Qué significa?",
       "respuesta": "Que para ese año y mes no tienes metas asignadas. Revisa que hayas elegido el periodo correcto; si sí, las metas aparecerán cuando te las asignen en Reportes."
     },
     {
       "pregunta": "¿Por qué no me aparece Mis reportes en Accesos rápidos?",
       "respuesta": "Los accesos rápidos solo muestran las pantallas que tu cargo puede abrir. Si tu cargo no tiene Reportes comerciales con la subpestaña Mis reportes, ese acceso no aparece."
+    },
+    {
+      "pregunta": "¿Dónde ve gerencia las metas y la ejecución de todo el equipo?",
+      "respuesta": "En **Reportes › Presupuesto y resultado**. Muestra las mismas cuatro vistas para toda la empresa o para un funcionario que se elige en **Funcionario**, con el botón **Actualizar** para volver a consultar las cifras. Esa subpestaña solo la ven los cargos a los que se les marque en Permisos."
     }
   ],
   "consejos": [
     "Revisa de vez en cuando el número junto a **Mis políticas**: indica cuántas te faltan por confirmar.",
     "Lee la política antes de confirmar: «Leí y entiendo» es una constancia a tu nombre.",
-    "Consulta **Mis presupuestos** cada semana para saber cuánto te falta para la meta del mes.",
+    "Consulta **Mis ejecuciones y presupuestos** cada semana para saber cuánto te falta para la meta del mes.",
     "Las ventanas de Mi gestión se abren encima de lo que estés haciendo, así que puedes consultarlas sin perder tu lugar."
   ],
   "avisos": [
@@ -136,5 +140,12 @@
     "«No se pudo cargar la información» o «No se pudo completar la solicitud»: cierra la ventana e inténtalo de nuevo; si persiste, recarga la pestaña.",
     "Nada de lo que hay en Mi gestión envía correos ni WhatsApp."
   ],
-  "relacionados": ["primeros-pasos", "mis-tickets", "calendario-mine", "mis-reportes", "reportes-consolidado", "campana-avisos"]
+  "relacionados": [
+    "primeros-pasos",
+    "mis-tickets",
+    "calendario-mine",
+    "mis-reportes",
+    "reportes-consolidado",
+    "campana-avisos"
+  ]
 }

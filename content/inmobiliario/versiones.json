@@ -2,6 +2,10 @@
   {
     "fecha": "2026-12-09",
     "cambios": [
+      {"tipo": "correccion", "modulo": "", "titulo": "«Borrar datos» funciona desde WhatsApp", "texto": "En el formulario público donde los clientes reportan un caso, el botón para borrar lo escrito pide un segundo toque («¿Borrar todo? Toca otra vez»), así funciona también cuando se abre desde WhatsApp.", "commit": "357f405"},
+      {"tipo": "correccion", "modulo": "formulario-hoja-cierre", "titulo": "Aprobar o no aprobar la hoja de cierre funciona en celular", "texto": "Al aprobar o no aprobar una hoja de cierre, la confirmación aparece dentro de la página. Antes, al abrirla desde WhatsApp o Safari, los botones no hacían nada.", "commit": "9a7abb6"},
+      {"tipo": "mejora", "modulo": "", "titulo": "Sigue un formulario a medias en otro equipo", "texto": "Los formularios que dejas a medias también se guardan en el servidor, así puedes seguirlos desde otro equipo.", "commit": "dfb1456"},
+      {"tipo": "mejora", "modulo": "formulario-inventario", "titulo": "Avisos del inventario y guardado automático", "texto": "El inventario avisa internamente cuando se registra, se edita o se elimina, y se guarda solo mientras lo llenas, también para seguirlo en otro equipo.", "commit": "ec5cce4"},
       {"tipo": "nuevo", "modulo": "primeros-pasos", "titulo": "Botón «Ver guía» al manual", "texto": "El encabezado trae el botón **Ver guía**: abre este manual en la guía de la pantalla en la que estás, sin pedir contraseña.", "commit": "960edb7b"},
       {"tipo": "mejora", "modulo": "nuevo-caso", "titulo": "Buscar por nombre en cualquier orden", "texto": "Al crear un caso, la búsqueda por nombre acepta las palabras en cualquier orden, y si buscas contrato por propietario o inmueble sin resultados te ofrece buscarlo como inmueble sin contrato. El formulario siempre carga su última versión.", "commit": "84f212c5"}
     ]

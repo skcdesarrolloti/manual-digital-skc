@@ -28,7 +28,7 @@
     },
     {
       "titulo": "Bloque «Llamadas y oportunidades pendientes» (precaptaciones)",
-      "texto": "Aparece si tu cargo ve Precaptación. Indica si las cifras son «Total global del equipo» o «Mis registros asignados». Tiene cuatro contadores que funcionan como accesos: **Por llamar**, **Sin respuesta**, **Llamadas vencidas** y **Tareas por crear**; cada uno abre el listado de precaptaciones ya filtrado (texto «Gestionar →»). Debajo hay accesos a las llamadas de **Hoy** y a las que están **Por vencer en 24 horas**. El botón **Ver pendientes (N)** abre el aviso emergente de precaptaciones."
+      "texto": "Aparece si tu cargo ve Precaptación. Indica si las cifras son «Total global del equipo» o «Mis registros asignados». Tiene cuatro contadores que funcionan como accesos: **Por llamar**, **Sin respuesta**, **Llamadas vencidas** y **Tareas por crear**; cada uno abre el listado de precaptaciones ya filtrado (texto «Gestionar →»). Debajo hay accesos a las llamadas de **Hoy** y a las que están **Por vencer en 24 horas**. El botón **Ver pendientes (N)** abre la ventana **Pendientes de precaptación** (la misma del botón Pendientes de Precaptaciones), que también se abre sola al entrar si hay precaptaciones abiertas."
     },
     {
       "titulo": "Sección «Avisos de lo Pendiente & Prioridades del Día»",
@@ -100,7 +100,7 @@
         "Ubica el bloque **Llamadas y oportunidades pendientes**.",
         "Da clic en el contador que quieras atender: **Por llamar**, **Sin respuesta**, **Llamadas vencidas** o **Tareas por crear**.",
         "Se abre el listado de precaptaciones ya filtrado; gestiona cada registro.",
-        "Para ver un resumen con los registros más urgentes, usa **Ver pendientes (N)**."
+        "Para ver el resumen por estado y por responsable, usa **Ver pendientes (N)**."
       ]
     },
     {
@@ -169,7 +169,7 @@
     "Las cifras se calculan al cargar la página: recarga la pestaña para ver los números actualizados después de gestionar."
   ],
   "avisos": [
-    "Al entrar a Inicio se abren solos los avisos emergentes de lo que tengas pendiente (tareas atrasadas, inmuebles por actualizar, avisos en fachada y llamadas de precaptación vencidas) y el aviso de cupos de destacados, si te quedan cupos sin asignar.",
+    "Al entrar a Inicio se abren solos los avisos emergentes de lo que tengas pendiente (tareas atrasadas, inmuebles por actualizar, avisos en fachada y precaptaciones abiertas) y el aviso de cupos de destacados, si te quedan cupos sin asignar.",
     "Inicio no envía correos ni WhatsApp: es un tablero de consulta.",
     "Si tus cifras no coinciden con las de un compañero, revisa el alcance: puede que uno vea solo lo suyo y el otro a todo el equipo.",
     "Los plazos de atención de las tareas y los días de vigencia de inmuebles y avisos los define un administrador en Configuración."

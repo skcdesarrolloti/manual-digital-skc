@@ -1,0 +1,118 @@
+{
+  "titulo": "Publicar el video del inmueble en YouTube",
+  "icono": "smart_display",
+  "ruta": "Se hace en el estudio **Video del inmueble**: en el formulario del inmueble (Ingresar, Editar, Publicar o Actualizar), paso Fotos y video › **Crear video con fotos**, o en la tarea con **Multimedia del inmueble**",
+  "url": "",
+  "resumen": "Desde el estudio de video publicas el video del inmueble en el canal de YouTube de la empresa sin entrar a YouTube: sube como Short público, con título, descripción, la portada como miniatura y en las listas de la empresa y del negocio (Venta o Arriendo). Al terminar, el enlace queda guardado solo en el campo **Video del inmueble**. Sirve para el video que creas en el estudio y para uno que ya tengas hecho en otro lado.",
+  "quien": "Por ahora solo lo ven los cargos con acceso total y los de gerencia. Más adelante se abrirá a los cargos que tengan el permiso «Videos de inmuebles: publicar en el canal de YouTube de la empresa el video creado en el estudio» (Configuración › Permisos, grupo Promoción), que ningún cargo trae marcado. Si no tienes el permiso, el paso **Publicar en YouTube** no aparece en el estudio. Además necesitas el permiso de la multimedia del inmueble para abrir el estudio.",
+  "pantalla": [
+    {
+      "titulo": "El paso Publicar en YouTube",
+      "texto": "Es el último paso del estudio, después de **Estilo y música** (paso 5 si el video lleva fotos; paso 4 si es solo el video del inmueble). Arriba dice a qué canal sube y que el enlace queda guardado en el inmueble. Trae la casilla **Publicarlo en el canal apenas termine de crearse**, el **Título en YouTube** (hasta 100 caracteres) y la **Descripción**, ya escritos, y el campo **¿El video ya está hecho en otro lado? Súbelo aquí sin crearlo**."
+    },
+    {
+      "titulo": "Qué se publica",
+      "texto": "**Título**: tipo de inmueble, negocio, barrio, ciudad y código, por ejemplo «CASA EN VENTA EN BLAS DE LEZO CARTAGENA CÓDIGO 152945». **Descripción**: el texto del inmueble, el enlace a su ficha en la página web, el teléfono de la línea comercial, la firma de la empresa y las etiquetas (#inmobiliaria, #bienesraices, la ciudad y #venta o #arriendo). Los dos se pueden cambiar antes de publicar. **Miniatura**: la portada del video, con el tipo, el negocio y los datos del inmueble. **Listas**: la lista general de la empresa y la del negocio (Venta, Arriendo o las dos). Queda como Short **público** y marcado como «No es contenido para niños»."
+    },
+    {
+      "titulo": "Mientras sube",
+      "texto": "Una barra muestra «Subiendo a YouTube… %. Mantén esta ventana abierta.» y después «Poniendo la miniatura y las listas…». El video viaja por partes y no se guarda en el panel; si la conexión se corta, cada parte se reintenta sola. Si intentas cerrar el estudio a mitad de la subida, el panel pide confirmación."
+    },
+    {
+      "titulo": "Al terminar",
+      "texto": "Aparece el recuadro **Publicado en YouTube** con el enlace del Short, las listas donde quedó y «El enlace quedó guardado en el inmueble.» Si algo no alcanzó a quedar (por ejemplo la miniatura), lo verás debajo como aviso. El estado final dice «Listo: el video quedó publicado en YouTube.» o «Publicado en YouTube, con avisos.»"
+    },
+    {
+      "titulo": "Cuando el paso dice qué falta",
+      "texto": "Si el canal todavía no está listo, el paso muestra en lugar de la explicación un mensaje con lo que falta y deja los campos bloqueados: «El canal de YouTube no está conectado. Conéctalo en Promoción › Redes sociales.», «El canal conectado no es el de la empresa. Reconéctalo en Promoción › Redes sociales.», «Falta dar permiso para publicar videos: desconecta y vuelve a conectar YouTube en Promoción › Redes sociales y acepta todos los permisos.» o que YouTube no está configurado en el servidor. Si el inmueble es nuevo y aún no se ha guardado, dice «Guarda primero el inmueble para publicar su video en YouTube.»"
+    }
+  ],
+  "tareas": [
+    {
+      "titulo": "Cómo publicar el video que creas en el estudio",
+      "pasos": [
+        "Abre el formulario de un inmueble ya guardado (**Editar**, **Publicar** o **Actualizar** en su tarjeta, o desde la tarea) y ve al paso **Fotos y video**.",
+        "Da clic en **Crear video con fotos**.",
+        "Arma el video: portada, contenido, fotos, estilo y música (lo explica la guía Ingresar inmueble, gestión «Cómo crear un video con las fotos»).",
+        "En **Publicar en YouTube** revisa el **Título en YouTube** y la **Descripción** y cámbialos si hace falta.",
+        "Deja marcada la casilla **Publicarlo en el canal apenas termine de crearse**.",
+        "Da clic en **Crear video** y no cierres la ventana: primero se graba el video y enseguida se sube a YouTube.",
+        "Al terminar verás **Publicado en YouTube** con el enlace. El enlace ya quedó en **Video del inmueble**: no tienes que pegarlo."
+      ],
+      "nota": "Si desmarcaste la casilla, al terminar de crearse el video queda debajo de él el botón **Publicar en YouTube**: dale clic cuando lo hayas revisado. **Descargar video** sigue disponible para compartirlo por WhatsApp, Instagram o TikTok."
+    },
+    {
+      "titulo": "Cómo publicar un video hecho en otro lado",
+      "pasos": [
+        "Abre el estudio con **Crear video con fotos**, en el formulario de un inmueble ya guardado.",
+        "En **Publicar en YouTube**, en **¿El video ya está hecho en otro lado? Súbelo aquí sin crearlo**, elige el archivo de tu equipo (MP4, MOV o WebM de hasta 1 GB).",
+        "El video aparece en el resultado con la nota «Video subido: … Revísalo y pulsa Publicar en YouTube.» Revísalo, junto con el título y la descripción.",
+        "Da clic en **Publicar en YouTube**.",
+        "Espera con la ventana abierta hasta ver **Publicado en YouTube**."
+      ],
+      "nota": "Se publica igual que uno creado en el estudio: con el mismo título y descripción, la portada del estudio como miniatura, en sus listas y con el enlace guardado en el inmueble. Si el video no es vertical o dura más de 3 minutos, YouTube lo deja como video normal y no como Short."
+    },
+    {
+      "titulo": "Cómo cambiar el video de YouTube que ya tenía el inmueble",
+      "pasos": [
+        "Abre el estudio con **Crear video con fotos**.",
+        "En **Publicar en YouTube** verás «Este inmueble ya tiene video en YouTube: si publicas otro, su enlace lo reemplaza.» y la casilla **Publicarlo en el canal apenas termine de crearse** viene desmarcada para no repetirlo.",
+        "Si de verdad quieres cambiarlo, marca la casilla antes de **Crear video**, o usa **Publicar en YouTube** cuando el video esté listo.",
+        "Al terminar, el enlace nuevo reemplaza al anterior en **Video del inmueble**."
+      ],
+      "nota": "El video anterior no se borra del canal: sigue en YouTube. Si ya no debe verse, pide a quien administra el canal que lo quite en YouTube Studio."
+    },
+    {
+      "titulo": "Qué hacer si el paso dice que falta conectar el canal",
+      "pasos": [
+        "Lee el mensaje que sale debajo de **Publicar en YouTube**: dice exactamente qué falta.",
+        "Si dice que el canal no está conectado, que el conectado no es el de la empresa o que falta dar permiso para publicar videos, pide a quien administra las redes que entre a Promoción › Redes sociales › **YouTube**, dé clic en **Desconectar** y luego en **Conectar cuenta** con la cuenta dueña del canal de la empresa, aceptando todos los permisos (incluido «Administrar tus videos de YouTube»).",
+        "Si dice que YouTube no está configurado en el servidor, avísale al área de sistemas.",
+        "Cuando esté resuelto, cierra el estudio y vuelve a abrirlo: el paso ya muestra a qué canal se sube y deja publicar."
+      ],
+      "nota": "Si dice «Guarda primero el inmueble para publicar su video en YouTube.», el inmueble es nuevo: guárdalo y vuelve a abrir el estudio con **Editar** desde su tarjeta."
+    }
+  ],
+  "preguntas": [
+    {
+      "pregunta": "¿Por qué no me sale el paso Publicar en YouTube?",
+      "respuesta": "Mientras se prueba con el canal real, solo lo ven los cargos con acceso total y los de gerencia. Si tu cargo es otro, crea el video, descárgalo con **Descargar video** y pide a gerencia que lo publique, o pega en **Video del inmueble** el enlace que te compartan."
+    },
+    {
+      "pregunta": "¿Qué pasa si el inmueble ya tenía video en YouTube?",
+      "respuesta": "El paso lo avisa y trae la casilla desmarcada para que no se publique dos veces. Si publicas otro, su enlace reemplaza al anterior en el inmueble; el video viejo sigue en el canal hasta que alguien lo quite en YouTube."
+    },
+    {
+      "pregunta": "El video quedó publicado pero sin la miniatura, ¿qué hago?",
+      "respuesta": "YouTube solo acepta la miniatura cuando termina de procesar el Short, y el panel espera hasta un minuto y medio. Si no alcanza, el video queda publicado y verás el aviso. Pide a quien administra el canal que ponga la portada como miniatura en YouTube Studio."
+    },
+    {
+      "pregunta": "Me avisa que el video quedó privado, ¿por qué?",
+      "respuesta": "Mientras YouTube no termine de revisar la conexión del panel, puede dejar privados los videos que se suben desde aquí. El panel lo avisa al terminar; quien administra el canal lo pasa a público en YouTube Studio. El enlace ya quedó guardado en el inmueble."
+    },
+    {
+      "pregunta": "¿Cuántos videos se pueden publicar al día?",
+      "respuesta": "Alrededor de 60 al día entre toda la empresa, contando la miniatura y las listas de cada uno. Si se pasa el límite, YouTube rechaza la subida hasta el día siguiente: guarda el video con **Descargar video** y publícalo después con **¿El video ya está hecho en otro lado?**."
+    },
+    {
+      "pregunta": "Se cortó el internet a mitad de la subida, ¿se perdió?",
+      "respuesta": "Cada parte del video se reintenta sola tres veces («Se cortó la conexión; reintentando…»). Si aun así falla, verás «No se pudo publicar en YouTube. Puedes intentarlo de nuevo.»: da clic otra vez en **Publicar en YouTube**."
+    }
+  ],
+  "consejos": [
+    "Antes de publicar, revisa que la portada del video tenga bien el tipo, el negocio, el barrio y el código: esos datos van en la miniatura y en el título.",
+    "El título se puede ajustar, pero mantenlo con el código del inmueble: así los clientes y el equipo lo encuentran en el canal.",
+    "Para que salga como Short, el video debe ser vertical y durar menos de 3 minutos; el que se crea en el estudio ya cumple las dos cosas."
+  ],
+  "avisos": [
+    "Publicar sube el video como **público** al canal de la empresa: revísalo bien antes de dar clic.",
+    "Al terminar, el enlace del Short reemplaza lo que hubiera en **Video del inmueble**.",
+    "No cierres la ventana mientras dice «Subiendo a YouTube…»: la publicación quedaría a medias."
+  ],
+  "relacionados": [
+    "ingresar-inmueble",
+    "videos-inmuebles",
+    "inmuebles",
+    "redes-sociales"
+  ]
+}

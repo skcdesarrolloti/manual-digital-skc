@@ -3,12 +3,12 @@
   "icono": "notification_important",
   "ruta": "Menú › Inicio › Avisos emergentes",
   "url": "",
-  "resumen": "Son las ventanas que se abren solas al entrar a Inicio cuando tienes algo pendiente: tareas atrasadas, inmuebles por actualizar, avisos en fachada y llamadas de precaptación vencidas; también el recordatorio de cupos de destacados sin asignar. Cada una te dice cuánto hay pendiente y te ofrece un botón para ir directo a resolverlo.",
+  "resumen": "Son las ventanas que se abren solas al entrar a Inicio cuando tienes algo pendiente: tareas atrasadas, inmuebles por actualizar, avisos en fachada y precaptaciones abiertas; también el recordatorio de cupos de destacados sin asignar. Cada una te dice cuánto hay pendiente y te ofrece un botón para ir directo a resolverlo.",
   "quien": "Quien tiene la vista Inicio. Las cifras son tuyas o de todo el equipo según el alcance de tu cargo. El aviso de precaptaciones solo existe si tu cargo puede ver Precaptación.",
   "pantalla": [
     {
       "titulo": "Cuándo se abren",
-      "texto": "Solo en la pantalla **Inicio** y solo los que tienen algo pendiente. Si hay varios, salen en fila, uno después del otro: al cerrar uno se abre el siguiente. Cada aviso se abre solo una vez por carga de la página; después puedes volver a abrirlo a mano con los botones de Inicio."
+      "texto": "Solo en la pantalla **Inicio** (también cuando llegas a Inicio desde el menú, sin recargar) y solo los que tienen algo pendiente. Si hay varios, salen en fila, uno después del otro: al cerrar uno se abre el siguiente. Cada aviso se abre solo una vez por carga de la página; después puedes volver a abrirlo a mano con los botones de Inicio."
     },
     {
       "titulo": "Aviso «Tareas Atrasadas de Atención»",
@@ -23,8 +23,8 @@
       "texto": "Se abre solo cuando hay avisos pendientes. Muestra **Retoque Vencido**, **Por Vencer** y **Nuevos Atrasados** (avisos nuevos que no se han instalado a tiempo). El texto indica cuántos avisos requieren mantenimiento o instalación en ruta. Botones: **Cerrar** y **Ver Rutas de Avisos**, que abre Avisos en fachada."
     },
     {
-      "titulo": "Aviso «Gestión de precaptaciones»",
-      "texto": "Se abre solo cuando hay **llamadas vencidas** de precaptación. Indica si ves el total del equipo o tus registros asignados, y muestra dos cifras: **Llamadas vencidas** y **Registros pendientes**. Debajo lista los registros más urgentes (número y contacto); al dar clic en uno se abre ese registro en Precaptaciones. Si ves al equipo, trae un **Desglose por responsable** que puedes desplegar. Botones: **Cerrar** y **Gestionar precaptaciones →**."
+      "titulo": "Aviso «Pendientes de precaptación»",
+      "texto": "Es la misma ventana del botón **Pendientes** de Precaptaciones. Se abre sola cuando tienes precaptaciones abiertas (por contactar, por determinar o con tarea por crear). Arriba dice si es el «Seguimiento de todo el equipo» o «Mis precaptaciones», cuántas hay abiertas y cuántas por contactar, por determinar y con tarea por crear. Trae seis tarjetas: **Por llamar**, **No contestó**, **Por determinar**, **En seguimiento**, **Tarea por crear** y **Llamadas vencidas** (en rojo si hay alguna); cada una abre Precaptaciones con ese filtro. Debajo, la tabla **Por responsable** (o **Resumen**, si solo ves lo tuyo) y, para administradores, los recuadros de vincular, repartir y depurar con el botón **Hacerlo en Precaptaciones**. Botones: **Cerrar** y **Ver todos los pendientes**."
     },
     {
       "titulo": "Aviso de cupos de destacados",
@@ -48,7 +48,7 @@
     {
       "titulo": "Cómo ir a resolver lo que indica el aviso",
       "pasos": [
-        "En el aviso, da clic en el botón de acción: **Gestionar Tareas Ahora**, **Auditar Inmuebles**, **Ver Rutas de Avisos** o **Gestionar precaptaciones →**.",
+        "En el aviso, da clic en el botón de acción: **Gestionar Tareas Ahora**, **Auditar Inmuebles**, **Ver Rutas de Avisos** o, en el de precaptaciones, **Ver todos los pendientes** o una de sus tarjetas.",
         "El panel te lleva a la lista ya filtrada con lo pendiente.",
         "Gestiona cada elemento (responde la tarea, actualiza el inmueble, registra el aviso o la llamada).",
         "Vuelve a **Inicio** para ver los demás pendientes."
@@ -67,11 +67,11 @@
     {
       "titulo": "Cómo hacer que un aviso deje de salir",
       "pasos": [
-        "Identifica qué lo causa: tareas atrasadas, inmuebles vencidos o en alerta, avisos en fachada pendientes, llamadas de precaptación vencidas o cupos de destacados sin asignar.",
+        "Identifica qué lo causa: tareas atrasadas, inmuebles vencidos o en alerta, avisos en fachada pendientes, precaptaciones abiertas o cupos de destacados sin asignar.",
         "Resuelve todos los pendientes de ese tipo (o los tuyos, si solo ves lo tuyo).",
         "Recarga Inicio: si el contador quedó en cero, ese aviso ya no se abre solo."
       ],
-      "nota": "El de cupos de destacados deja de abrirse solo cuando asignas todos tus cupos (destacando inmuebles); lo sigues viendo con **Cupos de destacados (N)**."
+      "nota": "El de precaptaciones deja de abrirse solo cuando no te queda ninguna abierta: cada una debe terminar convertida a tarea o cerrada con su motivo. El de cupos de destacados deja de abrirse solo cuando asignas todos tus cupos (destacando inmuebles); lo sigues viendo con **Cupos de destacados (N)**."
     }
   ],
   "preguntas": [
@@ -81,21 +81,25 @@
     },
     {
       "pregunta": "¿Por qué a mí no me sale el aviso de precaptaciones?",
-      "respuesta": "Ese aviso solo existe si tu cargo tiene la pestaña Precaptación, y se abre solo cuando hay **llamadas vencidas** de precaptación."
+      "respuesta": "Ese aviso solo existe si tu cargo tiene la pestaña Precaptación, y se abre solo cuando tienes precaptaciones abiertas: por llamar, sin respuesta, por determinar, en seguimiento o con tarea por crear."
     },
     {
       "pregunta": "¿Por qué mis avisos muestran cifras distintas a las de mi coordinador?",
-      "respuesta": "Las cifras dependen del alcance de Inicio de cada cargo: unos ven solo lo suyo y otros ven todo el equipo. Por eso un coordinador puede ver números más altos y, en el aviso de precaptaciones, el **Desglose por responsable**."
+      "respuesta": "Las cifras dependen del alcance de Inicio de cada cargo: unos ven solo lo suyo y otros ven todo el equipo. Por eso un coordinador puede ver números más altos y, en el aviso de precaptaciones, la tabla **Por responsable**."
     },
     {
       "pregunta": "¿Los avisos emergentes le llegan a alguien por correo o WhatsApp?",
       "respuesta": "No. Son solo ventanas dentro del panel, en la pantalla Inicio; no envían correos ni mensajes a nadie."
+    },
+    {
+      "pregunta": "En el aviso de precaptaciones aparece «Hacerlo en Precaptaciones». ¿Qué hace?",
+      "respuesta": "Es para administradores: vincular captaciones hechas desde Llamadas, repartir pendientes de funcionarios retirados y depurar lo anterior a 2026 se hacen en Precaptaciones. El botón te lleva allá; abre **Pendientes** y usa el botón de cada recuadro."
     }
   ],
   "consejos": [
     "No cierres los avisos sin leerlos: son el resumen más rápido de lo que tienes vencido.",
     "Si te salen varios, atiende primero el de tareas atrasadas: son clientes esperando respuesta.",
-    "Si eres coordinador y ves las cifras del equipo, usa el desglose por responsable (precaptaciones) o el panel lateral de Inicio (tareas) para saber a quién apoyar."
+    "Si eres coordinador y ves las cifras del equipo, usa la tabla Por responsable (precaptaciones) o el panel lateral de Inicio (tareas) para saber a quién apoyar."
   ],
   "avisos": [
     "Se abren automáticamente al entrar a Inicio y al recargar la página, solo si hay pendientes.",

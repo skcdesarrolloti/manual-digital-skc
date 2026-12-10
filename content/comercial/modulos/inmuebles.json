@@ -20,7 +20,7 @@
     },
     {
       "titulo": "Buscador y filtros principales",
-      "texto": "Caja **Buscar por código, dirección, barrio, propietario...** y las listas **Todos los tipos** (tipo de inmueble), **Todos los negocios** (arriendo, venta…), **Todas las destinaciones**, **Destacado: todos**, **Todas las ciudades**, **Todos los barrios** y **Ordenar**. En Inmuebles no públicos se suma **Todos los estados**. Quien ve el inventario de todo el equipo tiene además **Todos los funcionarios** (en Mis inmuebles no aparece, porque ya es lo tuyo). La lista de destacados permite: **Destacados (cualquier portal)**, **Con solicitud pendiente** (inmuebles con una solicitud de destacado esperando que la activen), **No destacados**, **Solo Promoción Premium**; **Por portal**: Mercado Libre, Ciencuadras (todos), Finca Raíz (todos) o Proppit; y **Por producto**, uno exacto: Mercado Libre, Proppit, Ciencuadras Ascendido, Ciencuadras Destacado, Finca Raiz Silver, Finca Raiz Gold o Finca Raiz Black. En Inmuebles destacados la lista empieza con **Destacado en: todos los portales** y no trae Destacados (cualquier portal) ni No destacados. El orden puede ser: Destacados primero (el de siempre), Más recientes, Código: mayor a menor, Código: menor a mayor, Precio: menor a mayor o Precio: mayor a menor. El botón **Filtrar** aplica lo elegido y el botón con la flecha circular (Limpiar filtros) lo borra todo."
+      "texto": "Caja **Buscar por código, dirección, barrio, propietario...** y las listas **Todos los tipos** (tipo de inmueble), **Todos los negocios** (arriendo, venta…), **Todas las destinaciones**, **Destacado: todos**, **Video: todos**, **Todas las ciudades**, **Todos los barrios** y **Ordenar**. En Inmuebles no públicos se suma **Todos los estados**. Quien ve el inventario de todo el equipo tiene además **Todos los funcionarios** (en Mis inmuebles no aparece, porque ya es lo tuyo). La lista de destacados permite: **Destacados (cualquier portal)**, **Con solicitud pendiente** (inmuebles con una solicitud de destacado esperando que la activen), **No destacados**, **Solo Promoción Premium**; **Por portal**: Mercado Libre, Ciencuadras (todos), Finca Raíz (todos) o Proppit; y **Por producto**, uno exacto: Mercado Libre, Proppit, Ciencuadras Ascendido, Ciencuadras Destacado, Finca Raiz Silver, Finca Raiz Gold o Finca Raiz Black. En Inmuebles destacados la lista empieza con **Destacado en: todos los portales** y no trae Destacados (cualquier portal) ni No destacados. La lista de video separa los inmuebles **Con video de YouTube** de los que están **Sin video de YouTube** (cuenta el enlace guardado en Video del inmueble). El orden puede ser: Destacados primero (el de siempre), Más recientes, Código: mayor a menor, Código: menor a mayor, Precio: menor a mayor o Precio: mayor a menor. El botón **Filtrar** aplica lo elegido y el botón con la flecha circular (Limpiar filtros) lo borra todo."
     },
     {
       "titulo": "Filtros de Características del inmueble",
@@ -53,7 +53,7 @@
       "pasos": [
         "Abre Menú › Inmuebles y elige la vista donde debe estar (por ejemplo **Inmuebles públicos** o **Mis inmuebles**).",
         "Escribe el código, la dirección, el barrio o el nombre del propietario en el buscador.",
-        "Si lo necesitas, elige tipo, negocio, destinación, ciudad, barrio o el orden.",
+        "Si lo necesitas, elige tipo, negocio, destinación, destacado, video de YouTube, ciudad, barrio o el orden.",
         "Da clic en **Filtrar**.",
         "Para empezar de nuevo, da clic en el botón de la flecha circular (Limpiar filtros)."
       ],
@@ -202,6 +202,16 @@
         "Si lo que pide ya estaba hecho o no procede, da clic en **Responder**, escribe la **Respuesta para el propietario** y da clic en **Enviar y cerrar**."
       ],
       "nota": "Si usas **Editar** en un inmueble en borrador, la solicitud no se cierra sola: después ciérrala con **Responder**."
+    },
+    {
+      "titulo": "Cómo ver qué inmuebles tienen o no video de YouTube",
+      "pasos": [
+        "Abre Menú › Inmuebles y elige la vista (por ejemplo **Inmuebles públicos** o **Mis inmuebles**).",
+        "En la lista **Video: todos** elige **Sin video de YouTube** o **Con video de YouTube**.",
+        "Da clic en **Filtrar**.",
+        "Para agregarle el video a uno, ábrelo con **Editar** o **Actualizar** y ve al paso Fotos y video."
+      ],
+      "nota": "Cuenta como «con video» el inmueble que tiene enlace en **Video del inmueble**, lo hayas pegado a mano o lo haya guardado la publicación desde el estudio de video. Puedes combinarlo con los demás filtros y con los estados de Mis inmuebles."
     }
   ],
   "preguntas": [
@@ -278,6 +288,7 @@
   "relacionados": [
     "ficha-inmueble",
     "ingresar-inmueble",
+    "publicar-video-youtube",
     "codigos-adelantados",
     "destacados-portales",
     "actualizaciones",

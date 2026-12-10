@@ -93,7 +93,7 @@
         "Revisa el **Asunto** y el **Resumen**: se arman solos con los datos. El botón **Armar con los datos** vuelve a generarlos (si ya escribiste algo, pregunta «¿Reemplazar la descripción?»).",
         "Pulsa **Crear tarea**. Verás «Tarea #… creada.» y, si tienes permiso para verla, se abre la tarea."
       ],
-      "nota": "**Crear más tarde** cierra el formulario sin crear nada; la llamada queda en «Pendientes de crear tarea». Una llamada solo puede tener una tarea: si la persona pide otra cosa, registra una nueva solicitud."
+      "nota": "**Crear más tarde** cierra el formulario sin crear nada; la llamada queda en «Pendientes de crear tarea». Una llamada solo puede tener una tarea: si la persona pide otra cosa, registra una nueva solicitud. Si el tema es Captación y el celular o el correo del solicitante son los de una precaptación registrada antes, esa precaptación queda «Convertida a tarea» y vinculada a la nueva tarea."
     },
     {
       "titulo": "Registrar una Nueva solicitud de un contacto que ya existe",
@@ -187,6 +187,14 @@
     {
       "pregunta": "Al usar Completar formulario sale «Dicta o escribe un poco más de lo que dijo el cliente, o pega una captura del chat.», ¿qué falta?",
       "respuesta": "El Llenado inteligente necesita al menos unas 15 letras de texto o una captura del chat. Escribe o dicta más detalle de lo que contó el cliente, o pega una captura de WhatsApp, y pulsa de nuevo **Completar formulario**."
+    },
+    {
+      "pregunta": "Creé una tarea de captación para un contacto que ya estaba en Precaptaciones. ¿Tengo que cerrar la precaptación?",
+      "respuesta": "No. Si la precaptación se registró antes y tiene el mismo celular o correo, al crear la tarea queda sola como «Convertida a tarea», vinculada a esa tarea y con una nota en su historial. Así cuenta en la conversión de Precaptaciones."
+    },
+    {
+      "pregunta": "Veo llamadas que nadie registró aquí, con la observación «Llamada de la precaptación #…». ¿De dónde salen?",
+      "respuesta": "Son las tareas creadas desde Precaptaciones: cada una deja también su llamada, con el medio de la precaptación, «merece tarea» en Sí y la tarea vinculada. Así cuentan en las estadísticas por medio y en el historial del contacto."
     }
   ],
   "consejos": [
@@ -205,7 +213,8 @@
     "Si la llamada pregunta por un inmueble con código, al crear la tarea queda una anotación en el historial de ese inmueble.",
     "Errores frecuentes: «Escribe el celular sin indicativo (solo números)», «Escribe un correo válido», «Selecciona el medio por el que llegó el contacto», «La fecha de la llamada no puede ser futura», «Selecciona un funcionario activo para asignar la llamada».",
     "Si intentas abrir una llamada ajena sin ver todo el equipo, aparece «Esta llamada es de otro funcionario».",
-    "Dictado: si el micrófono está bloqueado, revisa el permiso del sitio en el candado de la barra de direcciones y recarga la página."
+    "Dictado: si el micrófono está bloqueado, revisa el permiso del sitio en el candado de la barra de direcciones y recarga la página.",
+    "Las tareas creadas desde Precaptaciones también aparecen aquí como llamada, con el medio de la precaptación y su tarea; y una tarea de captación creada aquí con el celular o correo de una precaptación la deja convertida."
   ],
   "relacionados": [
     "detalle-tarea",
@@ -214,6 +223,8 @@
     "club-pph",
     "club-pph-aliados",
     "cotizar-inmuebles",
-    "precaptacion-registrar"
+    "precaptacion-registrar",
+    "precaptacion-mias",
+    "precaptacion-listado"
   ]
 }
